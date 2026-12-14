@@ -1,0 +1,327 @@
+import { StageList } from '../../components/SuiTang';
+import { UNITS, unitHref } from '../../data/units';
+import { Link, type Href } from 'expo-router';
+import React, { useState } from 'react';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { AppScreen, FavoriteButton, Pill, SearchAction, Tag, useColors } from '../../components/AppUI';
+import { Icon, Landscape, serif } from '../../components/Ink';
+import { useApp } from '../../context/AppContext';
+import { ERAS_WITH_STORIES } from '../../data/encounters';
+import { EVENTS, findLibraryItem, nameOf, type Event } from '../../data/shiji';
+import { LATER_HISTORY_ERAS, TIMELINE_SOURCES, WARRING_STATES } from '../../data/timeline';
+
+const filters = [
+  '全部',
+  '先秦',
+  '秦汉',
+  '三国两晋',
+  '南北朝',
+  '隋唐五代',
+  '宋辽夏金',
+  '元明清',
+  '近现代',
+  '汉以后',
+];
+const laterGroups: Record<string, string> = {
+  'han-after-shiji': '秦汉',
+  'three-kingdoms': '三国两晋',
+  'jin-sixteen': '三国两晋',
+  'north-south': '南北朝',
+  'sui-tang': '隋唐五代',
+  'five-dynasties': '隋唐五代',
+  'song-liao-xia-jin': '宋辽夏金',
+  'yuan-ming-qing': '元明清',
+  'late-qing': '近现代',
+  republic: '近现代',
+};
+const periods = [
+  ...ERAS_WITH_STORIES.map((era) => ({
+    ...era,
+    filter: era.group === '秦汉' ? '秦汉' : '先秦',
+    later: false,
+    events: era.milestones
+      .map((m) => findLibraryItem(m.eventId ?? 'event-' + m.id))
+      .filter((x): x is Event => x?.type === 'event'),
+  })),
+  ...LATER_HISTORY_ERAS.map((era) => ({
+    ...era,
+    filter: laterGroups[era.id],
+    later: true,
+    events: EVENTS.filter((e) => e.laterEraId === era.id),
+  })),
+];
+
+function TimelineEvent({ event }: { event: Event }) {
+  const c = useColors();
+  return (
+    <View style={[s.entry, { borderColor: c.line }]}>
+      <Link asChild href={{ pathname: '/detail/[id]', params: { id: event.id } }}>
+        <Pressable style={{ flex: 1, paddingVertical: 15, gap: 5 }}>
+          <Text style={{ color: c.accent, fontSize: 13, fontWeight: '600' }}>{event.date}</Text>
+          <Text style={[s.eventTitle, { color: c.ink }]}>{event.title}　›</Text>
+          <Text style={[s.small, { color: c.muted }]}>{event.summary}</Text>
+        </Pressable>
+      </Link>
+      <View style={{ paddingTop: 6 }}>
+        <FavoriteButton id={event.id} size={18} />
+      </View>
+    </View>
+  );
+}
+
+function PeriodRow({ period }: { period: (typeof periods)[number] }) {
+  const [expanded, setExpanded] = useState(false);
+  const c = useColors();
+  const accent = period.later ? c.green : c.accent;
+  return (
+    <View style={s.row}>
+      <View style={[s.rail, { borderColor: c.line }]}>
+        <View style={[s.dot, { borderColor: accent, backgroundColor: expanded ? accent : c.background }]} />
+      </View>
+      <View style={[s.period, { backgroundColor: c.paper, borderColor: expanded ? accent : c.line }]}>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={period.name + (expanded ? ' 收起' : ' 展开')}
+          accessibilityState={{ expanded }}
+          style={s.head}
+          onPress={() => setExpanded(!expanded)}
+        >
+          <View style={{ flex: 1, gap: 4 }}>
+            <Text style={[s.periodTitle, { color: c.ink }]}>{period.name}</Text>
+            <Text style={{ fontSize: 13, color: accent }}>{period.range.split('（')[0]}</Text>
+          </View>
+          <Text style={{ fontSize: 12, color: c.muted }}>{period.events.length} 件</Text>
+          <Icon name={expanded ? 'up' : 'down'} size={17} color={accent} />
+        </Pressable>
+        {expanded && (
+          <View style={{ paddingBottom: 10 }}>
+            {UNITS.filter((u) => u.eras.includes(period.id)).map((u) => (
+              <Link key={u.id} href={unitHref(u.id)} asChild>
+                <Pressable
+                  style={{
+                    borderRadius: 10,
+                    backgroundColor: c.greenSoft,
+                    marginVertical: 4,
+                    padding: 13,
+                    gap: 6,
+                  }}
+                >
+                  <Text style={{ fontSize: 15, fontWeight: '700', color: c.green }}>专题 · {u.title}　→</Text>
+                  <Text style={{ fontSize: 13, color: c.muted, lineHeight: 20 }}>{u.question}</Text>
+                </Pressable>
+              </Link>
+            ))}
+            <View style={[s.note, { backgroundColor: c.paperAlt }]}>
+              <Text style={[s.small, { color: c.ink }]}>{period.note}</Text>
+              {'confidence' in period && (
+                <Text style={[s.small, { color: accent }]}>{period.confidence}</Text>
+              )}
+              {'regimes' in period &&
+                period.regimes.map((r) => (
+                  <View key={r.name}>
+                    <Text style={[s.small, { color: c.green, fontWeight: '700' }]}>
+                      {r.name}　{r.range}
+                    </Text>
+                    {!!r.note && <Text style={[s.small, { color: c.muted }]}>{r.note}</Text>}
+                  </View>
+                ))}
+            </View>
+            {period.id === 'three-kingdoms' && (
+              <Link
+                style={StyleSheet.flatten([s.link, { color: c.accent }])}
+                href={{ pathname: '/detail/[id]', params: { id: 'event-red-cliffs' } }}
+              >
+                前史 · 东汉建安十三年，赤壁之战　→
+              </Link>
+            )}
+            {period.id === 'sui-tang' ? (
+              <StageList compact />
+            ) : (
+              period.events.map((event) => (
+                <React.Fragment key={event.id}>
+                  {period.id === 'han-after-shiji' && event.date.startsWith('184') && (
+                    <Tag tone="green">东汉末年 · 群雄并起</Tag>
+                  )}
+                  <TimelineEvent event={event} />
+                </React.Fragment>
+              ))
+            )}
+            {period.id === 'warring-states' && (
+              <View style={s.note}>
+                <Text style={{ color: c.ink, fontWeight: '700' }}>战国七雄 · 秦并六国</Text>
+                {WARRING_STATES.map((w) => (
+                  <Text style={[s.small, { color: c.muted }]} key={w.name}>
+                    {w.date}　{w.name}　{w.note}
+                  </Text>
+                ))}
+                <Link
+                  style={StyleSheet.flatten([s.link, { color: c.accent }])}
+                  href={{ pathname: '/detail/[id]', params: { id: 'shiji-015' } }}
+                >
+                  对照《六国年表》　→
+                </Link>
+              </View>
+            )}
+            {'sourceIds' in period &&
+              TIMELINE_SOURCES.filter((x) => period.sourceIds.includes(x.id)).map((x) => (
+                <Link
+                  key={x.id}
+                  href={x.url as Href}
+                  style={StyleSheet.flatten([s.link, { color: c.green }])}
+                >
+                  {x.title} ↗
+                </Link>
+              ))}
+            <Pressable
+              accessibilityRole="button"
+              onPress={() => setExpanded(false)}
+              style={{ padding: 12, alignItems: 'center' }}
+            >
+              <Text style={{ color: accent }}>收起本期 ↑</Text>
+            </Pressable>
+          </View>
+        )}
+      </View>
+    </View>
+  );
+}
+
+export default function TimelineScreen() {
+  const c = useColors();
+  const [filter, setFilter] = useState('全部');
+  const { recentItems, readItems } = useApp();
+  const last = recentItems
+    .map(findLibraryItem)
+    .find((x) => x?.type === 'chapter' && !readItems.includes(x.id));
+  const rows = periods.filter(
+    (p) => filter === '全部' || p.filter === filter || (filter === '汉以后' && p.later),
+  );
+  return (
+    <AppScreen>
+      <View style={s.brand}>
+        <View style={[s.seal, { backgroundColor: c.accent }]}>
+          <Text style={{ fontFamily: serif, color: c.paper, fontSize: 21, fontWeight: '700' }}>史</Text>
+        </View>
+        <Text style={[s.title, { color: c.ink }]}>可视化史记</Text>
+        <SearchAction />
+      </View>
+      <Link href="/unit" asChild>
+        <Pressable style={s.banner} accessibilityLabel="进入秦末与楚汉专题">
+          <Landscape />
+          <Text style={s.kicker}>专题研读　／　前209—前202</Text>
+          <Text style={s.topic}>秦末与楚汉</Text>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 9 }}>
+            <Text style={{ fontSize: 13, color: '#F0DFB6' }}>从大泽乡到垓下</Text>
+            <Icon name="arrow" size={16} color="#F0DFB6" />
+          </View>
+        </Pressable>
+      </Link>
+      <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 9, marginBottom: 4 }}>
+        <Link
+          style={{ color: c.accent, lineHeight: 45, flexShrink: 0, fontWeight: '700', paddingRight: 12 }}
+          href="/topics"
+        >
+          全部专题 {UNITS.length} ›
+        </Link>
+        <ScrollView style={{ flex: 1, minWidth: 0 }} horizontal showsHorizontalScrollIndicator={false}>
+          {UNITS.filter((u) => u.id !== 'chu')
+            .sort(
+              (a, b) =>
+                Number(b.id === 'tang') - Number(a.id === 'tang') ||
+                Number(b.id === 'three') - Number(a.id === 'three'),
+            )
+            .map((u) => (
+              <Link key={u.id} asChild href={unitHref(u.id)}>
+                <Pressable
+                  style={{
+                    paddingVertical: 12,
+                    paddingHorizontal: 12,
+                    marginRight: 8,
+                    backgroundColor: c.paper,
+                    borderRadius: 12,
+                  }}
+                >
+                  <Text style={{ color: c.green, fontWeight: '600' }}>{u.title}</Text>
+                </Pressable>
+              </Link>
+            ))}
+        </ScrollView>
+      </View>
+      {last && (
+        <Link asChild href={{ pathname: '/detail/[id]', params: { id: last.id } }}>
+          <Pressable style={StyleSheet.flatten([s.resume, { borderColor: c.line }])}>
+            <Icon name="chapters" color={c.green} size={18} />
+            <Text style={{ color: c.muted, fontSize: 13 }}>继续阅读</Text>
+            <Text numberOfLines={1} style={{ flex: 1, color: c.ink, fontWeight: '600' }}>
+              {nameOf(last)}
+            </Text>
+            <Icon name="arrow" color={c.accent} size={16} />
+          </Pressable>
+        </Link>
+      )}
+      <View style={s.labelLine}>
+        <Text style={[s.periodTitle, { color: c.ink }]}>历史时间线</Text>
+        <Text style={{ color: c.muted, fontSize: 12 }}>上古传说 — 1949 年</Text>
+      </View>
+      <ScrollView
+        horizontal
+        showsHorizontalScrollIndicator={false}
+        style={{ flexGrow: 0 }}
+        contentContainerStyle={{ paddingBottom: 10 }}
+      >
+        {filters.map((item) => (
+          <Pill key={item} label={item} active={filter === item} onPress={() => setFilter(item)} />
+        ))}
+      </ScrollView>
+      {rows.map((period, i) => (
+        <React.Fragment key={period.id}>
+          {period.later && !rows[i - 1]?.later && (
+            <Text style={[s.small, { color: c.green, marginVertical: 12 }]}>
+              延伸阅读　·　《史记》记事下限之后
+            </Text>
+          )}
+          <PeriodRow period={period} />
+        </React.Fragment>
+      ))}
+      <Text style={[s.small, { color: c.muted, marginTop: 12 }]}>
+        约数和传说按各期说明阅读。并立政权的起止年份可能重叠。
+      </Text>
+    </AppScreen>
+  );
+}
+
+const s = StyleSheet.create({
+  brand: { flexDirection: 'row', alignItems: 'center', gap: 11, marginBottom: 15 },
+  seal: { height: 34, width: 32, borderRadius: 6, alignItems: 'center', justifyContent: 'center' },
+  title: { fontFamily: serif, fontWeight: '700', fontSize: 23, letterSpacing: 2, flex: 1 },
+  banner: {
+    backgroundColor: '#29483F',
+    borderRadius: 17,
+    overflow: 'hidden',
+    padding: 19,
+    minHeight: 126,
+    justifyContent: 'center',
+    gap: 7,
+  },
+  topic: { fontFamily: serif, fontSize: 26, letterSpacing: 2, fontWeight: '700', color: '#FFF7E7' },
+  kicker: { fontSize: 11, color: '#F6E1B6', letterSpacing: 0.6 },
+  labelLine: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginTop: 22,
+    marginBottom: 13,
+  },
+  resume: { flexDirection: 'row', alignItems: 'center', gap: 9, minHeight: 46, borderBottomWidth: 1 },
+  row: { flexDirection: 'row', alignItems: 'stretch' },
+  rail: { borderLeftWidth: 1, marginLeft: 6, width: 18 },
+  dot: { width: 11, height: 11, borderRadius: 6, borderWidth: 2, marginLeft: -6, marginTop: 31 },
+  period: { flex: 1, paddingHorizontal: 15, borderWidth: 1, borderRadius: 15, marginBottom: 10 },
+  head: { flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 76, paddingVertical: 12 },
+  periodTitle: { fontFamily: serif, fontSize: 19, lineHeight: 25, fontWeight: '700', letterSpacing: 0.6 },
+  eventTitle: { fontSize: 16, fontWeight: '700', lineHeight: 24 },
+  small: { fontSize: 13, lineHeight: 22 },
+  note: { padding: 12, borderRadius: 10, gap: 7, marginBottom: 12 },
+  entry: { borderTopWidth: 1, flexDirection: 'row', alignItems: 'flex-start', marginRight: -6 },
+  link: { fontSize: 13, lineHeight: 21, paddingVertical: 10, fontWeight: '600' },
+});

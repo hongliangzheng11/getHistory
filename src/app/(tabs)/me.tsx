@@ -1,0 +1,372 @@
+import { useRouter } from 'expo-router';
+import React, { useState } from 'react';
+import { Pressable, StyleSheet, Switch, Text, View } from 'react-native';
+import {
+  AppScreen,
+  Card,
+  FavoriteButton,
+  PageHeading,
+  SectionHeading,
+  useColors,
+} from '../../components/AppUI';
+import { Icon, serif } from '../../components/Ink';
+import { useApp, useLocalDay } from '../../context/AppContext';
+import { dayLabel, planReview, ROUND_SIZE } from '../../context/learning';
+import { StorageNotice } from '../../context/StorageNotice';
+import { tableRowCount } from '../../data/tables';
+import { QUIZ_QUESTIONS } from '../../data/quiz';
+import { CHAPTERS, findLibraryItem, type LibraryItem } from '../../data/shiji';
+
+const CHAPTER_INDEX = new Map(CHAPTERS.map((item) => [item.id, item]));
+const FILTERS = ['最近浏览', '在读', '已读'] as const;
+type Filter = (typeof FILTERS)[number];
+const PAGE_SIZE = 4;
+
+function StudyList({
+  items,
+  empty,
+  favorites = false,
+}: {
+  items: LibraryItem[];
+  empty: string;
+  favorites?: boolean;
+}) {
+  const colors = useColors();
+  const router = useRouter();
+  const { readItems, positions, toggleRead } = useApp();
+  const [limit, setLimit] = useState(PAGE_SIZE);
+  if (!items.length)
+    return (
+      <Card>
+        <Text style={[s.empty, { color: colors.muted }]}>{empty}</Text>
+      </Card>
+    );
+
+  return (
+    <Card style={s.list}>
+      {items.slice(0, limit).map((item, index) => {
+        const title = item.type === 'person' ? item.name : item.title;
+        const done = readItems.includes(item.id);
+        const block = positions[item.id];
+        const progress =
+          item.type === 'chapter' && block !== undefined
+            ? item.category === '表'
+              ? '原表第 ' + (block + 1) + ' / ' + tableRowCount(Number(item.number)) + ' 行'
+              : '第 ' +
+                Math.min(block + 1, item.classicalBlocks.length) +
+                ' / ' +
+                item.classicalBlocks.length +
+                ' 段'
+            : '曾浏览';
+        const label =
+          item.type === 'person'
+            ? '人物 · ' + item.role
+            : item.type === 'event'
+              ? '事件 · ' + item.era
+              : '卷' + item.number + ' · ' + (done ? '已读' : progress);
+        return (
+          <View
+            key={item.id}
+            style={[
+              s.item,
+              { borderTopColor: colors.line, borderTopWidth: index ? StyleSheet.hairlineWidth : 0 },
+            ]}
+          >
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={title + '，' + label}
+              onPress={() => router.push({ pathname: '/detail/[id]', params: { id: item.id } })}
+              style={s.itemLink}
+            >
+              <Text style={[s.caption, { color: colors.muted }]}>{label}</Text>
+              <Text style={[s.name, { color: colors.ink }]}>{title}</Text>
+            </Pressable>
+            {favorites ? (
+              <FavoriteButton id={item.id} />
+            ) : item.type === 'chapter' ? (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={title + (done ? '，取消已读' : '，标为已读')}
+                onPress={() => toggleRead(item.id)}
+                style={s.action}
+              >
+                <Text style={[s.actionText, { color: done ? colors.muted : colors.green }]}>
+                  {done ? '取消已读' : '标为已读'}
+                </Text>
+              </Pressable>
+            ) : null}
+          </View>
+        );
+      })}
+      {items.length > PAGE_SIZE ? (
+        <Pressable
+          accessibilityRole="button"
+          style={[s.more, { borderColor: colors.line }]}
+          onPress={() => setLimit(limit < items.length ? limit + PAGE_SIZE : PAGE_SIZE)}
+        >
+          <Text style={[s.actionText, { color: colors.accent }]}>
+            {limit < items.length ? '再看 ' + Math.min(items.length - limit, PAGE_SIZE) + ' 条' : '收起'}
+          </Text>
+        </Pressable>
+      ) : null}
+    </Card>
+  );
+}
+
+function ReviewCard() {
+  const router = useRouter();
+  const colors = useColors();
+  const today = useLocalDay();
+  const state = useApp();
+  const { lastRound, quiz } = state;
+  const due = planReview(state, today, 'due').length;
+  const mistakes = planReview(state, today, 'mistakes').length;
+  const attempts = QUIZ_QUESTIONS.map((q) => quiz[q.id]).filter(Boolean);
+  const next = Math.min(...attempts.map((result) => result.due));
+  const total = Math.min(due || QUIZ_QUESTIONS.length, ROUND_SIZE);
+  const summary = lastRound
+    ? '上轮答对 ' +
+      lastRound.score +
+      '/' +
+      lastRound.total +
+      ' · 已练 ' +
+      attempts.length +
+      '/' +
+      QUIZ_QUESTIONS.length +
+      ' 题'
+    : '共 ' + QUIZ_QUESTIONS.length + ' 题，优先复习读过的内容';
+  const timing = due
+    ? '今日待复习 ' + due + ' 题'
+    : Number.isFinite(next)
+      ? '下次复习 · ' + dayLabel(next, today)
+      : '每轮 ' + total + ' 题';
+  return (
+    <View style={[s.review, { backgroundColor: colors.greenSoft }]}>
+      <Pressable
+        accessibilityRole="button"
+        onPress={() => router.push({ pathname: '/review', params: { mode: due ? 'due' : 'recommended' } })}
+        style={({ pressed }) => [s.reviewTop, { opacity: pressed ? 0.75 : 1 }]}
+      >
+        <View style={s.flex}>
+          <Text style={[s.kicker, { color: colors.green }]}>综合复习 · {timing}</Text>
+          <Text style={[s.reviewTitle, { color: colors.ink }]}>
+            {due ? '复习到期的 ' + total + ' 题' : '合上书，想一想'}
+          </Text>
+          <Text style={[s.caption, { color: colors.green }]}>{summary}</Text>
+        </View>
+        <View style={[s.round, { backgroundColor: colors.green }]}>
+          <Text style={[s.start, { color: colors.paper }]}>开始</Text>
+        </View>
+      </Pressable>
+      {mistakes ? (
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => router.push({ pathname: '/review', params: { mode: 'mistakes' } })}
+          style={[s.reviewFoot, { borderTopColor: colors.green }]}
+        >
+          <Text style={[s.actionText, { color: colors.ink }]}>错题再练 · {mistakes} 题</Text>
+          <Icon name="arrow" color={colors.green} size={18} />
+        </Pressable>
+      ) : null}
+    </View>
+  );
+}
+
+export default function MeScreen() {
+  const router = useRouter();
+  const colors = useColors();
+  const {
+    favorites,
+    readItems,
+    recentItems,
+    positions,
+    fontScale,
+    darkMode,
+    setDarkMode,
+    changeFontScale,
+    storageError,
+  } = useApp();
+  const [filter, setFilter] = useState<Filter>('最近浏览');
+  const favoriteItems = favorites
+    .slice()
+    .reverse()
+    .map(findLibraryItem)
+    .filter((item) => item !== undefined);
+  const history = recentItems.map(findLibraryItem).filter((item) => item !== undefined);
+  const completed = readItems
+    .slice()
+    .reverse()
+    .map((id) => CHAPTER_INDEX.get(id))
+    .filter((item) => item !== undefined);
+  const reading = [...new Set([...recentItems, ...Object.keys(positions)])]
+    .filter((id) => positions[id] !== undefined && !readItems.includes(id))
+    .map((id) => CHAPTER_INDEX.get(id))
+    .filter((item) => item !== undefined);
+  const list = { 最近浏览: history, 在读: reading, 已读: completed }[filter];
+  const empty = {
+    最近浏览: '打开人物、事件或篇目后，可以从这里返回。',
+    在读: '篇目留有阅读位置后，可以在这里接着读。',
+    已读: '手动标为已读的篇目会收在这里。',
+  }[filter];
+  const stats = [
+    { label: '在读篇目', count: reading.length, tone: colors.green },
+    { label: '已读篇目', count: completed.length, tone: colors.ink },
+    { label: '收藏条目', count: favoriteItems.length, tone: colors.accent },
+  ];
+  return (
+    <AppScreen>
+      <PageHeading eyebrow="学习记录" title="我的书笺" />
+      <StorageNotice />
+      <Card style={s.statsCard}>
+        <View style={s.row}>
+          {stats.map((stat, i) => (
+            <View
+              key={stat.label}
+              style={[
+                s.stat,
+                { borderLeftWidth: i ? StyleSheet.hairlineWidth : 0, borderLeftColor: colors.line },
+              ]}
+            >
+              <Text style={[s.count, { color: stat.tone }]}>{stat.count}</Text>
+              <Text style={[s.caption, { color: colors.muted }]}>{stat.label}</Text>
+            </View>
+          ))}
+        </View>
+        <View style={[s.track, { backgroundColor: colors.line }]}>
+          <View
+            style={[
+              s.fill,
+              { backgroundColor: colors.green, width: `${(100 * completed.length) / CHAPTERS.length}%` },
+            ]}
+          />
+        </View>
+        <Text style={[s.caption, { color: colors.muted }]}>
+          《史记》已读 {completed.length} / {CHAPTERS.length} 篇 · 手动标记后计入
+        </Text>
+      </Card>
+      <ReviewCard />
+      <SectionHeading title="阅读记录" note={list.length + ' 条'} />
+      <View style={[s.tabs, { backgroundColor: colors.paperAlt }]}>
+        {FILTERS.map((label) => (
+          <Pressable
+            key={label}
+            accessibilityRole="tab"
+            accessibilityState={{ selected: filter === label }}
+            onPress={() => setFilter(label)}
+            style={[s.tab, filter === label && { backgroundColor: colors.ink }]}
+          >
+            <Text style={[s.actionText, { color: filter === label ? colors.paper : colors.ink }]}>
+              {label}
+            </Text>
+          </Pressable>
+        ))}
+      </View>
+      <StudyList key={filter} items={list} empty={empty} />
+      <SectionHeading title="我的收藏" note={favoriteItems.length + ' 条'} />
+      <StudyList items={favoriteItems} favorites empty="轻点书签，把想再看的事件、人物和篇目留在这里。" />
+      <SectionHeading title="阅读设置" />
+      <Card style={s.list}>
+        <View style={s.setting}>
+          <View style={s.flex}>
+            <Text style={[s.name, { color: colors.ink }]}>正文大小</Text>
+            <Text style={[s.caption, { color: colors.muted }]}>{Math.round(fontScale * 100)}%</Text>
+          </View>
+          {[-0.06, 0.06].map((delta) => {
+            const disabled = delta < 0 ? fontScale <= 0.9 : fontScale >= 1.24;
+            return (
+              <Pressable
+                key={delta}
+                accessibilityRole="button"
+                accessibilityLabel={delta < 0 ? '缩小字号' : '放大字号'}
+                disabled={disabled}
+                onPress={() => changeFontScale(delta)}
+                style={[s.fontButton, { borderColor: colors.line, opacity: disabled ? 0.45 : 1 }]}
+              >
+                <Text style={{ color: colors.ink }}>{delta < 0 ? 'A−' : 'A+'}</Text>
+              </Pressable>
+            );
+          })}
+        </View>
+        <View style={[s.setting, { borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line }]}>
+          <Text style={[s.name, s.flex, { color: colors.ink }]}>夜间阅读</Text>
+          <Switch
+            accessibilityLabel="夜间阅读"
+            value={darkMode}
+            onValueChange={setDarkMode}
+            trackColor={{ false: colors.line, true: colors.green }}
+            thumbColor={colors.paper}
+          />
+        </View>
+      </Card>
+      {!storageError ? (
+        <Text style={[s.localNote, { color: colors.muted }]}>记录仅保存在当前设备或浏览器中。</Text>
+      ) : null}
+      <SectionHeading title="关于" />
+      <Pressable accessibilityRole="button" onPress={() => router.push('/modal')}>
+        <Card style={s.about}>
+          <View style={s.flex}>
+            <Text style={[s.name, { color: colors.ink }]}>关于可视化史记</Text>
+            <Text style={[s.caption, { color: colors.muted }]}>收录范围、内容来源与版本信息</Text>
+          </View>
+          <Icon name="arrow" color={colors.accent} size={18} />
+        </Card>
+      </Pressable>
+    </AppScreen>
+  );
+}
+
+const s = StyleSheet.create({
+  row: { flexDirection: 'row' },
+  flex: { flex: 1, gap: 4 },
+  statsCard: { paddingHorizontal: 14, paddingVertical: 16 },
+  stat: { flex: 1, alignItems: 'center', gap: 3 },
+  count: { fontSize: 25, fontWeight: '700', fontVariant: ['tabular-nums'] },
+  caption: { fontSize: 12, lineHeight: 19 },
+  track: { marginTop: 14, marginBottom: 8, height: 4, borderRadius: 3, overflow: 'hidden' },
+  fill: { height: 4, borderRadius: 3 },
+  review: { borderRadius: 19, marginTop: 14, paddingHorizontal: 17 },
+  reviewTop: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 17 },
+  reviewTitle: { fontFamily: serif, fontSize: 19, fontWeight: '700', lineHeight: 28 },
+  kicker: { fontSize: 12, lineHeight: 19, fontWeight: '600' },
+  round: {
+    borderRadius: 24,
+    paddingHorizontal: 18,
+    minHeight: 46,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  start: { fontSize: 14, fontWeight: '700' },
+  reviewFoot: {
+    minHeight: 46,
+    borderTopWidth: StyleSheet.hairlineWidth,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+  },
+  tabs: { flexDirection: 'row', padding: 3, borderRadius: 15, marginBottom: 10 },
+  tab: { flex: 1, minHeight: 44, justifyContent: 'center', alignItems: 'center', borderRadius: 12 },
+  list: { paddingVertical: 2, paddingHorizontal: 14 },
+  item: { flexDirection: 'row', gap: 10, alignItems: 'center' },
+  itemLink: { flex: 1, gap: 3, paddingVertical: 13 },
+  name: { fontSize: 15, fontWeight: '600', lineHeight: 22 },
+  action: { minHeight: 46, paddingHorizontal: 4, justifyContent: 'center' },
+  actionText: { fontSize: 13, lineHeight: 20, fontWeight: '600', textAlign: 'center' },
+  more: {
+    minHeight: 46,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderTopWidth: StyleSheet.hairlineWidth,
+  },
+  empty: { fontSize: 13, lineHeight: 22, textAlign: 'center', paddingVertical: 5 },
+  setting: { minHeight: 66, flexDirection: 'row', gap: 8, alignItems: 'center', paddingVertical: 8 },
+  fontButton: {
+    minWidth: 46,
+    minHeight: 44,
+    borderRadius: 12,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderWidth: 1,
+  },
+  localNote: { textAlign: 'center', fontSize: 12, lineHeight: 19, marginTop: 11 },
+  about: { flexDirection: 'row', gap: 12, alignItems: 'center' },
+});

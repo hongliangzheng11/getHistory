@@ -1,0 +1,142 @@
+import { Link, useRouter } from 'expo-router';
+import React from 'react';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { useApp } from '../context/AppContext';
+import { matchRange } from '../data/normalize';
+import { findLibraryItem, nameOf, type Chapter, type Passage } from '../data/shiji';
+import { useColors, FavoriteButton } from './AppUI';
+import { Icon, serif } from './Ink';
+
+export function Bar({ title, id }: { title: string; id?: string }) {
+  const c = useColors(),
+    router = useRouter();
+  return (
+    <View style={[s.bar, { borderColor: c.line }]}>
+      <Pressable
+        accessibilityRole="button"
+        accessibilityLabel="返回"
+        onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}
+        style={s.back}
+      >
+        <Icon name="back" color={c.ink} />
+      </Pressable>
+      <Text style={[s.label, { color: c.ink }]} numberOfLines={1}>
+        {title}
+      </Text>
+      {id ? <FavoriteButton id={id} /> : <View style={s.back} />}
+    </View>
+  );
+}
+
+export function Mark({ text, query }: { text: string; query?: string }) {
+  const c = useColors();
+  const range = query && matchRange(text, query);
+  if (!range) return <>{text}</>;
+  return (
+    <>
+      {text.slice(0, range[0])}
+      <Text style={{ backgroundColor: c.accentSoft, color: c.accent, fontWeight: '700' }}>
+        {text.slice(range[0], range[1])}
+      </Text>
+      {text.slice(range[1])}
+    </>
+  );
+}
+
+export function Connections({ title, ids }: { title: string; ids: string[] }) {
+  const c = useColors();
+  if (!ids.length) return null;
+  return (
+    <View style={{ gap: 12, marginTop: 24 }}>
+      <Text style={[s.heading, { color: c.ink }]}>{title}</Text>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 9 }}>
+        {ids.map((id) => {
+          const item = findLibraryItem(id);
+          return (
+            item && (
+              <Link key={id} asChild href={{ pathname: '/detail/[id]', params: { id } }}>
+                <Pressable
+                  style={StyleSheet.flatten([s.link, { backgroundColor: c.paper, borderColor: c.line }])}
+                >
+                  <Text style={{ color: c.green, fontSize: 14, lineHeight: 22 }}>{nameOf(item)}　›</Text>
+                </Pressable>
+              </Link>
+            )
+          );
+        })}
+      </View>
+    </View>
+  );
+}
+
+export function Translation({
+  passage: p,
+  chapter,
+  onOriginal,
+  query,
+}: {
+  passage: Passage;
+  chapter: Chapter;
+  onOriginal?: () => void;
+  query?: string;
+}) {
+  const c = useColors();
+  const { fontScale } = useApp();
+  const body = { fontSize: 16 * fontScale, lineHeight: 29 * fontScale, color: c.ink };
+  const anchor = chapter.classicalBlocks.findIndex((b) => b.text.includes(p.anchor));
+  const jump = (
+    <Text style={{ color: c.accent, fontWeight: '600', lineHeight: 23 }}>
+      {onOriginal ? '返回对应原文 ↑' : '读《' + chapter.title + '》原段 →'}
+    </Text>
+  );
+  return (
+    <View style={[s.quote, { backgroundColor: c.paper, borderColor: c.line }]}>
+      <Text style={[s.heading, { color: c.ink }]}>{p.heading}</Text>
+      {!onOriginal && (
+        <Text selectable style={[body, { fontFamily: serif }]}>
+          {p.original}
+        </Text>
+      )}
+      <Text style={[s.note, { color: c.muted }]}>{p.source}</Text>
+      <Text style={{ color: c.accent, fontWeight: '700' }}>白话释义</Text>
+      {p.translation?.map((line) => (
+        <Text key={line} style={body} selectable>
+          <Mark text={line} query={query} />
+        </Text>
+      ))}
+      {!!p.note && <Text style={[s.note, { color: c.muted }]}>{p.note}</Text>}
+      {anchor >= 0 &&
+        (onOriginal ? (
+          <Pressable style={{ paddingVertical: 9 }} onPress={onOriginal} accessibilityRole="button">
+            {jump}
+          </Pressable>
+        ) : (
+          <Link
+            href={{
+              pathname: '/detail/[id]',
+              params: { id: chapter.id, block: String(anchor), q: p.anchor },
+            }}
+            asChild
+          >
+            <Pressable style={{ paddingVertical: 9 }}>{jump}</Pressable>
+          </Link>
+        ))}
+    </View>
+  );
+}
+
+const s = StyleSheet.create({
+  bar: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingHorizontal: 10,
+    minHeight: 55,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+  },
+  back: { width: 43, height: 44, alignItems: 'center', justifyContent: 'center' },
+  label: { flex: 1, textAlign: 'center', fontSize: 16, fontWeight: '600', letterSpacing: 1 },
+  heading: { fontSize: 18, fontWeight: '700', fontFamily: serif },
+  note: { fontSize: 13, lineHeight: 22 },
+  quote: { borderWidth: 1, padding: 17, borderRadius: 14, gap: 10, marginBottom: 14 },
+  link: { paddingHorizontal: 12, paddingVertical: 10, borderRadius: 10, borderWidth: 1, maxWidth: '100%' },
+});

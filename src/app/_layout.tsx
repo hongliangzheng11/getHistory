@@ -1,0 +1,32 @@
+import { Stack } from 'expo-router';
+import { StatusBar } from 'expo-status-bar';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { StyleSheet, View } from 'react-native';
+import { AppProvider, useApp } from '../context/AppContext';
+
+export { ErrorBoundary } from 'expo-router';
+
+function AppNavigator() {
+  const { darkMode } = useApp();
+  return (
+    <View style={[styles.appShell, { backgroundColor: darkMode ? '#191C1B' : '#F3F0E8' }]}>
+      <StatusBar style={darkMode ? 'light' : 'dark'} />
+      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: darkMode ? '#191C1B' : '#F3F0E8' } }}>
+        <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="detail/[id]" options={{ animation: 'slide_from_right' }} />
+        <Stack.Screen name="search" options={{ animation: 'slide_from_right' }} />
+        <Stack.Screen name="review" options={{ animation: 'slide_from_right' }} />
+        <Stack.Screen name="modal" options={{ presentation: 'modal' }} />
+      </Stack>
+    </View>
+  );
+}
+
+export default function RootLayout() {
+  return <SafeAreaProvider style={styles.provider}><AppProvider><AppNavigator /></AppProvider></SafeAreaProvider>;
+}
+
+const styles = StyleSheet.create({
+  provider: { flex: 1, width: '100%' },
+  appShell: { flex: 1, width: '100%', maxWidth: 480, alignSelf: 'center', overflow: 'hidden', shadowColor: '#243027', shadowOpacity: 0.13, shadowRadius: 28, shadowOffset: { width: 0, height: 8 }, elevation: 8 },
+});

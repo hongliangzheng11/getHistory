@@ -1,0 +1,207 @@
+import { QUIZ_QUESTIONS, type QuizQuestion } from '../data/quiz';
+
+export const STORAGE_KEY = 'visual-shiji.learning-state.v2';
+export const LEGACY_KEY = 'visual-shiji.learning-state.v1';
+export const ROUND_SIZE = 3;
+const INTERVALS = [1, 3, 7, 14, 30];
+
+type Result = {
+  attempts: number;
+  correct: number;
+  lastCorrect: boolean;
+  stage: number;
+  day: number;
+  due: number;
+};
+export type RoundResult = { day: number; score: number; total: number };
+export type LearningState = {
+  favorites: string[];
+  readItems: string[];
+  recentItems: string[];
+  positions: Record<string, number>;
+  darkMode: boolean;
+  fontScale: number;
+  quiz: Record<string, Result>;
+  lastRound: RoundResult | null;
+};
+
+export const DEFAULT_STATE: LearningState = {
+  favorites: [],
+  readItems: [],
+  recentItems: [],
+  positions: {},
+  darkMode: false,
+  fontScale: 1,
+  quiz: {},
+  lastRound: null,
+};
+
+export const limitScale = (n: number) => Math.min(1.24, Math.max(0.9, Number(n.toFixed(2))));
+const isCount = (n: unknown): n is number => typeof n === 'number' && Number.isSafeInteger(n) && n >= 0;
+const isMap = (value: unknown): value is Record<string, unknown> =>
+  typeof value === 'object' && value !== null && !Array.isArray(value);
+
+function parseIds(value: unknown): string[] {
+  if (!Array.isArray(value) || value.some((id) => typeof id !== 'string' || !id)) {
+    throw new Error('无法识别学习记录中的条目');
+  }
+  return [...new Set<string>(value)];
+}
+
+// 保留旧键。只在完整解析成功后允许写入，存储损坏时禁止用空白记录顶替旧数据。
+export function parseState(raw: string, legacy = false): LearningState {
+  const saved: unknown = JSON.parse(raw);
+  if (
+    !isMap(saved) ||
+    typeof saved.darkMode !== 'boolean' ||
+    typeof saved.fontScale !== 'number' ||
+    !Number.isFinite(saved.fontScale)
+  ) {
+    throw new Error('学习记录格式有误');
+  }
+  const favorites = parseIds(saved.favorites);
+  const recentItems = parseIds(saved.recentItems);
+  const readItems = parseIds(saved.readItems);
+  const prefs = { favorites, darkMode: saved.darkMode, fontScale: limitScale(saved.fontScale) };
+  if (legacy) {
+    // v1 曾把打开过的篇目全部记为已读。最近访问优先，较早的篇目也保留在浏览历史中。
+    return {
+      ...DEFAULT_STATE,
+      ...prefs,
+      recentItems: [...new Set([...recentItems, ...readItems.reverse()])],
+    };
+  }
+  if (!isMap(saved.positions) || !Object.values(saved.positions).every(isCount) || !isMap(saved.quiz)) {
+    throw new Error('阅读位置或复习记录有误');
+  }
+  const quiz: Record<string, Result> = {};
+  for (const [id, r] of Object.entries(saved.quiz)) {
+    if (
+      !isMap(r) ||
+      !isCount(r.attempts) ||
+      !isCount(r.correct) ||
+      r.correct > r.attempts ||
+      typeof r.lastCorrect !== 'boolean' ||
+      !isCount(r.day) ||
+      !isCount(r.due) ||
+      !isCount(r.stage) ||
+      r.stage > INTERVALS.length
+    ) {
+      throw new Error('复习记录有误');
+    }
+    quiz[id] = {
+      attempts: r.attempts,
+      correct: r.correct,
+      lastCorrect: r.lastCorrect,
+      day: r.day,
+      due: r.due,
+      stage: r.stage,
+    };
+  }
+  const last = saved.lastRound;
+  let lastRound: RoundResult | null = null;
+  if (last !== null) {
+    if (
+      !isMap(last) ||
+      !isCount(last.day) ||
+      !isCount(last.score) ||
+      !isCount(last.total) ||
+      last.score > last.total
+    ) {
+      throw new Error('复习成绩有误');
+    }
+    lastRound = { day: last.day, score: last.score, total: last.total };
+  }
+  return {
+    ...prefs,
+    recentItems,
+    readItems,
+    positions: saved.positions as Record<string, number>,
+    quiz,
+    lastRound,
+  };
+}
+
+// 用本地日历日期计算天数，不用距离上次答题满 24 小时来判断是否跨天。
+export function localDay(now = new Date()) {
+  return Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+}
+
+export function dayLabel(day: number, today: number) {
+  if (day === today) return '今天';
+  if (day === today + 1) return '明天';
+  if (day === today - 1) return '昨天';
+  const d = new Date(day * 86400000);
+  return d.getUTCMonth() + 1 + '月' + d.getUTCDate() + '日';
+}
+
+export function recordAnswer(
+  state: LearningState,
+  id: string,
+  correct: boolean,
+  day: number,
+  round?: RoundResult,
+): LearningState {
+  const previous = state.quiz[id];
+  // 提前重做答对不延后复习。答错安排次日重温，且当下即可重练。
+  const early = previous?.lastCorrect && previous.due > day;
+  const stage = !correct
+    ? 0
+    : early
+      ? previous.stage
+      : Math.min((previous?.stage ?? 0) + 1, INTERVALS.length);
+  const due = correct && early ? previous.due : day + (INTERVALS[stage - 1] ?? 1);
+  const result: Result = {
+    attempts: (previous?.attempts ?? 0) + 1,
+    correct: (previous?.correct ?? 0) + Number(correct),
+    lastCorrect: correct,
+    stage,
+    day,
+    due,
+  };
+  return { ...state, quiz: { ...state.quiz, [id]: result }, lastRound: round ?? state.lastRound };
+}
+
+export type QuizMode = 'recommended' | 'mistakes' | 'due';
+export function planReview(
+  state: Pick<LearningState, 'quiz' | 'recentItems' | 'readItems' | 'favorites'>,
+  today: number,
+  mode: QuizMode = 'recommended',
+  relatedId?: string,
+  unit?: string,
+  sectionIds?: readonly string[],
+): QuizQuestion[] {
+  const { quiz } = state;
+  const learned = [...new Set([...state.recentItems, ...state.readItems, ...state.favorites])];
+  const ranked = QUIZ_QUESTIONS.filter(
+    (q) => (!unit || (q.unit ?? 'chu') === unit) && (!sectionIds || sectionIds.includes(q.relatedId)),
+  ).map((q) => {
+    const r = quiz[q.id];
+    const relevant = (id: string) => q.relatedId === id || q.topics.includes(id);
+    const rank = learned.findIndex(relevant);
+    const due = r && r.due <= today;
+    const mistake = r && !r.lastCorrect;
+    const priority = due ? 0 : !r ? 1 : mistake ? 2 : 3;
+    return {
+      q,
+      due,
+      mistake,
+      priority,
+      focus: relatedId && relevant(relatedId) ? 0 : 1,
+      rank: rank === -1 ? Infinity : rank,
+      date: r?.due ?? 0,
+      attempts: r?.attempts ?? 0,
+    };
+  });
+  return ranked
+    .filter((item) => (mode === 'due' ? item.due : mode === 'mistakes' ? item.mistake : true))
+    .sort(
+      (a, b) =>
+        a.focus - b.focus ||
+        a.priority - b.priority ||
+        a.date - b.date ||
+        a.attempts - b.attempts ||
+        a.rank - b.rank,
+    )
+    .map(({ q }) => q);
+}

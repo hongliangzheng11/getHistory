@@ -1,0 +1,269 @@
+import { Link, useRouter } from 'expo-router';
+import React, { useEffect, useState } from 'react';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { Card, Pill, SearchField, Tag, useColors } from '../components/AppUI';
+import { type LibraryItem } from '../data/shiji';
+import { lookup, type Hit } from '../data/search';
+import { Mark } from '../components/Reading';
+import { normalizeSearch } from '../data/normalize';
+
+const categoryLabels = ['全部', '事件', '人物', '篇目'] as const;
+type Category = (typeof categoryLabels)[number];
+
+function titleOf(item: LibraryItem) {
+  return item.type === 'person' ? item.name : item.title;
+}
+
+function typeOf(item: LibraryItem): Exclude<Category, '全部'> {
+  return item.type === 'event' ? '事件' : item.type === 'person' ? '人物' : '篇目';
+}
+
+export default function SearchScreen() {
+  const router = useRouter();
+  const colors = useColors();
+  const [query, setQuery] = useState('');
+  const [category, setCategory] = useState<Category>('全部');
+  const normalized = normalizeSearch(query);
+  const [response, setResponse] = useState<{ key: string; list: Hit[] }>({ key: '', list: [] });
+  const busy = !!normalized && response.key !== query;
+  const hits = busy || !normalized ? [] : response.list;
+  useEffect(() => {
+    let active = true;
+    const timer = setTimeout(() => {
+      if (normalized)
+        void lookup(query).then((list) => {
+          if (active) setResponse({ key: query, list });
+        });
+    }, 140);
+    return () => {
+      active = false;
+      clearTimeout(timer);
+    };
+  }, [query, normalized]);
+  const results = hits.filter(({ item }) => category === '全部' || typeOf(item) === category);
+
+  return (
+    <SafeAreaView edges={['top']} style={[styles.safe, { backgroundColor: colors.background }]}>
+      <View style={styles.page}>
+        <View style={styles.topRow}>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="返回"
+            onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}
+            style={({ pressed }) => [
+              styles.back,
+              { backgroundColor: colors.paper, borderColor: colors.line, opacity: pressed ? 0.7 : 1 },
+            ]}
+          >
+            <Text style={{ color: colors.ink, fontSize: 25, marginTop: -3 }}>‹</Text>
+          </Pressable>
+          <View style={styles.heading}>
+            <Text style={[styles.kicker, { color: colors.accent }]}>全文检索</Text>
+            <Text style={[styles.title, { color: colors.ink }]}>在历史中寻找</Text>
+          </View>
+          <View style={styles.countBadge}>
+            <Text style={[styles.countBadgeText, { color: colors.gold }]}>史</Text>
+          </View>
+        </View>
+        <SearchField
+          value={query}
+          onChangeText={setQuery}
+          autoFocus
+          onClear={() => setQuery('')}
+          placeholder="搜人名、古文、年份或释义"
+        />
+        {normalized ? (
+          <View style={styles.filterRow}>
+            {categoryLabels.map((item) => (
+              <Pill key={item} label={item} active={category === item} onPress={() => setCategory(item)} />
+            ))}
+          </View>
+        ) : null}
+        <View style={styles.resultMeta}>
+          <Text style={[styles.hint, { color: colors.muted }]}>
+            {busy
+              ? '检索中…'
+              : normalized
+                ? `找到 ${results.length} 条相关内容`
+                : '支持简繁体、别名与纪年，如“公元前221年”'}
+          </Text>
+          {normalized ? (
+            <Text numberOfLines={1} style={[{ flexShrink: 1 }, styles.queryLabel, { color: colors.accent }]}>
+              “{query.trim()}”
+            </Text>
+          ) : null}
+        </View>
+        <ScrollView
+          style={styles.resultScroll}
+          contentContainerStyle={styles.resultList}
+          keyboardShouldPersistTaps="handled"
+          showsVerticalScrollIndicator={false}
+        >
+          {results.map(({ item, target, preview }) => {
+            const label = typeOf(item);
+            return (
+              <Link
+                key={item.id}
+                href={{ pathname: '/detail/[id]', params: { id: item.id, ...target } }}
+                asChild
+              >
+                <Pressable
+                  accessibilityRole="button"
+                  style={({ pressed }) => ({ opacity: pressed ? 0.78 : 1 })}
+                >
+                  <Card style={styles.resultCard}>
+                    <View
+                      style={[
+                        styles.resultMarker,
+                        {
+                          backgroundColor:
+                            label === '人物'
+                              ? colors.greenSoft
+                              : label === '事件'
+                                ? colors.accentSoft
+                                : colors.paperAlt,
+                        },
+                      ]}
+                    >
+                      <Text
+                        style={[
+                          styles.resultMarkerText,
+                          {
+                            color:
+                              label === '人物'
+                                ? colors.green
+                                : label === '事件'
+                                  ? colors.accent
+                                  : colors.gold,
+                          },
+                        ]}
+                      >
+                        {label === '人物' ? '人' : label === '事件' ? '事' : '篇'}
+                      </Text>
+                    </View>
+                    <View style={styles.resultCopy}>
+                      <View style={styles.resultTag}>
+                        <Tag tone={label === '事件' ? 'accent' : label === '人物' ? 'green' : 'default'}>
+                          {label}
+                        </Tag>
+                      </View>
+                      <Text style={[styles.resultTitle, { color: colors.ink }]}>{titleOf(item)}</Text>
+                      <Text numberOfLines={2} style={[styles.resultDescription, { color: colors.muted }]}>
+                        <Mark text={preview} query={query} />
+                      </Text>
+                    </View>
+                    <Text style={[styles.arrow, { color: colors.accent }]}>↗</Text>
+                  </Card>
+                </Pressable>
+              </Link>
+            );
+          })}
+          {!busy && normalized && results.length === 0 ? (
+            <View style={[styles.empty, { backgroundColor: colors.paper, borderColor: colors.line }]}>
+              <Text style={[styles.emptyGlyph, { color: colors.gold }]}>未见此条</Text>
+              <Text style={[styles.emptyTitle, { color: colors.ink }]}>暂时没有匹配内容</Text>
+              <Text style={[styles.emptyText, { color: colors.muted }]}>
+                试试人物姓名、篇名，或原文里的词句。
+              </Text>
+            </View>
+          ) : null}
+          {!normalized ? (
+            <View style={styles.suggestions}>
+              <Text style={[styles.suggestionTitle, { color: colors.muted }]}>从这些线索开始</Text>
+              <View style={styles.suggestionGrid}>
+                {['鸿门宴', '赤壁之战', '汉高祖', '王侯将相宁有种乎'].map((word, index) => (
+                  <Pressable
+                    key={word}
+                    onPress={() => setQuery(word)}
+                    style={({ pressed }) => [
+                      styles.suggestion,
+                      { backgroundColor: colors.paper, borderColor: colors.line, opacity: pressed ? 0.7 : 1 },
+                    ]}
+                  >
+                    <Text style={[styles.suggestionIndex, { color: colors.gold }]}>0{index + 1}</Text>
+                    <Text style={[styles.suggestionText, { color: colors.ink }]}>{word}</Text>
+                    <Text style={[styles.suggestionArrow, { color: colors.accent }]}>↗</Text>
+                  </Pressable>
+                ))}
+              </View>
+            </View>
+          ) : null}
+        </ScrollView>
+      </View>
+    </SafeAreaView>
+  );
+}
+
+const styles = StyleSheet.create({
+  safe: { flex: 1, width: '100%', alignItems: 'center' },
+  page: {
+    width: '100%',
+    maxWidth: 480,
+    alignSelf: 'center',
+    flex: 1,
+    paddingHorizontal: 21,
+    paddingTop: 17,
+    paddingBottom: 20,
+  },
+  topRow: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 18 },
+  back: {
+    width: 43,
+    height: 43,
+    borderRadius: 15,
+    borderWidth: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  heading: { flex: 1 },
+  kicker: { fontSize: 9, fontWeight: '800', letterSpacing: 1.5 },
+  title: { fontSize: 20, fontWeight: '800', marginTop: 2 },
+  countBadge: {
+    width: 35,
+    height: 35,
+    borderRadius: 12,
+    backgroundColor: '#EDE5D5',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  countBadgeText: { fontSize: 17, fontWeight: '800' },
+  filterRow: { flexDirection: 'row', marginTop: 15 },
+  resultMeta: {
+    flexDirection: 'row',
+    alignItems: 'baseline',
+    justifyContent: 'space-between',
+    marginTop: 16,
+    marginBottom: 9,
+  },
+  hint: { fontSize: 11 },
+  queryLabel: { fontSize: 11, fontWeight: '700' },
+  resultScroll: { flex: 1, width: '100%' },
+  resultList: { width: '100%', gap: 9, paddingBottom: 26 },
+  resultCard: { flexDirection: 'row', alignItems: 'center', padding: 13, gap: 11, borderRadius: 16 },
+  resultMarker: { width: 37, height: 42, borderRadius: 12, alignItems: 'center', justifyContent: 'center' },
+  resultMarkerText: { fontSize: 16, fontWeight: '800' },
+  resultCopy: { flex: 1 },
+  resultTag: { marginBottom: 5 },
+  resultTitle: { fontSize: 14, fontWeight: '800' },
+  resultDescription: { fontSize: 10, lineHeight: 16, marginTop: 4 },
+  arrow: { fontSize: 16, fontWeight: '800' },
+  empty: { borderWidth: 1, padding: 22, borderRadius: 17, alignItems: 'center', marginTop: 10 },
+  emptyGlyph: { fontSize: 12, fontWeight: '800', letterSpacing: 2, marginBottom: 9 },
+  emptyTitle: { fontSize: 15, fontWeight: '800' },
+  emptyText: { fontSize: 11, marginTop: 8, textAlign: 'center' },
+  suggestions: { marginTop: 5 },
+  suggestionTitle: { fontSize: 10, fontWeight: '700', marginBottom: 9 },
+  suggestionGrid: { gap: 8 },
+  suggestion: {
+    minHeight: 51,
+    borderWidth: 1,
+    borderRadius: 15,
+    paddingHorizontal: 13,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 11,
+  },
+  suggestionIndex: { fontSize: 9, fontWeight: '800' },
+  suggestionText: { fontSize: 13, fontWeight: '700', flex: 1 },
+  suggestionArrow: { fontSize: 13, fontWeight: '800' },
+});

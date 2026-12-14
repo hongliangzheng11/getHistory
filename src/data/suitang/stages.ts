@@ -1,0 +1,93 @@
+export const periods = [
+  {
+    title: '开皇建国',
+    range: '581—604',
+    note: '先看杨坚怎样取得皇位，再看一座新都、一部法典和一套户籍如何支撑南北统一。',
+    keys: ['sui-start', 'daxing', 'kaihuang-law', 'register', 'granary', 'sui-unification', 'heir'],
+  },
+  {
+    title: '大业工程与隋末变局',
+    range: '604—618',
+    note: '把都城、运河和远征放在一起看。朝廷能调动多少人力？农户又要承担多少代价？',
+    keys: [
+      'yang-succession',
+      'east-capital',
+      'grand-canal',
+      'goguryeo',
+      'xuangan',
+      'wagan',
+      'jinyang',
+      'jiangdu',
+    ],
+  },
+  {
+    title: '从关中到天下',
+    range: '618—626',
+    note: '唐高祖称帝时，还有哪些政权与他并立？统一过程又怎样影响太子的地位？',
+    keys: ['tang-founding', 'luoyang-war', 'coin', 'rebuild', 'xuanwu'],
+  },
+  {
+    title: '贞观治世与远方',
+    range: '627—649',
+    note: '直言进谏、边疆交往、翻译佛经，分别怎样改变了长安和外界的联系？',
+    keys: ['zhenguan', 'turk', 'gao-chang', 'wencheng', 'prince-zhi', 'xuanzang'],
+  },
+  {
+    title: '高宗与武周',
+    range: '649—705',
+    note: '皇后、皇太后和皇帝是三个不同身份。逐次辨认武则天如何进入政务中枢。',
+    keys: ['gaozong', 'tang-law', 'empress', 'goguryeo-end', 'two-saints', 'regency', 'wu-zhou', 'beiting'],
+  },
+  {
+    title: '复唐与开元',
+    range: '705—741',
+    note: '从政变到政局稳定，追踪宫廷权力、地方行政和用人风气的变化。',
+    keys: ['shenlong', 'tanglong', 'xiantian', 'kaiyuan', 'households', 'linfu'],
+  },
+  {
+    title: '盛唐的内外',
+    range: '742—755',
+    note: '诗人、僧侣和边镇将领走过不同的路。繁荣的交往与日益集中的边镇权力为何能够同时出现？',
+    keys: ['poets', 'guifei', 'frontier', 'jian-zhen'],
+  },
+  {
+    title: '安史之乱',
+    range: '755—763',
+    note: '先后两次收复洛阳，哪一次才接近战事终点？把皇帝的行踪和两京的得失分开追踪。',
+    keys: ['anshi-rebellion', 'mawei', 'lingwu', 'capitals', 'shi-return', 'end-rebellion'],
+  },
+  {
+    title: '军镇与财赋',
+    range: '763—805',
+    note: '战后朝廷如何重新取得粮食、税收和地方的支持？从河北军镇一直读到江淮的盐利。',
+    keys: ['hebei', 'tubo-capital', 'salt', 'two-tax', 'fengtian', 'nanzhao'],
+  },
+  {
+    title: '从永贞到元和',
+    range: '805—820',
+    note: '两代皇帝都想加强朝廷的控制，为什么一场改革数月即止，另一场平藩却延续多年？',
+    keys: ['yongzhen', 'yuanhe', 'new-yuefu', 'huaixi'],
+  },
+  {
+    title: '晚唐朝局与边地',
+    range: '820—859',
+    note: '从河朔、长安和沙州三个方向看朝廷的权力。地方能否自理，与皇帝能否控制宫廷，是两个问题。',
+    keys: ['three-return', 'treaty', 'jingzong', 'ganlu', 'huichang', 'xuanzong-late', 'guiyi'],
+  },
+  {
+    title: '从民变到唐亡',
+    range: '859—907',
+    note: '追踪三个中心的消长。长安的朝廷、汴州的朱温和河东的李克用，谁能决定下一位皇帝？',
+    keys: [
+      'diamond',
+      'pangxun',
+      'huang-rise',
+      'huang-capital',
+      'rivals',
+      'court',
+      'move-luoyang',
+      'tang-end',
+    ],
+  },
+];
+export const sections = periods.map((p) => ({ ...p, ids: p.keys.map((k) => 'event-' + k) }));
