@@ -1,0 +1,82 @@
+// Selected nodes, not a full ruler list. Simultaneous governments remain explicit.
+export type CourtNode = [person: string, date: string, relation: string, event: string];
+export const topicCourts: Record<string, CourtNode[]> = {
+  origins: [
+    ['shun', '传说时代', '传世叙事中承尧，后传禹', 'yu-and-shun'],
+    ['yu', '传说与夏代叙事', '传世世系中为启之父', 'xia-lineage'],
+    ['qi', '夏代叙事', '禹之子，世袭转折的阅读线索', 'xia-lineage'],
+    ['tang', '约前1600年', '商取代夏，属于王朝更替', 'shang-start'],
+    ['zhou-wuwang', '前1046年', '周克商，姬氏取代商王室', 'zhou-start'],
+  ],
+  spring: [
+    ['zhouping', '前770年', '周王室东迁，王统延续', 'eastward-move'],
+    ['qihuan', '春秋前期', '齐国诸侯，组织会盟', 'qihuan'],
+    ['jinwen', '前632年', '晋国诸侯，城濮后确立霸业', 'jinwen'],
+    ['goujian', '春秋末期', '越国君主，与吴争衡', 'wu-yue'],
+  ],
+  states: [
+    ['zhouweiliewang', '前403年', '周王承认韩、赵、魏的诸侯地位', 'three-jins'],
+    ['qinshihuang', '前221年', '秦王政统一后称皇帝', 'qin-unification'],
+  ],
+  chu: [
+    ['chuhuai', '前208年', '项梁拥立熊心为楚怀王', 'xiangliang'],
+    ['xiangyu', '前206年', '自立西楚霸王，主持分封', 'westward'],
+    ['liubang', '前206—前202年', '从汉王到汉朝皇帝，与项羽争胜', 'han-founded'],
+  ],
+  han: [
+    ['liubang', '前202年', '汉朝建立', 'han-founded'],
+    ['luhou', '前195—前180年', '皇太后，惠帝死后临朝称制', 'lu-hou'],
+    ['wendi', '前180年', '诸吕覆灭后被迎立', 'wen-jing'],
+    ['jingdi', '前157年即位', '文帝之子', 'seven-states'],
+    ['wudi', '前141年即位', '景帝之子', 'wudi'],
+    ['wangmang', '9年', '以禅代形式建立新朝', 'xin-dynasty'],
+    ['guangwudi', '25年', '重建汉朝，非直接继承王莽皇位', 'eastern-han'],
+  ],
+  three: [
+    ['hanxiandi', '196年', '汉帝迁许，曹操掌握中枢', 'emperor-xu'],
+    ['caocao', '220年去世', '生前为魏王，未称帝', 'three-kingdoms-start'],
+    ['caopi', '220年', '曹操之子，代汉建魏', 'three-kingdoms-start'],
+    ['liubei', '221年', '在成都称帝，与魏并立', 'three-kingdoms-start'],
+    ['sunquan', '229年', '称帝，与魏蜀并立', 'three-kingdoms-start'],
+    ['simayan', '265年传统纪年', '代魏建晋，280年灭吴', 'jin-founded'],
+  ],
+  division: [
+    ['simayan', '265年传统纪年', '西晋建立，280年统一', 'jin-founded'],
+    ['jin-huai', '311年', '洛阳失守被俘', 'yongjia'],
+    ['jin-min', '316年', '长安出降，西晋覆亡', 'yongjia'],
+    ['sima-rui', '317—318年', '先晋王，后皇帝，重建晋廷', 'eastern-jin'],
+    ['liuyu', '420年', '代东晋建宋，南朝开始', 'liu-song'],
+    ['tuoba-tao', '439年', '北魏统一北方，与南朝并立', 'north-unified'],
+    ['yangjian', '589年', '隋灭陈，结束南北长期分立', 'sui-unification'],
+  ],
+  song: [
+    ['chai-rong', '954—959年', '后周世宗，非宋朝皇帝', 'later-zhou'],
+    ['zhaokuangyin', '960年', '陈桥兵变后建立宋朝', 'song-founding'],
+    ['songzhenzong', '1004—1005年', '与辽圣宗朝议和', 'chanyuan'],
+    ['yuanhao', '1038年', '西夏称帝，与宋辽并立', 'xixia'],
+    ['aguda', '1115年', '女真建金，后来灭辽', 'jin-liao'],
+    ['zhaohuan', '1127年', '靖康中被掳，北宋覆亡', 'jingkang'],
+    ['zhaogou', '1127年', '钦宗之弟，即位延续宋朝', 'jingkang'],
+  ],
+  empire: [
+    ['kublai', '1271年', '蒙古大汗定国号大元', 'yuan-founding'],
+    ['zhu-yuanzhang', '1368年', '明开国皇帝，元廷退往北方', 'ming-founding'],
+    ['zhu-di', '1402年即位', '朱元璋之子，靖难后夺位', 'ming-capital'],
+    ['huang-taiji', '1636年', '盛京称帝，改国号大清', 'qing-name'],
+    ['dorgon', '1644年', '摄政王，未即皇帝位', 'qing-enters-beijing'],
+    ['kangxi', '1683—1684年', '在位时清廷在台湾设府县', 'taiwan-prefecture'],
+    ['qianlong', '1793年', '在热河接见英国使团', 'embassy'],
+  ],
+  qing: [
+    ['guangxu', '1898年', '清帝，推动变法后失去实权', 'reform-1898'],
+    ['sun-yat-sen', '1912年1月', '中华民国临时大总统', 'republic-start'],
+    ['yuan-shikai', '1912年3月', '继任临时大总统，皇帝制度已结束', 'republic-start'],
+  ],
+  modern: [
+    ['sun-yat-sen', '1912年1月', '南京临时政府领导人', 'republic-start'],
+    ['yuan-shikai', '1912年3月', '继任临时大总统', 'republic-start'],
+    ['chiang-kai-shek', '1926年', '国民革命军总司令', 'northern-campaign'],
+    ['mao-zedong', '1949年', '中央人民政府主席', 'prc-founding'],
+    ['zhou-enlai', '1949年', '政务院总理兼外交部长', 'prc-founding'],
+  ],
+};

@@ -1,4 +1,5 @@
 import {SUITANG_SOURCES} from './suitang/sources';
+import { TOPIC_SOURCES } from './topics/sources';
 import { UNIT_SOURCES } from './unitSources';
 import type { Event, Person } from './shiji';
 
@@ -7,6 +8,7 @@ export type HistorySource = { id: string; title: string; publisher: string; url:
 /** External sources are references for fact-checking. App copy is written independently. */
 export const HISTORY_SOURCES: HistorySource[] = [
   ...UNIT_SOURCES,
+  ...TOPIC_SOURCES,
   ...SUITANG_SOURCES,
   {
     id: 'shiji-monthly',

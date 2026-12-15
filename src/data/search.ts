@@ -2,6 +2,8 @@ import { type LibraryItem, LIBRARY, nameOf, findLibraryItem } from './shiji';
 import { normalizeSearch, matchRange } from './normalize';
 import { findTableRow } from './tables';
 import { candidateChapters } from './searchIndex';
+import { topicStudies } from './topics/studies';
+import { topicTerms } from './topics/terms';
 
 export type Hit = {
   item: LibraryItem;
@@ -10,6 +12,7 @@ export type Hit = {
   target: { block?: string; q?: string; translation?: string; table?: string };
 };
 const memo = new Map<string, string[]>();
+const terms = Object.values(topicTerms).flat();
 const metadata = LIBRARY.map((item) => {
   const main = nameOf(item);
   const linked =
@@ -25,7 +28,15 @@ const metadata = LIBRARY.map((item) => {
       : item.type === 'person'
         ? [item.role, item.era, ...item.biography, item.readingNote]
         : [item.number, item.category, '卷' + Number(item.number)];
-  const details = [item.summary, ...aliases, ...fields].filter((x): x is string => !!x);
+  const study = item.type === 'event' ? topicStudies[item.id.slice(6)] : undefined;
+  const extras =
+    item.type === 'event'
+      ? [
+          ...(study ? [study.turn, study.impact, study.question] : []),
+          ...terms.filter((t) => 'event-' + t[2] === item.id).flatMap((t) => t.slice(0, 2)),
+        ]
+      : [];
+  const details = [item.summary, ...aliases, ...fields, ...extras].filter((x): x is string => !!x);
   return {
     item,
     title: normalizeSearch(main),

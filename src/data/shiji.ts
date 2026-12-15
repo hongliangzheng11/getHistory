@@ -1,3 +1,5 @@
+import { topicProfiles } from './topics/profiles';
+import { profileSources, studySources } from './topics/sources';
 import { INSERTIONS, PERIOD_PEOPLE, withLaterEvents } from './expansion';
 import { withSuiTang, withSuiTangPeople } from './suitang';
 import { BIOS, EXTRA_PEOPLE, PASSAGES } from './chu';
@@ -993,6 +995,7 @@ const citedBy = (volume: Chapter, id: string) => volume.passages.some((p) => p.i
 export const EVENTS: Event[] = events
   .map((event) => ({
     ...event,
+    sourceIds: unique([...(event.sourceIds ?? []), ...(studySources[event.id.slice(6)] ?? [])]),
     personIds: unique([
       ...event.personIds,
       ...people.filter((p) => p.eventIds.includes(event.id)).map((p) => p.id),
@@ -1007,7 +1010,8 @@ export const PEOPLE: Person[] = people.map((p) => {
   const code = p.id.slice(7);
   return {
     ...p,
-    biography: BIOS[p.id] ?? p.biography,
+    biography: topicProfiles[code] ?? BIOS[p.id] ?? p.biography,
+    sourceIds: unique([...(p.sourceIds ?? []), ...(profileSources[code] ?? [])]),
     aliases: unique([...(p.aliases ?? []), ...(aliases[code] ?? [])]),
     era: p.era ?? periods.find(([, members]) => members.split(' ').includes(code))?.[0],
     eventIds: unique([

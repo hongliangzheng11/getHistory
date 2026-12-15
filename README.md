@@ -1,4 +1,4 @@
-# 可视化史记 · 手机试读版 0.4.0
+# 可视化史记 · 手机试读版 0.7.0
 
 项目在 `G:\history_app`，基于 Expo SDK 58、React Native 和 Expo Router。手机竖屏为主，浏览器预览内容宽度上限为 480 像素。
 
@@ -7,6 +7,35 @@
 在项目目录的 PowerShell 中执行 `.\start.ps1 web`，访问 [浏览器预览](http://localhost:8081)。端口以 Expo 输出为准。需要重置打包缓存时执行 `.\start.ps1 web -Clear`。首次安装依赖可使用 `npm ci`。启动脚本将临时目录、Expo 和 npm 缓存放在 G 盘。
 
 使用 `.\start.ps1` 启动 Expo 开发服务，供匹配 SDK 的手机端开发环境访问。Web 学习记录按浏览器和站点隔离，原生使用设备上的 SQLite 存储。打包检查不能替代真机验收。
+
+## 全专题学习与地图中文对应
+
+[全部专题](http://localhost:8081/topics)中的其余11个专题统一提供脉络、人物关系、人物精读、制度、地图、图录六个学习页面，覆盖上古至1949年。新增33篇重点事件的转折、长期影响和重读问题，扩写35位人物生平，补充33条制度说明。原有篇目阅读、收藏和复习沿用同一条目与学习记录。
+
+- [三国专题](http://localhost:8081/unit?topic=three)可从官渡、赤壁、高平陵等事件进入精读，再对照人物关系与政权节点。
+- [宋辽夏金专题](http://localhost:8081/unit?topic=song)分别呈现并立政权，避免把诸国皇位画成同一家族的连续继承。
+- 11个专题各有3个地图阶段，共33个阶段、82处事件与地名关联。地图使用中文和现代近似坐标定位，不复原精确古代疆界，也没有增加连续年份动画。
+- 隋唐7张地图新增130处重点地名的中文对照。中文层默认开启，放大显示更多名称。可展开中外文表，点击中文定位，或关闭中文层查看原图。原图的其他文字仍保留，来源及年代辨误见[地图资料](assets/suitang/atlas/SOURCES.md)。
+- 新增图录提供11张学习结构图，以及博物馆图版、古籍原典的对读入口。文物原图在来源网站查看，需要联网。未将这些学习图称为文物实拍或建筑复原。
+
+新增解说、制度词条可被全局搜索检索。SQLite快照同步保存35位人物的扩写生平、33篇事件深化内容、11个专题导览、地图中文标注和参考资料。各专题的内容数量和深度仍有差异，后续可逐篇继续加深。
+
+运行 `npm test` 验证资料关联与已读/复习兼容性，运行 `npm run library` 重建离线数据库。版本检查结果与截图见[自检记录](preview/topics-v07/SELF_CHECK.md)。
+
+## 隋唐地图与藩镇变迁
+
+- [疆域图](http://localhost:8081/unit?topic=tang&view=territory)收录 7 幅历史地图。选时期，再点图下的地点自动放大，可拖动并用加减按钮缩放。点“全图”复位。选“读图辨误”可核对安东、北庭两处建制的年代。
+- [藩镇变迁](http://localhost:8081/unit?topic=tang&view=commands&year=820)可在 6 个年份之间切换。点成德，再切换 822 年，比较同一地区的主帅和朝廷任命。关闭追踪后，切换年份自动定位当年重点。
+- [事件图](http://localhost:8081/unit?topic=tang&view=map&year=756)保留原有的古今地名与事件路线。地图数据、图像许可与局限见[地图来源](assets/suitang/atlas/SOURCES.md)。
+- 运行 `npm test` 检查地图文件与读图位置、事件关联、年份和手机点击区域。所有图像均为本地资源，打开外部史料页需要网络连接。
+
+## 隋唐专题第二阶段
+
+[历史地图](http://localhost:8081/unit?topic=tang&year=756)可切换十个关键年份，点古地名查看今天的位置及相关事件。[李唐家谱](http://localhost:8081/unit?topic=tang&view=family)从李渊开始，选中姓名后可以转向父母、子女、配偶或前后任。选李显、李旦可对照两次在位。
+
+[人物精读](http://localhost:8081/unit?topic=tang&view=people)提供八篇扩写传记。[图录](http://localhost:8081/unit?topic=tang&view=gallery)区分实拍、建筑复原示意和历史场景，素材说明见[图片和地理数据](assets/suitang/SOURCES.md)。事件精读从[玄武门之变](http://localhost:8081/detail/event-xuanwu)、[武则天称帝](http://localhost:8081/detail/event-wu-zhou)、[安史之乱](http://localhost:8081/detail/event-anshi-rebellion)、[黄巢起义上篇](http://localhost:8081/detail/event-huang-rise)及[下篇](http://localhost:8081/detail/event-huang-capital)进入。
+
+地图、家谱、事件深读、人物传记数据分别见 `src/data/suitang/` 下的 `atlas.ts`、`family.ts`、`depth.ts`、`lives.ts`。事件和传记的正文还会写入检索库。地图、家谱、插图、阅读提示和出处由本地模块提供。
 
 ## 试读路径
 

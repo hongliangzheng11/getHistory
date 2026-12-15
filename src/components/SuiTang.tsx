@@ -1,6 +1,8 @@
+import { TangTerritory } from './TangTerritory';
+import { TangCommands } from './TangCommands';
 import { Link, type Href } from 'expo-router';
 import { useRef, useState } from 'react';
-import { Pressable, ScrollView, Text, View, StyleSheet } from 'react-native';
+import { Image, Pressable, ScrollView, Text, View, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { findLibraryItem, type Person, type Event } from '../data/shiji';
 import { HISTORY_SOURCES } from '../data/history';
@@ -14,8 +16,10 @@ import { normalizeSearch } from '../data/normalize';
 import { Bar } from './Reading';
 import { Pill, SearchField, useColors, SectionHeading } from './AppUI';
 import { serif } from './Ink';
-import { PlaceMap, RelationshipTree } from './UnitGuide';
-import { UnitArt } from './UnitArt';
+import { RelationshipTree } from './UnitGuide';
+import { TangGallery, cover } from './TangGallery';
+import { TangAtlas } from './TangAtlas';
+import { TangFamily } from './TangFamily';
 import { useApp } from '../context/AppContext';
 
 const unit = UNITS.find((u) => u.id === 'tang')!;
@@ -24,7 +28,7 @@ const getPerson = (slug: string) => findLibraryItem('person-' + slug) as Person;
 const members = [...new Set(unit.eventIds.flatMap((id) => (findLibraryItem(id) as Event).personIds))].map(
   (id) => findLibraryItem(id) as Person,
 );
-const tabs = ['脉络', '帝王', '人物', '制度', '地名'];
+const tabs = ['脉络', '帝王', '人物', '制度', '地图', '图录'];
 const number = (i: number) => String(i + 1).padStart(2, '0');
 const toItem = (id: string) => ({ pathname: '/detail/[id]' as const, params: { id } });
 const review = (chapter?: string) => ({
@@ -355,7 +359,40 @@ function People() {
         </>
       ) : (
         <>
-          <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginTop: 15 }}>
+          <SectionHeading title="人物精读" note="点姓名看传记" />
+          <View style={s.row}>
+            {Object.entries({
+              'li-shimin': '李世民',
+              'wu-zetian': '武则天',
+              'li-longji': '李隆基',
+              'yang-yuhuan': '杨贵妃',
+              anlushan: '安禄山',
+              guoziyi: '郭子仪',
+              'li-bai': '李白',
+              'du-fu': '杜甫',
+            }).map(([id, name]) => (
+              <Link key={id} href={toItem('person-' + id)} asChild>
+                <Pressable style={{ width: '25%', padding: 3 }}>
+                  <Text
+                    style={{
+                      fontSize: 14,
+                      fontWeight: '600',
+                      backgroundColor: c.paper,
+                      color: c.green,
+                      overflow: 'hidden',
+                      borderRadius: 10,
+                      lineHeight: 44,
+                      textAlign: 'center',
+                    }}
+                  >
+                    {name}
+                  </Text>
+                </Pressable>
+              </Link>
+            ))}
+          </View>
+          <SectionHeading title="关系追读" />
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginTop: 8 }}>
             {unit.leaders.map((id) => (
               <Pill key={id} label={getPerson(id).name} active={current === id} onPress={() => set(id)} />
             ))}
@@ -386,10 +423,43 @@ function People() {
     </>
   );
 }
-export function SuiTangGuide({ chapter }: { chapter?: string }) {
+export function SuiTangGuide({
+  chapter,
+  year,
+  anchor,
+  royal,
+  view,
+}: {
+  chapter?: string;
+  year?: string;
+  anchor?: string;
+  royal?: string;
+  view?: string;
+}) {
   const c = useColors(),
     app = useApp(),
-    [panel, set] = useState(0);
+    [panel, set] = useState(
+      year || view === 'map' || view === 'territory' || view === 'commands'
+        ? 4
+        : royal || view === 'family'
+          ? 1
+          : view === 'gallery'
+            ? 5
+            : view === 'people'
+              ? 2
+              : 0,
+    );
+  const panelOffset = useRef(0);
+  const [layer, setLayer] = useState(
+    view === 'commands'
+      ? 'commands'
+      : view === 'territory'
+        ? 'territory'
+        : year || view === 'map'
+          ? 'events'
+          : 'territory',
+  );
+  const [tree, toggle] = useState(view === 'family' || !!royal);
   const scroller = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const last = app.recentItems.find((id) => unit.eventIds.includes(id));
   const focus = chapter;
@@ -403,27 +473,58 @@ export function SuiTangGuide({ chapter }: { chapter?: string }) {
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={{ paddingBottom: 64 }}
       >
-        <View style={{ paddingHorizontal: 16, paddingTop: 14 }}>
-          <View
-            style={{
-              height: 185,
-              overflow: 'hidden',
-              borderRadius: 16,
-              backgroundColor: '#19292B',
-              justifyContent: 'flex-end',
-              padding: 15,
-            }}
-          >
-            <UnitArt unit={unit} />
-            <Text style={{ color: '#F8D3A0', fontSize: 12, letterSpacing: 1 }}>
-              581 — 907 年　／　隋 · 唐 · 武周
-            </Text>
-            <Text
-              style={{ fontFamily: serif, color: '#FFF7DF', fontSize: 19, fontWeight: '700', marginTop: 5 }}
+        <View style={{ paddingHorizontal: 16, paddingTop: panel === 0 ? 14 : 0 }}>
+          {panel === 0 && (
+            <View
+              style={{
+                height: 185,
+                overflow: 'hidden',
+                borderRadius: 16,
+                backgroundColor: '#19292B',
+                justifyContent: 'flex-end',
+                padding: 15,
+              }}
             >
-              从统一到分裂，转折在哪？
-            </Text>
-          </View>
+              <Image
+                source={cover}
+                style={[StyleSheet.absoluteFill, { width: '100%', height: '100%' }]}
+                resizeMode="cover"
+              />
+              <View
+                style={{
+                  position: 'absolute',
+                  bottom: 0,
+                  left: 0,
+                  right: 0,
+                  height: 75,
+                  backgroundColor: '#111E20DB',
+                }}
+              />
+              <Text
+                style={{
+                  position: 'absolute',
+                  top: 10,
+                  right: 10,
+                  paddingVertical: 4,
+                  paddingHorizontal: 8,
+                  color: '#FFF4DA',
+                  backgroundColor: '#2D2925BF',
+                  borderRadius: 6,
+                  fontSize: 11,
+                }}
+              >
+                含元殿 · AI 复原示意
+              </Text>
+              <Text style={{ color: '#F8D3A0', fontSize: 12, letterSpacing: 1 }}>
+                581 — 907 年　／　隋 · 唐 · 武周
+              </Text>
+              <Text
+                style={{ fontFamily: serif, color: '#FFF7DF', fontSize: 19, fontWeight: '700', marginTop: 5 }}
+              >
+                从统一到分裂，转折在哪？
+              </Text>
+            </View>
+          )}
           <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
             <Link
               dismissTo
@@ -481,7 +582,12 @@ export function SuiTangGuide({ chapter }: { chapter?: string }) {
             </Pressable>
           ))}
         </View>
-        <View style={{ padding: 16 }}>
+        <View
+          onLayout={(e) => {
+            panelOffset.current = e.nativeEvent.layout.y;
+          }}
+          style={{ padding: 16 }}
+        >
           {panel === 0 && (
             <>
               <Text style={[s.body, { color: c.ink }]}>
@@ -495,6 +601,63 @@ export function SuiTangGuide({ chapter }: { chapter?: string }) {
                   接着读 · {getEvent(last.slice(6)).title}　›
                 </Link>
               )}
+              {!focus && (
+                <>
+                  <View style={{ flexDirection: 'row', gap: 9, marginTop: 15 }}>
+                    {[
+                      ['territory', '历代疆域', '隋至唐末 · 7 图'],
+                      ['commands', '藩镇变迁', '看河朔三镇消长'],
+                    ].map(([mode, title, desc]) => (
+                      <Pressable
+                        key={mode}
+                        accessibilityRole="button"
+                        onPress={() => {
+                          setLayer(mode);
+                          set(4);
+                          scroller.current?.scrollTo({ y: 0, animated: false });
+                        }}
+                        style={{
+                          flex: 1,
+                          padding: 13,
+                          borderRadius: 13,
+                          backgroundColor: c.greenSoft,
+                          gap: 6,
+                        }}
+                      >
+                        <Text style={{ color: c.green, fontSize: 16, fontWeight: '700' }}>{title}　›</Text>
+                        <Text style={{ color: c.muted, fontSize: 12 }}>{desc}</Text>
+                      </Pressable>
+                    ))}
+                  </View>
+                  <SectionHeading title="转折精读" note="四组关键事件" />
+                  <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+                    {[
+                      ['xuanwu', '玄武门之变', '626'],
+                      ['wu-zhou', '武则天称帝', '690'],
+                      ['anshi-rebellion', '安史之乱', '755'],
+                      ['huang-rise', '黄巢起义', '875'],
+                    ].map(([slug, title, date]) => (
+                      <Link key={slug} asChild href={toItem('event-' + slug)}>
+                        <Pressable
+                          style={{
+                            backgroundColor: c.paper,
+                            borderRadius: 12,
+                            width: '48%',
+                            flexGrow: 1,
+                            padding: 12,
+                            gap: 5,
+                          }}
+                        >
+                          <Text style={{ fontSize: 12, color: c.accent }}>{date} 年</Text>
+                          <Text style={{ fontFamily: serif, fontWeight: 'bold', color: c.ink, fontSize: 16 }}>
+                            {title} ›
+                          </Text>
+                        </Pressable>
+                      </Link>
+                    ))}
+                  </View>
+                </>
+              )}
               <SectionHeading title="十二阶段" note="点开查看事件" />
               <StageList key={focus ?? 'start'} start={focus} />
               <SectionHeading title="时代交接" />
@@ -506,20 +669,78 @@ export function SuiTangGuide({ chapter }: { chapter?: string }) {
                 下一专题 · 五代与宋辽夏金　→
               </Link>
               <Text style={[s.note, { color: c.muted }]}>
-                封面为意境插画。各事件附资料出处，日期以事件起点归段，跨期事件可与前后段合读。
+                封面为含元殿建筑示意，资料见图录。各事件附资料出处，日期以事件起点归段，跨期事件可与前后段合读。
               </Text>
             </>
           )}
-          {panel === 1 && <RoyalList />}
+          {panel === 1 && (
+            <>
+              <View style={{ flexDirection: 'row', marginBottom: 10 }}>
+                <Pill label="帝王年表" active={!tree} onPress={() => toggle(false)} />
+                <Pill label="李唐家谱" active={tree} onPress={() => toggle(true)} />
+              </View>
+              {tree ? <TangFamily initial={royal} /> : <RoyalList />}
+            </>
+          )}
           {panel === 2 && <People />}
           {panel === 3 && <Glossary />}
+          {panel === 5 && <TangGallery />}
           {panel === 4 && (
             <>
-              <PlaceMap unit={unit} />
-              <SectionHeading title="循地名看变迁" />
-              {unit.places.map(([label, , , key]) => (
-                <EventRow key={label} prefix={label} slug={key} />
-              ))}
+              <View style={{ flexDirection: 'row', gap: 5, marginBottom: 14 }}>
+                {[
+                  ['territory', '疆域图'],
+                  ['commands', '藩镇变迁'],
+                  ['events', '事件图'],
+                ].map(([id, label]) => (
+                  <Pressable
+                    key={id}
+                    accessibilityRole="tab"
+                    accessibilityState={{ selected: layer === id }}
+                    onPress={() => setLayer(id)}
+                    style={{
+                      flex: 1,
+                      minHeight: 44,
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      backgroundColor: layer === id ? c.ink : c.paper,
+                      borderRadius: 11,
+                    }}
+                  >
+                    <Text style={{ color: layer === id ? c.background : c.ink, fontWeight: '600' }}>
+                      {label}
+                    </Text>
+                  </Pressable>
+                ))}
+              </View>
+              {layer === 'territory' && (
+                <TangTerritory
+                  year={view === 'territory' ? year : undefined}
+                  onLocate={(y) =>
+                    scroller.current?.scrollTo({
+                      y: panelOffset.current + 16 + 58 + y - 47 - 8,
+                      animated: false,
+                    })
+                  }
+                />
+              )}
+              {layer === 'commands' && (
+                <TangCommands
+                  onCompare={() =>
+                    scroller.current?.scrollTo({ y: panelOffset.current - 47, animated: false })
+                  }
+                  year={view === 'commands' ? year : undefined}
+                />
+              )}
+              {layer === 'events' && (
+                <>
+                  <TangAtlas year={year} anchor={anchor} />
+                  <SectionHeading title="循地名看变迁" />
+                  {unit.places.map(([label, , , key]) => (
+                    <EventRow key={label} prefix={label} slug={key} />
+                  ))}
+                </>
+              )}
             </>
           )}
         </View>

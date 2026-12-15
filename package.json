@@ -38,7 +38,7 @@
     "web": "expo start --web",
     "lint": "expo lint",
     "library": "node scripts/build-library.cjs",
-    "test": "node scripts/check-learning.cjs"
+    "test": "node scripts/check-learning.cjs && node scripts/check-topics.cjs"
   },
   "private": true
 }

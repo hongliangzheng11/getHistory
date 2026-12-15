@@ -2,7 +2,7 @@
   "expo": {
     "name": "可视化史记",
     "slug": "visual-shiji",
-    "version": "0.4.0",
+    "version": "0.7.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "visualshiji",

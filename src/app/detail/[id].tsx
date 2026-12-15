@@ -1,3 +1,12 @@
+import { topicStudies } from '../../data/topics/studies';
+import { topicTerms } from '../../data/topics/terms';
+import { topicFrames } from '../../data/topics/atlas';
+import { territoryLinks } from '../../data/suitang/territories';
+import { commandLinks } from '../../data/suitang/commands';
+import { TangGallery } from '../../components/TangGallery';
+import { essays } from '../../data/suitang/depth';
+import { mapForEvent } from '../../data/suitang/atlas';
+import { names } from '../../data/suitang/family';
 import { TangContext } from '../../components/SuiTang';
 import { UNITS, unitHref } from '../../data/units';
 import { Link, useLocalSearchParams, type Href } from 'expo-router';
@@ -19,6 +28,11 @@ function Profile({ item }: { item: Person | Event }) {
   const { fontScale } = useApp();
   const person = item.type === 'person' ? item : null;
   const event = item.type === 'event' ? item : null;
+  const key = event?.id.slice(6) ?? '';
+  const year = mapForEvent[key];
+  const study = topicStudies[key];
+  const deep = essays[key] ?? study;
+  const royal = person?.id.slice(7);
   const evidence = relatedPassages(item.id);
   const body = { fontSize: 16 * fontScale, lineHeight: 29 * fontScale, color: c.ink };
   const sources = HISTORY_SOURCES.filter((src) => item.sourceIds?.includes(src.id));
@@ -43,6 +57,64 @@ function Profile({ item }: { item: Person | Event }) {
         </Text>
       )}
       <Text style={[body, { color: c.muted }]}>{item.summary}</Text>
+      {territoryLinks[key] && (
+        <Link
+          push
+          href={{
+            pathname: '/unit',
+            params: { topic: 'tang', view: 'territory', year: territoryLinks[key] },
+          }}
+          style={{ color: c.green, paddingVertical: 14, fontWeight: '600' }}
+        >
+          对照隋唐疆域图　›
+        </Link>
+      )}
+      {commandLinks[key] && (
+        <Link
+          push
+          href={{
+            pathname: '/unit',
+            params: { topic: 'tang', view: 'commands', year: String(commandLinks[key]) },
+          }}
+          style={{ color: c.green, paddingVertical: 14, fontWeight: '600' }}
+        >
+          查看 {commandLinks[key]} 年藩镇变迁　›
+        </Link>
+      )}
+      {year && (
+        <Link
+          href={{ pathname: '/unit', params: { topic: 'tang', year: String(year), anchor: key } }}
+          push
+          style={{ color: c.green, paddingVertical: 14, fontWeight: '600' }}
+        >
+          查看 {year} 年地图　›
+        </Link>
+      )}
+      {royal && names[royal] && (
+        <Link
+          href={{ pathname: '/unit', params: { topic: 'tang', royal } }}
+          push
+          style={{ color: c.green, fontWeight: '600', paddingVertical: 14 }}
+        >
+          李唐家谱 · {names[royal]}　›
+        </Link>
+      )}
+      <TangGallery itemId={item.id} />
+      {event &&
+        units
+          .filter(
+            (u) => u.id !== 'tang' && topicFrames[u.id]?.some((f) => f.spots.some(([, e]) => e === key)),
+          )
+          .map((u) => (
+            <Link
+              key={'map-' + u.id}
+              push
+              href={{ pathname: '/unit', params: { topic: u.id, view: 'map', anchor: key } }}
+              style={{ color: c.green, fontWeight: '600', paddingVertical: 14 }}
+            >
+              在{u.title}地名图中查看　›
+            </Link>
+          ))}
       {event && (
         <>
           <SectionHeading title="发生背景" />
@@ -58,10 +130,45 @@ function Profile({ item }: { item: Person | Event }) {
               </Text>
             </View>
           ))}
+          {deep && (
+            <View
+              style={{ borderRadius: 12, padding: 15, marginTop: 12, backgroundColor: c.greenSoft, gap: 7 }}
+            >
+              <Text style={{ color: c.green, fontWeight: 'bold' }}>关键转折</Text>
+              <Text selectable style={body}>
+                {deep.turn}
+              </Text>
+            </View>
+          )}
           <SectionHeading title="结果与影响" />
           <Text selectable style={body}>
             {event.outcome}
           </Text>
+          {study && (
+            <>
+              <SectionHeading title="长期影响" />
+              <Text selectable style={body}>
+                {study.impact}
+              </Text>
+              <View
+                style={{ padding: 15, backgroundColor: c.greenSoft, borderRadius: 12, marginTop: 14, gap: 7 }}
+              >
+                <Text style={{ color: c.green, fontWeight: '700' }}>带着问题重读</Text>
+                <Text style={body}>{study.question}</Text>
+              </View>
+            </>
+          )}
+          {(key === 'huang-rise' || key === 'huang-capital') && (
+            <Link
+              href={{
+                pathname: '/detail/[id]',
+                params: { id: key === 'huang-rise' ? 'event-huang-capital' : 'event-huang-rise' },
+              }}
+              style={{ color: c.green, fontWeight: '600', paddingVertical: 14 }}
+            >
+              {key === 'huang-rise' ? '下篇 · 入长安与大齐兴亡　›' : '上篇 · 王仙芝、黄巢相继起事　›'}
+            </Link>
+          )}
         </>
       )}
       {person && (
@@ -71,13 +178,38 @@ function Profile({ item }: { item: Person | Event }) {
             <View key={i} style={[s.step, { borderColor: c.line }]}>
               <View style={[s.dot, { backgroundColor: c.accent }]} />
               <Text selectable style={[body, { flex: 1 }]}>
-                {line}
+                {line.includes('｜') ? (
+                  <>
+                    <Text style={{ fontWeight: '700', color: c.green }}>
+                      {line.split('｜')[0]}
+                      {'\n'}
+                    </Text>
+                    {line.slice(line.indexOf('｜') + 1)}
+                  </>
+                ) : (
+                  line
+                )}
               </Text>
             </View>
           ))}
           <RelationshipTree subject={person.id} />
         </>
       )}
+      {event &&
+        Object.values(topicTerms)
+          .flat()
+          .filter((t) => 'event-' + t[2] === event.id)
+          .map(([name, note]) => (
+            <View
+              key={name}
+              style={{ padding: 15, backgroundColor: c.paper, borderRadius: 12, marginTop: 15, gap: 7 }}
+            >
+              <Text style={{ color: c.green, fontSize: 17, fontWeight: '700' }}>制度与名词 · {name}</Text>
+              <Text selectable style={body}>
+                {note}
+              </Text>
+            </View>
+          ))}
       <View style={[s.noteBox, { backgroundColor: c.paperAlt }]}>
         <Text style={{ color: c.green, fontWeight: '700' }}>阅读提示</Text>
         {!!event?.dateConfidence && <Text style={[s.note, { color: c.ink }]}>{event.dateConfidence}</Text>}
@@ -87,7 +219,7 @@ function Profile({ item }: { item: Person | Event }) {
       {units.map((u) => (
         <Link key={u.id} asChild href={unitHref(u.id)}>
           <Pressable style={StyleSheet.flatten([s.action, { backgroundColor: c.greenSoft }])}>
-            <Text style={{ color: c.green, fontWeight: '600' }}>{u.title}　·　地点与人物关系　→</Text>
+            <Text style={{ color: c.green, fontWeight: '600' }}>{u.title}　·　专题学习与资料对读　→</Text>
           </Pressable>
         </Link>
       ))}

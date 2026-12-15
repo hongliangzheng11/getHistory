@@ -67,6 +67,9 @@ export default function Catalog() {
                     </Text>
                   </View>
                   <Text style={{ color: c.muted, fontSize: 14, lineHeight: 21 }}>{unit.question}</Text>
+                  <Text style={{ color: c.green, fontSize: 12, lineHeight: 20 }}>
+                    脉络 · 人物关系 · 人物精读 · 制度 · 地图 · 图录
+                  </Text>
                 </View>
                 {count > 0 && (
                   <View

@@ -1,6 +1,62 @@
 import type { HistorySource } from '../history';
 export const SUITANG_SOURCES: HistorySource[] = [
   {
+    id: 'st-z191',
+    title: '《资治通鉴》卷191',
+    publisher: '维基文库',
+    url: 'https://zh.wikisource.org/wiki/資治通鑑/卷191',
+    note: '查看武德九年六月的事态与诏命。',
+  },
+  {
+    id: 'st-z252',
+    title: '《资治通鉴》卷252',
+    publisher: '维基文库',
+    url: 'https://zh.wikisource.org/wiki/資治通鑑/卷252',
+    note: '对照关东灾情与蕲州招安。',
+  },
+  {
+    id: 'st-z253',
+    title: '《资治通鉴》卷253',
+    publisher: '维基文库',
+    url: 'https://zh.wikisource.org/wiki/資治通鑑/卷253',
+    note: '对照王仙芝败亡和黄巢南下。',
+  },
+  {
+    id: 'st-s52',
+    title: '《隋书》卷52',
+    publisher: '维基文库',
+    url: 'https://zh.wikisource.org/wiki/隋書/卷52',
+    note: '贺若弼与韩擒虎的渡江路线。',
+  },
+  {
+    id: 'st-song',
+    title: '白居易《长恨歌》',
+    publisher: '维基文库',
+    url: 'https://zh.wikisource.org/wiki/長恨歌',
+    note: '后世文学书写，可与后妃传对读。',
+  },
+  {
+    id: 'st-libai',
+    title: '李阳冰《唐李翰林草堂集序》',
+    publisher: '维基文库',
+    url: 'https://zh.wikisource.org/wiki/唐李翰林草堂集序',
+    note: '李白晚年在当涂与文集整理。',
+  },
+  {
+    id: 'st-dupoems',
+    title: '杜甫《石壕吏》',
+    publisher: '维基文库',
+    url: 'https://zh.wikisource.org/wiki/石壕吏',
+    note: '查看诗中人物对征役和离散的讲述。',
+  },
+  {
+    id: 'st-ducheng',
+    title: '杜甫的成都故事',
+    publisher: '广东政协网',
+    url: 'https://www.gdszx.gov.cn/attachment/0/0/456/40566.pdf#page=11',
+    note: '杜甫在蜀地的行迹与诗歌。',
+  },
+  {
     id: 'st-z223',
     title: '《资治通鉴》卷二百二十三 · 广德二年',
     publisher: '维基文库',

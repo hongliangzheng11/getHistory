@@ -242,7 +242,7 @@ export const stories3: Story[] = [
   ],
   [
     'huang-capital',
-    '880年末至883年',
+    '880年末至884年',
     '黄巢进入长安与大齐兴亡',
     'huang-chao li-xuan zhu-wen li-keyong',
     't19下 t200下 h8',

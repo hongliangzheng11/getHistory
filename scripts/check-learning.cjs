@@ -205,8 +205,136 @@ async function check() {
       [first],
     );
   }
+  // Coverage for the historical plates and the fixed-scale comparison.
+  const { plates, territoryLinks, plateUrl, plateLicense } = require('../src/data/suitang/territories.ts');
+  const { areas, eras, commandLinks, categories } = require('../src/data/suitang/commands.ts');
+  const atlasPage = fs.readFileSync(__dirname + '/../src/components/TangTerritory.tsx', 'utf8');
+  for (const plate of plates) {
+    assert.ok(
+      plate.author &&
+        plateUrl(plate).startsWith('https://commons.wikimedia.org/') &&
+        plateLicense(plate).startsWith('https://creativecommons.org/'),
+    );
+    const binding = atlasPage.match(
+      new RegExp('[\'"]?' + plate.id + '[\'"]?\\s*:\\s*require\\([\'"](.+?)[\'"]\\)'),
+    );
+    assert.ok(binding, plate.id);
+    const image = fs.readFileSync(__dirname + '/../src/components/' + binding[1]);
+    assert.ok(image.length > 10000, plate.id);
+    if (binding[1].endsWith('.png')) {
+      assert.equal(image.readUInt32BE(16), plate.width);
+      assert.equal(image.readUInt32BE(20), plate.height);
+    }
+    for (const [place, x, y, detail, event] of plate.points)
+      assert.ok(x > 0 && x < 100 && y > 0 && y < 100 && detail && ids.includes('event-' + event), place);
+  }
+  for (const [slug, key] of Object.entries(territoryLinks))
+    assert.ok(ids.includes('event-' + slug) && plates.some((p) => p.id === key), slug);
+  for (const [slug, year] of Object.entries(commandLinks))
+    assert.ok(ids.includes('event-' + slug) && eras.some((e) => e.year === year), slug);
+  assert.deepEqual(
+    eras.map((e) => e.year),
+    [763, 812, 817, 820, 822, 904],
+  );
+  for (const e of eras) {
+    assert.equal(e.entries.length, areas.length);
+    assert.ok(e.volumes.length && e.entries[e.focus][0] !== 3);
+    for (const [status, mark, detail, event] of e.entries)
+      assert.ok(
+        categories[status] && (mark || status === 3) && detail && ids.includes('event-' + event),
+        event,
+      );
+  }
+  for (const [i, a] of areas.entries())
+    for (const b of areas.slice(0, i))
+      assert.ok(
+        (Math.abs(a.x - b.x) * 270) / 344 >= 60 || (Math.abs(a.y - b.y) * 270) / 344 >= 44,
+        a.name + ' overlaps ' + b.name,
+      );
+  const governor = (year, region) =>
+    eras.find((e) => e.year === year).entries[areas.findIndex((a) => a.name === region)][1];
+  assert.equal(governor(820, '成德'), '田弘正');
+  assert.equal(governor(822, '成德'), '王廷凑');
+  assert.equal(governor(904, '河东'), '李克用');
+  console.log(
+    'Verified historical map plates:',
+    plates.length,
+    'reading locations:',
+    plates.flatMap((p) => p.points).length,
+    'regional comparisons:',
+    areas.length * eras.length,
+  );
+  const { frames, project, mapForEvent, powers } = require('../src/data/suitang/atlas.ts');
+  const { familyOf, names, succession } = require('../src/data/suitang/family.ts');
+  const { essays } = require('../src/data/suitang/depth.ts');
+  const { lives } = require('../src/data/suitang/lives.ts');
+  const years = frames.map((f) => f.year);
+  assert.deepEqual(years, [589, 618, 626, 690, 741, 756, 757, 878, 881, 904]);
+  for (const [slug, year] of Object.entries(mapForEvent))
+    assert.ok(ids.includes('event-' + slug) && years.includes(year), slug);
+  for (const frame of frames) {
+    assert.ok(sources.has(frame.source));
+    const anchors = frame.pins.map(([name, dx, dy, event]) => {
+      assert.ok(ids.includes('event-' + event), event);
+      assert.ok(powers[frame.year][name], name);
+      const [x, y] = project(name);
+      return [name, (x + dx) * 0.8, (y + dy) * 0.8];
+    });
+    // A 272px canvas allows for 320px handsets, margins and scrollbar.
+    for (const [i, [name, x, y]] of anchors.entries()) {
+      assert.ok(x >= 23 && x <= 249 && y >= 20 && y <= 206, frame.year + ' ' + name);
+      for (const [other, u, v] of anchors.slice(i + 1))
+        assert.ok(Math.abs(x - u) >= 54 || Math.abs(y - v) >= 44, frame.year + ' ' + name + ' ' + other);
+    }
+    for (const stop of frame.routes.flat())
+      assert.ok(
+        anchors.some((p) => p[0] === stop),
+        stop,
+      );
+  }
+  for (const id of Object.keys(names)) {
+    assert.ok(cast.has('person-' + id), id);
+    const family = familyOf(id);
+    if (family.spouse) assert.equal(familyOf(family.spouse).spouse, id);
+    for (const child of family.offspring)
+      assert.ok([familyOf(child).father, familyOf(child).mother].includes(id), child);
+    for (const sibling of family.siblings) assert.ok(familyOf(sibling).siblings.includes(id));
+  }
+  for (const { id } of succession) assert.ok(names[id]);
+  for (const id of ['li-dan', 'tang-zhong'])
+    assert.deepEqual(
+      familyOf(id).turns.map((t) => t.restored),
+      [false, true],
+    );
+  assert.equal(familyOf('li-chen').father, 'li-chun');
+  assert.equal(familyOf('li-chen').turns[0].before.id, 'li-yan');
+  assert.equal(familyOf('li-heng').mother, undefined);
+  for (const [key, content] of Object.entries(essays)) {
+    const e = findLibraryItem('event-' + key);
+    assert.ok(content.turn && e.course.length >= 5 && e.course === content.course, key);
+  }
+  for (const [key, life] of Object.entries(lives)) {
+    const p = findLibraryItem('person-' + key);
+    assert.ok(p.biography.length >= 4 && p.biography === life.chapters, key);
+    assert.ok(
+      life.refs.every((ref) => p.sourceIds.includes('st-' + ref)),
+      key,
+    );
+  }
+  assert.ok((await lookup('黄梅')).some((hit) => hit.item.id === 'event-huang-rise'));
+  assert.ok((await lookup('浣花溪')).some((hit) => hit.item.id === 'person-du-fu'));
+  console.log(
+    'Verified atlas, family, event studies and biographies:',
+    years.length,
+    Object.keys(names).length,
+    Object.keys(essays).length,
+    Object.keys(lives).length,
+  );
   assert.equal((await lookup('玄武门之变'))[0].item.id, 'event-xuanwu');
   assert.equal((await lookup('李隆基'))[0].item.id, 'person-li-longji');
+  assert.ok((await lookup('乌巢粮屯')).some((hit) => hit.item.id === 'event-guandu'));
+  assert.ok((await lookup('谶纬')).some((hit) => hit.item.id === 'event-eastern-han'));
+  assert.ok((await lookup('1925年去世')).some((hit) => hit.item.id === 'person-sun-yat-sen'));
   console.log(
     'Sui-Tang:',
     sections.length,
