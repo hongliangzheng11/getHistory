@@ -110,3 +110,92 @@ console.log(
     Object.values(mapLabels).flat().length +
     ' Chinese map labels',
 );
+const { springEntries, byYear, springPerson, springSlug, volumeId } = require('../src/data/spring/index.ts');
+const { portraits } = require('../src/data/spring/portraits.ts');
+const states = require('../src/data/spring/states.json');
+const stories = require('../src/data/spring/stories.json');
+const spring = UNITS.find((u) => u.id === 'spring');
+const codes = new Set(states.map((s) => s.code));
+const people = new Set(springEntries.flatMap((e) => e.cast));
+const keys = new Set(springEntries.map((e) => e.key));
+assert.equal(spring.stages.length, 15);
+assert.deepEqual(
+  spring.eventIds,
+  springEntries.map((e) => e.id),
+);
+assert.equal(keys.size, springEntries.length);
+assert.equal(codes.size, states.length);
+assert.equal(stories.length, new Set(stories.map((s) => s.title)).size);
+for (const s of stories) assert.ok(keys.has(s.key) && s.source && s.body.length > 35, s.title);
+for (const s of states) {
+  assert.ok(
+    byYear.some((e) => e.countries.includes(s.code)),
+    s.code,
+  );
+  assert.ok(
+    [...s.neighbors].every((code) => codes.has(code)),
+    s.code,
+  );
+  assert.ok(
+    s.cast.every((n) => people.has(n)),
+    s.code,
+  );
+  assert.equal(findLibraryItem(volumeId(s.volume)).type, 'chapter');
+}
+assert.equal(portraits.晋文公.length, 10);
+assert.ok(portraits.晋文公.every((part) => part.includes('｜') && part.length > 200));
+for (const [name, bio] of Object.entries(portraits)) {
+  assert.ok(people.has(name), name);
+  assert.deepEqual(findLibraryItem('person-' + springPerson(name)).biography, bio, name);
+}
+for (const e of springEntries) {
+  assert.ok(e.reference && e.steps.length === 2 && e.steps.join('').length > 30, e.key);
+  assert.ok(
+    [...e.countries].every((code) => codes.has(code)),
+    e.key,
+  );
+  if (/^前\d+年$/.test(e.date)) assert.equal(e.date, '前' + e.year + '年');
+  for (const n of e.cast) {
+    const p = findLibraryItem('person-' + springPerson(n));
+    assert.ok(p.name === n && p.eventIds.includes(e.id), n);
+  }
+  assert.ok(e.citation || (e.zuo && e.excerpt?.length === 2), e.key + ' lacks original text');
+  if (e.reference.startsWith('左传')) assert.match(e.zuo, /春秋左氏傳\/.公#.公.*年$/);
+  if (e.citation) {
+    const volume = findLibraryItem(volumeId(e.citation.volume));
+    assert.equal(volume.classicalBlocks.filter((b) => b.text.includes(e.citation.phrase)).length, 1, e.key);
+    assert.ok(findLibraryItem(e.id).chapterIds.includes(volume.id));
+  }
+}
+for (const [k, y] of Object.entries({
+  jinwen: 632,
+  bi: 597,
+  mibing: 546,
+  'wu-yue': 473,
+  'three-jins': 403,
+  tian: 386,
+  jinf: 376,
+}))
+  assert.equal(springEntries.find((e) => e.id === 'event-' + springSlug(k)).year, y);
+const { ERAS_WITH_STORIES } = require('../src/data/encounters.ts');
+assert.deepEqual(
+  ERAS_WITH_STORIES.flatMap((era) => era.milestones.map((m) => m.eventId)).filter((id) =>
+    spring.eventIds.includes(id),
+  ),
+  byYear.map((e) => e.id),
+);
+console.log(
+  'Spring and Autumn:',
+  springEntries.length,
+  'events,',
+  people.size,
+  'people,',
+  Object.keys(portraits).length,
+  'portraits,',
+  states.length,
+  'archives,',
+  stories.length,
+  'stories,',
+  springEntries.filter((e) => e.citation).length,
+  'source links.',
+);

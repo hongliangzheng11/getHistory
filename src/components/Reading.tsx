@@ -1,3 +1,4 @@
+import { OriginalFold } from './OriginalFold';
 import { Link, useRouter } from 'expo-router';
 import React from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
@@ -43,18 +44,25 @@ export function Mark({ text, query }: { text: string; query?: string }) {
   );
 }
 
-export function Connections({ title, ids }: { title: string; ids: string[] }) {
+export function Connections({ title, ids }: { title?: string; ids: string[] }) {
   const c = useColors();
   if (!ids.length) return null;
   return (
-    <View style={{ gap: 12, marginTop: 24 }}>
-      <Text style={[s.heading, { color: c.ink }]}>{title}</Text>
+    <View style={{ gap: 12, marginTop: title ? 24 : 0 }}>
+      {!!title && <Text style={[s.heading, { color: c.ink }]}>{title}</Text>}
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 9 }}>
         {ids.map((id) => {
           const item = findLibraryItem(id);
           return (
             item && (
-              <Link key={id} asChild href={{ pathname: '/detail/[id]', params: { id } }}>
+              <Link
+                key={id}
+                asChild
+                href={{
+                  pathname: '/detail/[id]',
+                  params: { id, ...(item.type === 'chapter' ? { original: '1' } : {}) },
+                }}
+              >
                 <Pressable
                   style={StyleSheet.flatten([s.link, { backgroundColor: c.paper, borderColor: c.line }])}
                 >
@@ -86,41 +94,40 @@ export function Translation({
   const anchor = chapter.classicalBlocks.findIndex((b) => b.text.includes(p.anchor));
   const jump = (
     <Text style={{ color: c.accent, fontWeight: '600', lineHeight: 23 }}>
-      {onOriginal ? '返回对应原文 ↑' : '读《' + chapter.title + '》原段 →'}
+      {onOriginal ? '查看对应古文　›' : '读《' + chapter.title + '》原段 →'}
     </Text>
   );
   return (
     <View style={[s.quote, { backgroundColor: c.paper, borderColor: c.line }]}>
       <Text style={[s.heading, { color: c.ink }]}>{p.heading}</Text>
-      {!onOriginal && (
-        <Text selectable style={[body, { fontFamily: serif }]}>
-          {p.original}
-        </Text>
-      )}
-      <Text style={[s.note, { color: c.muted }]}>{p.source}</Text>
-      <Text style={{ color: c.accent, fontWeight: '700' }}>白话释义</Text>
       {p.translation?.map((line) => (
         <Text key={line} style={body} selectable>
           <Mark text={line} query={query} />
         </Text>
       ))}
-      {!!p.note && <Text style={[s.note, { color: c.muted }]}>{p.note}</Text>}
-      {anchor >= 0 &&
-        (onOriginal ? (
-          <Pressable style={{ paddingVertical: 9 }} onPress={onOriginal} accessibilityRole="button">
-            {jump}
-          </Pressable>
-        ) : (
-          <Link
-            href={{
-              pathname: '/detail/[id]',
-              params: { id: chapter.id, block: String(anchor), q: p.anchor },
-            }}
-            asChild
-          >
-            <Pressable style={{ paddingVertical: 9 }}>{jump}</Pressable>
-          </Link>
-        ))}
+      {!!p.note && !p.note.includes('对读') && <Text style={[s.note, { color: c.muted }]}>{p.note}</Text>}
+      {onOriginal ? (
+        <Pressable style={{ paddingVertical: 9 }} onPress={onOriginal} accessibilityRole="button">
+          {jump}
+        </Pressable>
+      ) : (
+        <OriginalFold title={'《史记·' + chapter.title + '》古文'}>
+          <Text selectable style={[body, { fontFamily: serif }]}>
+            {p.original}
+          </Text>
+          {anchor >= 0 && (
+            <Link
+              href={{
+                pathname: '/detail/[id]',
+                params: { id: chapter.id, block: String(anchor), q: p.anchor },
+              }}
+              asChild
+            >
+              <Pressable style={{ paddingVertical: 9 }}>{jump}</Pressable>
+            </Link>
+          )}
+        </OriginalFold>
+      )}
     </View>
   );
 }

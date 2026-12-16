@@ -1,3 +1,7 @@
+import { OriginalFold } from './OriginalFold';
+import { springStages } from '../data/spring';
+import { ChapterGuide, SpringStories, SpringStates, Journeys } from './Spring';
+import { portraits } from '../data/spring/portraits';
 import { Link, type Href } from 'expo-router';
 import { useMemo, useRef, useState, type ElementRef } from 'react';
 import { Pressable, ScrollView, Text, TextInput, View } from 'react-native';
@@ -11,7 +15,6 @@ import { RelationshipTree } from './UnitGuide';
 import { TopicAtlas } from './TopicAtlas';
 import { UNITS } from '../data/units';
 import { findLibraryItem, type Person, type Event } from '../data/shiji';
-import { HISTORY_SOURCES } from '../data/history';
 import { QUIZ_QUESTIONS } from '../data/quiz';
 import { topicStudies } from '../data/topics/studies';
 import { topicProfiles } from '../data/topics/profiles';
@@ -20,7 +23,7 @@ import { topicVisuals } from '../data/topics/visuals';
 import { topicCourts } from '../data/topics/courts';
 import { normalizeSearch } from '../data/normalize';
 
-const panels = [
+const standardPanels = [
   ['path', '脉络'],
   ['family', '关系'],
   ['people', '人物'],
@@ -51,7 +54,21 @@ export function TopicGuide({
   royal?: string;
 }) {
   const c = useColors(),
-    { recentItems, fontScale } = useApp();
+    { recentItems, readItems, fontScale } = useApp();
+  const spring = unit.id === 'spring';
+  const panels = spring
+    ? [
+        ['path', '脉络'],
+        ['states', '列国'],
+        ['people', '人物'],
+        ['family', '关系'],
+        ['stories', '典故'],
+        ['terms', '制度'],
+        ['map', '地图'],
+        ['gallery', '图录'],
+      ]
+    : standardPanels;
+  const [limit, setLimit] = useState(24);
   const [tab, setTab] = useState(panels.some((p) => p[0] === view) ? view! : 'path');
   const [open, setOpen] = useState<number | null>(0);
   const [filter, setFilter] = useState(''),
@@ -76,17 +93,8 @@ export function TopicGuide({
         (a, b) => Number(unit.leaders.includes(b.id.slice(7))) - Number(unit.leaders.includes(a.id.slice(7))),
       );
   }, [unit]);
-  const refs = useMemo(() => {
-    const ids = new Set(
-      [...unit.eventIds, ...people.map((p) => p.id)].flatMap((id) => {
-        const item = findLibraryItem(id);
-        return item && item.type !== 'chapter' ? (item.sourceIds ?? []) : [];
-      }),
-    );
-    return HISTORY_SOURCES.filter((s) => ids.has(s.id));
-  }, [people, unit]);
   const deep = unit.eventIds.filter((id) => topicStudies[id.slice(6)]);
-  const count = unit.eventIds.filter((id) => recentItems.includes(id)).length;
+  const count = unit.eventIds.filter((id) => (spring ? readItems : recentItems).includes(id)).length;
   const quiz = QUIZ_QUESTIONS.filter((q) => q.unit === unit.id);
   const list = people.filter(
     (p) =>
@@ -129,7 +137,7 @@ export function TopicGuide({
           全部专题　›
         </Link>
         <Text style={{ fontSize: 12, color: c.muted }}>
-          已看 {count}/{unit.eventIds.length}
+          {spring ? '读完' : '已看'} {count}/{unit.eventIds.length}
         </Text>
         <Link
           href={{ pathname: '/review', params: { topic: unit.id } }}
@@ -140,7 +148,13 @@ export function TopicGuide({
       </View>
       <View
         accessibilityRole="tablist"
-        style={{ flexDirection: 'row', paddingHorizontal: 12, borderBottomWidth: 1, borderColor: c.line }}
+        style={{
+          flexDirection: 'row',
+          flexWrap: 'wrap',
+          paddingHorizontal: 12,
+          borderBottomWidth: 1,
+          borderColor: c.line,
+        }}
       >
         {panels.map(([id, label]) => (
           <Pressable
@@ -149,8 +163,8 @@ export function TopicGuide({
             accessibilityState={{ selected: tab === id }}
             onPress={() => switchTab(id)}
             style={{
-              flex: 1,
-              minHeight: 48,
+              ...(spring ? { width: '25%' as const } : { flex: 1 }),
+              minHeight: 44,
               justifyContent: 'center',
               alignItems: 'center',
               borderBottomWidth: tab === id ? 3 : 0,
@@ -168,6 +182,8 @@ export function TopicGuide({
         contentContainerStyle={{ padding: 16, gap: 12, paddingBottom: 60 }}
         keyboardShouldPersistTaps="handled"
       >
+        {tab === 'states' && <SpringStates anchor={anchor} />}
+        {tab === 'stories' && <SpringStories />}
         {tab === 'path' && (
           <>
             <View
@@ -196,7 +212,8 @@ export function TopicGuide({
               </Text>
             </View>
             <Text style={{ color: c.muted, fontSize: 12, lineHeight: 20 }}>
-              意境插画 · {unit.stages.length}个阶段 · {unit.eventIds.length}个事件 · {people.length}位关联人物
+              意境插画 · {unit.stages.length}
+              {spring ? '章' : '个阶段'} · {unit.eventIds.length}个事件 · {people.length}位关联人物
             </Text>
             <View style={{ flexDirection: 'row', gap: 8 }}>
               {[
@@ -220,7 +237,12 @@ export function TopicGuide({
                 </Pressable>
               ))}
             </View>
-            <SectionHeading title="按阶段学习" note="点标题展开" />
+            {spring && (
+              <Text style={{ color: c.muted, lineHeight: 22 }}>
+                分章循着人物和国家讲述，时间会有回溯。最后几章延伸到战国初年，逐年顺读请看时间线。
+              </Text>
+            )}
+            <SectionHeading title={spring ? '分章精读' : '按阶段学习'} note="点标题展开" />
             {unit.stages.map((stage, i) => (
               <View
                 key={stage.title}
@@ -237,6 +259,7 @@ export function TopicGuide({
                   </Text>
                   <Text style={{ color: c.muted, lineHeight: 22, fontSize: 13 }}>{stage.note}</Text>
                 </Pressable>
+                {open === i && spring && <ChapterGuide stage={springStages[i]} expanded />}
                 {open === i &&
                   stage.keys.map((key) => {
                     const e = findLibraryItem('event-' + key) as Event;
@@ -245,7 +268,11 @@ export function TopicGuide({
                         <Pressable style={{ padding: 15, borderTopWidth: 1, borderColor: c.line, gap: 6 }}>
                           <Text style={{ fontSize: 12, color: c.green }}>
                             {e.date}
-                            {recentItems.includes(e.id) ? ' · 已浏览' : ''}
+                            {spring && readItems.includes(e.id)
+                              ? ' · 已读完'
+                              : recentItems.includes(e.id)
+                                ? ' · 已浏览'
+                                : ''}
                           </Text>
                           <Text style={{ fontWeight: '600', fontSize: 16, color: c.ink, lineHeight: 24 }}>
                             {e.title}　›
@@ -262,7 +289,11 @@ export function TopicGuide({
               const e = findLibraryItem(id) as Event;
               return <RowLink key={id} id={id} label={e.title} note="背景 · 经过 · 转折 · 长期影响" />;
             })}
-            {!!unit.chapters.length && <Connections title="对读《史记》" ids={unit.chapters} />}
+            {!!unit.chapters.length && (
+              <OriginalFold title="《史记》古文 · 相关篇目">
+                <Connections ids={unit.chapters} />
+              </OriginalFold>
+            )}
           </>
         )}
         {tab === 'family' && (
@@ -342,7 +373,7 @@ export function TopicGuide({
                   href={{ pathname: '/detail/[id]', params: { id: 'event-' + event } }}
                   style={{ color: c.green, fontSize: 13, lineHeight: 30 }}
                 >
-                  对读相关事件　›
+                  查看相关事件　›
                 </Link>
               </View>
             ))}
@@ -381,6 +412,9 @@ export function TopicGuide({
         {tab === 'people' && (
           <>
             <Text style={{ fontSize: 22, fontWeight: '700', fontFamily: serif, color: c.ink }}>人物精读</Text>
+            {spring && !filter && (
+              <RowLink id="person-jinwen" label="重耳的一生" note="人物长读 · 10 节 · 约三千字" />
+            )}
             <TextInput
               accessibilityLabel="搜索专题人物"
               placeholder="搜索姓名、别名或身份"
@@ -404,20 +438,29 @@ export function TopicGuide({
                 没有找到对应人物，请更换姓名或别名。
               </Text>
             )}
-            {list.map((person) => (
+            {list.slice(0, spring ? limit : list.length).map((person) => (
               <RowLink
                 key={person.id}
                 id={person.id}
                 label={person.name}
                 note={
                   person.role +
-                  (topicProfiles[person.id.slice(7)] ? ' · 扩写生平' : '') +
+                  (topicProfiles[person.id.slice(7)] || portraits[person.name]
+                    ? ' · 扩写生平'
+                    : spring
+                      ? ' · 小传'
+                      : '') +
                   '\n' +
                   person.summary
                 }
               />
             ))}
           </>
+        )}
+        {tab === 'people' && spring && limit < list.length && (
+          <Pressable accessibilityRole="button" onPress={() => setLimit((x) => x + 24)}>
+            <Text style={{ color: c.green, lineHeight: 48, textAlign: 'center' }}>查看更多人物　＋</Text>
+          </Pressable>
         )}
         {tab === 'terms' && (
           <>
@@ -443,12 +486,11 @@ export function TopicGuide({
             ))}
           </>
         )}
+        {tab === 'map' && spring && <Journeys />}
         {tab === 'map' && <TopicAtlas unit={unit} anchor={anchor} />}
         {tab === 'gallery' && (
           <>
-            <Text style={{ fontSize: 22, color: c.ink, fontFamily: serif, fontWeight: '700' }}>
-              图录与史料对读
-            </Text>
+            <Text style={{ fontSize: 22, color: c.ink, fontFamily: serif, fontWeight: '700' }}>图录</Text>
             <View style={{ backgroundColor: c.paper, borderRadius: 15, padding: 17, gap: 12 }}>
               <Text style={{ color: c.accent, fontSize: 12 }}>学习示意 · 本应用绘制</Text>
               <Text style={{ color: c.ink, fontSize: 20, fontFamily: serif, fontWeight: '700' }}>
@@ -473,34 +515,23 @@ export function TopicGuide({
               <Text style={{ fontSize: 13, color: c.muted, lineHeight: 23 }}>{visual.caption}</Text>
               <RowLink id={'event-' + visual.event} label="结合历史事件阅读" />
             </View>
-            <View style={{ backgroundColor: c.paper, borderRadius: 13, padding: 16, gap: 10 }}>
-              <Text style={{ color: c.accent, fontSize: 12 }}>文物与史料 · 外部馆藏及原典</Text>
-              <Text style={{ color: c.ink, fontWeight: '700', fontSize: 18 }}>{visual.artifact}</Text>
-              <Text style={{ color: c.ink, lineHeight: 26 }}>{visual.question}</Text>
-              <Link
-                href={visual.url as Href}
-                style={{ color: c.green, fontWeight: '600', lineHeight: 25, paddingVertical: 10 }}
-              >
-                打开来源查看图版与说明　↗
-              </Link>
-              <Text style={{ color: c.muted, fontSize: 12, lineHeight: 20 }}>
-                外部页面需要联网。上方流程图为学习示意，与文物原件及历史实拍分开标明。
-              </Text>
-            </View>
+            {!visual.url.includes('wikisource.org') && (
+              <View style={{ backgroundColor: c.paper, borderRadius: 13, padding: 16, gap: 10 }}>
+                <Text style={{ color: c.accent, fontSize: 12 }}>博物馆馆藏</Text>
+                <Text style={{ color: c.ink, fontWeight: '700', fontSize: 18 }}>{visual.artifact}</Text>
+                <Text style={{ color: c.ink, lineHeight: 26 }}>{visual.question}</Text>
+                <Link
+                  href={visual.url as Href}
+                  style={{ color: c.green, fontWeight: '600', lineHeight: 25, paddingVertical: 10 }}
+                >
+                  查看馆藏图版与说明　↗
+                </Link>
+                <Text style={{ color: c.muted, fontSize: 12, lineHeight: 20 }}>
+                  外部页面需要联网。上方流程图为学习示意，与文物原件及历史实拍分开标明。
+                </Text>
+              </View>
+            )}
           </>
-        )}
-        <SectionHeading title="参考与对读" note="各事件另附出处" />
-        {refs.slice(0, 5).map((ref) => (
-          <Link
-            key={ref.id}
-            href={ref.url as Href}
-            style={{ color: c.green, lineHeight: 23, paddingVertical: 10, fontSize: 13 }}
-          >
-            {ref.publisher} · {ref.title}　↗
-          </Link>
-        ))}
-        {unit.chapters.length > 0 && tab !== 'path' && (
-          <Connections title="相关《史记》篇目" ids={unit.chapters} />
         )}
         <Link href={{ pathname: '/review', params: { topic: unit.id } }} asChild>
           <Pressable

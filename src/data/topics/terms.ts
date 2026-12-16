@@ -1,3 +1,5 @@
+import springTerms from '../spring/terms.json';
+import { springSlug } from '../spring';
 export type TopicTerm = [name: string, description: string, event: string];
 export const topicTerms: Record<string, TopicTerm[]> = {
   origins: [
@@ -18,6 +20,7 @@ export const topicTerms: Record<string, TopicTerm[]> = {
     ],
   ],
   spring: [
+    ...springTerms.map(([name, body, key]): TopicTerm => [name, body, springSlug(key)]),
     [
       '霸主与会盟',
       '强国君主组织诸侯协调或处理争端，以实力和政治名义维持影响。霸主仍是诸侯，不能等同于取代周王称帝。',

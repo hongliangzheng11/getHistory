@@ -4,7 +4,6 @@ import { View, Text, Pressable, StyleSheet } from 'react-native';
 import Svg, { Path, Circle, Line, Polygon, Text as Label } from 'react-native-svg';
 import { cities, frames, project, powers } from '../data/suitang/atlas';
 import { sea, rivers } from '../data/suitang/water';
-import { HISTORY_SOURCES } from '../data/history';
 import { findLibraryItem, type Event } from '../data/shiji';
 import { useColors } from './AppUI';
 import { serif } from './Ink';
@@ -54,7 +53,6 @@ export function TangAtlas({ year, anchor }: { year?: string; anchor?: string }) 
   const [annotate, setAnnotate] = useState(true);
   const [city, , , slug, note] = date.pins[active];
   const item = findLibraryItem('event-' + slug) as Event;
-  const src = HISTORY_SOURCES.find((s) => s.id === date.source)!;
   return (
     <View style={{ gap: 12 }}>
       <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
@@ -195,9 +193,6 @@ export function TangAtlas({ year, anchor }: { year?: string; anchor?: string }) 
       <Text style={{ fontSize: 12, lineHeight: 20, color: c.muted }}>
         点地名查看相关事件。注记为相关人物或事件线索。仅示局部城市和大致方向，虚线不表示实际道路或疆界。海岸与部分河流用现代地形定位，略去黄河多次改道的下游段。
       </Text>
-      <Link href={src.url as Href} style={{ color: c.green, lineHeight: 24, paddingVertical: 9 }}>
-        核对史料 · {src.title} ↗
-      </Link>
       <Link
         href={'https://www.naturalearthdata.com/downloads/50m-physical-vectors/' as Href}
         style={{ color: c.green, paddingVertical: 9 }}

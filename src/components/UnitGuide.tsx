@@ -175,14 +175,6 @@ export function PlaceMap({ unit }: { unit: Unit }) {
           </Pressable>
         </Link>
       )}
-      {id === 'gaixia' && (
-        <Link
-          style={{ color: c.green, lineHeight: 40 }}
-          href="https://www.guzhen.gov.cn/zjgz/gzgk/gjjs/gxyz/"
-        >
-          地名参考 · 固镇县垓下遗址 ↗
-        </Link>
-      )}
     </View>
   );
 }

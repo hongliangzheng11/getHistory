@@ -1,6 +1,7 @@
+import { springById } from '../../data/spring';
 import { StageList } from '../../components/SuiTang';
 import { UNITS, unitHref } from '../../data/units';
-import { Link, type Href } from 'expo-router';
+import { Link } from 'expo-router';
 import React, { useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { AppScreen, FavoriteButton, Pill, SearchAction, Tag, useColors } from '../../components/AppUI';
@@ -8,7 +9,7 @@ import { Icon, Landscape, serif } from '../../components/Ink';
 import { useApp } from '../../context/AppContext';
 import { ERAS_WITH_STORIES } from '../../data/encounters';
 import { EVENTS, findLibraryItem, nameOf, type Event } from '../../data/shiji';
-import { LATER_HISTORY_ERAS, TIMELINE_SOURCES, WARRING_STATES } from '../../data/timeline';
+import { LATER_HISTORY_ERAS, WARRING_STATES } from '../../data/timeline';
 
 const filters = [
   '全部',
@@ -51,6 +52,46 @@ const periods = [
   })),
 ];
 
+const springPeriods: [number, number, string][] = [
+  [770, 695, '王室东迁与郑国崛起'],
+  [694, 644, '齐桓公与诸侯会盟'],
+  [643, 621, '宋晋争盟与秦晋交恶'],
+  [620, 580, '楚国北上与晋楚争衡'],
+  [579, 520, '弭兵与卿族执政'],
+  [519, 476, '孔子周游与吴越争雄'],
+];
+function SpringTimeline({ events }: { events: Event[] }) {
+  const c = useColors(),
+    [open, setOpen] = useState<number | null>(0);
+  return (
+    <>
+      {springPeriods.map(([from, to, title], i) => {
+        const group = events.filter((e) => {
+          const y = springById.get(e.id)?.year;
+          return y && y <= from && y >= to;
+        });
+        return (
+          <View key={from} style={{ gap: 9 }}>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityState={{ expanded: open === i }}
+              onPress={() => setOpen(i === open ? null : i)}
+              style={{ padding: 14, gap: 6, borderRadius: 12, backgroundColor: c.greenSoft }}
+            >
+              <Text style={{ color: c.green, fontSize: 13 }}>
+                前{from}—前{to}年　·　{group.length} 件
+              </Text>
+              <Text style={{ fontWeight: '700', fontSize: 16, lineHeight: 24, color: c.ink }}>
+                {title}　{open === i ? '−' : '＋'}
+              </Text>
+            </Pressable>
+            {open === i && group.map((e) => <TimelineEvent key={e.id} event={e} />)}
+          </View>
+        );
+      })}
+    </>
+  );
+}
 function TimelineEvent({ event }: { event: Event }) {
   const c = useColors();
   return (
@@ -134,7 +175,9 @@ function PeriodRow({ period }: { period: (typeof periods)[number] }) {
                 前史 · 东汉建安十三年，赤壁之战　→
               </Link>
             )}
-            {period.id === 'sui-tang' ? (
+            {period.id === 'spring-autumn' ? (
+              <SpringTimeline events={period.events} />
+            ) : period.id === 'sui-tang' ? (
               <StageList compact />
             ) : (
               period.events.map((event) => (
@@ -154,24 +197,8 @@ function PeriodRow({ period }: { period: (typeof periods)[number] }) {
                     {w.date}　{w.name}　{w.note}
                   </Text>
                 ))}
-                <Link
-                  style={StyleSheet.flatten([s.link, { color: c.accent }])}
-                  href={{ pathname: '/detail/[id]', params: { id: 'shiji-015' } }}
-                >
-                  对照《六国年表》　→
-                </Link>
               </View>
             )}
-            {'sourceIds' in period &&
-              TIMELINE_SOURCES.filter((x) => period.sourceIds.includes(x.id)).map((x) => (
-                <Link
-                  key={x.id}
-                  href={x.url as Href}
-                  style={StyleSheet.flatten([s.link, { color: c.green }])}
-                >
-                  {x.title} ↗
-                </Link>
-              ))}
             <Pressable
               accessibilityRole="button"
               onPress={() => setExpanded(false)}
@@ -202,7 +229,7 @@ export default function TimelineScreen() {
         <View style={[s.seal, { backgroundColor: c.accent }]}>
           <Text style={{ fontFamily: serif, color: c.paper, fontSize: 21, fontWeight: '700' }}>史</Text>
         </View>
-        <Text style={[s.title, { color: c.ink }]}>可视化史记</Text>
+        <Text style={[s.title, { color: c.ink }]}>观史</Text>
         <SearchAction />
       </View>
       <Link href="/unit" asChild>
@@ -227,6 +254,7 @@ export default function TimelineScreen() {
           {UNITS.filter((u) => u.id !== 'chu')
             .sort(
               (a, b) =>
+                Number(b.id === 'spring') - Number(a.id === 'spring') ||
                 Number(b.id === 'tang') - Number(a.id === 'tang') ||
                 Number(b.id === 'three') - Number(a.id === 'three'),
             )

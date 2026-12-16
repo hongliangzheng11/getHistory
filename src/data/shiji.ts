@@ -1,3 +1,4 @@
+import { withSpringPeople, withSpringEvents } from './spring';
 import { topicProfiles } from './topics/profiles';
 import { profileSources, studySources } from './topics/sources';
 import { INSERTIONS, PERIOD_PEOPLE, withLaterEvents } from './expansion';
@@ -35,6 +36,7 @@ export type Person = {
     | '文学家'
     | '宗教人物'
     | '施印者'
+    | '商人'
     | '官员';
   initial: string;
   color: string;
@@ -974,15 +976,17 @@ const periods = [
   ['秦末—汉初', 'hanxin xiaohe luhou liubang xiangyu zhangliang fanzeng xiangbo'],
   ['西汉', 'wendi jingdi wudi zhangqian simaqian'],
 ];
-const people = withSuiTangPeople([...SHIJI_PEOPLE, ...EXTRA_PEOPLE, ...HISTORY_PEOPLE, ...PERIOD_PEOPLE]);
+const people = withSpringPeople(
+  withSuiTangPeople([...SHIJI_PEOPLE, ...EXTRA_PEOPLE, ...HISTORY_PEOPLE, ...PERIOD_PEOPLE]),
+);
 const laterEvents = withSuiTang(withLaterEvents(HISTORY_EVENTS));
-const events = [
+const events = withSpringEvents([
   ...SHIJI_EVENTS,
   ...TIMELINE_EVENTS,
   ...EPISODES,
   ...INSERTIONS.filter((x) => !x.event.laterEraId).map((x) => x.event),
   ...laterEvents,
-];
+]);
 const unique = (ids: string[]) => [...new Set(ids)];
 export const TIMELINE_IDS = [
   ...ERAS_WITH_STORIES.flatMap((era) => era.milestones.map((m) => m.eventId ?? 'event-' + m.id)),

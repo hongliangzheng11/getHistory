@@ -1,3 +1,5 @@
+import stories from './spring/stories.json';
+import { springById } from './spring';
 import { type LibraryItem, LIBRARY, nameOf, findLibraryItem } from './shiji';
 import { normalizeSearch, matchRange } from './normalize';
 import { findTableRow } from './tables';
@@ -32,6 +34,8 @@ const metadata = LIBRARY.map((item) => {
   const extras =
     item.type === 'event'
       ? [
+          ...stories.filter((x) => x.key === springById.get(item.id)?.key).flatMap((x) => [x.title, x.body]),
+          ...Array.from(springById.get(item.id)?.countries ?? '', (n) => (n === '周' ? '周王室' : n + '国')),
           ...(study ? [study.turn, study.impact, study.question] : []),
           ...terms.filter((t) => 'event-' + t[2] === item.id).flatMap((t) => t.slice(0, 2)),
         ]
@@ -40,6 +44,7 @@ const metadata = LIBRARY.map((item) => {
   return {
     item,
     title: normalizeSearch(main),
+    aliases: aliases.filter((a): a is string => !!a).map(normalizeSearch),
     details,
     normalized: details.map(normalizeSearch),
     related: linked.map(findLibraryItem).flatMap((x) => (x ? [nameOf(x)] : [])),
@@ -68,8 +73,15 @@ export async function lookup(query: string): Promise<Hit[]> {
   const candidates = await candidateChapters(query);
   const year = needle.match(/^(?:公元)?(前|-)?(\d{1,4})年?$/);
   const hits: Hit[] = [];
-  for (const { item, title, details, normalized, related } of metadata) {
-    const rank = title === needle ? 0 : title.includes(needle) ? 1 : normalized.includes(needle) ? 2 : 3;
+  for (const { item, title, aliases, details, normalized, related } of metadata) {
+    const rank =
+      title === needle || aliases.includes(needle)
+        ? 0
+        : title.includes(needle)
+          ? 1
+          : normalized.includes(needle)
+            ? 2
+            : 3;
     const hit = (preview: string, score: number, target: Hit['target'] = {}) =>
       hits.push({ item, preview, rank: score, target });
     if (rank < 2) {

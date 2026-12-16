@@ -72,6 +72,8 @@ async function check() {
     assert.equal(hits[0].target.block, '2');
   }
   assert.equal((await lookup('公元前221年'))[0].item.id, 'event-qin-unification');
+  assert.equal((await lookup('重耳'))[0].item.id, 'person-jinwen');
+  assert.equal((await lookup('退避三舍'))[0].item.id, 'event-jinwen');
   assert.equal((await lookup('汉高祖'))[0].item.id, 'person-liubang');
   assert.equal(new Set(QUIZ_QUESTIONS.map((q) => q.id)).size, QUIZ_QUESTIONS.length);
   for (const q of QUIZ_QUESTIONS) {

@@ -129,6 +129,13 @@ function populate(db) {
       unit.title,
       JSON.stringify({
         unit,
+        ...(unit.id === 'spring'
+          ? {
+              states: require('../src/data/spring/states.json'),
+              stories: require('../src/data/spring/stories.json'),
+              chronology: require('../src/data/spring/index.ts').springEntries,
+            }
+          : {}),
         frames: topicFrames[unit.id],
         coordinates: topicCoordinates[unit.id],
         terms: topicTerms[unit.id],

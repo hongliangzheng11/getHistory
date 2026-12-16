@@ -41,7 +41,7 @@ function SourceLink({ question }: { question: QuizQuestion }) {
       onPress={() => router.push({ pathname: '/detail/[id]', params })}
       style={s.source}
     >
-      <Text style={[s.sourceText, { color: colors.green }]}>对读《{chapter.title}》原文　↗</Text>
+      <Text style={[s.sourceText, { color: colors.green }]}>查看《{chapter.title}》原文　↗</Text>
     </Pressable>
   );
 }

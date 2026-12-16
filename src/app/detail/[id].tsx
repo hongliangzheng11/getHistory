@@ -1,3 +1,6 @@
+import { OriginalFold } from '../../components/OriginalFold';
+import { LongBiography, SpringContext } from '../../components/Spring';
+import { springById } from '../../data/spring';
 import { topicStudies } from '../../data/topics/studies';
 import { topicTerms } from '../../data/topics/terms';
 import { topicFrames } from '../../data/topics/atlas';
@@ -9,7 +12,7 @@ import { mapForEvent } from '../../data/suitang/atlas';
 import { names } from '../../data/suitang/family';
 import { TangContext } from '../../components/SuiTang';
 import { UNITS, unitHref } from '../../data/units';
-import { Link, useLocalSearchParams, type Href } from 'expo-router';
+import { Link, useLocalSearchParams } from 'expo-router';
 import React, { useEffect } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -18,7 +21,6 @@ import { ChapterReader, type ReaderTarget } from '../../components/ChapterReader
 import { serif } from '../../components/Ink';
 import { Bar, Connections, Translation } from '../../components/Reading';
 import { useApp } from '../../context/AppContext';
-import { HISTORY_SOURCES } from '../../data/history';
 import { QUIZ_QUESTIONS } from '../../data/quiz';
 import { findLibraryItem, nameOf, relatedPassages, type Event, type Person } from '../../data/shiji';
 import { RelationshipTree } from '../../components/UnitGuide';
@@ -35,7 +37,6 @@ function Profile({ item }: { item: Person | Event }) {
   const royal = person?.id.slice(7);
   const evidence = relatedPassages(item.id);
   const body = { fontSize: 16 * fontScale, lineHeight: 29 * fontScale, color: c.ink };
-  const sources = HISTORY_SOURCES.filter((src) => item.sourceIds?.includes(src.id));
   const canReview = QUIZ_QUESTIONS.some((q) => q.topics.includes(item.id) || q.relatedId === item.id);
   const units = UNITS.filter(
     (u) => u.eventIds.includes(item.id) || person?.eventIds.some((e) => u.eventIds.includes(e)),
@@ -56,7 +57,7 @@ function Profile({ item }: { item: Person | Event }) {
           {[...new Set([person.courtesy, ...(person.aliases ?? [])].filter(Boolean))].join('　·　')}
         </Text>
       )}
-      <Text style={[body, { color: c.muted }]}>{item.summary}</Text>
+      {!springById.has(item.id) && <Text style={[body, { color: c.muted }]}>{item.summary}</Text>}
       {territoryLinks[key] && (
         <Link
           push
@@ -173,28 +174,35 @@ function Profile({ item }: { item: Person | Event }) {
       )}
       {person && (
         <>
-          <SectionHeading title="生平线索" />
-          {person.biography.map((line, i) => (
-            <View key={i} style={[s.step, { borderColor: c.line }]}>
-              <View style={[s.dot, { backgroundColor: c.accent }]} />
-              <Text selectable style={[body, { flex: 1 }]}>
-                {line.includes('｜') ? (
-                  <>
-                    <Text style={{ fontWeight: '700', color: c.green }}>
-                      {line.split('｜')[0]}
-                      {'\n'}
-                    </Text>
-                    {line.slice(line.indexOf('｜') + 1)}
-                  </>
-                ) : (
-                  line
-                )}
-              </Text>
-            </View>
-          ))}
+          {person.id === 'person-jinwen' ? (
+            <LongBiography person={person} />
+          ) : (
+            <>
+              {!!person.biography.length && <SectionHeading title="生平线索" />}
+              {person.biography.map((line, i) => (
+                <View key={i} style={[s.step, { borderColor: c.line }]}>
+                  <View style={[s.dot, { backgroundColor: c.accent }]} />
+                  <Text selectable style={[body, { flex: 1 }]}>
+                    {line.includes('｜') ? (
+                      <>
+                        <Text style={{ fontWeight: '700', color: c.green }}>
+                          {line.split('｜')[0]}
+                          {'\n'}
+                        </Text>
+                        {line.slice(line.indexOf('｜') + 1)}
+                      </>
+                    ) : (
+                      line
+                    )}
+                  </Text>
+                </View>
+              ))}
+            </>
+          )}
           <RelationshipTree subject={person.id} />
         </>
       )}
+      <SpringContext item={item} />
       {event &&
         Object.values(topicTerms)
           .flat()
@@ -210,25 +218,30 @@ function Profile({ item }: { item: Person | Event }) {
               </Text>
             </View>
           ))}
-      <View style={[s.noteBox, { backgroundColor: c.paperAlt }]}>
-        <Text style={{ color: c.green, fontWeight: '700' }}>阅读提示</Text>
-        {!!event?.dateConfidence && <Text style={[s.note, { color: c.ink }]}>{event.dateConfidence}</Text>}
-        <Text style={[s.note, { color: c.muted }]}>{item.readingNote}</Text>
-      </View>
+      {!springById.has(item.id) && !/对读|下方|史料线索|相关记载见|资料|参考/.test(item.readingNote) && (
+        <Text style={[s.note, { color: c.muted, marginTop: 14 }]}>{item.readingNote}</Text>
+      )}
+      {!!event?.dateConfidence && (
+        <Text style={[s.note, { color: c.muted, marginTop: 14 }]}>{event.dateConfidence}</Text>
+      )}
       {event?.laterEraId === 'sui-tang' && <TangContext id={event.id} />}
       {units.map((u) => (
         <Link key={u.id} asChild href={unitHref(u.id)}>
           <Pressable style={StyleSheet.flatten([s.action, { backgroundColor: c.greenSoft }])}>
-            <Text style={{ color: c.green, fontWeight: '600' }}>{u.title}　·　专题学习与资料对读　→</Text>
+            <Text style={{ color: c.green, fontWeight: '600' }}>{u.title}　·　进入专题　→</Text>
           </Pressable>
         </Link>
       ))}
       {event && <Connections title="相关人物" ids={event.personIds} />}
       {person && <Connections title="相关事件" ids={person.eventIds} />}
-      <Connections title="相关篇目" ids={item.chapterIds} />
+      {!!item.chapterIds.length && !springById.has(item.id) && (
+        <OriginalFold title="《史记》古文 · 相关篇目">
+          <Connections ids={item.chapterIds} />
+        </OriginalFold>
+      )}
       {!!evidence.length && (
         <>
-          <SectionHeading title="原文与白话" note={evidence.length + ' 处选段'} />
+          <SectionHeading title="白话释义" note={evidence.length + ' 处选段'} />
           {evidence.map(({ chapter, passage, index }) => (
             <Translation key={chapter.id + ':' + index} passage={passage} chapter={chapter} />
           ))}
@@ -243,21 +256,6 @@ function Profile({ item }: { item: Person | Event }) {
             <Text style={{ color: c.paper, fontWeight: '700' }}>复习相关内容　→</Text>
           </Pressable>
         </Link>
-      )}
-      {!!sources.length && (
-        <>
-          <SectionHeading title="参考资料" note="点击核对出处" />
-          {sources.map((source) => (
-            <Link key={source.id} href={source.url as Href} asChild>
-              <Pressable style={StyleSheet.flatten([s.reference, { borderColor: c.line }])}>
-                <Text style={{ fontWeight: '600', color: c.green, lineHeight: 23 }}>
-                  {source.publisher}　·　{source.title} ↗
-                </Text>
-                <Text style={[s.note, { color: c.muted }]}>{source.note}</Text>
-              </Pressable>
-            </Link>
-          ))}
-        </>
       )}
     </ScrollView>
   );
@@ -300,7 +298,5 @@ const s = StyleSheet.create({
   note: { fontSize: 13, lineHeight: 23 },
   step: { flexDirection: 'row', gap: 13, borderLeftWidth: 1, paddingLeft: 13, paddingBottom: 13 },
   dot: { width: 7, height: 7, borderRadius: 4, marginLeft: -17, marginTop: 10 },
-  noteBox: { gap: 6, padding: 14, borderRadius: 13, marginTop: 20 },
-  reference: { borderBottomWidth: 1, paddingVertical: 13, gap: 5 },
   action: { padding: 15, borderRadius: 12, marginTop: 18, alignItems: 'center' },
 });

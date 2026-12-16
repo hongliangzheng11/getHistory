@@ -1,8 +1,8 @@
-import { Link, type Href } from 'expo-router';
+import { Link } from 'expo-router';
 import { useState } from 'react';
 import { View, Text, Pressable, StyleSheet } from 'react-native';
 import Svg, { Path, Text as Label } from 'react-native-svg';
-import { areas, eras, categories, chronicle } from '../data/suitang/commands';
+import { areas, eras, categories } from '../data/suitang/commands';
 import { useColors } from './AppUI';
 import { serif } from './Ink';
 import { findLibraryItem, type Event } from '../data/shiji';
@@ -256,18 +256,8 @@ export function TangCommands({ year, onCompare }: { year?: string; onCompare: ()
         {current.summary}
       </Text>
       <Text style={{ fontSize: 13, color: c.muted, lineHeight: 22 }}>
-        以主帅任用与军政自主程度为线索。“地方自掌”也可能获唐廷授官。“分镇治理”指原辖地已拆分。地名沿用常见称谓，分区便于跨年对读，未标示的区域不作推断。
+        以主帅任用与军政自主程度为线索。“地方自掌”也可能获唐廷授官。“分镇治理”指原辖地已拆分。地名沿用常见称谓，分区便于比较历年变化，未标示的区域不作推断。
       </Text>
-      <View style={{ gap: 6, flexDirection: 'row', flexWrap: 'wrap' }}>
-        {current.volumes.map((v) => (
-          <Link key={v} style={[s.link, { color: c.green }]} href={chronicle(v) as Href}>
-            《资治通鉴》卷{v} ↗
-          </Link>
-        ))}
-      </View>
-      <Link style={[s.link, { color: c.green }]} href={'https://zh.wikisource.org/wiki/新唐書/卷066' as Href}>
-        《新唐书》方镇表二 · 对照河朔诸镇 ↗
-      </Link>
       <Link
         push
         style={[s.link, { color: c.accent }]}

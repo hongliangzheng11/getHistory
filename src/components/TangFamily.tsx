@@ -1,4 +1,4 @@
-import { Link, type Href } from 'expo-router';
+import { Link } from 'expo-router';
 import { useState } from 'react';
 import { View, Text, Pressable, StyleSheet } from 'react-native';
 import { familyOf, names, roles, succession, familyNotes } from '../data/suitang/family';
@@ -121,12 +121,6 @@ export function TangFamily({ initial }: { initial?: string }) {
           </Link>
         </View>
       ))}
-      <Link
-        style={{ color: c.green, lineHeight: 24, paddingVertical: 10 }}
-        href={'https://zh.wikisource.org/wiki/舊唐書' as Href}
-      >
-        史料 · 《旧唐书》本纪、后妃与诸子传 ↗
-      </Link>
     </View>
   );
 }

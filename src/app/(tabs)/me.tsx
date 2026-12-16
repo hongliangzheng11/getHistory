@@ -305,7 +305,7 @@ export default function MeScreen() {
       <Pressable accessibilityRole="button" onPress={() => router.push('/modal')}>
         <Card style={s.about}>
           <View style={s.flex}>
-            <Text style={[s.name, { color: colors.ink }]}>关于可视化史记</Text>
+            <Text style={[s.name, { color: colors.ink }]}>关于观史</Text>
             <Text style={[s.caption, { color: colors.muted }]}>收录范围、内容来源与版本信息</Text>
           </View>
           <Icon name="arrow" color={colors.accent} size={18} />

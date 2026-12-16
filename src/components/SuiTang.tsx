@@ -1,11 +1,10 @@
 import { TangTerritory } from './TangTerritory';
 import { TangCommands } from './TangCommands';
-import { Link, type Href } from 'expo-router';
+import { Link } from 'expo-router';
 import { useRef, useState } from 'react';
 import { Image, Pressable, ScrollView, Text, View, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { findLibraryItem, type Person, type Event } from '../data/shiji';
-import { HISTORY_SOURCES } from '../data/history';
 import { UNITS } from '../data/units';
 import { QUIZ_QUESTIONS } from '../data/quiz';
 import { sections } from '../data/suitang/stages';
@@ -207,19 +206,8 @@ function RoyalList() {
       <Text style={[s.body, { color: c.muted }]}>
         唐昭宗曾于900年末遭幽禁，宦官拥立太子李裕，次年昭宗复位。此处按通行帝系附记，不另计一朝。各地割据政权另见相关事件。
       </Text>
-      <Source id="st-t184" />
-      <Source id="st-x0" />
     </>
   );
-}
-function Source({ id }: { id: string }) {
-  const c = useColors();
-  const ref = HISTORY_SOURCES.find((x) => x.id === id);
-  return ref ? (
-    <Link style={{ color: c.green, lineHeight: 22, paddingVertical: 11 }} href={ref.url as Href}>
-      {ref.publisher} · {ref.title} ↗
-    </Link>
-  ) : null;
 }
 function EventRow({ slug, prefix, reason }: { slug: string; prefix?: string; reason?: string }) {
   const c = useColors(),
@@ -281,7 +269,7 @@ function Glossary({ slug }: { slug?: string }) {
               <Text selectable style={[s.body, { color: c.ink }]}>
                 {t.body}
               </Text>
-              <Source id={t.source} />
+
               {t.keys
                 .filter((k) => k !== slug)
                 .map((k) => (
@@ -299,17 +287,17 @@ export function TangContext({ id }: { id: string }) {
     key = id.slice(6);
   const section = sections.find((s) => s.keys.includes(key));
   if (!section) return null;
-  const related = storyLinks.filter((x) => x.from === key || x.to === key);
+  const related = storyLinks.filter((x) => !x.compare && (x.from === key || x.to === key));
   return (
     <>
       <Glossary slug={key} />
-      <SectionHeading title="前因与后续" note="对读仅作比较" />
+      {!!related.length && <SectionHeading title="前因与后续" />}
       {related.map((r) => (
         <EventRow
           key={r.from + r.to}
           slug={r.from === key ? r.to : r.from}
           reason={r.reason}
-          prefix={r.compare ? '对读' : r.from === key ? '后续' : '前因'}
+          prefix={r.from === key ? '后续' : '前因'}
         />
       ))}
       <Link
@@ -669,7 +657,7 @@ export function SuiTangGuide({
                 下一专题 · 五代与宋辽夏金　→
               </Link>
               <Text style={[s.note, { color: c.muted }]}>
-                封面为含元殿建筑示意，资料见图录。各事件附资料出处，日期以事件起点归段，跨期事件可与前后段合读。
+                封面为含元殿建筑示意，资料见图录。日期以事件起点归段，跨期事件可与前后段合读。
               </Text>
             </>
           )}

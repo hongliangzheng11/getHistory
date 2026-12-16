@@ -1,3 +1,4 @@
+import { springStages, springTies, springChapters, transitionKeys } from './spring';
 import { sections } from './suitang/stages';
 import { tangTies } from './suitang/ties';
 export type Tie = [subject: string, other: string, forward: string, reverse: string];
@@ -70,27 +71,11 @@ const syllabus: Unit[] = [
     range: '前770年 — 春秋末年',
     question: '谁能号召诸侯？',
     eras: ['spring-autumn'],
-    leaders: ['qihuan', 'guanzhong', 'goujian', 'fanli'],
-    chapters: ['shiji-004', 'shiji-032', 'shiji-039', 'shiji-041', 'shiji-047', 'shiji-065'],
+    leaders: ['qihuan', 'guanzhong', 'jinwen', 'confucius', 'wuzixu', 'goujian', 'fanli'],
+    chapters: springChapters,
     art: 'gate',
     tone: '#396B60',
-    stages: [
-      {
-        title: '王室东迁',
-        note: '周平王把王都迁到洛邑以后，周天子和各地诸侯分别拥有什么权力？',
-        keys: ['eastward-move', 'qihuan'],
-      },
-      {
-        title: '中原会盟',
-        note: '城濮一战改变晋楚之间的局面。把晋文公与齐桓公各自取得霸主地位的过程对照起来。',
-        keys: ['jinwen'],
-      },
-      {
-        title: '吴越与列国',
-        note: '把视线移向东南。孙武、孔子、范蠡面对的君主不同，他们各自希望改变什么？',
-        keys: ['story-sunwu', 'story-confucius', 'wu-yue'],
-      },
-    ],
+    stages: springStages,
     places: [
       ['洛邑', 15, 56, 'eastward-move', '今河南洛阳一带。平王东迁后，东周王室在这里延续。'],
       ['城濮', 38, 36, 'jinwen', '一般认为在今山东鄄城附近，晋楚在此交锋，具体地点有不同说法。'],
@@ -99,6 +84,7 @@ const syllabus: Unit[] = [
       ['会稽', 87, 86, 'wu-yue', '今浙江绍兴一带。勾践受挫后退守会稽，后来吴越形势逆转。'],
     ],
     ties: [
+      ...springTies,
       ['qihuan', 'guanzhong', '任其为相', '辅佐称霸'],
       ['goujian', 'fanli', '采纳谋略', '辅佐复国'],
       ['goujian', 'wuzixu', '面对吴臣反对和越', '劝吴王警惕越国'],
@@ -118,7 +104,7 @@ const syllabus: Unit[] = [
       {
         title: '诸侯重组',
         note: '三家分晋的关键在于周王室承认韩赵魏的地位。再看商鞅如何改变秦国的制度。',
-        keys: ['three-jins', 'shang-yang'],
+        keys: [...transitionKeys, 'shang-yang'],
       },
       {
         title: '结盟与拆盟',

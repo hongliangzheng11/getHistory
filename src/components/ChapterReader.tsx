@@ -10,14 +10,18 @@ import { HistoryTable } from './HistoryTable';
 import { serif } from './Ink';
 import { Connections, Mark, Translation } from './Reading';
 
-export type ReaderTarget = { block?: string; q?: string; translation?: string; table?: string };
+export type ReaderTarget = {
+  block?: string;
+  q?: string;
+  translation?: string;
+  table?: string;
+  original?: string;
+};
 type Mode = '原文' | '原文与释义' | '释义';
-const allModes: Mode[] = ['原文', '原文与释义', '释义'];
 
 export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target: ReaderTarget }) {
   const c = useColors();
   const { fontScale, changeFontScale, readItems, toggleRead, positions, setPosition } = useApp();
-  const [mode, setMode] = useState<Mode>(v.passages.length ? '原文与释义' : '原文');
   const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const offsets = useRef(new Map<string, number>());
   const blocks = v.classicalBlocks;
@@ -28,11 +32,16 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
     if (target.table && rows) return 'table';
     if (target.translation && v.passages[Number(target.translation)]) return 't' + target.translation;
     if (target.block && blocks[Number(target.block)]) return 'b' + target.block;
-    const saved = positions[v.id];
-    if (rows) return saved && !target.block ? 'table' : '';
-    return saved && blocks[saved] ? 'b' + saved : '';
+    return '';
   });
-  const pending = useRef(initial);
+  // Open only for an explicit request for the original, never just because a position was saved.
+  const textMode: Mode = v.passages.length ? '原文与释义' : '原文';
+  const [mode, setMode] = useState<Mode>(
+    initial.startsWith('b') || initial === 'table' || target.original === '1' ? textMode : '释义',
+  );
+  const hasText = mode !== '释义';
+  const saved = positions[v.id];
+  const pending = useRef(initial || (hasText && saved && !rows && blocks[saved] ? 'b' + saved : ''));
   const current = useRef(-1);
 
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -64,8 +73,17 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
     pending.current = key;
     if (!switching) jumpIfReady();
   }
+  function toggleOriginal() {
+    if (hasText) {
+      if (current.current >= 0 && !rows) setPosition(v.id, current.current);
+      go('start', '释义');
+      return;
+    }
+    const resume = current.current >= 0 ? current.current : saved;
+    go(rows ? 'table' : resume && blocks[resume] ? 'b' + resume : 'start', textMode);
+  }
   function remember(y: number) {
-    if (rows || pending.current) return;
+    if (!hasText || rows || pending.current) return;
     const transStart = offsets.current.get('t0');
     const pageEnd = offsets.current.get('links');
     if (pageEnd !== undefined && y >= pageEnd - 30) return;
@@ -83,7 +101,7 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
         if (top !== undefined && top <= y + 46) idx = i;
       }
       at = blocks.findIndex((b) => b.text.includes(v.passages[idx].anchor));
-    } else if (mode === '释义') return;
+    }
     if (at === current.current || at < 0) return;
     current.current = at;
     if (timer.current) clearTimeout(timer.current);
@@ -97,32 +115,36 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
     [v.id, setPosition],
   );
   const translated = v.passages.length;
-  const tabs = translated ? allModes : ['原文' as const];
   const body = { fontFamily: serif, fontSize: 18 * fontScale, lineHeight: 34 * fontScale, color: c.ink };
   const note = { fontSize: 13, lineHeight: 22, color: c.muted };
-  const hasText = mode !== '释义';
+
   return (
     <>
       <View style={[s.controls, { borderColor: c.line, backgroundColor: c.paper }]}>
-        {tabs.map((t) => (
+        <Pressable
+          accessibilityRole="button"
+          accessibilityState={{ expanded: hasText }}
+          onPress={toggleOriginal}
+          style={[s.mode, { borderBottomColor: hasText ? c.accent : 'transparent' }]}
+        >
+          <Text style={{ color: c.green, fontSize: 15, fontWeight: '700' }}>
+            {hasText ? '收起古文　−' : rows ? '展开古文与年表　＋' : '展开古文　＋'}
+          </Text>
+        </Pressable>
+        {hasText && !!translated && (
           <Pressable
-            key={t}
             accessibilityRole="button"
-            accessibilityState={{ selected: t === mode }}
-            onPress={() => go(t === '释义' ? 't0' : 'start', t)}
-            style={[s.mode, { borderBottomColor: t === mode ? c.accent : 'transparent' }]}
+            onPress={() =>
+              go(
+                current.current > 0 ? 'b' + current.current : 'start',
+                mode === '原文' ? '原文与释义' : '原文',
+              )
+            }
+            style={[s.mode, { borderBottomColor: 'transparent' }]}
           >
-            <Text
-              style={{
-                color: t === mode ? c.accent : c.muted,
-                fontWeight: t === mode ? '700' : '500',
-                fontSize: 13,
-              }}
-            >
-              {t}
-            </Text>
+            <Text style={{ color: c.muted, fontSize: 13 }}>{mode === '原文' ? '显示释义' : '只看原文'}</Text>
           </Pressable>
-        ))}
+        )}
         <View style={{ flex: 1 }} />
         {[-1, 1].map((n) => (
           <Pressable
@@ -152,22 +174,37 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
           </Text>
           <Text style={[s.title, { color: c.ink }]}>{v.title}</Text>
           <Text style={note}>
-            {rows ? '表格逐行阅读 · ' + rows + ' 行' : '维基文库点校本'}　·　
+            {rows ? '表格逐行阅读 · ' + rows + ' 行' : v.readingTime}　·　
             {translated ? '已译 ' + translated + ' 处选段' : '暂无白话释义'}
           </Text>
-          <Link href={v.classicalSourceUrl as Href} style={{ color: c.green, lineHeight: 25 }}>
-            核对古文底本与校勘记　↗
-          </Link>
-          {!!v.classicalPrivateUseGlyphCount && (
+          {!hasText && (
+            <>
+              {!v.summary.includes('维基文库点校本') && (
+                <Text style={{ color: c.ink, fontSize: 16 * fontScale, lineHeight: 27 * fontScale }}>
+                  {v.summary}
+                </Text>
+              )}
+              {saved !== undefined && (
+                <Text style={note}>
+                  上次读至第 {saved + 1} {rows ? '行' : '节'}
+                </Text>
+              )}
+            </>
+          )}
+          {!hasText && !translated && !v.eventIds.length && !v.peopleIds.length && (
+            <Text style={{ color: c.green, lineHeight: 25 }}>点上方“展开古文”阅读全篇。</Text>
+          )}
+          {hasText && <Text style={note}>维基文库点校本</Text>}
+          {hasText && !!v.classicalPrivateUseGlyphCount && (
             <Text style={note}>本卷含待核字形，设备可能无法显示，请参照底本。</Text>
           )}
-          {(!!v.eventIds.length || !!v.peopleIds.length) && (
+          {(hasText || !!translated) && (!!v.eventIds.length || !!v.peopleIds.length) && (
             <Pressable accessibilityRole="button" onPress={() => go('links')}>
               <Text style={{ color: c.accent, lineHeight: 34 }}>相关人物与事件　↓</Text>
             </Pressable>
           )}
         </View>
-        {!!rows && (
+        {hasText && !!rows && (
           <View onLayout={(e) => measure('table', e)}>
             <HistoryTable
               volume={volume}
@@ -233,26 +270,35 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
             </View>
           ))}
         <View onLayout={(e) => measure('links', e)}>
-          <Pressable
-            accessibilityRole="button"
-            onPress={() => toggleRead(v.id)}
-            style={[s.finish, { backgroundColor: done ? c.greenSoft : c.ink }]}
-          >
-            <Text style={{ color: done ? c.green : c.paper, fontWeight: '700' }}>
-              {done ? '已读完 · 取消标记' : '标记为已读完'}
-            </Text>
-          </Pressable>
+          {(hasText || !!translated || done) && (
+            <Pressable
+              accessibilityRole="button"
+              onPress={() => toggleRead(v.id)}
+              style={[s.finish, { backgroundColor: done ? c.greenSoft : c.ink }]}
+            >
+              <Text style={{ color: done ? c.green : c.paper, fontWeight: '700' }}>
+                {done ? '已读完 · 取消标记' : '标记为已读完'}
+              </Text>
+            </Pressable>
+          )}
           <Connections title="相关事件" ids={v.eventIds} />
           <Connections title="相关人物" ids={v.peopleIds} />
-          <Text style={[note, { marginTop: 22 }]}>
-            古文采用《史记（维基文库点校本）》，按自然段重新排版。篇内小标题及校勘记由底本编者添加。选段释义由本应用整理。
-          </Text>
-          <Link
-            style={{ color: c.green, lineHeight: 38 }}
-            href="https://creativecommons.org/licenses/by-sa/4.0/"
-          >
-            底本文字许可 · CC BY-SA 4.0 ↗
-          </Link>
+          {hasText && (
+            <>
+              <Text style={[note, { marginTop: 22 }]}>
+                古文采用《史记（维基文库点校本）》，按自然段重新排版。篇内小标题及校勘记由底本编者添加。选段释义由本应用整理。
+              </Text>
+              <Link
+                style={{ color: c.green, lineHeight: 38 }}
+                href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >
+                底本文字许可 · CC BY-SA 4.0 ↗
+              </Link>
+              <Link href={v.classicalSourceUrl as Href} style={{ color: c.green, lineHeight: 40 }}>
+                维基文库点校本与校勘记　↗
+              </Link>
+            </>
+          )}
         </View>
       </ScrollView>
       <View style={[s.footer, { backgroundColor: c.paper, borderColor: c.line }]}>

@@ -1,3 +1,4 @@
+import { addSpringTimeline } from './spring';
 import { INSERTIONS } from './expansion';
 import { TIMELINE_ERAS, type TimelineEra } from './timeline';
 import type { Event } from './shiji';
@@ -186,4 +187,4 @@ export const ERAS_WITH_STORIES: TimelineEra[] = TIMELINE_ERAS.map((era) => ({
       ];
     }),
   ]),
-}));
+})).map(addSpringTimeline);

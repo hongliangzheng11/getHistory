@@ -11,7 +11,7 @@ function AppNavigator() {
   return (
     <View style={[styles.appShell, { backgroundColor: darkMode ? '#191C1B' : '#F3F0E8' }]}>
       <StatusBar style={darkMode ? 'light' : 'dark'} />
-      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: darkMode ? '#191C1B' : '#F3F0E8' } }}>
+      <Stack screenOptions={{ title: '观史', headerShown: false, contentStyle: { backgroundColor: darkMode ? '#191C1B' : '#F3F0E8' } }}>
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="detail/[id]" options={{ animation: 'slide_from_right' }} />
         <Stack.Screen name="search" options={{ animation: 'slide_from_right' }} />

@@ -18,7 +18,7 @@ export default function AboutScreen() {
       </Pressable>
       <PageHeading
         eyebrow="关于本项目"
-        title="可视化史记"
+        title="观史"
         subtitle="把篇章、人物与事件放回同一条历史脉络里。"
       />
       <Card style={styles.card}>
@@ -61,7 +61,7 @@ export default function AboutScreen() {
         OpenCC 字表来源 · Apache 2.0 ↗
       </Link>
       <View style={styles.versionRow}>
-        <Text style={[styles.body, { color: colors.muted }]}>版本 0.7.0 · 手机试读版</Text>
+        <Text style={[styles.body, { color: colors.muted }]}>版本 0.8.0 · 手机试读版</Text>
         <Text style={[styles.body, { color: colors.muted }]}>离线内容 · 本机保存</Text>
       </View>
     </AppScreen>
