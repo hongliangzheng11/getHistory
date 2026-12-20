@@ -9,6 +9,7 @@ import { Icon, Landscape, serif } from '../../components/Ink';
 import { useApp } from '../../context/AppContext';
 import { ERAS_WITH_STORIES } from '../../data/encounters';
 import { EVENTS, findLibraryItem, nameOf, type Event } from '../../data/shiji';
+import { chronologicalEvents } from '../../data/eventYears';
 import { LATER_HISTORY_ERAS, WARRING_STATES } from '../../data/timeline';
 
 const filters = [
@@ -48,7 +49,10 @@ const periods = [
     ...era,
     filter: laterGroups[era.id],
     later: true,
-    events: EVENTS.filter((e) => e.laterEraId === era.id),
+    events: chronologicalEvents(EVENTS.filter((e) => e.laterEraId === era.id ||
+      (era.id === 'five-dynasties' && e.id === 'event-tang-end') ||
+      (era.id === 'late-qing' && e.id === 'event-republic-start') ||
+      (era.id === 'song-liao-xia-jin' && ['event-yuan-founding', 'event-yashan'].includes(e.id)))),
   })),
 ];
 
@@ -100,6 +104,8 @@ function TimelineEvent({ event }: { event: Event }) {
         <Pressable style={{ flex: 1, paddingVertical: 15, gap: 5 }}>
           <Text style={{ color: c.accent, fontSize: 13, fontWeight: '600' }}>{event.date}</Text>
           <Text style={[s.eventTitle, { color: c.ink }]}>{event.title}　›</Text>
+          {event.id === 'event-zhou-start' && <Text style={{color:c.green}}>与商末牧野之战为同一事件 · 周初视角</Text>}
+          {event.id === 'event-shang-start' && <Text style={{color:c.green}}>与夏末商汤代夏为同一事件 · 商初视角</Text>}
           <Text style={[s.small, { color: c.muted }]}>{event.summary}</Text>
         </Pressable>
       </Link>
@@ -216,10 +222,12 @@ function PeriodRow({ period }: { period: (typeof periods)[number] }) {
 export default function TimelineScreen() {
   const c = useColors();
   const [filter, setFilter] = useState('全部');
-  const { recentItems, readItems } = useApp();
+  const { recentItems, readItems, positions, adjustedPositions } = useApp();
   const last = recentItems
     .map(findLibraryItem)
-    .find((x) => x?.type === 'chapter' && !readItems.includes(x.id));
+    .find((x) => x && !readItems.includes(x.id) &&
+      (x.type === 'chapter' || (x.type === 'event' && (positions[x.id] !== undefined || adjustedPositions.includes(x.id)))));
+  const section = last?.type === 'event' ? positions[last.id] : undefined;
   const rows = periods.filter(
     (p) => filter === '全部' || p.filter === filter || (filter === '汉以后' && p.later),
   );
@@ -276,10 +284,10 @@ export default function TimelineScreen() {
         </ScrollView>
       </View>
       {last && (
-        <Link asChild href={{ pathname: '/detail/[id]', params: { id: last.id } }}>
+        <Link asChild href={{ pathname: '/detail/[id]', params: { id: last.id, ...(section !== undefined ? { section: String(section) } : {}) } }}>
           <Pressable style={StyleSheet.flatten([s.resume, { borderColor: c.line }])}>
             <Icon name="chapters" color={c.green} size={18} />
-            <Text style={{ color: c.muted, fontSize: 13 }}>继续阅读</Text>
+            <Text style={{ color: c.muted, fontSize: 13 }}>{section === undefined ? adjustedPositions.includes(last.id) ? '内容已调整' : '继续阅读' : '继续第 ' + (section + 1) + ' 节'}</Text>
             <Text numberOfLines={1} style={{ flex: 1, color: c.ink, fontWeight: '600' }}>
               {nameOf(last)}
             </Text>

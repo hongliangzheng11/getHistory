@@ -12,8 +12,11 @@ import {
   type RoundResult,
 } from './learning';
 import Storage from './storage';
+import { eventHeading, migrateEventHeadings, readingPositions } from '../data/readingPositions';
 
 type AppContextValue = LearningState & {
+  adjustedPositions: string[];
+  clearRecent: () => void;
   ready: boolean;
   storageError: 'read' | 'write' | null;
   retryStorage: () => void;
@@ -38,7 +41,11 @@ type Session = {
 
 async function loadState() {
   const current = await Storage.getItem(STORAGE_KEY);
-  if (current !== null) return { saved: parseState(current), migrated: false };
+  if (current !== null) {
+    const saved = parseState(current);
+    const positionHeadings = migrateEventHeadings(saved.positions, saved.positionHeadings);
+    return { saved: { ...saved, positionHeadings }, migrated: positionHeadings !== saved.positionHeadings };
+  }
   const legacy = await Storage.getItem(LEGACY_KEY);
   return legacy === null
     ? { saved: DEFAULT_STATE, migrated: false }
@@ -143,12 +150,16 @@ export function AppProvider({ children }: React.PropsWithChildren) {
       ),
     [change],
   );
+  const clearRecent = useCallback(() => change(() => s => s.recentItems.length ? { ...s, recentItems: [] } : s), [change]);
   const setPosition = useCallback(
     (id: string, block: number) => {
       if (!Number.isSafeInteger(block) || block < 0) return;
-      change(
-        () => (s) => (s.positions[id] === block ? s : { ...s, positions: { ...s.positions, [id]: block } }),
-      );
+      const heading = eventHeading(id, block);
+      if (id.startsWith('event-') && !heading) return;
+      change(() => s => s.positions[id] === block && (!heading || s.positionHeadings[id] === heading) ? s : {
+        ...s, positions: { ...s.positions, [id]: block },
+        positionHeadings: heading ? { ...s.positionHeadings, [id]: heading } : s.positionHeadings,
+      });
     },
     [change],
   );
@@ -172,6 +183,8 @@ export function AppProvider({ children }: React.PropsWithChildren) {
   const value = useMemo<AppContextValue>(
     () => ({
       ...saved,
+      ...readingPositions(saved.positions, saved.positionHeadings),
+      clearRecent,
       ready: status !== 'loading',
       storageError: status === 'readFailed' ? 'read' : writeFailed ? 'write' : null,
       retryStorage,
@@ -186,6 +199,7 @@ export function AppProvider({ children }: React.PropsWithChildren) {
     }),
     [
       saved,
+      clearRecent,
       status,
       writeFailed,
       retryStorage,

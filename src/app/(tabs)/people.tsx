@@ -13,35 +13,36 @@ import {
   useColors,
 } from '../../components/AppUI';
 import { normalizeSearch } from '../../data/normalize';
-import { CATEGORIES, PEOPLE, EVENTS } from '../../data/shiji';
+import { PERSON_PERIODS, personPeriods, type PersonPeriod } from '../../data/personPeriods';
+import { CATEGORIES, PEOPLE } from '../../data/shiji';
 
-const suiTang = new Set(EVENTS.filter((e) => e.laterEraId === 'sui-tang').flatMap((e) => e.personIds));
-const groups: Record<string, RegExp> = {
-  上古至战国: /传说|上古|^夏$|^商$|西周|东周|春秋|战国/,
-  秦汉: /秦|西汉|东汉|汉初/,
-  三国两晋: /东汉末|吴|蜀汉|曹魏|晋|前秦/,
-  两晋南北朝: /西晋|东晋|十六国|北魏|南朝|北周|北朝|前秦/,
-  五代宋辽金元: /北宋|南宋|^元|五代|辽|西夏|金|后周/,
-  明清近代: /明|清|民国|近代|现代/,
-};
+const periods = ['所有时期', ...PERSON_PERIODS] as const;
+const periodIndex = new Map(PEOPLE.map((person) => [person.id, personPeriods(person)]));
 
 export default function PeopleScreen() {
   const router = useRouter();
   const colors = useColors();
-  const [category, setCategory] = useState<string>('全部');
-  const [query, setQuery] = useState('');
-  const [period, setPeriod] = useState('所有时期');
+  const [category, updateCategory] = useState<string>('全部');
+  const [query, updateQuery] = useState('');
+  const [period, updatePeriod] = useState<'所有时期' | PersonPeriod>('所有时期');
+  const [limit, setLimit] = useState(40);
+  const setQuery = (value: string) => { updateQuery(value); setLimit(40); };
+  const setCategory = (value: string) => { updateCategory(value); setLimit(40); };
+  const setPeriod = (value: '所有时期' | PersonPeriod) => { updatePeriod(value); setLimit(40); };
+  const needle = normalizeSearch(query);
+  const queryPeriod = PERSON_PERIODS.find((label) => normalizeSearch(label) === needle);
   const people = useMemo(
     () =>
       PEOPLE.filter((p) => {
         if (category !== '全部' && category !== p.role) return false;
-        if (period === '隋唐' && !suiTang.has(p.id)) return false;
-        if (groups[period] && !groups[period].test(p.era ?? '')) return false;
+        const membership = periodIndex.get(p.id);
+        if (period !== '所有时期' && !membership?.includes(period)) return false;
+        if (!needle || (queryPeriod && membership?.includes(queryPeriod))) return true;
         return [p.name, p.courtesy, p.era, ...(p.aliases ?? [])].some(
-          (x) => x && normalizeSearch(x).includes(normalizeSearch(query)),
+          (x) => x && normalizeSearch(x).includes(needle),
         );
       }),
-    [category, query, period],
+    [category, needle, period, queryPeriod],
   );
   return (
     <AppScreen>
@@ -53,7 +54,7 @@ export default function PeopleScreen() {
         onClear={() => setQuery('')}
       />
       <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, marginTop: 14 }}>
-        {['所有时期', '隋唐', ...Object.keys(groups)].map((g) => (
+        {periods.map((g) => (
           <Pill key={g} label={g} active={period === g} onPress={() => setPeriod(g)} />
         ))}
       </ScrollView>
@@ -76,7 +77,7 @@ export default function PeopleScreen() {
         </Pressable>
       )}
       <View style={styles.list}>
-        {people.map((person) => (
+        {people.slice(0, limit).map((person) => (
           <Card key={person.id} style={styles.personCard}>
             <View style={styles.personTop}>
               <Pressable
@@ -119,6 +120,9 @@ export default function PeopleScreen() {
           </Card>
         ))}
       </View>
+      {people.length > limit && <Pressable accessibilityRole="button" onPress={() => setLimit(n => n + 40)} style={{ minHeight: 48, justifyContent: 'center', alignItems: 'center' }}>
+        <Text style={{ color: colors.accent, fontWeight: '600' }}>加载更多 · 已显示 {limit} / {people.length}</Text>
+      </Pressable>}
     </AppScreen>
   );
 }

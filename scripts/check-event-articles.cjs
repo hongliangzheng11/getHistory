@@ -1,0 +1,295 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const ts = require('typescript');
+
+require.extensions['.ts'] = (module, filename) => {
+  const compiled = ts.transpileModule(fs.readFileSync(filename, 'utf8'), {
+    fileName: filename,
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true },
+  });
+  module._compile(compiled.outputText, filename);
+};
+
+const { EVENTS, findLibraryItem } = require('../src/data/shiji.ts');
+const { UNITS } = require('../src/data/units.ts');
+const { eventYears } = require('../src/data/eventYears.ts');
+const { anshiMilestones } = require('../src/data/tangReading.ts');
+const { eventArticles } = require('../src/data/eventArticles.ts');
+const { lateTangDeepening } = require('../src/data/lateTangDeepening.ts');
+const eventIds = new Set(EVENTS.map((item) => item.id));
+const stages = UNITS.flatMap(unit => unit.stages);
+const outlines = [
+  ...Object.keys(require('../src/data/springOutlines.ts').springOutlines),
+  ...Object.keys(require('../src/data/historyOutlines.ts').historyOutlines),
+  ...Object.keys(require('../src/data/tangOutlines.ts').tangOutlines),
+];
+assert.equal(new Set(outlines).size, outlines.length, 'Duplicate outline across periods');
+assert.deepEqual(new Set(Object.keys(eventArticles).filter(key => eventArticles[key].outlineOnly)), new Set(outlines));
+assert.equal(Object.keys(eventArticles).length, EVENTS.length, 'Every event needs an article');
+for (const event of EVENTS)
+  assert.ok(eventArticles[event.id.slice(6)], `Missing article: ${event.id}`);
+
+for (const [slug, article] of Object.entries(eventArticles)) {
+  assert.ok(eventIds.has('event-' + slug), `Article has no matching event: ${slug}`);
+  assert.ok(article.overview.length >= 40, `Overview is too short: ${slug}`);
+  assert.ok(article.sections.length >= 3, `Article needs sections: ${slug}`);
+  const paragraphs = article.sections.flatMap((section) => section.paragraphs);
+  assert.ok(paragraphs.every((paragraph) => typeof paragraph === 'string' && paragraph.trim()), `Empty paragraph: ${slug}`);
+  assert.ok(paragraphs.join('').length >= 400, `Article is too short: ${slug}`);
+  assert.equal(paragraphs.length, new Set(paragraphs).size, `Repeated paragraph: ${slug}`);
+  assert.ok(article.chronology.length >= 3, `Article needs a sequence: ${slug}`);
+  assert.ok(article.sources.length > 0, `Article needs a source: ${slug}`);
+  assert.ok(article.sources.every((url) => url.startsWith('https://')), `Invalid source URL: ${slug}`);
+  if (article.outlineOnly) {
+    const lines = article.chronology.map(([, line]) => line.trim());
+    assert.equal(new Set(lines).size, lines.length, 'Repeated outline entry: ' + slug);
+    for (const line of lines) {
+      assert.ok(line, 'Empty outline entry: ' + slug);
+      assert.ok(!paragraphs.some(p => p.includes(line.replace(/。$/, ''))), 'Copied body in outline: ' + slug);
+    }
+  }
+  for (const [date, id] of Object.entries(article.milestones ?? {})) {
+    const matches = article.chronology.filter(([label]) => label === date);
+    assert.equal(matches.length, 1, 'Unresolved chronology label: ' + slug + ' ' + date);
+    const target = findLibraryItem(id);
+    assert.ok(target && ['person', 'event'].includes(target.type), 'Unknown chronology target ' + id);
+    if (target.type === 'person') {
+      assert.ok(matches[0][1].includes(target.name), 'Participant not named at ' + date);
+      assert.ok(target.eventIds.includes('event-' + slug), 'Missing return path from ' + id);
+    }
+  }
+  assert.equal(new Set(article.next.map(([, id]) => id)).size, article.next.length, 'Duplicate link: ' + slug);
+  for (const [label, target] of article.next) {
+    assert.ok(eventIds.has(target), `Broken next-event link: ${slug} -> ${target}`);
+    assert.notEqual(target, 'event-' + slug, 'Article points to itself: ' + slug);
+    if (label.startsWith('同节选读')) {
+      assert.ok(stages.some(stage => stage.keys.includes(slug) && stage.keys.includes(target.slice(6))),
+        `Unrelated same-stage link: ${slug} -> ${target}`);
+    }
+  }
+}
+
+// A reader should be able to follow each participant from the relevant episode and back.
+const three = UNITS.find(unit => unit.id === 'three');
+const hanProfiles = {
+  'dongzhuo-crisis': ['he-jin', 'he-taihou', 'yuan-shu', 'wang-yun'],
+  'emperor-xu': ['xun-yu', 'dong-cheng', 'dong-zhao'],
+  'xu-tuntian': ['zao-zhi', 'ren-jun', 'han-hao'],
+  guandu: ['xun-you', 'xu-you', 'ju-shou', 'tian-feng'],
+  'red-cliffs': ['zhang-fei', 'zhao-yun', 'huang-gai', 'lu-su'],
+  xuzhou: ['tao-qian', 'lv-bu', 'chen-gong'],
+  'sun-jiangdong': ['sun-jian', 'sun-ce', 'zhang-zhao'],
+  'yuan-hebei': ['yuan-tan', 'yuan-shang', 'guo-jia'],
+  'jingzhou-succession': ['liu-biao', 'liu-qi', 'liu-cong'],
+  yizhou: ['liu-zhang', 'pang-tong', 'zhang-song'],
+  xiangshui: ['zhuge-jin'],
+  jingzhou: ['cao-ren', 'xu-huang', 'mi-fang'],
+};
+for (const [slug, people] of Object.entries(hanProfiles)) {
+  const event = findLibraryItem('event-' + slug);
+  const article = eventArticles[slug];
+  assert.ok(three.eventIds.includes(event.id) && three.stages.some(stage => stage.keys.includes(slug)), slug);
+  assert.ok(!article.outlineOnly && article.sections.length >= 5 && article.chronology.length >= 4, slug);
+  assert.ok(article.sections.flatMap(s => s.paragraphs).join('').length >= 1000, slug);
+  for (const key of people) {
+    const person = findLibraryItem('person-' + key);
+    assert.ok(person?.type === 'person' && person.biography.length >= 4 && person.sourceIds?.length, key);
+    assert.ok(event.personIds.includes(person.id) && person.eventIds.includes(event.id), key);
+    assert.ok(Object.values(article.milestones).includes(person.id), 'Missing chronology link to ' + key);
+    assert.ok(three.ties.some(([from, to]) => from === key || to === key), 'Missing relationship for ' + key);
+  }
+}
+
+// Each contested transfer of territory should have a chronological route forward.
+for (const [from, to] of [
+  ['guandu', 'yuan-hebei'], ['yuan-hebei', 'jingzhou-succession'], ['jingzhou-succession', 'red-cliffs'],
+  ['red-cliffs', 'yizhou'], ['yizhou', 'xiangshui'], ['xiangshui', 'jingzhou'], ['jingzhou', 'yiling'],
+]) {
+  assert.ok(eventArticles[from].next.some(([, id]) => id === 'event-' + to), from + ' -> ' + to);
+}
+
+// All of the new Three Kingdoms events must be connected to their biographies,
+// guide questions and at least one related event on the city map.
+const { threeLaterEntries } = require('../src/data/threeLater.ts');
+const { threeLaterPeople } = require('../src/data/threeLaterPeople.ts');
+const { topicFrames } = require('../src/data/topics/atlas.ts');
+for (const entry of threeLaterEntries) {
+  const e = findLibraryItem('event-' + entry.id);
+  const a = eventArticles[entry.id];
+  assert.ok(three.eventIds.includes(e.id) && three.stages.some(stage => stage.keys.includes(entry.id)), entry.id);
+  assert.ok(a.sections.length >= 5 && a.chronology.length >= 8, entry.id);
+  assert.ok(a.sections.flatMap(s => s.paragraphs).join('').length >= 900, entry.id);
+  assert.equal(a.sections.filter(s => s.title === entry.study.focus).length, 1, entry.id);
+  assert.ok(topicFrames.three.some(f => f.spots.some(([, id]) => id === entry.id)), entry.id);
+}
+for (const profile of threeLaterPeople) {
+  const p = findLibraryItem('person-' + profile.id);
+  assert.equal(p.name, profile.name);
+  assert.deepEqual(p.biography, profile.biography, 'Wrong person for ' + profile.id);
+  assert.ok(p.biography.length >= 4 && p.sourceIds.length);
+  assert.ok(profile.events.some(id => Object.values(eventArticles[id]?.milestones ?? {}).includes(p.id)), 'No dated link to ' + profile.id);
+  assert.ok(profile.events.every(id => findLibraryItem('event-' + id).personIds.includes(p.id)), profile.id);
+  assert.ok(three.ties.some(([a, b]) => a === profile.id || b === profile.id), profile.id);
+}
+assert.equal(findLibraryItem('person-shu-li-yan').name, '李严');
+assert.equal(findLibraryItem('person-li-yan').era, '唐');
+
+const { divisionEntries } = require('../src/data/divisionEntries.ts');
+const { divisionPeople } = require('../src/data/divisionPeople.ts');
+const division = UNITS.find(unit => unit.id === 'division');
+for (const entry of divisionEntries) {
+  const e = findLibraryItem('event-' + entry.id);
+  const a = eventArticles[entry.id];
+  assert.ok(division.eventIds.includes(e.id) && division.stages.some(stage => stage.keys.includes(entry.id)), entry.id);
+  assert.ok(!a.outlineOnly && a.sections.length >= 6 && a.chronology.length >= 8, entry.id);
+  assert.ok(a.sections.flatMap(s => s.paragraphs).join('').length >= 900, entry.id);
+  assert.equal(a.sections.filter(s => s.title === entry.study.focus).length, 1, entry.id);
+}
+for (const profile of divisionPeople) {
+  const p = findLibraryItem('person-' + profile.id);
+  assert.equal(p?.name, profile.name, profile.id);
+  assert.deepEqual(p.biography, profile.biography, 'Wrong person for ' + profile.id);
+  assert.ok(p.biography.length >= 4 && p.sourceIds.length, profile.id);
+  assert.ok(profile.events.some(id => Object.values(eventArticles[id]?.milestones ?? {}).includes(p.id)), profile.id);
+  assert.ok(profile.events.every(id => findLibraryItem('event-' + id).personIds.includes(p.id)), profile.id);
+}
+assert.notEqual(findLibraryItem('person-liu-cong-zhao').id, findLibraryItem('person-liu-cong').id);
+assert.equal(findLibraryItem('person-fu-jian-founder').name, '苻健');
+assert.equal(findLibraryItem('person-fujian').name, '苻坚');
+
+const { songEntries } = require('../src/data/songEntries.ts');
+const { songPeople } = require('../src/data/songPeople.ts');
+const song = UNITS.find(unit => unit.id === 'song');
+for (const entry of songEntries) {
+  const event = findLibraryItem('event-' + entry.id);
+  const article = eventArticles[entry.id];
+  assert.ok(song.eventIds.includes(event.id) && song.stages.some(stage => stage.keys.includes(entry.id)), entry.id);
+  assert.ok(!article.outlineOnly && article.sections.length >= 6 && article.chronology.length >= 8, entry.id);
+  assert.ok(article.sections.flatMap(section => section.paragraphs).join('').length >= 900, entry.id);
+  assert.equal(article.sections.filter(section => section.title === entry.study.focus).length, 1, entry.id);
+  assert.ok(topicFrames.song.some(frame => frame.spots.some(([, id]) => id === entry.id)), entry.id);
+}
+for (const profile of songPeople) {
+  const p = findLibraryItem('person-' + profile.id);
+  assert.equal(p?.name, profile.name, profile.id);
+  assert.deepEqual(p.biography, profile.biography, profile.id);
+  assert.ok(p.biography.length >= 4 && p.sourceIds.length, profile.id);
+  assert.ok(profile.events.some(id => Object.values(eventArticles[id]?.milestones ?? {}).includes(p.id)), profile.id);
+  assert.ok(profile.events.every(id => findLibraryItem('event-' + id).personIds.includes(p.id)), profile.id);
+  assert.ok(song.ties.some(([a,b]) => a === profile.id || b === profile.id), profile.id);
+}
+assert.equal(findLibraryItem('person-li-yu-nantang').name, '李煜');
+assert.notEqual(findLibraryItem('person-li-yu-nantang').id, findLibraryItem('person-li-yu').id);
+
+const { empireEntries } = require('../src/data/empireEntries.ts');
+const { empirePeople } = require('../src/data/empirePeople.ts');
+const empire = UNITS.find(unit => unit.id === 'empire');
+for (const entry of empireEntries) {
+  const event = findLibraryItem('event-' + entry.id);
+  const article = eventArticles[entry.id];
+  assert.ok(empire.eventIds.includes(event.id) && empire.stages.some(stage => stage.keys.includes(entry.id)), entry.id);
+  assert.ok(!article.outlineOnly && article.sections.length >= 6 && article.chronology.length >= 8, entry.id);
+  assert.ok(article.sections.flatMap(section => section.paragraphs).join('').length >= 900, entry.id);
+  assert.equal(article.sections.filter(section => section.title === entry.study.focus).length, 1, entry.id);
+  assert.ok(topicFrames.empire.some(frame => frame.spots.some(([, id]) => id === entry.id)), entry.id);
+}
+for (const profile of empirePeople) {
+  const p = findLibraryItem('person-' + profile.id);
+  assert.equal(p?.name, profile.name, profile.id);
+  assert.deepEqual(p.biography, profile.biography, profile.id);
+  assert.ok(p.biography.length >= 4 && p.sourceIds.length, profile.id);
+  assert.ok(profile.events.some(id => Object.values(eventArticles[id]?.milestones ?? {}).includes(p.id)), profile.id);
+  assert.ok(profile.events.every(id => findLibraryItem('event-' + id).personIds.includes(p.id)), profile.id);
+  assert.ok(empire.ties.some(([a,b]) => a === profile.id || b === profile.id), profile.id);
+}
+assert.equal(findLibraryItem('person-ming-yang-hao').name, '杨镐');
+assert.equal(findLibraryItem('person-yang-hao').name, '秦王杨浩');
+
+const { lateQingEntries } = require('../src/data/lateQingEntries.ts');
+const { lateQingPeople } = require('../src/data/lateQingPeople.ts');
+const qing = UNITS.find(unit => unit.id === 'qing');
+assert.equal(qing.eventIds.length, 16);
+for (const entry of lateQingEntries) {
+  const event = findLibraryItem('event-' + entry.id);
+  const article = eventArticles[entry.id];
+  assert.ok(qing.eventIds.includes(event.id) && qing.stages.some(stage => stage.keys.includes(entry.id)), entry.id);
+  assert.ok(!article.outlineOnly && article.sections.length >= 6 && article.chronology.length >= 8, entry.id);
+  assert.ok(article.sections.flatMap(section => section.paragraphs).join('').length >= 900, entry.id);
+  assert.equal(article.sections.filter(section => section.title === entry.study.focus).length, 1, entry.id);
+  assert.ok(topicFrames.qing.some(frame => frame.spots.some(([, id]) => id === entry.id)), entry.id);
+  const years = article.chronology.map(([date]) => Number.parseInt(date, 10));
+  assert.ok(years.every(Number.isFinite), entry.id);
+  assert.deepEqual(years, [...years].sort((a,b) => a-b), entry.id + ' chronological order');
+}
+for (const profile of lateQingPeople) {
+  const p = findLibraryItem('person-' + profile.id);
+  assert.equal(p?.name, profile.name, profile.id);
+  assert.deepEqual(p.biography, profile.biography, profile.id);
+  assert.ok(p.biography.length >= 4 && p.sourceIds.length, profile.id);
+  assert.ok(profile.events.some(id => Object.values(eventArticles[id]?.milestones ?? {}).includes(p.id)), profile.id);
+  assert.ok(profile.events.every(id => findLibraryItem('event-' + id).personIds.includes(p.id)), profile.id);
+  assert.ok(qing.ties.some(([a,b]) => a === profile.id || b === profile.id), profile.id);
+}
+assert.equal(findLibraryItem('person-sun-wu-revolution').name, '孙武');
+assert.equal(findLibraryItem('person-sunwu').name, '孙武');
+
+const { republicEntries } = require('../src/data/republicEntries.ts');
+const { republicPeople } = require('../src/data/republicPeople.ts');
+const modernUnit = UNITS.find(u => u.id === 'modern');
+assert.equal(modernUnit.eventIds.length, 16);
+for (const entry of republicEntries) {
+  const article = eventArticles[entry.id];
+  assert.ok(modernUnit.eventIds.includes('event-' + entry.id), entry.id);
+  assert.equal(article.sections.length, 6, entry.id);
+  assert.ok(article.chronology.length >= 8 && article.sections.flatMap(s => s.paragraphs).join('').length >= 900, entry.id);
+  assert.equal(article.sections.filter(section => section.title === entry.study.focus).length, 1, entry.id);
+  assert.ok(topicFrames.modern.some(frame => frame.spots.some(([, id]) => id === entry.id)), entry.id);
+  const years = article.chronology.map(([date]) => Number.parseInt(date,10));
+  assert.deepEqual(years, [...years].sort((a,b)=>a-b), entry.id);
+}
+for (const profile of republicPeople) {
+  const p = findLibraryItem('person-' + profile.id);
+  assert.equal(p?.name,profile.name,profile.id);
+  assert.deepEqual(p.biography,profile.biography,profile.id);
+  assert.ok(p.sourceIds.length && p.biography.length === 4, profile.id);
+  assert.ok(profile.events.some(id => Object.values(eventArticles[id]?.milestones ?? {}).includes(p.id)), profile.id);
+  assert.ok(profile.events.every(id => findLibraryItem('event-' + id).personIds.includes(p.id)), profile.id);
+  assert.ok(modernUnit.ties.some(([a,b]) => a === profile.id || b === profile.id), profile.id);
+}
+
+// The two recoveries of Luoyang must not collapse into a single endpoint.
+assert.deepEqual(eventArticles['anshi-rebellion'].milestones, anshiMilestones);
+assert.equal(eventArticles['yellow-turban'].milestones['三月'], 'person-han-lu-zhi');
+assert.equal(eventArticles['yellow-turban'].milestones['五月'], 'person-huangfu-song');
+assert.equal(eventArticles['yellow-turban'].milestones['十一月'], 'person-zhu-jun');
+const timeline = eventArticles['anshi-rebellion'].chronology;
+const years = timeline.map(([date]) => Number.parseInt(date, 10));
+assert.deepEqual([...new Set(years)], [755, 756, 757, 758, 759, 760, 761, 762, 763]);
+assert.deepEqual(years, [...years].sort((a, b) => a - b), 'Anshi sequence must be chronological');
+assert.ok(timeline.length >= 13);
+const milestoneTargets = new Set(Object.values(anshiMilestones));
+assert.equal(milestoneTargets.size, Object.keys(anshiMilestones).length);
+for (const key of ['mawei', 'lingwu', 'capitals', 'shi-return', 'end-rebellion', 'hebei'])
+  assert.ok(milestoneTargets.has('event-' + key), 'Missing Anshi event: ' + key);
+for (const [date, target] of Object.entries(anshiMilestones)) {
+  assert.equal(timeline.filter(([label]) => label === date).length, 1, 'Unresolved milestone: ' + date);
+  assert.ok(eventIds.has(target), 'Missing milestone target: ' + target);
+  const [first, last] = eventYears(findLibraryItem(target).date);
+  const year = Number.parseInt(date, 10);
+  assert.ok(year >= first && year <= last, 'Milestone date does not match event: ' + target);
+}
+for (const id of ['person-li-bai', 'person-du-fu']) {
+  assert.ok(findLibraryItem('event-anshi-rebellion').personIds.includes(id));
+  assert.ok(findLibraryItem(id).eventIds.includes('event-anshi-rebellion'));
+}
+for (const key of ['poets', 'frontier'])
+  assert.ok(eventArticles[key].next.some(([, id]) => id === 'event-anshi-rebellion'), key);
+console.log('Verified outlines:', outlines.length, 'Anshi timeline:', timeline.length, 'links:', milestoneTargets.size);
+assert.equal(Object.keys(lateTangDeepening).length, 15, 'Late Tang deepening should cover the full sequence');
+for (const [slug, note] of Object.entries(lateTangDeepening)) {
+  assert.ok(eventArticles[slug], `Deepening has no matching article: ${slug}`);
+  assert.ok(Object.values(note).every((text) => typeof text === 'string' && text.length >= 50), `Deepening is too brief: ${slug}`);
+  const length = eventArticles[slug].sections.flatMap((section) => section.paragraphs).join('').length;
+  assert.ok(length >= 500, `Late Tang article needs more depth: ${slug}`);
+}
+console.log('Verified event articles:', Object.keys(eventArticles).length);

@@ -77,7 +77,7 @@ export async function candidateChapters(query: string): Promise<string[] | null>
   const term = normalizeSearch(query);
   if (!term) return null;
   try {
-    const db = await (library ??= openLibrary());
+    const db = await (library ??= openLibrary().catch(error => { library = undefined; throw error; }));
     const { sql, params } = chapterLookup(term);
     const rows = await db.getAllAsync<{ id: string }>(sql, params);
     return rows.map((row) => row.id);

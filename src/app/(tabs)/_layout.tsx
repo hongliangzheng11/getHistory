@@ -51,7 +51,7 @@ export default function TabLayout() {
     >
       <Tabs.Screen name="index" options={{ title: '时间线' }} />
       <Tabs.Screen name="people" options={{ title: '人物' }} />
-      <Tabs.Screen name="chapters" options={{ title: '篇目' }} />
+      <Tabs.Screen name="chapters" options={{ title: '读史' }} />
       <Tabs.Screen name="me" options={{ title: '我的' }} />
     </Tabs>
   );

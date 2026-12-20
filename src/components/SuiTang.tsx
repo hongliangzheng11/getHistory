@@ -1,3 +1,5 @@
+import { anshiMilestones } from '../data/tangReading';
+import { eventArticles } from '../data/eventArticles';
 import { TangTerritory } from './TangTerritory';
 import { TangCommands } from './TangCommands';
 import { Link } from 'expo-router';
@@ -6,7 +8,7 @@ import { Image, Pressable, ScrollView, Text, View, StyleSheet } from 'react-nati
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { findLibraryItem, type Person, type Event } from '../data/shiji';
 import { UNITS } from '../data/units';
-import { QUIZ_QUESTIONS } from '../data/quiz';
+import { QUIZ_QUESTIONS, quizUnit } from '../data/quiz';
 import { sections } from '../data/suitang/stages';
 import { terms } from '../data/suitang/terms';
 import { reigns } from '../data/suitang/cast';
@@ -34,7 +36,7 @@ const review = (chapter?: string) => ({
   pathname: '/review' as const,
   params: { topic: 'tang', ...(chapter ? { chapter } : {}) },
 });
-const quiz = QUIZ_QUESTIONS.filter((q) => q.unit === 'tang');
+const quiz = QUIZ_QUESTIONS.filter((q) => quizUnit(q) === 'tang');
 export function StageList({ compact = false, start }: { compact?: boolean; start?: string }) {
   const c = useColors(),
     { recentItems, quiz: saved } = useApp();
@@ -287,7 +289,11 @@ export function TangContext({ id }: { id: string }) {
     key = id.slice(6);
   const section = sections.find((s) => s.keys.includes(key));
   if (!section) return null;
-  const related = storyLinks.filter((x) => !x.compare && (x.from === key || x.to === key));
+  const shown = new Set(eventArticles[key]?.next.map(([, target]) => target));
+  if (key === 'anshi-rebellion') Object.values(anshiMilestones).forEach(target => shown.add(target));
+  const related = storyLinks.filter(x =>
+    !x.compare && (x.from === key || x.to === key) && !shown.has('event-' + (x.from === key ? x.to : x.from)),
+  );
   return (
     <>
       <Glossary slug={key} />

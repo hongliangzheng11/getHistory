@@ -1,0 +1,155 @@
+import { Link } from 'expo-router';
+import { useEffect, useRef, useState } from 'react';
+import { Pressable, Text, View, type LayoutChangeEvent } from 'react-native';
+import { useApp } from '../context/AppContext';
+import { findLibraryItem } from '../data/shiji';
+import type { EventTarget } from '../data/search';
+import { Mark } from './Reading';
+import { eventArticles } from '../data/eventArticles';
+import { SectionHeading, useColors } from './AppUI';
+
+type Props = { eventId: string; target: EventTarget; scrollTo: (y: number) => void };
+
+export function EventArticle({ eventId, target, scrollTo }: Props) {
+  const c = useColors();
+  const { fontScale, positions, adjustedPositions, setPosition, readItems, toggleRead } = useApp();
+  const article = eventArticles[eventId];
+  const id = 'event-' + eventId;
+  const done = readItems.includes(id);
+  const { sections, chronology, next: onward } = article;
+  const requested = Number(target.section);
+  const validSection = Number.isInteger(requested) && !!sections[requested];
+  const row = Number(target.node);
+  const paragraph = Number(target.paragraph);
+  const [open, setOpen] = useState<number | null>(validSection ? requested : 0);
+  const resume = positions[id];
+  const offsets = useRef(new Map<string, number>());
+  const pending = useRef<string[] | null>(
+    validSection
+      ? sections[requested].paragraphs[paragraph]
+        ? ['s' + requested, 'p' + requested + '-' + paragraph]
+        : ['s' + requested]
+      : !article.outlineOnly && chronology[row] ? ['n' + row] : null,
+  );
+  useEffect(() => {
+    if (validSection) setPosition(id, requested);
+  }, [validSection, requested, id, setPosition]);
+
+  // Each key records its offset from the enclosing View. Reopening a section
+  // remeasures its header after the previous section has collapsed.
+  function jumpWhenReady() {
+    const keys = pending.current;
+    if (!keys) return;
+    let y = 0;
+    for (const key of ['article', ...keys]) {
+      const top = offsets.current.get(key);
+      if (top === undefined) return;
+      y += top;
+    }
+    pending.current = null;
+    scrollTo(Math.max(0, y - 12));
+  }
+  function measure(key: string, e: LayoutChangeEvent) {
+    offsets.current.set(key, e.nativeEvent.layout.y);
+    if (pending.current) requestAnimationFrame(jumpWhenReady);
+  }
+  function jump(key: string) {
+    pending.current = [key];
+    jumpWhenReady();
+  }
+  function show(index: number) {
+    const key = 's' + index;
+    if (open === index) {
+      setPosition(id, index);
+      jump(key);
+      return;
+    }
+    offsets.current.delete(key);
+    pending.current = [key];
+    setOpen(index);
+    setPosition(id, index);
+  }
+  const body = { color: c.ink, fontSize: 16 * fontScale, lineHeight: 30 * fontScale };
+  return <View onLayout={e => measure('article', e)} style={{ gap: 13 }}>
+    <View style={{ padding: 16, borderRadius: 13, backgroundColor: c.greenSoft, gap: 8 }}>
+      <Text style={{ color: c.green, fontWeight: '700', fontSize: 17 }}>先看全局</Text>
+      {article.outlineOnly ? chronology.map(([label, line]) => (
+        <View key={label} style={{ flexDirection: 'row', gap: 10, alignItems: 'baseline' }}>
+          <Text style={{ color: c.accent, fontWeight: '700' }}><Mark text={label} query={target.q} /></Text>
+          <Text style={[body, { flex: 1, lineHeight: 25 * fontScale }]}><Mark text={line} query={target.q} /></Text>
+        </View>
+      )) : <Text style={body}><Mark text={article.overview} query={target.q} /></Text>}
+      {!article.outlineOnly && (
+        <Pressable accessibilityRole="button" onPress={() => jump('timeline')} style={{ minHeight: 44, justifyContent: 'center' }}>
+          <Text style={{ color: c.green, fontWeight: '700' }}>查看事件顺序　·　{chronology.length} 个节点　↓</Text>
+        </Pressable>
+      )}
+      {!done && adjustedPositions.includes(id) && !validSection && <Pressable accessibilityRole="button" onPress={() => show(0)} style={{ minHeight: 48, justifyContent: 'center' }}>
+        <Text style={{ color: c.accent, lineHeight: 23 }}>内容已调整，请重新选择小节 · 从第一节读起　›</Text>
+      </Pressable>}
+      {!done && resume > 0 && sections[resume] && resume !== open && !validSection && (
+        <Pressable accessibilityRole="button" onPress={() => show(resume)} style={{ minHeight: 44, justifyContent: 'center' }}>
+          <Text style={{ color: c.accent, lineHeight: 23 }}>接着读第 {resume + 1} 节　·　{sections[resume].title}　›</Text>
+        </Pressable>
+      )}
+    </View>
+    <SectionHeading title={eventId === 'diamond' ? '读懂这件经卷' : '按过程阅读'} note={`${sections.length}节 · 点标题展开`} />
+    {sections.map((section, index) => <View key={section.title + (open === index ? '-open' : '')} onLayout={e => measure('s' + index, e)} style={{ backgroundColor: c.paper, borderRadius: 12, overflow: 'hidden' }}>
+      <Pressable accessibilityRole="button" accessibilityState={{ expanded: open === index }} onPress={() => open === index ? setOpen(null) : show(index)} style={{ minHeight: 56, padding: 14, flexDirection: 'row', alignItems: 'center', gap: 9 }}>
+        <Text style={{ color: c.accent, fontWeight: '700' }}>{String(index + 1).padStart(2, '0')}</Text>
+        <Text style={{ color: c.ink, fontWeight: '700', fontSize: 17, flex: 1 }}><Mark text={section.title} query={target.q} /></Text>
+        <Text style={{ color: c.green }}>{open === index ? '−' : '＋'}</Text>
+      </Pressable>
+      {open === index && <>
+        {section.paragraphs.map((p, j) => (
+          <Text key={j} onLayout={e => measure('p' + index + '-' + j, e)} selectable style={[body, { paddingHorizontal: 15, marginBottom: 15 }]}>
+            <Mark text={p} query={target.q} />
+          </Text>
+        ))}
+        <View style={{ flexDirection: 'row', borderTopWidth: 1, borderColor: c.line, paddingHorizontal: 15 }}>
+          {!!index && (
+            <Pressable accessibilityRole="button" onPress={() => show(index - 1)} style={{ minHeight: 48, justifyContent: 'center', paddingRight: 12 }}>
+              <Text style={{ color: c.muted }}>‹ 上一节</Text>
+            </Pressable>
+          )}
+          <Pressable
+            accessibilityRole="button"
+            onPress={() => index + 1 < sections.length ? show(index + 1) : toggleRead(id)}
+            style={{ flex: 1, minHeight: 48, paddingVertical: 10, justifyContent: 'center' }}
+          >
+            <Text style={{ color: c.green, textAlign: 'right', fontWeight: '600', lineHeight: 23 }}>
+              {index + 1 < sections.length ? '下一节 · ' + sections[index + 1].title + '　›' : done ? '已读完 · 取消标记' : '标记本篇已读完'}
+            </Text>
+          </Pressable>
+        </View>
+      </>}
+    </View>)}
+    {!article.outlineOnly && (
+      <>
+        <View onLayout={e => measure('timeline', e)}>
+          <SectionHeading title="事件顺序" note={article.timelineNote ?? '按史料叙事排列'} />
+          <Pressable accessibilityRole="button" style={{ minHeight: 44, justifyContent: 'center' }} onPress={() => show(open ?? 0)}>
+            <Text style={{ color: c.green, fontWeight: '600' }}>↑　回到正文第 {(open ?? 0) + 1} 节</Text>
+          </Pressable>
+        </View>
+          {chronology.map(([date, description], index) => {
+            const linked = findLibraryItem(article.milestones?.[date]);
+            return (
+              <View key={date + index} onLayout={e => measure('n' + index, e)} style={{ backgroundColor: c.paper, padding: 13, borderRadius: 10, gap: 6 }}>
+                <Text style={{ color: c.accent, fontWeight: '700' }}><Mark text={date} query={target.q} /></Text>
+                <Text style={body}><Mark text={description} query={target.q} /></Text>
+                {linked && linked.type !== 'chapter' && (
+                  <Link href={{ pathname: '/detail/[id]', params: { id: linked.id } }}
+                    style={{ color: c.green, fontWeight: '600', paddingVertical: 12, lineHeight: 22 }}>
+                    {linked.type === 'person' ? '读传记 · ' + linked.name : linked.title}　›
+                  </Link>
+                )}
+              </View>
+            );
+          })}
+      </>
+    )}
+    {onward.length > 0 && <SectionHeading title="接着读" />}
+    {onward.map(([title, id]) => <Link key={id} href={{ pathname: '/detail/[id]', params: { id } }} asChild><Pressable style={{ backgroundColor: c.greenSoft, padding: 15, minHeight: 48, borderRadius: 10 }}><Text style={{ color: c.green, fontWeight: '700' }}>{title}　›</Text></Pressable></Link>)}
+  </View>;
+}

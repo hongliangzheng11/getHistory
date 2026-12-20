@@ -1,3 +1,28 @@
+import { republicEntries } from './republicEntries';
+import { republicPeople } from './republicPeople';
+import { lateQingEntries } from './lateQingEntries';
+import { lateQingPeople } from './lateQingPeople';
+import { empireEntries } from './empireEntries';
+import { empirePeople } from './empirePeople';
+import type { HistoricalEntry } from './threeLater';
+import { songEntries } from './songEntries';
+import { songPeople } from './songPeople';
+import { divisionEntries } from './divisionEntries';
+import { divisionPeople } from './divisionPeople';
+import { threeLaterEntries } from './threeLater';
+import { threeLaterPeople } from './threeLaterPeople';
+import { xuzhouPeople } from './lateHanXuzhou';
+import { jiangdongPeople } from './lateHanJiangdong';
+import { hebeiPeople } from './lateHanHebei';
+import { successionPeople } from './lateHanSuccession';
+import { yizhouPeople } from './lateHanYizhou';
+import { xiangshuiPeople } from './lateHanXiangshui';
+import { jingzhouPeople } from './lateHanJingzhou';
+import { capitalPeople } from './lateHanCapital';
+import { chibiPeople } from './lateHanChibi';
+import { guanduPeople } from './lateHanGuandu';
+import { tuntianPeople } from './lateHanTuntian';
+import { xuPeople } from './lateHanXu';
 import {SUITANG_SOURCES} from './suitang/sources';
 import { TOPIC_SOURCES } from './topics/sources';
 import { UNIT_SOURCES } from './unitSources';
@@ -40,7 +65,7 @@ export const HISTORY_SOURCES: HistorySource[] = [
   },
   {
     id: 'sg-zhou',
-    title: '《三国志》卷54 · 周瑜、吕蒙传',
+    title: '《三国志》卷54 · 周瑜、鲁肃、吕蒙传',
     publisher: '维基文库',
     url: 'https://zh.wikisource.org/wiki/三國志/卷54',
     note: '按传主纪事对读本条，注意区分陈寿正文与裴松之注所引材料。',
@@ -61,7 +86,7 @@ export const HISTORY_SOURCES: HistorySource[] = [
   },
   {
     id: 'sg-shuang',
-    title: '《三国志》卷09 · 曹爽传',
+    title: '《三国志》卷09 · 夏侯惇、韩浩、曹爽等传',
     publisher: '维基文库',
     url: 'https://zh.wikisource.org/wiki/三國志/卷09',
     note: '按传主纪事对读本条，注意区分陈寿正文与裴松之注所引材料。',
@@ -93,6 +118,34 @@ export const HISTORY_SOURCES: HistorySource[] = [
     publisher: '中国国家博物馆',
     url: 'https://m.chnmuseum.cn/portals/0/web/zt/gudai/detail4.html',
     note: '对照新朝覆亡与东汉重建的先后次序。',
+  },
+  {
+    id: 'houhan-ling',
+    title: '《后汉书》卷八 · 灵帝纪',
+    publisher: '维基文库',
+    url: 'https://zh.wikisource.org/wiki/後漢書_(維基文庫點校本)/卷8',
+    note: '按中平元年各月核对长社、广宗、下曲阳和宛城的战事，以及卢植、董卓、皇甫嵩先后领兵的次序。',
+  },
+  {
+    id: 'houhan-xian',
+    title: '《后汉书》卷九 · 献帝纪',
+    publisher: '维基文库',
+    url: 'https://zh.wikisource.org/wiki/後漢書/卷9',
+    note: '初平元年正月关东州郡起兵，二月迁都，三月皇帝抵达长安。董卓一度留驻洛阳，未与献帝同行。',
+  },
+  {
+    id: 'houhan-lu-zhi',
+    title: '《后汉书》卷六十四 · 卢植传',
+    publisher: '维基文库',
+    url: 'https://zh.wikisource.org/wiki/後漢書/卷64',
+    note: '查卢植在东观校书、围攻广宗、被召问罪、复任尚书及反对董卓废立的经过。',
+  },
+  {
+    id: 'houhan-huangfu-zhu',
+    title: '《后汉书》卷七十一 · 皇甫嵩朱儁列传',
+    publisher: '维基文库',
+    url: 'https://zh.wikisource.org/wiki/後漢書/卷71',
+    note: '核对两人分兵后的不同去向，以及董卓掌权后皇甫嵩奉召、朱儁在中牟起兵的经过。',
   },
   {
     id: 'baidu-yellow-turban',
@@ -436,23 +489,44 @@ function person(
   biography: string[],
   eventIds: string[],
   aliases: string[] = [],
+  courtesy?: string,
 ): Person {
   const color = palette[colorIndex++ % palette.length];
   return {
     id: `person-${id}`,
     type: 'person',
     name,
-    aliases,
+    courtesy,
+    aliases: courtesy ? [courtesy, ...aliases] : aliases,
     role,
     era,
     initial: [...name].at(-1) ?? name,
     color,
     summary,
-    readingNote: '下方资料按关联事件列出，可据此对照人物在不同事件中的经历。',
+    readingNote: '',
     biography,
     eventIds: eventIds.map((eventId) => `event-${eventId}`),
     chapterIds: [],
   };
+}
+
+// Keep the actual volumes used to write each biography. A participant need not
+// appear in all the sources of a military campaign.
+const bySourceUrl = new Map(HISTORY_SOURCES.map(source => [source.url, source.id]));
+const sourceIds = new Set(HISTORY_SOURCES.map(source => source.id));
+function sourceId(url: string) {
+  const known = bySourceUrl.get(url);
+  if (known) return known;
+  const locator = url.split('/').slice(-2).join(' · ');
+  const baseId = 'han-' + url.split('/').slice(-2).join('-');
+  const id = sourceIds.has(baseId) ? baseId + '-' + encodeURIComponent(url) : baseId;
+  HISTORY_SOURCES.push({
+    id, title: locator, publisher: url.includes('wikisource.org') ? '维基文库' : '相关机构', url,
+    note: '历代事件与人物核查，正文、注文与后世记载区分使用。',
+  });
+  bySourceUrl.set(url, id);
+  sourceIds.add(id);
+  return id;
 }
 
 const people: Person[] = [
@@ -462,8 +536,8 @@ const people: Person[] = [
     '政治人物',
     '东汉末',
     '入洛阳后控制朝政的凉州将领。',
-    ['189年入京，废少帝，拥立刘协。', '此后率朝廷西迁，192年被吕布等人所杀。'],
-    ['dongzhuo-crisis'],
+    ['184年接替卢植进攻广宗，未能攻下。', '189年入京，废少帝，拥立刘协。', '190年迫使朝廷西迁长安，自己一度留在洛阳。192年被吕布等人所杀。'],
+    ['yellow-turban', 'dongzhuo-crisis'],
   ),
   person(
     'yuanshao',
@@ -491,7 +565,7 @@ const people: Person[] = [
     '将领',
     '东汉末',
     '追随刘备的将领，曾负责荆州军政。',
-    ['刘备入蜀后，关羽留镇荆州。', '219年北攻樊城，荆州后方易手，撤退时被俘遇害。'],
+    ['刘备入蜀后，关羽留镇荆州。', '215年与鲁肃在益阳会谈，双方随后议和。', '219年北攻樊城，公安和江陵相继易手。建安二十四年十二月（公历220年初），关羽撤退时被俘遇害。'],
     ['jingzhou'],
     ['云长', '关云长'],
   ),
@@ -971,6 +1045,62 @@ const people: Person[] = [
     ['1949年出席政协会议；新中国成立后任政务院总理。'],
     ['prc-founding'],
   ),
+  person(
+    'huangfu-song',
+    '皇甫嵩',
+    '将领',
+    '东汉末',
+    '在长社解围，转战河北击败张梁、张宝。董卓掌权后，他在起兵与奉诏之间选择了后者。',
+    [
+      '从北地到颍川｜皇甫嵩字义真，安定朝那人，曾任北地太守。184年黄巾起事，他建议朝廷解除党禁，拿出宫中钱财和马匹供军。灵帝采纳建议，又任命他为左中郎将，与右中郎将朱儁各率一军前往颍川。',
+      '长社被围｜朱儁初战失利，波才率众把皇甫嵩围在长社。黄巾军靠着草地扎营，皇甫嵩便趁夜间风大，派人出城放火，城头同时举火呼应。守军趁乱出击，随后皇甫嵩、朱儁与赶来的曹操合兵，击败波才。',
+      '接手广宗战事｜朱儁转往南阳，皇甫嵩则先到东郡，再奉命北上。卢植、董卓已先后离开广宗战场。皇甫嵩初战不利，闭营让士卒休息，等对方松懈再于拂晓突袭。按汉历，十月张梁在广宗败亡，十一月张宝在下曲阳败亡。张角在此之前已病死。',
+      '战后的冀州｜皇甫嵩兼领冀州牧时，请求朝廷免去当地一年的田租，让饥民得以维持生活。对刚经历围城和征战的州郡来说，军队停止作战后，还有如何让人重新安居的问题。',
+      '董卓的征召｜董卓曾在陈仓战事中受皇甫嵩节制，两人在军中已有嫌隙。190年董卓掌权后征他入朝，部下建议趁关东举兵之际迎接天子、夹击董卓。皇甫嵩仍奉召前往，随即被收押。儿子皇甫坚寿向董卓求情，他才获释。董卓死后，他一度出任太尉。',
+    ],
+    ['yellow-turban', 'dongzhuo-crisis'],
+    ['皇甫义真'],
+    '义真',
+  ),
+  person(
+    'zhu-jun',
+    '朱儁',
+    '将领',
+    '东汉末',
+    '与皇甫嵩在颍川并肩作战，随后南下攻取宛城。董卓迁都时，他反对西迁，后来在中牟集兵讨董。',
+    [
+      '从会稽到交趾｜朱儁字公伟，会稽上虞人。早年在县、郡任职，后出任交趾刺史。面对梁龙等人的武装，他先派使者打探各地情势，随后联合七郡的军队进击。这段经历使他在黄巾起事前已有调度多地兵力的经验。',
+      '颍川先败后胜｜184年朱儁任右中郎将，起初败给波才。皇甫嵩在长社突围后，朱儁与他及曹操会合作战。两位中郎将继续进兵汝南、陈国，随后分头行动。皇甫嵩去东郡，朱儁南下，面对的是另一支据守宛城的黄巾军。',
+      '宛城为何解围再攻｜朱儁与荆州刺史徐璆、南阳太守秦颉合兵围城，数月未能攻下。后来朱儁佯攻西南，从东北攻入。退守小城的韩忠请求投降，朱儁拒绝，守军便拼死抵抗。朱儁撤开包围，等韩忠出城再击败他。',
+      '受降后的反复｜韩忠投降后被秦颉杀死。余众惧怕遭遇同样的命运，又推孙夏为首领，回到宛城。朱儁再次进攻，到汉历十一月才攻下宛城。次年春，他受任右车骑将军。',
+      '由守洛阳到讨董｜董卓提出西迁长安时，朱儁多次反对。董卓入关后留他守洛阳，他暗中联络关东将领，一度出走荆州。等他带兵返回，洛阳残破，无法就地筹粮，他便移驻中牟，向各州郡求援，后来败于李傕、郭汜。',
+      '长安的最后一次出使｜董卓死后，朱儁应召入朝，曾任太尉。李傕与郭汜在长安交战，献帝派他和杨彪等人前去劝和。郭汜将使者扣作人质，朱儁当日发病去世。',
+    ],
+    ['yellow-turban', 'dongzhuo-crisis'],
+    ['朱俊', '朱公伟'],
+    '公伟',
+  ),
+  person(
+    'han-lu-zhi',
+    '卢植',
+    '官员',
+    '东汉末',
+    '在东观校书的经学家，曾以北中郎将身份围攻广宗。后来他劝何进不要召董卓入京，又当面反对废立皇帝。',
+    [
+      '讲学与校书｜卢植字子干，涿郡涿县人。年轻时与郑玄同在马融门下学习，回乡后讲学授徒。他曾任九江、庐江太守，又与蔡邕等人在收藏典籍的东观校订经传、续修汉代史书。',
+      '围攻广宗｜184年朝廷任命卢植为北中郎将，派宗员为副手。卢植接连击败张角部众，张角退守广宗。汉军在城外围困守军，建造云梯，准备攻城。',
+      '临阵换将｜灵帝派宦官左丰到军中察看。按《后汉书·卢植传》的记述，有人劝卢植给左丰送礼，卢植拒绝。左丰回朝指称卢植坚守营垒、按兵不动。卢植被囚车押回，接任的董卓也没能攻下广宗。',
+      '谁的谋划｜后来皇甫嵩在广宗击败张梁。他向朝廷称赞卢植的用兵谋划，说明自己如何从中受益。卢植当年就恢复了尚书的职务。广宗战事由几位将领先后接手，最后获胜者仍记得前任的准备。',
+      '两次反对董卓｜189年灵帝去世，何进想召董卓入京，借兵力迫使太后同意诛除宦官。卢植担心董卓难以控制，劝阻未果。后来董卓召集百官，打算废掉少帝，卢植当面反对。蔡邕、彭伯等人为他说情，他得以免死，随后被免官，出走隐居上谷。192年，卢植去世。',
+    ],
+    ['yellow-turban', 'dongzhuo-crisis'],
+    ['卢子干'],
+    '子干',
+  ),
+  ...[...capitalPeople, ...xuPeople, ...tuntianPeople, ...guanduPeople, ...chibiPeople, ...xuzhouPeople, ...jiangdongPeople, ...hebeiPeople, ...successionPeople, ...yizhouPeople, ...xiangshuiPeople, ...jingzhouPeople, ...threeLaterPeople, ...divisionPeople].map(p => ({
+    ...person(p.id, p.name, p.role, p.era ?? '东汉末', p.summary, p.biography, p.events, p.aliases, p.courtesy),
+    sourceIds: p.sources.map(sourceId),
+  })),
 ];
 
 function event(
@@ -998,13 +1128,31 @@ function event(
     background,
     course,
     outcome,
-    readingNote: '这段历史发生在《史记》记事范围之后，年代采用公元纪年。下方列出可供对照的资料。',
+    readingNote: '',
     chapterIds: [],
     personIds: personIds.map((personId) => `person-${personId}`),
     sourceIds,
     dateConfidence,
     marker: String(id.length).padStart(2, '0'),
   };
+}
+
+function threeEvent(id: string, period: string) {
+  const entry = threeLaterEntries.find(item => item.id === id);
+  if (!entry) throw new Error('Missing Three Kingdoms event ' + id);
+  return event(
+    id, period, entry.date, entry.era, entry.title, entry.summary, entry.background,
+    entry.course, entry.outcome, entry.people, entry.article.sources.map(sourceId), entry.confidence,
+  );
+}
+
+function divisionEvent(id: string, period: string) {
+  const entry = divisionEntries.find(item => item.id === id);
+  if (!entry) throw new Error('Missing Jin and Northern/Southern dynasties event ' + id);
+  return event(
+    id, period, entry.date, entry.era, entry.title, entry.summary, entry.background,
+    entry.course, entry.outcome, entry.people, entry.article.sources.map(sourceId), entry.confidence,
+  );
 }
 
 export const HISTORY_EVENTS: Event[] = [
@@ -1043,10 +1191,14 @@ export const HISTORY_EVENTS: Event[] = [
     '黄巾起义',
     '张角领导的起事迅速扩展到多个州郡，东汉朝廷调兵镇压，地方军事力量随之增强。',
     '东汉末年政治与社会矛盾累积，太平道在各地发展信众。',
-    ['张角原定组织起事，因消息泄露而提前发动。', '朝廷派皇甫嵩、朱儁等部队镇压；各地豪强也组织武装。'],
+    [
+      '张角因消息泄露而提前发动起事。朝廷派皇甫嵩、朱儁进军颍川，派卢植北上迎击张角。',
+      '长社战后，朱儁转向南阳。广宗一线，卢植被召回，董卓接替后进攻受挫，皇甫嵩随后奉命北上。',
+      '按汉历，十月皇甫嵩在广宗击败张梁。十一月，皇甫嵩在下曲阳击败张宝，朱儁在南阳攻下宛城。',
+    ],
     '黄巾主力被镇压，但地方军权扩张，东汉中央控制继续削弱。',
-    ['zhangjue', 'liubei', 'caocao'],
-    ['baidu-yellow-turban'],
+    ['zhangjue', 'liubei', 'caocao', 'huangfu-song', 'zhu-jun', 'han-lu-zhi', 'dongzhuo'],
+    ['houhan-ling', 'houhan-huangfu-zhu', 'houhan-lu-zhi', 'baidu-yellow-turban'],
     '起事发生在中平元年；公元184年为常用换算。',
   ),
   event(
@@ -1055,15 +1207,51 @@ export const HISTORY_EVENTS: Event[] = [
     '189—192年',
     '东汉末',
     '董卓入京与群雄讨董',
-    '董卓控制朝廷并迁都长安，引发关东州郡联合讨伐，中央权力进一步碎裂。',
+    '董卓入京控制朝廷，关东州郡起兵讨董。董卓迫使朝廷西迁长安，讨董联盟也逐渐瓦解。',
     '灵帝去世后，外戚、宦官与各路军队围绕继承和朝政发生冲突。',
     [
-      '董卓率军进入洛阳并控制朝廷，随后挟持献帝西迁长安。',
-      '关东州郡推举盟主讨董，但联盟很快因利益分歧而解体。',
+      '卢植劝何进不要召董卓入京，何进没有采纳。董卓进入洛阳后，不顾卢植反对，废少帝，立献帝。',
+      '190年关东州郡起兵讨董，推举袁绍为盟主。皇甫嵩没有接受部下夹击董卓的建议，奉召入朝。',
+      '朱儁反对西迁未果，董卓迫使朝廷迁都长安。朱儁后来在中牟集兵讨董，败于李傕、郭汜。',
     ],
     '各地军阀势力坐大，东汉末年长期战争局面形成。',
-    ['caocao', 'dongzhuo', 'yuanshao', 'hanxiandi'],
-    ['sg-wu', 'baidu-three-kingdoms'],
+    ['caocao', 'dongzhuo', 'yuanshao', 'hanxiandi', 'han-lu-zhi', 'huangfu-song', 'zhu-jun'],
+    ['sg-wu', 'houhan-xian', 'houhan-lu-zhi', 'houhan-huangfu-zhu', 'baidu-three-kingdoms'],
+  ),
+  event(
+    'xuzhou',
+    'han-after-shiji',
+    '194—198年（公历194—199年初）',
+    '东汉末',
+    '吕布、刘备与徐州易主',
+    '陶谦死后，刘备领徐州。吕布趁刘备在外作战夺取下邳，后来却又替刘备解围。曹操进兵时，城里还有谁愿意守下去？',
+    '徐州遭曹军进攻，陶谦求援，刘备由援军转为州内的重要力量。',
+    [
+      '陶谦去世，刘备受推领徐州，收留了兵败东来的吕布。',
+      '刘备出兵应对袁术，吕布占据下邳，让刘备驻小沛。袁术再攻刘备时，吕布又出面调停。',
+      '刘备与吕布再度交战，曹操亲征下邳，吕布、陈宫败亡。',
+    ],
+    '曹操获得下邳。刘备随后又回到徐州起兵，曹操在官渡决战前还得回师东征。',
+    ['tao-qian', 'liubei', 'lv-bu', 'chen-gong', 'caocao', 'yuan-shu', 'zhang-fei', 'guanyu', 'xun-you', 'guo-jia'],
+    ['01', '07', '08', '10', '14', '32'].map(volume => sourceId('https://zh.wikisource.org/wiki/三國志/卷' + volume)),
+    '破下邳记于建安三年十二月，折合公历已是199年初。',
+  ),
+  event(
+    'sun-jiangdong',
+    'han-after-shiji',
+    '195—200年',
+    '东汉末',
+    '孙策经营江东与孙权接掌',
+    '带着孙坚留下的人马渡过长江，孙策怎样取得江东各郡？他突然身亡后，孙权又靠什么维持各地的联系？',
+    '孙坚战死后，孙策依附袁术，陆续接回父亲的旧部。',
+    [
+      '孙策借兵渡江，周瑜等协助他攻取曲阿，随后继续向吴郡、会稽发展。',
+      '孙策去世，孙权接掌。张昭主持政务，周瑜带兵赴丧，协助稳定局面。',
+    ],
+    '江东的军政力量得以延续。孙权后来面对曹操南征，已有一批可以商量和分派任务的将领与官员。',
+    ['sun-jian', 'sun-ce', 'zhang-zhao', 'sunquan', 'zhouyu', 'yuan-shu', 'lu-su', 'huang-gai'],
+    ['46', '47', '52', '54', '55'].map(volume => sourceId('https://zh.wikisource.org/wiki/三國志/卷' + volume)),
+    '渡江年份有异说。这里按《江表传》和《资治通鉴》所记兴平二年排列，正文说明差异。',
   ),
   event(
     'emperor-xu',
@@ -1071,15 +1259,33 @@ export const HISTORY_EVENTS: Event[] = [
     '196年',
     '东汉末',
     '汉献帝移都许县',
-    '曹操迎接汉献帝，许县成为朝廷所在地。',
+    '献帝东归，洛阳却难以供养百官。朝廷从洛阳迁到许县，曹操由此掌握了参与朝政的主动权。',
     '董卓死后，朝廷又受李傕、郭汜等人控制。汉献帝东归洛阳时，宫室残破，供给困难。',
     [
-      '曹操派人接应，随后到洛阳主持朝政。',
+      '董承、杨奉等护驾渡过黄河。建安元年七月，献帝回到洛阳。',
+      '荀彧主张迎帝，曹操随后到洛阳总理尚书事务。董昭献策稳住杨奉。',
       '因洛阳粮食短缺，朝廷移往许县，曹操得以在自己的控制区内奉迎天子。',
     ],
     '汉朝的名号得以维持，曹操也获得了以朝廷名义处理政务的优势。',
     ['caocao', 'hanxiandi'],
-    ['sg-wu'],
+    ['sg-wu', 'houhan-xian'],
+  ),
+  event(
+    'xu-tuntian',
+    'han-after-shiji',
+    '196年起',
+    '东汉末',
+    '许下屯田与军民生计',
+    '曹操采纳枣祗、韩浩等人的建议，在许县一带招募百姓耕种。收来的粮食如何分配，关系到官府和农户各自承担多少风险。',
+    '连年战乱和旱灾破坏了耕作。军队难以长期靠沿路征粮维持，农户也缺少重新开耕的条件。',
+    [
+      '枣祗与韩浩等主张重视农业。枣祗反复陈述按收成分取谷物的办法。',
+      '任峻任典农中郎将，在许县一带组织屯田，随后各地陆续设置管理屯田的官员。',
+      '官渡之战时，任峻又负责军械和粮食运输，组织车队抵御袭扰。',
+    ],
+    '屯田让曹操能够持续筹集一部分军粮。官府的收获有史可查，普通屯田户实际留下多少粮食仍难确定。',
+    ['caocao', 'zao-zhi', 'ren-jun', 'han-hao'],
+    ['sg-wu', sourceId('https://zh.wikisource.org/wiki/三國志/卷16'), sourceId('https://zh.wikisource.org/wiki/三國志/卷09')],
   ),
   event(
     'guandu',
@@ -1087,15 +1293,49 @@ export const HISTORY_EVENTS: Event[] = [
     '200年',
     '东汉末',
     '官渡之战',
-    '袁绍与曹操在官渡一带对峙，战局以袁军败退告终。',
+    '从白马解围到乌巢失守，袁绍和曹操争夺粮道。袁军退过黄河后，河北战事又延续数年。',
     '袁绍击败公孙瓒后占有河北多地，曹操则以许县为中心经营中原。双方争夺北方主导权。',
     [
       '袁绍南下，双方在黄河以南长期相持，曹军一度面临粮食短缺。',
       '袁绍部下许攸转投曹操。乌巢的粮草损失与将领倒戈使袁军局势迅速恶化。',
     ],
     '袁绍退回河北。曹操取得主动，但直到袁绍死后又经过数年争夺，才基本统一北方。',
-    ['caocao', 'yuanshao'],
-    ['sg-wu'],
+    ['caocao', 'yuanshao', 'liubei', 'guanyu'],
+    ['sg-wu', 'sg-bei'],
+  ),
+  event(
+    'yuan-hebei',
+    'han-after-shiji',
+    '202—207年',
+    '东汉末',
+    '袁氏分立与河北易手',
+    '袁绍死后，袁谭和袁尚从并肩抗曹走向兵戎相见。曹操先从河北撤军，后来又应袁谭之请回师，最终攻入邺城。',
+    '官渡失利后袁绍仍控制河北多地。他去世后，两位儿子围绕继承发生冲突。',
+    [
+      '袁谭、袁尚起初合力抵抗曹操。郭嘉建议曹操暂缓进攻，让袁氏内部的争端自行发展。',
+      '袁谭向曹操求援，荀攸劝曹操抓住机会北上。204年邺城失守，次年袁谭败死。',
+      '207年曹操北征乌桓。袁尚、袁熙逃到辽东，被公孙康所杀。',
+    ],
+    '袁氏在河北的主要力量瓦解，曹操随后把用兵的重点转向荆州。',
+    ['yuanshao', 'yuan-tan', 'yuan-shang', 'caocao', 'guo-jia', 'xun-you'],
+    ['01', '06', '10', '14'].map(volume => sourceId('https://zh.wikisource.org/wiki/三國志/卷' + volume)),
+  ),
+  event(
+    'jingzhou-succession',
+    'han-after-shiji',
+    '208年（赤壁战前）',
+    '东汉末',
+    '刘表身后与荆州局势',
+    '刘表病亡，刘琮继位后向曹操投降。刘琦在江夏，刘备从樊城南撤，鲁肃则从江东赶来探问局势。',
+    '刘表的两个儿子分处不同地方。曹操率军南下时，荆州将领和官吏需要决定听谁指挥。',
+    [
+      '刘表去世，刘琮接掌荆州，采纳主降意见。',
+      '刘备撤离樊城，在当阳长坂被追上，随后与关羽的舟师、刘琦的部众会合。',
+      '鲁肃联络刘备，诸葛亮出使孙权，双方开始共同应对曹操。',
+    ],
+    '刘琮投降没有让所有荆州军队都归入曹军。刘备和刘琦仍有兵船可用，江东也迎来了盟友。',
+    ['liu-biao', 'liu-qi', 'liu-cong', 'liubei', 'caocao', 'sunquan', 'zhugeliang', 'lu-su', 'guanyu', 'zhang-fei', 'zhao-yun'],
+    ['01', '06', '32', '35', '36', '47', '54'].map(volume => sourceId('https://zh.wikisource.org/wiki/三國志/卷' + volume)),
   ),
   event(
     'red-cliffs',
@@ -1105,9 +1345,13 @@ export const HISTORY_EVENTS: Event[] = [
     '赤壁之战',
     '曹操南下后，孙权与刘备结盟，在长江流域击败曹军，三方力量格局由此改变。',
     '曹操基本统一北方后南征荆州；刘备退至长江中游一带，派人联络孙权共同抗曹。',
-    ['孙刘联军由周瑜等统率，与曹军隔江对峙。', '联军利用火攻等战术进攻曹军，曹操撤回北方。'],
+    [
+      '刘备军在长坂遭到追击，张飞断后，赵云保护刘备家属。鲁肃、诸葛亮等促成两方合作。',
+      '周瑜、程普率江东军与刘备合兵，曹军初战失利后退到江北。',
+      '黄盖提出火攻，曹军遭受损失，又受疫病影响，曹操撤军。',
+    ],
     '曹操未能迅速统一南方；孙、刘势力得以发展，三国鼎立逐步形成。',
-    ['caocao', 'liubei', 'sunquan', 'zhouyu', 'zhugeliang'],
+    ['caocao', 'liubei', 'sunquan', 'zhouyu', 'zhugeliang', 'guanyu', 'liushan'],
     ['sg-zhou', 'sg-bei', 'baidu-red-cliffs', 'baidu-three-kingdoms'],
     '建安十三年通常换算为208年；赤壁遗址具体位置有争议。',
   ),
@@ -1117,154 +1361,78 @@ export const HISTORY_EVENTS: Event[] = [
     '211—214年',
     '东汉末',
     '刘备取得益州',
-    '从应邀入蜀到进入成都，刘备取得了新的立足之地。',
-    '益州牧刘璋担心汉中张鲁的威胁，听从建议邀请刘备入蜀。',
+    '刘璋请刘备入蜀防备张鲁，刘备却从葭萌调头南下。雒城久攻不下，等到成都被围，刘璋为何选择出降？',
+    '益州北面有汉中张鲁，刘璋听取张松等人的建议，邀请刘备入蜀。',
     [
-      '刘备留下关羽等人守荆州，率部入益州，最初与刘璋相互推举。',
-      '双方随后决裂，刘备军围攻雒城，诸葛亮等也由荆州入蜀。214年刘璋出降。',
+      '刘璋与刘备在涪相会，刘备领兵北驻葭萌。',
+      '张松与刘备的往来暴露，双方决裂。刘备南下，庞统在进攻雒城时战死。',
+      '诸葛亮等从荆州入蜀，214年刘璋出降，刘备进入成都。',
     ],
-    '刘备领益州牧，以成都为中心建立政权，为后来在蜀地称帝奠定基础。',
-    ['liubei', 'guanyu', 'zhugeliang'],
-    ['sg-bei', 'sg-yu'],
+    '刘备以益州牧身份接管成都，北面仍要应对汉中局势，东面又要面对孙权重提荆州郡县归属。',
+    ['liubei', 'liu-zhang', 'zhang-song', 'pang-tong', 'guanyu', 'zhugeliang', 'zhang-fei', 'zhao-yun'],
+    ['31', '32', '35', '36', '37'].map(volume => sourceId('https://zh.wikisource.org/wiki/三國志/卷' + volume)),
   ),
+  event(
+    'xiangshui',
+    'han-after-shiji',
+    '215年',
+    '东汉末',
+    '湘水划界与孙刘关系',
+    '孙权派吕蒙取三郡，鲁肃在益阳与关羽会面。汉中战局传来，两家议和，刚被吕蒙夺下的零陵又交回刘备。',
+    '刘备取得益州后，孙权要求交还荆州郡县。关羽驱逐了孙权派往三郡的官员。',
+    [
+      '吕蒙取得长沙、桂阳，劝降零陵太守郝普。刘备亲赴公安。',
+      '鲁肃与关羽在益阳相持。曹操进兵汉中，刘备担忧益州，派人求和。',
+      '双方议定以湘水为界。长沙、江夏、桂阳归孙权，南郡、零陵、武陵归刘备。',
+    ],
+    '两家暂时避免了全面交战。江陵仍在刘备一方手里，四年后这里成为孙权派兵进取的要地。',
+    ['sunquan', 'liubei', 'guanyu', 'lvmeng', 'lu-su', 'zhuge-jin', 'caocao', 'zhouyu', 'zhugeliang'],
+    ['32', '47', '52', '54'].map(volume => sourceId('https://zh.wikisource.org/wiki/三國志/卷' + volume)),
+  ),
+  threeEvent('hanzhong', 'han-after-shiji'),
   event(
     'jingzhou',
     'han-after-shiji',
-    '219年',
+    '219年（公历219—220年初）',
     '东汉末',
     '荆州易手，关羽败亡',
-    '关羽北攻樊城期间，孙权一方夺取江陵等地。',
-    '赤壁之战后，孙权与刘备虽曾合作，双方对荆州的控制权始终存在分歧。',
+    '关羽北攻樊城，一度俘获于禁所部。徐晃在前线解围，吕蒙从后方取下公安和江陵。关羽南撤时，士卒为何纷纷离去？',
+    '湘水划界后，刘备一方仍控制南郡。关羽从这里向北进兵，公安和江陵留作后方。',
     [
-      '关羽在襄樊一带与曹军交战，起初声势大振，后来遇到魏方援军。',
-      '吕蒙等人取得南郡，关羽回军时部众离散，最终被俘遇害。',
+      '关羽围攻曹仁守卫的樊城，汉水暴涨，于禁所部投降。',
+      '曹操派徐晃等人增援。孙权命吕蒙沿江进军，公安、江陵相继易手。',
+      '关羽退守麦城，突围途中被俘遇害。',
     ],
     '刘备失去在荆州的主要据点，孙刘关系破裂，冲突延续到后来的夷陵之战。',
-    ['guanyu', 'lvmeng', 'luxun', 'sunquan', 'liubei', 'caocao'],
-    ['sg-yu', 'sg-zhou'],
+    ['guanyu', 'cao-ren', 'xu-huang', 'mi-fang', 'lvmeng', 'luxun', 'sunquan', 'liubei', 'caocao', 'zhuge-jin'],
+    ['09', '17', '36', '38', '47', '52', '54', '58'].map(volume => sourceId('https://zh.wikisource.org/wiki/三國志/卷' + volume)),
+    '建安二十四年通常对应219年。关羽遇害记在该年十二月，折合公历已是220年初。',
   ),
-  event(
-    'three-kingdoms-start',
-    'three-kingdoms',
-    '220—229年',
-    '三国',
-    '魏蜀吴相继建立',
-    '曹丕、刘备、孙权先后称帝，三国成为并立政权；三国并非同一年建立。',
-    '东汉末年各地割据经过长期战争，曹魏、蜀汉、孙吴形成三方格局。',
-    ['220年曹丕代汉建立魏。', '221年刘备在成都称帝；229年孙权称帝，吴的国号与皇帝名号正式确立。'],
-    '中国进入魏、蜀、吴并立时期，后来魏灭蜀，晋代魏，晋灭吴完成统一。',
-    ['caopi', 'liubei', 'sunquan'],
-    ['baidu-three-kingdoms'],
-  ),
-  event(
-    'yiling',
-    'three-kingdoms',
-    '221—222年',
-    '三国',
-    '夷陵之战',
-    '刘备东征，陆逊在夷陵一带击败蜀军。',
-    '关羽死后，荆州多地转归孙权。刘备在成都称帝后决定东征。',
-    ['刘备沿长江东进，孙权任命陆逊统领诸军。', '双方相持数月后，战局转向吴军。刘备兵败，退至白帝城一带。'],
-    '刘备次年病逝。两国随后恢复往来，蜀汉和孙吴重建联盟。',
-    ['liubei', 'sunquan', 'luxun'],
-    ['sg-lu', 'sg-bei'],
-  ),
-  event(
-    'northern-expeditions',
-    'three-kingdoms',
-    '228—234年',
-    '三国',
-    '诸葛亮北伐',
-    '诸葛亮以汉中为前线，多次北上与曹魏交战。',
-    '刘备去世后，诸葛亮辅佐刘禅，恢复同吴国的关系，处理南中事务，随后向北用兵。',
-    [
-      '228年首次北伐时，马谡在街亭失利，蜀军撤回。',
-      '此后魏蜀在陇右、关中等地多次交锋。234年诸葛亮与司马懿对峙于五丈原。',
-    ],
-    '诸葛亮病逝军中，蜀军退回。蜀汉其后仍有北伐，魏蜀并立格局没有因这几次行动而结束。',
-    ['zhugeliang', 'liushan', 'simayi'],
-    ['sg-liang'],
-  ),
-  event(
-    'gaopingling',
-    'three-kingdoms',
-    '249年',
-    '三国',
-    '高平陵之变',
-    '司马懿在洛阳发动政变，曹爽失势。',
-    '魏明帝临终时将少主曹芳托付给曹爽和司马懿。两位辅政大臣之间的权力冲突不断加深。',
-    ['曹爽陪同皇帝出城拜谒高平陵时，司马懿控制洛阳，并请求罢免曹爽等人。', '曹爽交出兵权，随后与同党被诛。'],
-    '司马氏取得朝政主导权，其后司马师、司马昭相继掌权。',
-    ['simayi', 'caoshuang'],
-    ['sg-shuang'],
-  ),
-  event(
-    'shu-fall',
-    'three-kingdoms',
-    '263年',
-    '三国',
-    '魏灭蜀汉',
-    '魏军分路进攻蜀汉，刘禅出降，蜀汉政权结束。',
-    '蜀汉长期面临国力与地理压力，魏国在权臣司马氏控制下准备南征。',
-    ['魏军由钟会、邓艾等分路进攻。', '邓艾越过险要地形进入成都平原，刘禅决定投降。'],
-    '三国只剩魏、吴两国；司马氏随后代魏建立西晋。',
-    ['liushan', 'dengai', 'zhonghui', 'simazhao'],
-    ['sg-ai', 'baidu-three-kingdoms'],
-  ),
-  event(
-    'jin-founded',
-    'jin-sixteen',
-    '265年（传统纪年）',
-    '西晋',
-    '司马炎代魏建晋',
-    '司马炎接受魏帝曹奂禅让，在洛阳建立晋朝。',
-    '司马氏长期掌握曹魏朝政。蜀汉灭亡后，司马昭进爵晋王。',
-    ['司马昭去世，司马炎继位晋王。', '魏帝曹奂让位，司马炎即皇帝位，改元泰始，国号晋。'],
-    '魏朝结束，晋与孙吴继续并立，直到280年晋灭吴。',
-    ['simazhao', 'simayan'],
-    ['jin-wu'],
-    '沿用传统年表将泰始元年标作265年。受禅在该年农历十二月，换算公历已进入266年。',
-  ),
-  event(
-    'jin-unification',
-    'jin-sixteen',
-    '280年',
-    '西晋',
-    '西晋灭吴，三国归一',
-    '西晋军队攻入建业，孙吴末帝投降，三国分立结束。',
-    '司马炎代魏建立晋朝后，先稳定北方政局，再向长江以南推进。',
-    ['西晋从多个方向进攻孙吴。', '孙吴防线瓦解，孙皓出降。'],
-    '西晋完成统一；其后内乱和北方政局变化又带来新的分裂。',
-    ['simayan', 'sunhao'],
-    ['baidu-three-kingdoms'],
-  ),
-  event(
-    'fei-river',
-    'jin-sixteen',
-    '383年',
-    '东晋与前秦',
-    '淝水之战',
-    '前秦南征东晋，在淝水一带遭遇失败，统一南北的企图受挫。',
-    '前秦君主苻坚整合北方后南下；东晋由谢安等主持防务。',
-    ['前秦军进攻寿阳并与东晋军队隔淝水对峙。', '前秦军后撤调整阵势时秩序混乱，东晋军乘势反击。'],
-    '东晋保住江南政权；前秦此后迅速分裂，北方重新进入多政权并立局面。',
-    ['fujian', 'xiean'],
-    ['baidu-fei-water'],
-    '传统纪年为东晋太元八年、前秦建元十九年，对应383年。',
-  ),
-  event(
-    'liu-song',
-    'north-south',
-    '420年',
-    '东晋末—南朝宋',
-    '刘裕代晋，南朝宋建立',
-    '刘裕接受东晋禅让建立宋，南朝历史由此开始。',
-    '东晋末年刘裕通过长期军事行动成为最有实力的权臣。',
-    ['420年刘裕废晋恭帝，自立为帝，定都建康。', '他以“宋”为国号；后世称刘宋，以区别于赵匡胤建立的宋朝。'],
-    '东晋结束，南朝宋建立；北方仍由多个政权并立。',
-    ['liuyu'],
-    ['baidu-liuyu'],
-  ),
+  threeEvent('three-kingdoms-start', 'three-kingdoms'),
+  threeEvent('yiling', 'three-kingdoms'),
+  threeEvent('baidi-reunion', 'three-kingdoms'),
+  threeEvent('northern-expeditions', 'three-kingdoms'),
+  threeEvent('shu-late-rule', 'three-kingdoms'),
+  threeEvent('gaopingling', 'three-kingdoms'),
+  threeEvent('huainan-rebellions', 'three-kingdoms'),
+  threeEvent('cao-mao', 'three-kingdoms'),
+  threeEvent('shu-fall', 'three-kingdoms'),
+  threeEvent('jin-founded', 'jin-sixteen'),
+  threeEvent('xiling', 'jin-sixteen'),
+  threeEvent('jin-unification', 'jin-sixteen'),
+  divisionEvent('eight-princes', 'jin-sixteen'),
+  divisionEvent('sixteen-beginnings', 'jin-sixteen'),
+  divisionEvent('yongjia', 'jin-sixteen'),
+  divisionEvent('eastern-jin', 'jin-sixteen'),
+  divisionEvent('former-qin-unified', 'jin-sixteen'),
+  divisionEvent('fei-river', 'jin-sixteen'),
+  divisionEvent('north-unified', 'north-south'),
+  divisionEvent('liu-song', 'north-south'),
+  divisionEvent('southern-succession', 'north-south'),
+  divisionEvent('luoyang-move', 'north-south'),
+  divisionEvent('six-towns', 'north-south'),
+  divisionEvent('houjing', 'north-south'),
+  divisionEvent('north-qi-zhou', 'north-south'),
   event(
     'sui-unification',
     'sui-tang',
@@ -1552,5 +1720,56 @@ export const HISTORY_EVENTS: Event[] = [
 const eventSources = new Map(HISTORY_EVENTS.map((entry) => [entry.id, entry.sourceIds ?? []]));
 export const HISTORY_PEOPLE: Person[] = people.map((entry) => ({
   ...entry,
-  sourceIds: Array.from(new Set(entry.eventIds.flatMap((eventId) => eventSources.get(eventId) ?? []))),
+  sourceIds: entry.sourceIds ?? Array.from(new Set(entry.eventIds.flatMap((eventId) => eventSources.get(eventId) ?? []))),
 }));
+
+// Replace earlier summaries in chronological reading order.
+// Preserve IDs and shared Tang/Yuan event metadata for links and learning records.
+function replaceHistoricalSequence(base: Event[], entries: HistoricalEntry[], periodFor: (index: number) => string): Event[] {
+  const existing = new Map(base.map(item => [item.id, item]));
+  const keys = new Set(entries.map(entry => 'event-' + entry.id));
+  const first = base.findIndex(item => keys.has(item.id));
+  if (first < 0) throw new Error('缺少时间线起点 ' + entries[0].id);
+  const updated = entries.map((entry, index) => {
+    const old = existing.get('event-' + entry.id);
+    const period = old?.laterEraId ?? periodFor(index);
+    const record = event(entry.id, period, entry.date, entry.era, entry.title, entry.summary,
+      entry.background, entry.course, entry.outcome, entry.people, entry.article.sources.map(sourceId), entry.confidence);
+    return {
+      ...old,
+      ...record,
+      marker: old?.marker ?? record.marker,
+      readingNote: entry.study.question,
+      chapterIds: old?.chapterIds ?? [],
+      personIds: [...new Set([...(record.personIds ?? []), ...(old?.personIds ?? [])])],
+      sourceIds: [...new Set([...(record.sourceIds ?? []), ...(old?.sourceIds ?? [])])],
+    };
+  });
+  return [...base.slice(0, first), ...updated, ...base.slice(first).filter(item => !keys.has(item.id))];
+}
+
+export function withDeepenedEvents(base: Event[]): Event[] {
+  const song = replaceHistoricalSequence(base, songEntries, index => index < 6 ? 'five-dynasties' : 'song-liao-xia-jin');
+  const empire = replaceHistoricalSequence(song, empireEntries, () => 'yuan-ming-qing');
+  const qing = replaceHistoricalSequence(empire, lateQingEntries, () => 'late-qing');
+  return replaceHistoricalSequence(qing, republicEntries, () => 'republic');
+}
+
+export function withDeepenedPeople(base: Person[]): Person[] {
+  const people = new Map(base.map(item => [item.id, item]));
+  for (const profile of [...songPeople, ...empirePeople, ...lateQingPeople, ...republicPeople]) {
+    const record = person(profile.id, profile.name, profile.role, profile.era ?? '北宋', profile.summary,
+      profile.biography, profile.events, profile.aliases, profile.courtesy);
+    const old = people.get(record.id);
+    people.set(record.id, {
+      ...old,
+      ...record,
+      chapterIds: old?.chapterIds ?? [],
+      aliases: [...new Set([...(record.aliases ?? []), ...(old?.aliases ?? [])])],
+      eventIds: [...new Set([...(record.eventIds ?? []), ...(old?.eventIds ?? [])])],
+      sourceIds: [...new Set([...profile.sources.map(sourceId), ...(old?.sourceIds ?? [])])],
+      color: old?.color ?? record.color,
+    });
+  }
+  return [...people.values()];
+}

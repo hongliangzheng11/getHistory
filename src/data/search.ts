@@ -2,21 +2,46 @@ import stories from './spring/stories.json';
 import { springById } from './spring';
 import { type LibraryItem, LIBRARY, nameOf, findLibraryItem } from './shiji';
 import { normalizeSearch, matchRange } from './normalize';
+import { tableExamples } from './tableExamples';
 import { findTableRow } from './tables';
 import { candidateChapters } from './searchIndex';
 import { topicStudies } from './topics/studies';
 import { topicTerms } from './topics/terms';
+import { eventArticles } from './eventArticles';
+import { eventYears } from './eventYears';
 
+export type EventTarget = { section?: string; paragraph?: string; node?: string; q?: string };
 export type Hit = {
   item: LibraryItem;
   preview: string;
   rank: number;
-  target: { block?: string; q?: string; translation?: string; table?: string };
+  target: EventTarget & { block?: string; translation?: string; table?: string };
 };
 const memo = new Map<string, string[]>();
 const terms = Object.values(topicTerms).flat();
 const metadata = LIBRARY.map((item) => {
   const main = nameOf(item);
+  const articleId = item.type === 'event' ? item.id.slice(6) : '';
+  const article = eventArticles[articleId];
+  // Index the visible article separately so a result can open the actual matching paragraph.
+  const articleText: { text: string; target: EventTarget }[] = [];
+  if (article) {
+    // Prefer a dedicated heading (e.g. 乌巢) over an earlier passing mention.
+    article.sections.forEach(({ title }, i) => articleText.push({ text: title, target: { section: String(i) } }));
+    article.sections.forEach(({ paragraphs }, i) => {
+      const section = String(i);
+      paragraphs.forEach((text, j) => articleText.push({ text, target: { section, paragraph: String(j) } }));
+    });
+    const guide = topicStudies[articleId];
+    if (guide?.focus) {
+      const section = article.sections.findIndex(s => s.title === guide.focus);
+      if (section >= 0) articleText.push({ text: guide.question, target: { section: String(section) } });
+    }
+    if (!article.outlineOnly) articleText.push({ text: article.overview, target: {} });
+    article.chronology.forEach(([date, line], i) => {
+      articleText.push({ text: date, target: { node: String(i) } }, { text: line, target: { node: String(i) } });
+    });
+  }
   const linked =
     item.type === 'event'
       ? [...item.personIds, ...item.chapterIds]
@@ -24,27 +49,30 @@ const metadata = LIBRARY.map((item) => {
         ? [...item.chapterIds, ...item.eventIds]
         : [...item.peopleIds, ...item.eventIds];
   const aliases = item.type === 'person' ? [...(item.aliases ?? []), item.courtesy] : [];
+  const example = item.type === 'chapter' ? tableExamples[Number(item.number)] : undefined;
   const fields =
     item.type === 'event'
-      ? [item.era, item.date, item.background, ...(item.course ?? []), item.outcome, item.readingNote]
+      ? [item.era, item.date, item.dateConfidence, ...(!article ? [item.background, ...(item.course ?? []), item.outcome] : []),
+          ...(!article?.outlineOnly && articleId !== 'anshi-rebellion' && !springById.has(item.id) &&
+            !/对读|下方|史料线索|相关记载见|资料|参考/.test(item.readingNote ?? '') ? [item.readingNote] : [])]
       : item.type === 'person'
         ? [item.role, item.era, ...item.biography, item.readingNote]
-        : [item.number, item.category, '卷' + Number(item.number)];
-  const study = item.type === 'event' ? topicStudies[item.id.slice(6)] : undefined;
+        : [item.number, item.category, '卷' + Number(item.number), example?.heading, example?.explanation];
   const extras =
     item.type === 'event'
       ? [
           ...stories.filter((x) => x.key === springById.get(item.id)?.key).flatMap((x) => [x.title, x.body]),
           ...Array.from(springById.get(item.id)?.countries ?? '', (n) => (n === '周' ? '周王室' : n + '国')),
-          ...(study ? [study.turn, study.impact, study.question] : []),
           ...terms.filter((t) => 'event-' + t[2] === item.id).flatMap((t) => t.slice(0, 2)),
         ]
       : [];
-  const details = [item.summary, ...aliases, ...fields, ...extras].filter((x): x is string => !!x);
+  const details = [...(article ? [] : [item.summary]), ...aliases, ...fields, ...extras].filter((x): x is string => !!x);
   return {
     item,
+    years: item.type === 'event' ? eventYears(item.date) : undefined,
     title: normalizeSearch(main),
     aliases: aliases.filter((a): a is string => !!a).map(normalizeSearch),
+    articleText: articleText.map(row => ({ ...row, normalized: normalizeSearch(row.text) })),
     details,
     normalized: details.map(normalizeSearch),
     related: linked.map(findLibraryItem).flatMap((x) => (x ? [nameOf(x)] : [])),
@@ -58,22 +86,31 @@ function excerpt(text: string, query: string) {
   return (start ? '…' : '') + text.slice(start, range[1] + 36) + (range[1] + 36 < text.length ? '…' : '');
 }
 
-function matchesDate(date: string, year: number) {
-  const numericDate = date.replace(/（[^）]*）/g, '');
-  return [...numericDate.matchAll(/(前)?(\d{1,4})(?:[—至](前)?(\d{1,4}))?/g)].some(([, bce, a, other, b]) => {
-    const from = (bce ? -1 : 1) * Number(a);
-    const to = b ? (bce || other ? -1 : 1) * Number(b) : from;
-    return year >= from && year <= to;
-  });
+// 独立的年份查询只看事件主日期和原表的公元前年份列，避免混入正文数字、卷号或月日。
+function lookupYear(year: number): Hit[] {
+  if (!year) return [];
+  const hits: Hit[] = [];
+  for (const { item, years } of metadata) {
+    if (item.type === 'event' && years && year >= years[0] && year <= years[1]) {
+      const rank = years[0] === years[1] ? 0 : 1;
+      hits.push({ item, preview: item.date + '　' + item.summary, rank, target: {} });
+    } else if (year < 0 && item.type === 'chapter' && item.category === '表') {
+      const table = '前' + -year + '年';
+      const preview = findTableRow(Number(item.number), table);
+      if (preview) hits.push({ item, preview, rank: 3, target: { table } });
+    }
+  }
+  return hits.sort((a, b) => a.rank - b.rank);
 }
 
 export async function lookup(query: string): Promise<Hit[]> {
   const needle = normalizeSearch(query);
   if (!needle) return [];
+  const year = needle.match(/^(?:公元|公历)?(前|-)?(\d{1,4})年?$/);
+  if (year) return lookupYear(Number(year[2]) * (year[1] ? -1 : 1));
   const candidates = await candidateChapters(query);
-  const year = needle.match(/^(?:公元)?(前|-)?(\d{1,4})年?$/);
   const hits: Hit[] = [];
-  for (const { item, title, aliases, details, normalized, related } of metadata) {
+  for (const { item, title, aliases, details, normalized, related, articleText } of metadata) {
     const rank =
       title === needle || aliases.includes(needle)
         ? 0
@@ -88,11 +125,27 @@ export async function lookup(query: string): Promise<Hit[]> {
       hit(item.summary, rank);
       continue;
     }
-    if (year && item.type === 'event' && matchesDate(item.date, Number(year[2]) * (year[1] ? -1 : 1))) {
-      hit(item.date + '　' + item.summary, 1);
-      continue;
+    if (item.type === 'event') {
+      const match = articleText.find(row => row.normalized.includes(needle));
+      if (match) {
+        const { section, paragraph, node } = match.target;
+        const prefix = section !== undefined ? '第' + (Number(section) + 1) + '节 · ' : node !== undefined ? '脉络 · ' : '';
+        hit(prefix + excerpt(match.text, query), section !== undefined && paragraph === undefined ? 2 : rank, {
+          ...match.target, q: query,
+        });
+        continue;
+      }
     }
     if (item.type === 'chapter') {
+      // A named selection is a better destination than a passing mention in another article.
+      const headingIndex = item.passages.findIndex(p => normalizeSearch(p.heading).includes(needle));
+      if (headingIndex >= 0) {
+        const passage = item.passages[headingIndex];
+        hit('释义 · ' + excerpt([passage.heading, ...(passage.translation ?? [])].join(' '), query), 2, {
+          translation: String(headingIndex), q: query,
+        });
+        continue;
+      }
       const table =
         item.category === '表' && !/^公元\d/.test(needle) && findTableRow(Number(item.number), query);
       if (table) {
@@ -119,7 +172,7 @@ export async function lookup(query: string): Promise<Hit[]> {
         continue;
       }
       const i = item.passages.findIndex((p) =>
-        [p.heading, p.note, ...(p.translation ?? [])].some((t) => normalizeSearch(t).includes(needle)),
+        [p.note, ...(p.translation ?? [])].some((t) => normalizeSearch(t).includes(needle)),
       );
       if (i >= 0) {
         const p = item.passages[i];

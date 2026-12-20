@@ -986,7 +986,7 @@ export const PERIOD_PEOPLE: Person[] = [
 export function withLaterEvents(base: Event[]) {
   const events = [...base];
   for (const { after, event } of INSERTIONS) {
-    if (!event.laterEraId) continue;
+    if (!event.laterEraId || events.some(existing => existing.id === event.id)) continue;
     const i = events.findIndex((x) => x.id === after);
     if (i < 0) throw new Error('缺少时间线节点 ' + after);
     events.splice(i + 1, 0, event);

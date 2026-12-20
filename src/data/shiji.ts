@@ -1,3 +1,9 @@
+import { bookPassages } from './bookPassages';
+import { tableExamples } from './tableExamples';
+import { zhaoPassages } from './zhaoPassages';
+import { extraPeople } from './tangReading';
+import { openings } from './openingTranslations';
+import { guides } from './readingGuides';
 import { withSpringPeople, withSpringEvents } from './spring';
 import { topicProfiles } from './topics/profiles';
 import { profileSources, studySources } from './topics/sources';
@@ -7,7 +13,7 @@ import { BIOS, EXTRA_PEOPLE, PASSAGES } from './chu';
 import { EPISODES, ERAS_WITH_STORIES } from './encounters';
 import CLASSICAL_BOOK from './classical-shiji.json';
 import CLASSICAL_AUDIT from './classical-audit.json';
-import { HISTORY_EVENTS, HISTORY_PEOPLE } from './history';
+import { HISTORY_EVENTS, HISTORY_PEOPLE, withDeepenedEvents, withDeepenedPeople } from './history';
 import { TIMELINE_ERAS } from './timeline';
 import { TIMELINE_EVENT_DETAILS } from './timeline-event-details';
 
@@ -200,6 +206,17 @@ const volumes: Chapter[] = CLASSICAL_BOOK.map((entry) => {
   const featured = FEATURED_CHAPTERS[number];
   const blocks = classicalBlocks(entry.text);
   const translated = [...(featured?.passages ?? []), ...(PASSAGES[number] ?? [])];
+  translated.push(...bookPassages(entry.volume, blocks));
+  if (number === '081') translated.push(...zhaoPassages(blocks));
+  const exampleLinks = tableExamples[entry.volume]?.itemIds ?? [];
+  const opening = openings[entry.volume];
+  if (opening) {
+    const [original, meaning] = opening;
+    const heading = number === '022' ? '索隐述赞节选' : number === '027' ? '索隐注节选' : '篇首选句';
+    translated.push({ heading, original, anchor: original, translation: [meaning], itemIds: [],
+      source: '《史记》卷' + entry.volume + ' · ' + heading,
+      note: heading === '篇首选句' ? '' : '这段文字出自后人的评注。' });
+  }
   if (number === '048') {
     const first = [
       [
@@ -241,10 +258,10 @@ const volumes: Chapter[] = CLASSICAL_BOOK.map((entry) => {
     number: String(entry.volume).padStart(2, '0'),
     category: CHAPTER_CATEGORY_BY_VOLUME(entry.volume),
     title,
-    summary: featured?.summary ?? `《${title}》原文，采用维基文库点校本。`,
+    summary: guides[entry.volume][3],
     readingTime: `约 ${Math.max(1, Math.ceil(entry.text.length / 250))} 分钟`,
-    peopleIds: featured?.peopleIds ?? [],
-    eventIds: featured?.eventIds ?? [],
+    peopleIds: [...(featured?.peopleIds ?? []), ...exampleLinks.filter(id => id.startsWith('person-'))],
+    eventIds: [...(featured?.eventIds ?? []), ...exampleLinks.filter(id => id.startsWith('event-'))],
     passages: translated.sort((a, b) => anchorPosition(a) - anchorPosition(b)),
     classicalBlocks: blocks,
     classicalPrivateUseGlyphCount: entry.privateUseGlyphCount,
@@ -734,7 +751,13 @@ const SHIJI_PEOPLE: Person[] = [
     color: '#687567',
     summary: '西汉使者，出使西域的经历见《大宛列传》。',
     readingNote: '《大宛列传》记述汉使与西域诸国交往，也包含司马迁对地理见闻的整理。',
-    biography: ['《大宛列传》记其出使大月氏及返回后报告西域情况。'],
+    biography: [
+      '奉使的缘由｜张骞是汉中人，汉武帝建元年间在宫中任郎官。朝廷从归降的匈奴人口中听说，月氏人被迫西迁，可能愿意与汉联合。张骞应募出使，随行者中有熟悉匈奴语言和习俗的堂邑父。',
+      '被留十余年｜使团从陇西出发，途中被匈奴扣留。张骞在那里成家，有了孩子，却仍保留代表汉廷使者身份的符节。等到看管放松，他才带着同伴继续西行。',
+      '月氏为何不愿东返｜张骞抵达大宛，经康居转到大月氏。月氏人已经在新的土地上安顿下来，离汉朝又远，无意再回头报仇。张骞停留一年多，仍未能取得明确的结盟承诺。',
+      '带回的见闻｜返程中张骞再次被扣，后来趁匈奴内乱回到汉朝。他向武帝报告亲历的大宛、康居、大月氏和大夏，也介绍从当地听来的其他国家。读《大宛列传》时可以留意哪些地方是他亲眼所见。',
+      '再度西行｜后来张骞带着使团前往乌孙，分派副使到周边各地。乌孙派人随他回汉，其他使者也陆续带回消息。最初未能实现的结盟，逐渐发展成多条往返的使节路线。',
+    ],
     eventIds: [],
     chapterIds: ['shiji-123'],
   },
@@ -747,7 +770,13 @@ const SHIJI_PEOPLE: Person[] = [
     color: '#8A704E',
     summary: '《史记》作者，生平与著述宗旨见《太史公自序》。',
     readingNote: '《太史公自序》是司马迁对家学、篇目和写作宗旨的重要自述文本。',
-    biography: ['《太史公自序》叙述其家世、任太史令与撰述《史记》的缘起。'],
+    biography: [
+      '龙门与远游｜司马迁生于龙门，早年随父亲司马谈接触古代文献。他在《太史公自序》中回忆，二十岁时南游江淮，登会稽，后来又到齐鲁访学。各地遗迹和口头传说也进入了他的历史叙述。',
+      '父亲的嘱托｜司马谈担任太史令，临终前在洛阳与儿子相见，希望他接续整理先人的史业。司马迁后来继任太史令，得以查阅朝廷收藏的文书档案。',
+      '历法与纪年｜太史令还要处理天文历法事务。武帝时司马迁参与太初改历。要把诸侯各自记载的年代放进同一张表，他还得辨认不同国君的纪年如何对应。',
+      '李陵之祸｜司马迁因替兵败降匈奴的李陵辩解而获罪，遭受宫刑。《太史公自序》写到，他在困厄中想到前人如何借著述表达未能实现的志向，随后继续整理史稿。',
+      '同一件事，多种视角｜他用本纪、表、书、世家和列传组织全书。比如楚汉之争，读项羽和刘邦的本纪会看到不同的抉择，再查《秦楚之际月表》，就能把分散的行动放回相同的月份。',
+    ],
     eventIds: [],
     chapterIds: ['shiji-130'],
   },
@@ -976,10 +1005,10 @@ const periods = [
   ['秦末—汉初', 'hanxin xiaohe luhou liubang xiangyu zhangliang fanzeng xiangbo'],
   ['西汉', 'wendi jingdi wudi zhangqian simaqian'],
 ];
-const people = withSpringPeople(
+const people = withDeepenedPeople(withSpringPeople(
   withSuiTangPeople([...SHIJI_PEOPLE, ...EXTRA_PEOPLE, ...HISTORY_PEOPLE, ...PERIOD_PEOPLE]),
-);
-const laterEvents = withSuiTang(withLaterEvents(HISTORY_EVENTS));
+));
+const laterEvents = withDeepenedEvents(withSuiTang(withLaterEvents(HISTORY_EVENTS)));
 const events = withSpringEvents([
   ...SHIJI_EVENTS,
   ...TIMELINE_EVENTS,
@@ -999,9 +1028,13 @@ const citedBy = (volume: Chapter, id: string) => volume.passages.some((p) => p.i
 export const EVENTS: Event[] = events
   .map((event) => ({
     ...event,
-    sourceIds: unique([...(event.sourceIds ?? []), ...(studySources[event.id.slice(6)] ?? [])]),
+    sourceIds: unique([
+      ...(event.sourceIds ?? []), ...(studySources[event.id.slice(6)] ?? []),
+      ...(event.id === 'event-anshi-rebellion' ? ['st-t190下'] : []),
+    ]),
     personIds: unique([
       ...event.personIds,
+      ...(extraPeople[event.id] ?? []),
       ...people.filter((p) => p.eventIds.includes(event.id)).map((p) => p.id),
     ]),
     chapterIds: unique([

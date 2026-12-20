@@ -22,14 +22,21 @@ const { CHAPTERS, PEOPLE, EVENTS, LIBRARY, TIMELINE_IDS } = require('../src/data
 const { normalizeSearch } = require('../src/data/normalize.ts');
 const { chapterSignature, chapterLookup } = require('../src/data/searchIndex.ts');
 const tables = require('../src/data/shiji-tables.json');
+const { tableExamples } = require('../src/data/tableExamples.ts');
 const { UNITS } = require('../src/data/units.ts');
 const { topicStudies } = require('../src/data/topics/studies.ts');
 const { topicTerms } = require('../src/data/topics/terms.ts');
+const { republicSnapshots } = require('../src/data/republicSnapshots.ts');
+const { lateQingSnapshots } = require('../src/data/lateQingSnapshots.ts');
+const { empireSnapshots } = require('../src/data/empireSnapshots.ts');
+const { songSnapshots } = require('../src/data/songSnapshots.ts');
+const { divisionSnapshots } = require('../src/data/divisionSnapshots.ts');
 const { topicFrames, topicCoordinates } = require('../src/data/topics/atlas.ts');
 const { topicVisuals } = require('../src/data/topics/visuals.ts');
 const { topicCourts } = require('../src/data/topics/courts.ts');
 const { mapLabels } = require('../src/data/suitang/mapLabels.ts');
 const { HISTORY_SOURCES } = require('../src/data/history.ts');
+const { eventArticles } = require('../src/data/eventArticles.ts');
 
 const all = new Map(LIBRARY.map((item) => [item.id, item]));
 assert.equal(all.size, LIBRARY.length, 'Duplicate library ID');
@@ -65,10 +72,14 @@ const schema = `
   CREATE TABLE chapters(volume INTEGER PRIMARY KEY CHECK(volume BETWEEN 1 AND 130), id TEXT NOT NULL UNIQUE, title TEXT, category TEXT, summary TEXT, url TEXT, signature TEXT NOT NULL);
   CREATE TABLE people(id TEXT PRIMARY KEY, name TEXT, role TEXT, era TEXT, aliases TEXT, summary TEXT, biography TEXT);
   CREATE TABLE events(id TEXT PRIMARY KEY, title TEXT, era TEXT, date TEXT, summary TEXT, background TEXT, course TEXT, outcome TEXT);
-  CREATE TABLE event_studies(event_id TEXT PRIMARY KEY REFERENCES events, turning_point TEXT, long_term_impact TEXT, reading_question TEXT);
+  CREATE TABLE event_studies(event_id TEXT PRIMARY KEY REFERENCES events, turning_point TEXT, long_term_impact TEXT, reading_question TEXT, answer_heading TEXT);
+  CREATE TABLE event_articles(event_id TEXT PRIMARY KEY REFERENCES events, overview TEXT NOT NULL, sections_json TEXT NOT NULL, chronology_json TEXT NOT NULL, next_json TEXT NOT NULL, sources_json TEXT NOT NULL, outline_only INTEGER NOT NULL CHECK(outline_only IN (0,1)), timeline_note TEXT);
+  CREATE TABLE event_milestones(event_id TEXT REFERENCES event_articles, seq INTEGER, target_event TEXT REFERENCES events, target_person TEXT REFERENCES people, PRIMARY KEY(event_id,seq), CHECK((target_event IS NULL) <> (target_person IS NULL))) WITHOUT ROWID;
   CREATE TABLE topic_guides(topic_id TEXT PRIMARY KEY, title TEXT NOT NULL, content_json TEXT NOT NULL);
   CREATE TABLE map_annotations(plate_id TEXT PRIMARY KEY, labels_json TEXT NOT NULL);
   CREATE TABLE history_sources(id TEXT PRIMARY KEY, title TEXT, publisher TEXT, url TEXT, note TEXT);
+  CREATE TABLE person_sources(person_id TEXT REFERENCES people, source_id TEXT REFERENCES history_sources, PRIMARY KEY(person_id,source_id)) WITHOUT ROWID;
+  CREATE TABLE event_sources(event_id TEXT REFERENCES events, source_id TEXT REFERENCES history_sources, PRIMARY KEY(event_id,source_id)) WITHOUT ROWID;
   CREATE TABLE chapter_people(volume INTEGER REFERENCES chapters, person_id TEXT REFERENCES people, PRIMARY KEY(volume, person_id)) WITHOUT ROWID;
   CREATE TABLE chapter_events(volume INTEGER REFERENCES chapters, event_id TEXT REFERENCES events, PRIMARY KEY(volume, event_id)) WITHOUT ROWID;
   CREATE TABLE event_people(event_id TEXT REFERENCES events, person_id TEXT REFERENCES people, PRIMARY KEY(event_id, person_id)) WITHOUT ROWID;
@@ -79,6 +90,7 @@ const schema = `
   CREATE TABLE passage_events(volume INTEGER, seq INTEGER, event_id TEXT REFERENCES events, PRIMARY KEY(volume,seq,event_id), FOREIGN KEY(volume,seq) REFERENCES passages) WITHOUT ROWID;
   CREATE TABLE table_sources(volume INTEGER PRIMARY KEY REFERENCES chapters, url TEXT, note TEXT);
   CREATE TABLE table_rows(volume INTEGER REFERENCES table_sources, seq INTEGER, section TEXT, PRIMARY KEY(volume,seq)) WITHOUT ROWID;
+  CREATE TABLE table_examples(volume INTEGER PRIMARY KEY, seq INTEGER NOT NULL, heading TEXT NOT NULL, explanation TEXT NOT NULL, FOREIGN KEY(volume,seq) REFERENCES table_rows);
   CREATE TABLE table_cells(volume INTEGER, seq INTEGER, col INTEGER, label TEXT, body TEXT, PRIMARY KEY(volume,seq,col), FOREIGN KEY(volume,seq) REFERENCES table_rows) WITHOUT ROWID;
   CREATE INDEX person_chapters ON chapter_people(person_id,volume);
   CREATE INDEX event_chapters ON chapter_events(event_id,volume);
@@ -121,7 +133,20 @@ function populate(db) {
     for (const person of e.personIds) insert('event_people', e.id, person);
   }
   for (const [slug, study] of Object.entries(topicStudies))
-    insert('event_studies', 'event-' + slug, study.turn, study.impact, study.question);
+    insert('event_studies', 'event-' + slug, study.turn, study.impact, study.question, study.focus);
+  for (const [slug, article] of Object.entries(eventArticles)) {
+    const id = 'event-' + slug;
+    assert.equal(all.get(id)?.type, 'event', 'Invalid article event ' + id);
+    assert.ok(article.overview && article.sections.length >= 3 && article.chronology.length >= 3 && article.sources.length);
+    for (const [, target] of article.next) assert.equal(all.get(target)?.type, 'event', 'Invalid next event ' + target);
+    insert('event_articles', id, article.overview, JSON.stringify(article.sections), JSON.stringify(article.chronology), JSON.stringify(article.next), JSON.stringify(article.sources), article.outlineOnly ? 1 : 0, article.timelineNote);
+    for (const [label, target] of Object.entries(article.milestones ?? {})) {
+      const index = article.chronology.findIndex(([date]) => date === label);
+      assert.ok(index >= 0, 'Missing chronology label ' + label);
+      const person = all.get(target)?.type === 'person';
+      insert('event_milestones', id, index + 1, person ? null : target, person ? target : null);
+    }
+  }
   for (const unit of UNITS.filter((u) => u.id !== 'tang'))
     insert(
       'topic_guides',
@@ -136,6 +161,7 @@ function populate(db) {
               chronology: require('../src/data/spring/index.ts').springEntries,
             }
           : {}),
+        ...(unit.id === 'division' ? { snapshots: divisionSnapshots } : unit.id === 'song' ? { snapshots: songSnapshots } : unit.id === 'empire' ? { snapshots: empireSnapshots } : unit.id === 'qing' ? { snapshots: lateQingSnapshots } : unit.id === 'modern' ? { snapshots: republicSnapshots } : {}),
         frames: topicFrames[unit.id],
         coordinates: topicCoordinates[unit.id],
         terms: topicTerms[unit.id],
@@ -146,6 +172,10 @@ function populate(db) {
   for (const [id, labels] of Object.entries(mapLabels)) insert('map_annotations', id, JSON.stringify(labels));
   for (const source of HISTORY_SOURCES)
     insert('history_sources', source.id, source.title, source.publisher, source.url, source.note);
+  for (const p of PEOPLE)
+    for (const source of p.sourceIds ?? []) insert('person_sources', p.id, source);
+  for (const e of EVENTS)
+    for (const source of e.sourceIds ?? []) insert('event_sources', e.id, source);
   for (const chapter of CHAPTERS) {
     const volume = Number(chapter.number);
     insert(
@@ -203,6 +233,10 @@ function populate(db) {
       insert('table_rows', volume, i + 1, row.group);
       row.fields.forEach(([label, text], j) => insert('table_cells', volume, i + 1, j + 1, label, text));
     });
+    const example = tableExamples[volume];
+    assert.ok(example && rows[example.row], 'Missing example row in volume ' + volume);
+    for (const id of example.itemIds) assert.ok(all.get(id)?.chapterIds.includes(CHAPTERS[volume - 1].id), id);
+    insert('table_examples', volume, example.row + 1, example.heading, example.explanation);
   }
   assert.deepEqual(db.prepare('PRAGMA foreign_key_check').all(), []);
   assert.equal(db.prepare('PRAGMA integrity_check').get().integrity_check, 'ok');

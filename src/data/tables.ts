@@ -58,3 +58,15 @@ export function findTableRow(volume: number, query: string): string | undefined 
     Array.from(text.slice(offset)).slice(0, 44).join('');
   return [hit < 0 ? row.group : '', title, excerpt].filter(Boolean).join('　');
 }
+
+export type TableSelection = { query: string; row?: number };
+
+// Keep the original row index across filtering and across reader modes.
+export function tableSelection(volume: number, query: string, preferredRow?: number): TableSelection {
+  const table = getTable(volume);
+  if (!table) return { query };
+  const matches = tableMatches(volume, query);
+  const preferred = preferredRow === undefined ? undefined : table.rows[preferredRow];
+  const selected = preferred && matches.includes(preferred) ? preferred : matches[0];
+  return { query, row: selected ? table.rows.indexOf(selected) : undefined };
+}

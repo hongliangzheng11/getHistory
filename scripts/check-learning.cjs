@@ -27,13 +27,139 @@ const {
 } = require('../src/data/shiji.ts');
 const { HISTORY_SOURCES } = require('../src/data/history.ts');
 const { lookup } = require('../src/data/search.ts');
-const { tableRowCount, tableMatches } = require('../src/data/tables.ts');
-const { QUIZ_QUESTIONS } = require('../src/data/quiz.ts');
+const { personPeriods } = require('../src/data/personPeriods.ts');
+const { eventYears, chronologicalEvents } = require('../src/data/eventYears.ts');
+const { tableRowCount, tableMatches, tableSelection, getTable } = require('../src/data/tables.ts');
+const { QUIZ_QUESTIONS, quizUnit, isRelatedQuestion } = require('../src/data/quiz.ts');
 const { parseState, recordAnswer, planReview } = require('../src/context/learning.ts');
 
 const { UNITS } = require('../src/data/units.ts');
 const { ERAS_WITH_STORIES } = require('../src/data/encounters.ts');
 const { LATER_HISTORY_ERAS } = require('../src/data/timeline.ts');
+
+async function checkYearSearch() {
+  for (const [date, range] of [
+    ['9—23年', [9, 23]],
+    ['约前138—前126年', [-138, -126]],
+    ['1931年9月18日', [1931, 1931]],
+    ['1945年8—9月', [1945, 1945]],
+    ['1911年12月—1912年3月', [1911, 1912]],
+    ['1540年代—1567年', [1540, 1567]],
+    ['0年', undefined],
+    ['宝历二年十二月（公历827年初）', [827, 827]],
+    ['881年初至884年', [881, 884]],
+    ['19世纪60—90年代', undefined],
+    ['秦孝公时 · 前4世纪', undefined],
+    ['汉元年十月 · 秦汉历岁首', undefined],
+  ]) assert.deepEqual(eventYears(date), range, date);
+
+  const idsAt = async query => (await lookup(query)).map(h => h.item.id);
+  const nineteen = await idsAt('公元19年');
+  assert.ok(nineteen.includes('event-xin-dynasty') && !nineteen.includes('event-self-strengthening'));
+  assert.ok(!(await idsAt('9年')).includes('event-mukden'));
+  assert.ok(!(await idsAt('18年')).includes('event-mukden'));
+  assert.ok((await idsAt('1931年')).includes('event-mukden'));
+  assert.ok((await idsAt('公历827年')).includes('event-jingzong'));
+  assert.ok((await idsAt('前137年')).includes('event-western-envoy'));
+  assert.ok(!(await idsAt('137年')).includes('event-western-envoy'));
+  assert.ok((await lookup('前221年')).some(h => h.item.id === 'shiji-015' && h.target.table === '前221年'));
+  for (const year of [1910, 1911, 1912, 1913])
+    assert.equal((await idsAt(year + '年')).includes('event-republic-start'), year === 1911 || year === 1912);
+  assert.ok((await idsAt('1567年')).includes('event-wokou'));
+  assert.deepEqual(await idsAt('0年'), []);
+  const empire = EVENTS.filter(e => e.laterEraId === 'yuan-ming-qing');
+  const sorted = chronologicalEvents(empire);
+  assert.ok(sorted.findIndex(e => e.id === 'event-ming-capital') < sorted.findIndex(e => e.id === 'event-treasure-voyages'));
+  assert.equal(new Set(sorted.map(e => e.id)).size, empire.length);
+  for (const year of [880, 881, 882, 884, 885])
+    assert.equal((await idsAt(year + '年')).includes('event-huang-capital'), year >= 881 && year <= 884, String(year));
+}
+
+async function checkHanSearch() {
+  const { eventArticles } = require('../src/data/eventArticles.ts');
+  for (const [date, slug] of [
+    ['198', 'xuzhou'], ['199', 'xuzhou'], ['200', 'sun-jiangdong'], ['204', 'yuan-hebei'],
+    ['208', 'jingzhou-succession'], ['214', 'yizhou'], ['215', 'xiangshui'], ['219', 'jingzhou'], ['220', 'jingzhou'],
+  ]) assert.ok((await lookup(date + '年')).some(h => h.item.id === 'event-' + slug), date + ' ' + slug);
+  for (const [q, slug] of [
+    ['玉玺借兵', 'sun-jiangdong'], ['辕门射戟', 'xuzhou'], ['郭嘉遗计定辽东', 'yuan-hebei'],
+    ['傅巽', 'jingzhou-succession'], ['落凤坡', 'yizhou'], ['单刀赴会', 'xiangshui'], ['麦城', 'jingzhou'],
+  ]) {
+    const hit = (await lookup(q)).find(h => h.item.id === 'event-' + slug);
+    const section = eventArticles[slug].sections[hit?.target.section];
+    assert.ok(section && [section.title, ...section.paragraphs].some(t => t.includes(q)), q + ' needs a reading destination');
+  }
+  for (const [date, slug] of [
+    [219, 'hanzhong'], [222, 'baidi-reunion'], [244, 'shu-late-rule'], [255, 'huainan-rebellions'],
+    [260, 'cao-mao'], [265, 'jin-founded'], [266, 'jin-founded'], [272, 'xiling'], [279, 'jin-unification'], [280, 'jin-unification'],
+  ]) assert.ok((await lookup(date + '年')).some(hit => hit.item.id === 'event-' + slug), slug + ' ' + date);
+  for (const [keyword, slug] of [
+    ['定军山', 'hanzhong'], ['九品中正制', 'three-kingdoms-start'], ['段谷', 'shu-late-rule'],
+    ['街亭', 'northern-expeditions'], ['成济', 'cao-mao'], ['阴平', 'shu-fall'], ['铁锁', 'jin-unification'],
+  ]) {
+    const hit = (await lookup(keyword)).find(h => h.item.id === 'event-' + slug);
+    assert.ok(hit?.target.section !== undefined, keyword + ' missing content link');
+  }
+  for (const [year, slug] of [
+    [291,'eight-princes'], [307,'eight-princes'], [304,'sixteen-beginnings'], [316,'yongjia'], [318,'eastern-jin'],
+    [376,'former-qin-unified'], [383,'fei-river'], [439,'north-unified'], [502,'southern-succession'],
+    [535,'six-towns'], [552,'houjing'], [577,'north-qi-zhou'], [581,'sui-start'], [589,'sui-unification'],
+  ]) assert.ok((await lookup(year+'年')).some(h=>h.item.id==='event-'+slug), slug);
+  for (const [word, slug] of [
+    ['五胡十六国','sixteen-beginnings'],['草木皆兵','fei-river'],['河阴之变','six-towns'],
+    ['台城','houjing'],['平阳','north-qi-zhou'],['京口','sui-unification'],
+  ]) {
+    const hit = (await lookup(word)).find(h=>h.item.id==='event-'+slug);
+    assert.ok(hit?.target.section !== undefined, word);
+  }
+  const year = (await lookup('196年')).map(h => h.item.id);
+  assert.ok(year.includes('event-emperor-xu') && year.includes('event-xu-tuntian'));
+  const { topicStudies } = require('../src/data/topics/studies.ts');
+  for (const [slug, guide] of Object.entries(topicStudies)) {
+    assert.ok(guide.focus, slug + ' needs reading destination');
+    const hit = (await lookup(guide.question)).find(h => h.item.id === 'event-' + slug);
+    assert.equal(eventArticles[slug].sections[hit?.target.section]?.title, guide.focus, slug);
+  }
+  const julu = (await lookup(topicStudies.julu.question)).find(h => h.item.id === 'event-julu');
+  const answer = eventArticles.julu.sections[julu.target.section].paragraphs.join('');
+  assert.ok(answer.includes('王离') && answer.includes('章邯') && answer.includes('被俘') && answer.includes('投降'));
+  assert.ok(!(await lookup('现代编年史')).some(h => h.item.id === 'event-five-emperors'));
+  const [wuchao] = await lookup('乌巢');
+  assert.equal(wuchao.item.id, 'event-guandu');
+  assert.ok(eventArticles.guandu.sections[wuchao.target.section].title.includes('乌巢'));
+  for (const q of ['长坂坡', '苦肉计', '草船借箭']) {
+    const [{ item, target }] = await lookup(q);
+    assert.equal(item.id, 'event-red-cliffs', q);
+    const section = eventArticles['red-cliffs'].sections[target.section];
+    assert.ok(section.paragraphs[target.paragraph]?.includes(q), q);
+    assert.equal(target.q, q);
+  }
+  for (const [q, id] of Object.entries({
+    司马衷: 'jin-hui', 刘元海: 'liu-yuan', 陈武帝: 'chen-baxian', 宋文帝: 'liu-yi-long', 梁武帝: 'xiao-yan', 高贺六浑: 'gao-huan',
+    张公祺: 'zhang-lu', 黄汉升: 'huang-zhong', 李平: 'shu-li-yan', 姜伯约: 'jiang-wei',
+    毋丘俭: 'guanqiu-jian', 王士治: 'wang-jun', 曹璜: 'cao-huan',
+    孙伯符: 'sun-ce', 吕奉先: 'lv-bu', 郭奉孝: 'guo-jia', 刘景升: 'liu-biao',
+    凤雏: 'pang-tong', 张子乔: 'zhang-song', 诸葛子瑜: 'zhuge-jin', 麋芳: 'mi-fang',
+    张翼德: 'zhang-fei', 荀文若: 'xun-yu', 荀公达: 'xun-you', 许子远: 'xu-you',
+  })) assert.equal((await lookup(q))[0].item.id, 'person-' + id, q);
+}
+
+async function checkZhaoStories() {
+  // A guide can mention all three stories. A search must also locate the relevant text.
+  for (const [query, subject] of [
+    ['完璧归赵', '璧'], ['渑池之会', '缶'], ['负荆请罪', '荆条'],
+  ]) {
+    const hit = (await lookup(query)).find(h => h.item.id === 'shiji-081');
+    assert.ok(hit, 'Missing story in 卷八十一: ' + query);
+    const { item, target } = hit;
+    const passage = target.translation !== undefined
+      ? item.passages[Number(target.translation)]
+      : item.passages.find(p => item.classicalBlocks[Number(target.block)]?.text.includes(p.anchor));
+    assert.ok(passage?.translation.join('').includes(subject), 'Wrong passage for ' + query);
+    assert.ok(passage.itemIds.includes('person-linxiangru'), query);
+  }
+}
+
 async function check() {
   assert.equal(TIMELINE_IDS.length, EVENTS.length);
   assert.equal(new Set(TIMELINE_IDS).size, EVENTS.length);
@@ -46,22 +172,61 @@ async function check() {
     assert.ok(e.background && e.course.length > 1 && e.outcome && e.personIds.length, e.id);
     assert.ok(TIMELINE_IDS.includes(e.id), e.id);
   }
-  for (const p of PEOPLE) assert.ok(p.eventIds.length && p.era, p.id);
+  for (const p of PEOPLE) {
+    assert.ok(p.eventIds.length && p.era, p.id);
+    assert.ok(personPeriods(p).length, 'No selectable period for ' + p.id);
+  }
+  const periodsFor = id => personPeriods(findLibraryItem(id));
+  assert.ok(periodsFor('person-zhouwang').includes('先秦'));
+  assert.ok(periodsFor('person-fujian').includes('三国两晋'));
+  assert.ok(!periodsFor('person-fujian').includes('秦汉'));
+  for (const period of ['秦汉', '三国两晋']) assert.ok(periodsFor('person-liubei').includes(period));
   assert.equal(findLibraryItem('event-red-cliffs').laterEraId, 'han-after-shiji');
   assert.equal(findLibraryItem('event-taichu-calendar-event').chapterIds[0], 'shiji-026');
   assert.ok(findLibraryItem('shiji-001').peopleIds.includes('person-huangdi'));
   assert.ok(relatedPassages('person-hanxin').some((x) => x.chapter.id === 'shiji-092'));
   assert.ok(!relatedPassages('person-hanxin').some((x) => x.passage.original.includes('子婴出降')));
+  const { guides } = require('../src/data/readingGuides.ts');
+  assert.equal(new Set(CHAPTERS.map(c=>c.summary)).size,130);
   for (const c of CHAPTERS) {
+    const related = CHAPTERS[guides[Number(c.number)][2]-1];
+    assert.ok(related && related.id !== c.id && c.passages.length && c.summary.length >= 30, c.id);
     assert.ok(
       c.classicalBlocks.every((b) => !b.text.includes('==') && !b.text.includes('\n')),
       c.id,
     );
+    const sourceText = c.classicalBlocks.map(b => b.text).join('\n');
     for (const p of c.passages) {
-      assert.ok(p.translation?.length && p.itemIds.length && p.anchor, c.id);
+      const label = c.id + ' · ' + p.heading;
+      assert.ok(p.translation?.length && p.translation.every(line => line.trim()), 'Missing translation: ' + label);
+      assert.ok(p.anchor.trim() && p.original.trim(), 'Missing original or anchor: ' + label);
       assert.equal(c.classicalBlocks.filter((b) => b.text.includes(p.anchor)).length, 1, p.heading);
+      assert.equal(sourceText.split(p.anchor).length - 1, 1, 'Ambiguous anchor: ' + label);
+      // Institutional passages may have no direct person or event. Require the literal source and its exact anchor.
+      if (!p.itemIds.length) {
+        assert.ok(p.original.includes(p.anchor), 'Anchor outside excerpt: ' + label);
+        assert.ok(sourceText.includes(p.original), 'Excerpt differs from source: ' + label);
+      }
     }
   }
+  for (const chapter of CHAPTERS.slice(22, 30)) {
+    const readings = chapter.passages.filter(p => p.heading !== '篇首选句' && p.heading !== '索隐注节选');
+    assert.ok(readings.length >= 2, 'Missing treatise selections in ' + chapter.id);
+    for (const p of readings) assert.ok(chapter.classicalBlocks.some(b => b.text === p.original), p.heading);
+  }
+  assert.equal((await lookup('渑池之会'))[0].item.id, 'shiji-081');
+  const { tableExamples } = require('../src/data/tableExamples.ts');
+  const rowMarkers = ['黃帝生昌意', '踐土會朝', '初并天下', '周文兵至戲', '反，誅', '給軍食', '侯章爲城陽王', '絕域大夏', '哀侯黨薨', '皆破之'];
+  assert.equal(Object.keys(tableExamples).length, rowMarkers.length);
+  for (const [index, marker] of rowMarkers.entries()) {
+    const n = 13 + index;
+    const example = tableExamples[n];
+    const fields = tableMatches(n, '')[example.row].fields;
+    assert.ok(fields.some(([, text]) => text.includes(marker)), 'Wrong table row ' + n);
+    assert.ok(example.heading && example.explanation.length > 40);
+    for (const id of example.itemIds) assert.ok(findLibraryItem(id).chapterIds.includes(CHAPTERS[n-1].id), id);
+  }
+  assert.ok((await lookup('从城濮到践土')).some(h => h.item.id === 'shiji-014'));
   const counts = [61, 365, 270, 90, 106, 143, 93, 119, 162, 187];
   counts.forEach((n, i) => assert.equal(tableRowCount(i + 13), n));
   assert.match(JSON.stringify(tableMatches(22, '前104年')), /改曆/);
@@ -72,6 +237,20 @@ async function check() {
     assert.equal(hits[0].target.block, '2');
   }
   assert.equal((await lookup('公元前221年'))[0].item.id, 'event-qin-unification');
+  for (const [name, id] of [['朱俊', 'person-zhu-jun'], ['卢植', 'person-han-lu-zhi'],
+    ['陆贽', 'person-lu-zhi'], ['皇甫义真', 'person-huangfu-song']]) {
+    assert.equal((await lookup(name))[0].item.id, id, name);
+    const person = findLibraryItem(id);
+    if (name === '陆贽') {
+      assert.ok(!person.eventIds.includes('event-yellow-turban'));
+    } else {
+      assert.ok(person.biography.length >= 4 && person.eventIds.includes('event-yellow-turban'), name);
+      assert.ok(person.eventIds.includes('event-dongzhuo-crisis'), name);
+    }
+  }
+  await checkYearSearch();
+  await checkHanSearch();
+  await checkZhaoStories();
   assert.equal((await lookup('重耳'))[0].item.id, 'person-jinwen');
   assert.equal((await lookup('退避三舍'))[0].item.id, 'event-jinwen');
   assert.equal((await lookup('汉高祖'))[0].item.id, 'person-liubang');
@@ -363,6 +542,26 @@ async function check() {
     QUIZ_QUESTIONS.length,
     'questions',
   );
+  assert.equal(QUIZ_QUESTIONS.filter(q => quizUnit(q) === 'chu').length, 15);
+  for (const u of UNITS) assert.equal(QUIZ_QUESTIONS.filter(q => quizUnit(q) === u.id).length, planReview(migrated, 100, 'recommended', undefined, u.id).length);
+  for (const id of ['person-sun-yat-sen','person-kublai','person-yuan-shikai','person-li-yuanhong']) {
+    const direct = QUIZ_QUESTIONS.filter(q => isRelatedQuestion(q,id));
+    const chosen = planReview(migrated,100,'recommended',id);
+    assert.deepEqual(new Set(chosen.slice(0,direct.length).map(q=>q.id)), new Set(direct.map(q=>q.id)));
+  }
+  const initialRow = tableSelection(14,'前632年');
+  assert.equal(initialRow.row,209);
+  const cleared = tableSelection(14,'',initialRow.row);
+  assert.equal(cleared.row,209);
+  assert.deepEqual(tableSelection(14,'',210), {query:'',row:210});
+  assert.equal(getTable(14).rows[210].fields[0][1],'631');
+  assert.equal(tableSelection(14,'查无此词').row,undefined);
+  const { resolveEventPosition, migrateEventHeadings, readingPositions } = require('../src/data/readingPositions.ts');
+  assert.equal(resolveEventPosition([{title:'新节'},{title:'旧节'}],0,'旧节'),1);
+  assert.equal(resolveEventPosition([{title:'新节'}],0,'旧节'),undefined);
+  assert.equal(resolveEventPosition([{title:'旧节'}],9),undefined);
+  assert.equal(migrateEventHeadings({'event-guandu':4},{})['event-guandu'],'乌巢告急，救粮队还是攻曹营');
+  assert.deepEqual(readingPositions({'event-guandu':999},{}).adjustedPositions,['event-guandu']);
   const q = QUIZ_QUESTIONS[0];
   const wrong = recordAnswer(migrated, q.id, false, 100);
   assert.equal(planReview(wrong, 100, 'mistakes')[0].id, q.id);

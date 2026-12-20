@@ -22,8 +22,11 @@ function typeOf(item: LibraryItem): Exclude<Category, '全部'> {
 export default function SearchScreen() {
   const router = useRouter();
   const colors = useColors();
-  const [query, setQuery] = useState('');
-  const [category, setCategory] = useState<Category>('全部');
+  const [query, updateQuery] = useState('');
+  const [category, updateCategory] = useState<Category>('全部');
+  const [limit, setLimit] = useState(40);
+  const setQuery = (value: string) => { updateQuery(value); setLimit(40); };
+  const setCategory = (value: Category) => { updateCategory(value); setLimit(40); };
   const normalized = normalizeSearch(query);
   const [response, setResponse] = useState<{ key: string; list: Hit[] }>({ key: '', list: [] });
   const busy = !!normalized && response.key !== query;
@@ -100,7 +103,7 @@ export default function SearchScreen() {
           keyboardShouldPersistTaps="handled"
           showsVerticalScrollIndicator={false}
         >
-          {results.map(({ item, target, preview }) => {
+          {results.slice(0, limit).map(({ item, target, preview }) => {
             const label = typeOf(item);
             return (
               <Link
@@ -159,6 +162,9 @@ export default function SearchScreen() {
               </Link>
             );
           })}
+          {results.length > limit && <Pressable accessibilityRole="button" onPress={() => setLimit(n => n + 40)} style={{ minHeight: 48, justifyContent: 'center', alignItems: 'center' }}>
+            <Text style={{ color: colors.accent, fontWeight: '600' }}>加载更多 · 已显示 {limit} / {results.length}</Text>
+          </Pressable>}
           {!busy && normalized && results.length === 0 ? (
             <View style={[styles.empty, { backgroundColor: colors.paper, borderColor: colors.line }]}>
               <Text style={[styles.emptyGlyph, { color: colors.gold }]}>未见此条</Text>

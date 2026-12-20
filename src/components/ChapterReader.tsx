@@ -3,8 +3,10 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View, type LayoutChangeEvent } from 'react-native';
 import { useApp } from '../context/AppContext';
 import { matchRange } from '../data/normalize';
-import type { Chapter } from '../data/shiji';
-import { tableRowCount } from '../data/tables';
+import { guides, eras, themes, selectionLabel } from '../data/readingGuides';
+import { CHAPTERS, type Chapter } from '../data/shiji';
+import { tableExamples } from '../data/tableExamples';
+import { tableRowCount, tableSelection } from '../data/tables';
 import { useColors } from './AppUI';
 import { HistoryTable } from './HistoryTable';
 import { serif } from './Ink';
@@ -27,6 +29,11 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
   const blocks = v.classicalBlocks;
   const volume = Number(v.number);
   const rows = tableRowCount(volume);
+  const example = tableExamples[volume];
+  const [tableCursor, setTableCursor] = useState(() => tableSelection(volume, target.table ?? '',
+    target.table ? undefined : target.block === '0' ? 0 : positions[v.id]));
+  const [era,theme,related] = guides[volume];
+  const follow = CHAPTERS[related-1];
   const done = readItems.includes(v.id);
   const [initial] = useState(() => {
     if (target.table && rows) return 'table';
@@ -41,6 +48,9 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
   );
   const hasText = mode !== '释义';
   const saved = positions[v.id];
+  useEffect(() => {
+    if (hasText && rows && tableCursor.row !== undefined) setPosition(v.id, tableCursor.row);
+  }, [hasText, rows, tableCursor.row, v.id, setPosition]);
   const pending = useRef(initial || (hasText && saved && !rows && blocks[saved] ? 'b' + saved : ''));
   const current = useRef(-1);
 
@@ -175,25 +185,67 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
           <Text style={[s.title, { color: c.ink }]}>{v.title}</Text>
           <Text style={note}>
             {rows ? '表格逐行阅读 · ' + rows + ' 行' : v.readingTime}　·　
-            {translated ? '已译 ' + translated + ' 处选段' : '暂无白话释义'}
+            {selectionLabel(v)}{translated ? ' · 非全译' : ''}
           </Text>
           {!hasText && (
             <>
-              {!v.summary.includes('维基文库点校本') && (
-                <Text style={{ color: c.ink, fontSize: 16 * fontScale, lineHeight: 27 * fontScale }}>
-                  {v.summary}
-                </Text>
+              <Text style={{color:c.green,fontWeight:'700'}}>导读　·　{eras[era-1]}　/　{themes[theme-1]}</Text>
+              <Text style={{ color: c.ink, fontSize: 16 * fontScale, lineHeight: 27 * fontScale }}>
+                {v.summary}
+              </Text>
+              {example && (
+                <View style={[s.example, { borderColor: c.line, backgroundColor: c.paper }]}>
+                  <Text style={{ color: c.accent, fontWeight: '700' }}>读表示范　·　第 {example.row + 1} 行</Text>
+                  <Text style={{ color: c.green, fontWeight: '700', fontSize: 17 * fontScale, lineHeight: 26 * fontScale }}>
+                    {example.heading}
+                  </Text>
+                  <Text selectable style={{ color: c.ink, fontSize: 16 * fontScale, lineHeight: 27 * fontScale }}>
+                    {example.explanation}
+                  </Text>
+                  <Pressable
+                    accessibilityRole="button"
+                    onPress={() => {
+                      setTableCursor(tableSelection(volume, '', example.row));
+                      setPosition(v.id, example.row);
+                      go('table', textMode);
+                    }}
+                    style={{ minHeight: 44, justifyContent: 'center' }}
+                  >
+                    <Text style={{ color: c.accent, fontWeight: '700' }}>查看原表第 {example.row + 1} 行　›</Text>
+                  </Pressable>
+                </View>
+              )}
+              <Pressable accessibilityRole="button" onPress={toggleOriginal} style={{backgroundColor:c.greenSoft,padding:14,borderRadius:10}}>
+                <Text style={{color:c.green,fontWeight:'700'}}>{saved !== undefined ? '接着读' : '打开'}{rows ? '原表' : '原文'}　›</Text>
+              </Pressable>
+              <Link href={{pathname:'/detail/[id]',params:{id:follow.id}}} style={{color:c.accent,lineHeight:44}}>延伸阅读 · {follow.title}　›</Link>
+              {translated >= 2 && (
+                <View style={{ marginTop: 8 }}>
+                  <Text style={[note, { fontWeight: '700' }]}>选段目录　·　点标题读释义</Text>
+                  {v.passages.map((passage, i) => (
+                    <Pressable
+                      key={passage.anchor}
+                      accessibilityRole="button"
+                      onPress={() => go('t' + i)}
+                      style={{ minHeight: 46, paddingVertical: 10, flexDirection: 'row', gap: 12, borderBottomWidth: 1, borderColor: c.line }}
+                    >
+                      <Text style={{ color: c.accent, lineHeight: 24 }}>{String(i + 1).padStart(2, '0')}</Text>
+                      <Text style={{ color: c.ink, fontSize: 15 * fontScale, lineHeight: 24 * fontScale, flex: 1 }}>
+                        {passage.heading}
+                      </Text>
+                      <Text style={{ color: c.green, lineHeight: 24 }}>↓</Text>
+                    </Pressable>
+                  ))}
+                </View>
               )}
               {saved !== undefined && (
                 <Text style={note}>
-                  上次读至第 {saved + 1} {rows ? '行' : '节'}
+                  上次读至{rows ? '原表' : '原文'}第 {saved + 1} {rows ? '行' : '节'}
                 </Text>
               )}
             </>
           )}
-          {!hasText && !translated && !v.eventIds.length && !v.peopleIds.length && (
-            <Text style={{ color: c.green, lineHeight: 25 }}>点上方“展开古文”阅读全篇。</Text>
-          )}
+
           {hasText && <Text style={note}>维基文库点校本</Text>}
           {hasText && !!v.classicalPrivateUseGlyphCount && (
             <Text style={note}>本卷含待核字形，设备可能无法显示，请参照底本。</Text>
@@ -208,9 +260,8 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
           <View onLayout={(e) => measure('table', e)}>
             <HistoryTable
               volume={volume}
-              initialQuery={target.table}
-              initialRow={target.block === '0' ? 0 : positions[v.id]}
-              onJump={(i) => setPosition(v.id, i)}
+              selection={tableCursor}
+              onSelect={setTableCursor}
             />
             <Text style={[note, { marginTop: 16 }]}>以下为表外文字，含底本所附评注。</Text>
           </View>
@@ -322,6 +373,7 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
   );
 }
 const s = StyleSheet.create({
+  example: { borderWidth: 1, borderRadius: 12, paddingHorizontal: 15, paddingTop: 16, paddingBottom: 6, gap: 8 },
   page: { paddingHorizontal: 21, paddingVertical: 24 },
   controls: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 10, borderBottomWidth: 1 },
   mode: { paddingHorizontal: 8, minHeight: 44, justifyContent: 'center', borderBottomWidth: 2 },

@@ -99,7 +99,7 @@ export function Translation({
   );
   return (
     <View style={[s.quote, { backgroundColor: c.paper, borderColor: c.line }]}>
-      <Text style={[s.heading, { color: c.ink }]}>{p.heading}</Text>
+      <Text style={[s.heading, { color: c.ink }]}><Mark text={p.heading} query={query} /></Text>
       {p.translation?.map((line) => (
         <Text key={line} style={body} selectable>
           <Mark text={line} query={query} />

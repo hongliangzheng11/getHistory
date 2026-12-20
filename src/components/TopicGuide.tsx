@@ -1,3 +1,9 @@
+import { republicSnapshots } from '../data/republicSnapshots';
+import { lateQingSnapshots } from '../data/lateQingSnapshots';
+import { DivisionComparison } from './DivisionComparison';
+import { divisionSnapshots } from '../data/divisionSnapshots';
+import { empireSnapshots } from '../data/empireSnapshots';
+import { songSnapshots } from '../data/songSnapshots';
 import { OriginalFold } from './OriginalFold';
 import { springStages } from '../data/spring';
 import { ChapterGuide, SpringStories, SpringStates, Journeys } from './Spring';
@@ -15,7 +21,8 @@ import { RelationshipTree } from './UnitGuide';
 import { TopicAtlas } from './TopicAtlas';
 import { UNITS } from '../data/units';
 import { findLibraryItem, type Person, type Event } from '../data/shiji';
-import { QUIZ_QUESTIONS } from '../data/quiz';
+import { QUIZ_QUESTIONS, quizUnit } from '../data/quiz';
+import { eventArticles } from '../data/eventArticles';
 import { topicStudies } from '../data/topics/studies';
 import { topicProfiles } from '../data/topics/profiles';
 import { topicTerms } from '../data/topics/terms';
@@ -31,10 +38,10 @@ const standardPanels = [
   ['map', '地图'],
   ['gallery', '图录'],
 ];
-function RowLink({ id, label, note }: { id: string; label: string; note?: string }) {
+function RowLink({ id, label, note, section }: { id: string; label: string; note?: string; section?: number }) {
   const c = useColors();
   return (
-    <Link href={{ pathname: '/detail/[id]', params: { id } }} asChild>
+    <Link href={{ pathname: '/detail/[id]', params: { id, ...(section !== undefined ? { section: String(section) } : {}) } }} asChild>
       <Pressable style={{ backgroundColor: c.paper, padding: 15, borderRadius: 12, gap: 6, minHeight: 52 }}>
         {!!note && <Text style={{ fontSize: 12, color: c.green, lineHeight: 19 }}>{note}</Text>}
         <Text style={{ color: c.ink, fontSize: 16, fontWeight: '600', lineHeight: 24 }}>{label}　›</Text>
@@ -54,8 +61,12 @@ export function TopicGuide({
   royal?: string;
 }) {
   const c = useColors(),
-    { recentItems, readItems, fontScale } = useApp();
+    { recentItems, readItems, positions, adjustedPositions, fontScale } = useApp();
   const spring = unit.id === 'spring';
+  const division = unit.id === 'division';
+  const comparison = division ? divisionSnapshots : unit.id === 'song' ? songSnapshots : unit.id === 'empire' ? empireSnapshots : unit.id === 'qing' ? lateQingSnapshots : unit.id === 'modern' ? republicSnapshots : undefined;
+  const questionMode = unit.id === 'three' || !!comparison;
+  const [questions, showQuestions] = useState(questionMode && view === 'questions');
   const panels = spring
     ? [
         ['path', '脉络'],
@@ -94,8 +105,8 @@ export function TopicGuide({
       );
   }, [unit]);
   const deep = unit.eventIds.filter((id) => topicStudies[id.slice(6)]);
-  const count = unit.eventIds.filter((id) => (spring ? readItems : recentItems).includes(id)).length;
-  const quiz = QUIZ_QUESTIONS.filter((q) => q.unit === unit.id);
+  const count = unit.eventIds.filter((id) => readItems.includes(id) || (!spring && recentItems.includes(id))).length;
+  const quiz = QUIZ_QUESTIONS.filter((q) => quizUnit(q) === unit.id);
   const list = people.filter(
     (p) =>
       !filter ||
@@ -242,8 +253,28 @@ export function TopicGuide({
                 分章循着人物和国家讲述，时间会有回溯。最后几章延伸到战国初年，逐年顺读请看时间线。
               </Text>
             )}
-            <SectionHeading title={spring ? '分章精读' : '按阶段学习'} note="点标题展开" />
-            {unit.stages.map((stage, i) => (
+            {comparison && !questions && <DivisionComparison snapshots={comparison} {...(['qing', 'modern'].includes(unit.id) ? { title: '同年时局对照', description: '并看当时的战争、改革与政治局势', yearLabel: '时局年份' } : {})} />}
+            {questionMode ? (
+              <View style={{ flexDirection: 'row', backgroundColor: c.paper, borderRadius: 12, padding: 4 }}>
+                {[false, true].map(byQuestion => (
+                  <Pressable
+                    key={String(byQuestion)}
+                    accessibilityRole="button"
+                    accessibilityState={{ selected: questions === byQuestion }}
+                    onPress={() => showQuestions(byQuestion)}
+                    style={{
+                      flex: 1, minHeight: 44, alignItems: 'center', justifyContent: 'center', borderRadius: 9,
+                      backgroundColor: questions === byQuestion ? c.green : c.paper,
+                    }}
+                  >
+                    <Text style={{ color: questions === byQuestion ? c.background : c.green, fontWeight: '700' }}>
+                      {byQuestion ? '重点事件精读 ' + deep.length : '按阶段学习 ' + unit.eventIds.length}
+                    </Text>
+                  </Pressable>
+                ))}
+              </View>
+            ) : <SectionHeading title={spring ? '分章精读' : '按阶段学习'} note="点标题展开" />}
+            {!questions && unit.stages.map((stage, i) => (
               <View
                 key={stage.title}
                 style={{ backgroundColor: c.paper, borderRadius: 13, overflow: 'hidden' }}
@@ -263,16 +294,19 @@ export function TopicGuide({
                 {open === i &&
                   stage.keys.map((key) => {
                     const e = findLibraryItem('event-' + key) as Event;
+                    const done = readItems.includes(e.id);
+                    const saved = positions[e.id];
+                    const resume = !done && saved !== undefined && !!eventArticles[key]?.sections[saved];
+                    const status = done ? '已读完' : resume ? '继续第 ' + (saved + 1) + ' 节' :
+                      adjustedPositions.includes(e.id) ? '内容已调整' : recentItems.includes(e.id) ? '已浏览' : '';
                     return (
-                      <Link key={key} href={{ pathname: '/detail/[id]', params: { id: e.id } }} asChild>
+                      <Link key={key} href={{
+                        pathname: '/detail/[id]',
+                        params: { id: e.id, ...(resume ? { section: String(saved) } : {}) },
+                      }} asChild>
                         <Pressable style={{ padding: 15, borderTopWidth: 1, borderColor: c.line, gap: 6 }}>
                           <Text style={{ fontSize: 12, color: c.green }}>
-                            {e.date}
-                            {spring && readItems.includes(e.id)
-                              ? ' · 已读完'
-                              : recentItems.includes(e.id)
-                                ? ' · 已浏览'
-                                : ''}
+                            {e.date}{status && ' · ' + status}
                           </Text>
                           <Text style={{ fontWeight: '600', fontSize: 16, color: c.ink, lineHeight: 24 }}>
                             {e.title}　›
@@ -284,10 +318,21 @@ export function TopicGuide({
                   })}
               </View>
             ))}
-            <SectionHeading title="重点事件精读" note={deep.length + '篇'} />
-            {deep.map((id) => {
+            {!questionMode && <SectionHeading title="重点事件精读" note={deep.length + '篇'} />}
+            {questions && (
+              <Text style={{ fontSize: 13, color: c.muted, lineHeight: 22 }}>点问题直接读相关小节，上一节和下一节可查看前因与后续。</Text>
+            )}
+            {(!questionMode || questions) && deep.map((id) => {
               const e = findLibraryItem(id) as Event;
-              return <RowLink key={id} id={id} label={e.title} note="背景 · 经过 · 转折 · 长期影响" />;
+              const key = id.slice(6);
+              const study = topicStudies[key];
+              const answer = eventArticles[key].sections.findIndex(s => s.title === study.focus);
+              return answer >= 0 ? (
+                <RowLink key={id} id={id} label={study.question}
+                  note={e.title + ' · 第 ' + (answer + 1) + ' 节' + (readItems.includes(id) ? ' · 已读完' : '')} section={answer} />
+              ) : (
+                <RowLink key={id} id={id} label={e.title} note={study.question} />
+              );
             })}
             {!!unit.chapters.length && (
               <OriginalFold title="《史记》古文 · 相关篇目">
@@ -445,8 +490,8 @@ export function TopicGuide({
                 label={person.name}
                 note={
                   person.role +
-                  (topicProfiles[person.id.slice(7)] || portraits[person.name]
-                    ? ' · 扩写生平'
+                  (topicProfiles[person.id.slice(7)] || portraits[person.name] || person.biography.length >= 4
+                    ? ' · 生平详读'
                     : spring
                       ? ' · 小传'
                       : '') +

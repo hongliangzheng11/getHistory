@@ -9,7 +9,7 @@ import { Icon, serif } from '../components/Ink';
 import { useApp, useLocalDay } from '../context/AppContext';
 import { dayLabel, localDay, planReview, ROUND_SIZE, type QuizMode } from '../context/learning';
 import { StorageNotice } from '../context/StorageNotice';
-import { type QuizQuestion } from '../data/quiz';
+import { isRelatedQuestion, type QuizQuestion } from '../data/quiz';
 import { CHAPTERS, findLibraryItem } from '../data/shiji';
 
 const TITLES = { recommended: '轻量回顾', mistakes: '错题再练', due: '到期复习' };
@@ -76,7 +76,7 @@ export default function ReviewScreen() {
   }>();
   const unit = UNITS.find((u) => u.id === params.topic);
   const section = unit?.id === 'tang' ? sections.find((s) => s.keys[0] === params.chapter) : undefined;
-  const title = section?.title ?? unit?.title ?? '综合复习';
+  const title = section?.title ?? unit?.title ?? (params.relatedId ? '相关回顾' : '综合复习');
   const colors = useColors();
   const app = useApp();
   const today = useLocalDay();
@@ -91,6 +91,13 @@ export default function ReviewScreen() {
   const locked = useRef(false);
   const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const question = questions[index];
+  const relatedPerson = params.relatedId ? findLibraryItem(params.relatedId) : undefined;
+  const personNames = relatedPerson?.type === 'person' ? [relatedPerson.name, ...(relatedPerson.aliases ?? [])] : [];
+  const questionText = question ? [question.question, ...question.options, question.explanation].join(' ') : '';
+  const relevantLabel = params.relatedId && question
+    ? !isRelatedQuestion(question, params.relatedId) ? '拓展题'
+      : personNames.length && !personNames.some(name => questionText.includes(name)) ? '关联事件题' : '单选题'
+    : '单选题';
   const finished = index >= questions.length;
   const selected = answers[index];
   const answered = selected !== undefined;
@@ -123,7 +130,7 @@ export default function ReviewScreen() {
   };
 
   const start = (kind: QuizMode, subset?: QuizQuestion[]) => {
-    const list = subset ?? planReview(app, localDay(), kind, undefined, unit?.id, section?.ids);
+    const list = subset ?? planReview(app, localDay(), kind, params.relatedId, unit?.id, section?.ids);
     setQuestions(list.slice(0, ROUND_SIZE));
     setMode(kind);
     setIndex(0);
@@ -227,7 +234,7 @@ export default function ReviewScreen() {
                 />
               ))}
             </View>
-            <Text style={[s.eyebrow, { color: colors.accent }]}>{title} · 单选题</Text>
+            <Text style={[s.eyebrow, { color: colors.accent }]}>{title} · {relevantLabel}</Text>
             <Text accessibilityRole="header" style={[s.title, { color: colors.ink }]}>
               {question.question}
             </Text>

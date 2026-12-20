@@ -1,4 +1,4 @@
-import { QUIZ_QUESTIONS, type QuizQuestion } from '../data/quiz';
+import { QUIZ_QUESTIONS, quizUnit, isRelatedQuestion, type QuizQuestion } from '../data/quiz';
 
 export const STORAGE_KEY = 'visual-shiji.learning-state.v2';
 export const LEGACY_KEY = 'visual-shiji.learning-state.v1';
@@ -19,6 +19,7 @@ export type LearningState = {
   readItems: string[];
   recentItems: string[];
   positions: Record<string, number>;
+  positionHeadings: Record<string, string>;
   darkMode: boolean;
   fontScale: number;
   quiz: Record<string, Result>;
@@ -30,6 +31,7 @@ export const DEFAULT_STATE: LearningState = {
   readItems: [],
   recentItems: [],
   positions: {},
+  positionHeadings: {},
   darkMode: false,
   fontScale: 1,
   quiz: {},
@@ -74,6 +76,10 @@ export function parseState(raw: string, legacy = false): LearningState {
   if (!isMap(saved.positions) || !Object.values(saved.positions).every(isCount) || !isMap(saved.quiz)) {
     throw new Error('阅读位置或复习记录有误');
   }
+  const headings = saved.positionHeadings ?? {};
+  if (!isMap(headings) || !Object.values(headings).every(h => typeof h === 'string' && h.length > 0)) {
+    throw new Error('阅读小节标记有误');
+  }
   const quiz: Record<string, Result> = {};
   for (const [id, r] of Object.entries(saved.quiz)) {
     if (
@@ -117,6 +123,7 @@ export function parseState(raw: string, legacy = false): LearningState {
     recentItems,
     readItems,
     positions: saved.positions as Record<string, number>,
+    positionHeadings: headings as Record<string, string>,
     quiz,
     lastRound,
   };
@@ -174,10 +181,10 @@ export function planReview(
   const { quiz } = state;
   const learned = [...new Set([...state.recentItems, ...state.readItems, ...state.favorites])];
   const ranked = QUIZ_QUESTIONS.filter(
-    (q) => (!unit || (q.unit ?? 'chu') === unit) && (!sectionIds || sectionIds.includes(q.relatedId)),
+    (q) => (!unit || quizUnit(q) === unit) && (!sectionIds || sectionIds.includes(q.relatedId)),
   ).map((q) => {
     const r = quiz[q.id];
-    const relevant = (id: string) => q.relatedId === id || q.topics.includes(id);
+    const relevant = (id: string) => isRelatedQuestion(q, id);
     const rank = learned.findIndex(relevant);
     const due = r && r.due <= today;
     const mistake = r && !r.lastCorrect;

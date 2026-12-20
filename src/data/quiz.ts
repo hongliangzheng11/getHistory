@@ -14,6 +14,9 @@ export type QuizQuestion = {
   topics: string[];
 };
 
+export const quizUnit = (question: QuizQuestion): string => question.unit ?? 'chu';
+export const isRelatedQuestion = (question: QuizQuestion, id: string): boolean => question.relatedId === id || question.topics.includes(id);
+
 // 题目按史记篇目核对，id 供本机回顾记录使用，调整题序时保持不变。
 export const QUIZ_QUESTIONS: QuizQuestion[] = [
   {

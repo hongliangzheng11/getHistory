@@ -11,6 +11,12 @@ const assert = require('node:assert/strict');
 const { UNITS } = require('../src/data/units.ts'),
   { findLibraryItem } = require('../src/data/shiji.ts');
 const { HISTORY_SOURCES } = require('../src/data/history.ts');
+const { eventArticles } = require('../src/data/eventArticles.ts');
+const { republicSnapshots } = require('../src/data/republicSnapshots.ts');
+const { lateQingSnapshots } = require('../src/data/lateQingSnapshots.ts');
+const { empireSnapshots } = require('../src/data/empireSnapshots.ts');
+const { songSnapshots } = require('../src/data/songSnapshots.ts');
+const { divisionSnapshots } = require('../src/data/divisionSnapshots.ts');
 const { topicFrames, topicCoordinates } = require('../src/data/topics/atlas.ts');
 const { topicTerms } = require('../src/data/topics/terms.ts'),
   { topicStudies } = require('../src/data/topics/studies.ts');
@@ -24,17 +30,17 @@ let frames = 0,
   locations = 0;
 for (const u of UNITS.filter((u) => u.id !== 'tang')) {
   const owned = new Set(u.eventIds.map((id) => id.slice(6)));
-  assert.equal(topicFrames[u.id].length, 3, u.id + ' has incomplete map periods');
+  assert.equal(topicFrames[u.id].length, u.id === 'three' ? 13 : u.id === 'division' ? 11 : u.id === 'song' ? 17 : u.id === 'empire' ? 22 : u.id === 'qing' ? 20 : u.id === 'modern' ? 17 : 3, u.id + ' has incomplete map periods');
   assert.ok(topicTerms[u.id].length >= 3);
   assert.ok(u.eventIds.filter((id) => topicStudies[id.slice(6)]).length >= 3, u.id + ' lacks event studies');
   for (const f of topicFrames[u.id]) {
     frames++;
     assert.equal(new Set(f.spots.map(([p]) => p)).size, f.spots.length, 'Repeated place in ' + u.id);
-    for (const [place, slug] of f.spots) {
+    for (const [place, slug, context] of f.spots) {
       locations++;
       assert.ok(owned.has(slug), u.id + ' map links to an event outside its syllabus ' + slug);
       assert.ok(
-        u.places.some(([n]) => n === place),
+        u.places.some(([n]) => n === place) || (context && context.length > 10),
         'Missing contemporary-name explanation',
       );
       assert.ok(topicCoordinates[u.id][place]?.every(Number.isFinite), 'Missing coordinates ' + place);
@@ -58,8 +64,66 @@ for (const u of UNITS.filter((u) => u.id !== 'tang')) {
   assert.ok(v.caption.length > 25);
   assert.ok(v.url.startsWith('https://'));
 }
+const jiangling = topicFrames.three.flatMap(frame => frame.spots.filter(([place]) => place === '江陵'));
+assert.deepEqual(jiangling.map(([, slug]) => slug), ['red-cliffs', 'xiangshui', 'jingzhou', 'jin-unification']);
+assert.equal(new Set(jiangling.map(([, , note]) => note)).size, 4);
+const divisionUnit = UNITS.find(u => u.id === 'division');
+assert.deepEqual(divisionSnapshots.map(s => Number.parseInt(s.year)), [304,318,376,383,439,535,557,577,589]);
+for (const s of divisionSnapshots) {
+  assert.ok(s.note.length > 10 && s.lanes.length >= 2);
+  assert.equal(new Set(s.lanes.map(lane => lane[0])).size, s.lanes.length);
+  for (const [region, title, detail, target] of s.lanes) {
+    assert.ok(region && title && detail && divisionUnit.eventIds.includes('event-' + target));
+    exists(target, 'event');
+  }
+}
+const songUnit = UNITS.find(u => u.id === 'song');
+assert.deepEqual(songSnapshots.map(s => Number.parseInt(s.year)), [907,923,938,958,979,1005,1044,1125,1127,1142,1164,1234,1271,1276,1279]);
+for (const snapshot of songSnapshots) {
+  assert.ok(snapshot.note.length > 10 && snapshot.lanes.length >= 2);
+  assert.equal(new Set(snapshot.lanes.map(lane => lane[0])).size, snapshot.lanes.length);
+  for (const [region, title, detail, target] of snapshot.lanes) {
+    assert.ok(region && title && detail && songUnit.eventIds.includes('event-' + target));
+    exists(target, 'event');
+  }
+}
+const empireUnit = UNITS.find(u => u.id === 'empire');
+assert.deepEqual(empireSnapshots.map(s => Number.parseInt(s.year)), [1271,1355,1363,1368,1449,1616,1636,1644,1646,1662,1674,1683,1755]);
+for (const snapshot of empireSnapshots) {
+  assert.ok(snapshot.note.length > 10 && snapshot.lanes.length >= 2);
+  assert.equal(new Set(snapshot.lanes.map(lane => lane[0])).size, snapshot.lanes.length);
+  for (const [region, title, detail, target] of snapshot.lanes) {
+    assert.ok(region && title && detail && empireUnit.eventIds.includes('event-' + target));
+    exists(target, 'event');
+  }
+}
+const qingUnit = UNITS.find(u => u.id === 'qing');
+assert.deepEqual(lateQingSnapshots.map(s => Number.parseInt(s.year)), [1842,1858,1861,1877,1885,1895,1900,1905,1911,1912]);
+for (const snapshot of lateQingSnapshots) {
+  assert.ok(snapshot.note.length > 10 && snapshot.lanes.length >= 2);
+  assert.equal(new Set(snapshot.lanes.map(lane => lane[0])).size, snapshot.lanes.length);
+  for (const [region, title, detail, target] of snapshot.lanes) {
+    assert.ok(region && title && detail && qingUnit.eventIds.includes('event-' + target));
+    exists(target, 'event');
+  }
+}
+const modernUnit = UNITS.find(u => u.id === 'modern');
+assert.deepEqual(republicSnapshots.map(s => Number.parseInt(s.year)), [1913,1919,1924,1927,1931,1937,1938,1945,1949]);
+for (const snapshot of republicSnapshots) {
+  assert.ok(snapshot.note.length > 10 && snapshot.lanes.length >= 2);
+  assert.equal(new Set(snapshot.lanes.map(lane => lane[0])).size, snapshot.lanes.length);
+  for (const [region,title,detail,target] of snapshot.lanes) {
+    assert.ok(region && title && detail && modernUnit.eventIds.includes('event-' + target));
+    exists(target,'event');
+  }
+}
 for (const [slug, study] of Object.entries(topicStudies)) {
   exists(slug, 'event');
+  assert.ok(study.focus, slug + ' missing reading destination');
+  {
+    const answers = eventArticles[slug].sections.filter(s => s.title === study.focus);
+    assert.equal(answers.length, 1, 'Reading question must point to one answer in ' + slug);
+  }
   assert.ok(study.turn.length > 45 && study.impact.length > 45);
   const e = findLibraryItem('event-' + slug);
   assert.ok(e.background && e.course.length >= 2 && e.outcome, 'Incomplete event ' + slug);

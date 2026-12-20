@@ -4,6 +4,7 @@ import { Pressable, Text, View } from 'react-native';
 import Svg, { Path, Line, Circle, Text as Label } from 'react-native-svg';
 import { type Unit } from '../data/units';
 import { topicCoordinates, topicFrames } from '../data/topics/atlas';
+import { maritimeCoasts } from '../data/topics/maritimeGeography';
 import { coasts, rivers } from '../data/topics/geography';
 import { findLibraryItem } from '../data/shiji';
 import { useColors } from './AppUI';
@@ -26,9 +27,30 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
   const [zoom, setZoom] = useState(1);
   const frame = frames[date],
     coordinates = topicCoordinates[unit.id],
-    [place, slug] = frame.spots[selected];
+    [place, slug, context] = frame.spots[selected];
+  // In a regional sequence, fit the active places instead of crowding nearby cities on a country-wide map.
+  const division = unit.id === 'division';
+  const song = unit.id === 'song';
+  const empire = unit.id === 'empire';
+  const qing = unit.id === 'qing';
+  const modern = unit.id === 'modern';
+  const regional = unit.id === 'three' || division || song || empire || qing || modern;
+  const phaseOf = (year: string) => {
+    const start = Number.parseInt(year, 10);
+    if (modern) return start < 1931 ? 0 : start < 1945 ? 1 : 2;
+    if (qing) return start < 1861 ? 0 : start < 1900 ? 1 : 2;
+    if (empire) return start < 1405 ? 0 : start < 1616 ? 1 : start < 1685 ? 2 : 3;
+    const [first, second] = division ? [311, 420] : song ? [963, 1115] : [220, 265];
+    return start < first ? 0 : start < second ? 1 : 2;
+  };
+  const phase = phaseOf(frame.date);
+  function selectFrame(index: number) {
+    choose(index);
+    select(Math.max(0, frames[index].spots.findIndex(([name]) => name === place)));
+    setZoom(1);
+  }
   const geometry = useMemo(() => {
-    const points = Object.values(coordinates),
+    const points = regional ? frame.spots.map(([name]) => coordinates[name]) : Object.values(coordinates),
       xs = points.map((p) => p[0]),
       ys = points.map((p) => p[1]);
     const center = [(Math.min(...xs) + Math.max(...xs)) / 2, (Math.min(...ys) + Math.max(...ys)) / 2];
@@ -57,8 +79,9 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
               .join('L'),
         )
         .join('');
-    return { project, coast: path(coasts), water: path(rivers) };
-  }, [coordinates]);
+    const maritime = points.some(([longitude, latitude]) => longitude < 65 || latitude < 15);
+    return { project, coast: path(maritime ? [...coasts, ...maritimeCoasts] : coasts), water: path(rivers) };
+  }, [coordinates, frame, regional]);
   const focus = geometry.project(coordinates[place]),
     w = 340 / zoom,
     h = 280 / zoom;
@@ -81,39 +104,56 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
       [0, -52],
       [0, 54],
     ];
-    const [dx, dy] = options.find(([a, b]) => {
-      const tx = x + a,
-        ty = y + b;
-      return (
-        tx > 28 &&
-        tx < 312 &&
-        ty > 20 &&
-        ty < 260 &&
-        !pins.some((q) => Math.abs(q.tx - tx) < 66 && Math.abs(q.ty - ty) < 39)
-      );
-    }) ?? [0, -23];
-    pins.push({ x, y, tx: x + dx, ty: y + dy, name, event });
+    // Keep touch targets on-screen and apart, including closely spaced river ports.
+    const candidates = options.map(([dx, dy]) => [
+      Math.max(36, Math.min(304, x + dx)),
+      Math.max(27, Math.min(246, y + dy)),
+    ]);
+    for (const tx of [42, 124, 216, 298]) {
+      for (const ty of [48, 100, 152, 204, 246]) candidates.push([tx, ty]);
+    }
+    candidates.sort(([a, b], [c, d]) =>
+      Math.hypot(a - x, b - y) - Math.hypot(c - x, d - y),
+    );
+    const [tx, ty] = candidates.find(([a, b]) =>
+      !pins.some(q => Math.abs(q.tx - a) < 80 && Math.abs(q.ty - b) < 54),
+    ) ?? candidates[0];
+    pins.push({ x, y, tx, ty, name, event });
   }
   const item = findLibraryItem('event-' + slug),
-    note = unit.places.find((p) => p[0] === place)?.[4];
+    note = context ?? unit.places.find((p) => p[0] === place)?.[4] ?? '';
   return (
     <View style={{ gap: 12 }}>
       <Text style={{ color: c.ink, fontSize: 21, fontWeight: '700' }}>中文事件地名图</Text>
+      {regional && (
+        <View style={{ flexDirection: 'row', gap: 6 }}>
+          {(division ? ['西晋', '东晋十六国', '南北朝'] : song ? ['五代十国', '北宋', '宋金与元'] : empire ? ['元与明初', '明代', '明清易代', '清前期'] : qing ? ['内外战争', '洋务与甲午', '清末变革'] : modern ? ['民初与北伐', '抗战时期', '战后政局'] : ['东汉末', '三国', '西晋']).map((label, i) => (
+            <Pressable
+              key={label}
+              accessibilityRole="button"
+              accessibilityLabel={'地图分期 ' + label}
+              accessibilityState={{ selected: phase === i }}
+              onPress={() => selectFrame(frames.findIndex(f => phaseOf(f.date) === i))}
+              style={{ flex: 1, minHeight: 44, alignItems: 'center', justifyContent: 'center',
+                backgroundColor: phase === i ? c.green : c.paper, borderRadius: 9 }}
+            >
+              <Text style={{ color: phase === i ? c.background : c.green, fontWeight: '700' }}>{label}</Text>
+            </Pressable>
+          ))}
+        </View>
+      )}
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>
-        {frames.map((f, i) => (
+        {frames.map((f, i) => (!regional || phaseOf(f.date) === phase) && (
           <Pressable
             key={f.date}
             accessibilityRole="button"
             accessibilityLabel={f.date + ' ' + f.title}
             accessibilityState={{ selected: date === i }}
-            onPress={() => {
-              choose(i);
-              select(0);
-              setZoom(1);
-            }}
+            onPress={() => selectFrame(i)}
             style={{
               flexGrow: 1,
               minWidth: '29%',
+              flexBasis: '29%',
               minHeight: 56,
               justifyContent: 'center',
               borderRadius: 11,
@@ -140,7 +180,7 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
             <Label x={18} y={26} fontSize={13} fill="#37544E">
               ↑ 北
             </Label>
-            {zoom === 1 &&
+            {!regional && zoom === 1 &&
               Object.entries(coordinates)
                 .filter(([name]) => !frame.spots.some(([n]) => n === name))
                 .map(([name, point]) => {

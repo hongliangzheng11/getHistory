@@ -12,7 +12,7 @@
 
 ## 0.7.0专题扩展校读
 
-本轮为既有11个非隋唐专题新增33篇重点事件补充、35位人物的分段生平、33条制度词条与33组地图阶段。补充文字由项目独立整理，参考来源与原典在条目中链接，既有百度百科等出处仍保留。传说不补精确年代，古籍叙述与后世文学分别说明。
+既有11个非隋唐专题现有126篇重点事件补充、42位专题传主的三段生平（另有分批新增和扩写传记）、91条制度词条与115组地图阶段。补充文字由项目独立整理，参考来源与原典在条目中链接，既有百度百科等出处仍保留。传说不补精确年代，古籍叙述与后世文学分别说明。
 
 地图以现代近似坐标定位古地名，采用Natural Earth公有领域海岸和部分河流数据。现代黄河下游没有用作古河道。各阶段可跨多年，地点提示与所关联事件的具体年份须合看。没有新增未经核定的古代国界。
 
@@ -36,16 +36,18 @@
 
 - 从点校本的单行换行恢复自然段，区分标题与正文。目前共有 5,945 个正文或标题块。卷十三至卷二十二另有十表数据，不能靠纯文本接口判断表格是否完整。
 - [十表导入脚本](./scripts/fetch-wikisource-tables.mjs) 对照原站的 20 个子表检查列和条目数，合计 1,596 行。手机端按行重排，保留栏目标签，省略空栏和脚注。部分卷有自计与原站表行数量差异或排版残余，逐表说明以阅读页为准。示例底本见[卷十五](https://zh.wikisource.org/wiki/史記/卷015)和[卷二十二](https://zh.wikisource.org/wiki/史記/卷022)。
-- 古文释义来自对照底本重新整理的 41 处选段，分布在 14 卷。卷四十八前三自然段附白话。其余篇目仍需逐篇翻译，未用用户此前不认可的 EPUB 译文填充。古文保持原字，检索按字形对应匹配，异体字或多义字仍可能漏查。
+- 古文释义来自对照底本重新整理的 180 处选段，分布在 130 卷（含卷二十二、二十七的《索隐》评注节选）。卷四十八前三自然段附白话。卷八十一有八处连续选译。卷二十三至三十各增加两处正文选译。十表各有一则独立读表示范，示范不计入选译数。其余篇目仍需逐篇翻译，未用用户此前不认可的 EPUB 译文填充。古文保持原字，检索按字形对应匹配，异体字或多义字仍可能漏查。
 - 繁简索引使用 [OpenCC 1.1.9 TSCharacters](https://github.com/BYVoid/OpenCC/blob/ver.1.1.9/data/dictionary/TSCharacters.txt) 的首个等长候选项并增补异体字。保留 [Apache 2.0 许可](./src/data/OpenCC-LICENSE.txt)。不对正文做全局字形替换。
 
 ## 时间线与人物
 
-隋唐专题覆盖 581—907 年，分 12 节，收录 75 件事、137 位人物、171 条人物关系、20 个制度与历史用语、100 道复习题。唐亡与后梁建立由相邻专题共用事件。帝王在位年按传统纪年，隋末并立和唐中宗、睿宗复位分列。隋唐地图的十个年份共有 41 个地名标记，坐标取现代城市或遗址附近的近似位置，只表示局部地理关系。海岸、河流与艺术复原的边界说明见[图录来源](assets/suitang/SOURCES.md)。李唐家谱选列 30 人，皇后与妃嫔、父母与配偶、血缘与传位分开记录。帝王年表中的再度即位只在家谱中保留一个人物节点，李裕短暂被立的情况在昭宗条说明。事件间的对照用于比较，不能直接理解为因果推断。
+隋唐专题覆盖 581—907 年，分 12 节，收录 75 件事、141 位人物、171 条人物关系、20 个制度与历史用语、100 道复习题。唐亡与后梁建立由相邻专题共用事件。帝王在位年按传统纪年，隋末并立和唐中宗、睿宗复位分列。隋唐地图的十个年份共有 41 个地名标记，坐标取现代城市或遗址附近的近似位置，只表示局部地理关系。海岸、河流与艺术复原的边界说明见[图录来源](assets/suitang/SOURCES.md)。李唐家谱选列 30 人，皇后与妃嫔、父母与配偶、血缘与传位分开记录。帝王年表中的再度即位只在家谱中保留一个人物节点，李裕短暂被立的情况在昭宗条说明。事件间的对照用于比较，不能直接理解为因果推断。
+
+东汉末人物据[《后汉书》卷六十四](https://zh.wikisource.org/wiki/後漢書/卷64)与[卷七十一](https://zh.wikisource.org/wiki/後漢書/卷71)核卢植、皇甫嵩与朱儁，按[灵帝纪](https://zh.wikisource.org/wiki/後漢書_(維基文庫點校本)/卷8)分辨广宗换将的次序。按[献帝纪](https://zh.wikisource.org/wiki/後漢書/卷9)区分关东起兵、迁都与献帝抵达长安。
 
 人物与年代采用抽查。建隋部分据[《周书》卷八](https://zh.wikisource.org/wiki/周書/卷08)区分北周静帝受禅与宣帝去世的年份，按[《周书》卷九](https://zh.wikisource.org/wiki/周書/卷09)区分朱满月与杨丽华。中宗两次即位参照[《旧唐书》卷七](https://zh.wikisource.org/wiki/舊唐書/卷7)。其余引文索引见 `src/data/suitang/sources.ts`。程序检查能发现缺失的关联和出处编号，尚需逐条核对史料、现代转述与配图。
 
-现收录 19 个时期、12 个专题、180 件事、275 位人物，其中《史记》时期 49 件事，延伸阅读 131 件事。原始文献、百科、博物馆和地方史的来源按条目列出，现代事件不再使用古籍来源模板。
+现收录 19 个时期、12 个专题、336 件事、861 位人物，其中《史记》时期 149 件事，延伸阅读 187 件事。原始文献、百科、博物馆和地方史的来源按条目列出，现代事件不再使用古籍来源模板。
 
 重点核对[卷七](https://zh.wikisource.org/wiki/史記/卷007)和[卷八](https://zh.wikisource.org/wiki/史記/卷008)的鸿门宴与秦汉之际纪年、[卷二十六](https://zh.wikisource.org/wiki/史記/卷026)的太初改历、[卷八十六](https://zh.wikisource.org/wiki/史記/卷086)的荆轲入秦。上古叙事与约数单独标注。汉元年以十月为岁首，个别节点保留原书月序。较晚的史事补充参考[三国志](https://zh.wikisource.org/wiki/三國志/卷01)、[晋书](https://zh.wikisource.org/wiki/晉書/卷003)、[中国国家博物馆](https://m.chnmuseum.cn/portals/0/web/zt/gudai/detail4.html)、地方志和百科条目。人物与事件的关系采用资料内的明确关联，尚未为全书每一个出现的姓名建立人物传记。
 
@@ -55,6 +57,57 @@
 
 补充条目按事件引用[《晋书》卷五](https://zh.wikisource.org/wiki/晉書/卷005)、中国国家博物馆的[三国两晋南北朝](https://www.chnmuseum.cn/portals/0/web/zt/gudai/detail5.html)、[隋唐五代](https://www.chnmuseum.cn/portals/0/web/zt/gudai/detail6.html)、[辽宋夏金元](https://www.chnmuseum.cn/portals/0/web/zt/gudai/detail7.html)、[明清](https://www.chnmuseum.cn/portals/0/web/zt/gudai/detail8.html)、[全国政协辛亥革命专题](https://www.cppcc.gov.cn/zxww/xinhai100/jlmg/index.shtml)等资料。完整链接与阅读提示在 `src/data/unitSources.ts` 内。概述经过重新撰写，参考页有的只覆盖其中的部分事实。
 
+## 东汉末五篇校读
+
+- 董卓入京篇分别核对[《后汉书》何进传](https://zh.wikisource.org/wiki/後漢書/卷69)与[董卓传](https://zh.wikisource.org/wiki/後漢書/卷72)，分开何进入宫、董卓接驾、关东起兵与王允诛董。
+- [《后汉书》献帝纪](https://zh.wikisource.org/wiki/後漢書/卷9)八月记迁许，[《三国志》武帝纪](https://zh.wikisource.org/wiki/三國志/卷01)九月记车驾出轘辕。节点采用建安元年秋，正文保留两种说法。许下屯田只标年，编排顺序不表示两件事在当年的先后。屯田政策另核[任峻传及裴注](https://zh.wikisource.org/wiki/三國志/卷16)。
+- 官渡篇对照[袁绍传](https://zh.wikisource.org/wiki/三國志/卷06)与[张郃传](https://zh.wikisource.org/wiki/三國志/卷17)关于军溃与张郃投曹先后的不同叙述，并以[荀彧、荀攸传](https://zh.wikisource.org/wiki/三國志/卷10)区别两人的职责。
+- 赤壁篇将[周瑜、鲁肃传](https://zh.wikisource.org/wiki/三國志/卷54)的联军决策、[黄盖传](https://zh.wikisource.org/wiki/三國志/卷55)的火攻与后世叙事分开。草船借箭用[《三国演义》第四十六回](https://zh.wikisource.org/wiki/三國演義/第046回)说明读者熟悉的情节，另述[吴主传裴注](https://zh.wikisource.org/wiki/三國志/卷47)保存的濡须异说。
+- 高平陵之变的结尾补明曹魏掌权者和国号变化的先后，受禅日期参见[《晋书》武帝纪](https://zh.wikisource.org/wiki/晉書/卷003)和[司马炎的纪年换算](https://zh.wikipedia.org/wiki/司馬炎)。
+- 各篇原始链接随正文保存在 `src/data/lateHan*.ts`。离线库保留文章出处、事件及人物的资料关联，读者界面不显示参考列表。
+
+## 徐州、江东、河北与荆州的补编
+
+- 徐州与江东两篇参考[《三国志》卷07](https://zh.wikisource.org/wiki/三國志/卷07)、[卷32](https://zh.wikisource.org/wiki/三國志/卷32)、[卷46](https://zh.wikisource.org/wiki/三國志/卷46)、[卷52](https://zh.wikisource.org/wiki/三國志/卷52)及[《资治通鉴考异》卷03](https://zh.wikisource.org/wiki/資治通鑑考異/卷03)。孙策渡江采用195年编年，正文注明其他记法。下邳陷落列在建安三年十二月（公历199年初）。
+- 河北篇对比[《三国志》袁绍传](https://zh.wikisource.org/wiki/三國志/卷06)、[《后汉书》袁绍传](https://zh.wikisource.org/wiki/後漢書/卷74上)对继承安排的叙述。郭嘉遗计采用小说章节作辨析定位。荆州继承参考[《三国志》刘表传](https://zh.wikisource.org/wiki/三國志/卷06)、[诸葛亮传](https://zh.wikisource.org/wiki/三國志/卷35)与[鲁肃传](https://zh.wikisource.org/wiki/三國志/卷54)。
+- 刘备入蜀、湘水划界与荆州易手以[《三国志》卷31](https://zh.wikisource.org/wiki/三國志/卷31)、[卷32](https://zh.wikisource.org/wiki/三國志/卷32)、[卷36](https://zh.wikisource.org/wiki/三國志/卷36)、[卷47](https://zh.wikisource.org/wiki/三國志/卷47)、[卷54](https://zh.wikisource.org/wiki/三國志/卷54)等相关纪传及裴注核对。史书记载和小说的落凤坡、单刀赴会、水淹七军写法分别说明。关羽遇害在建安二十四年十二月，公历220年初。
+- 地名图分六期，选江陵后可比较209、215与219年语境。下邳采用[江苏检察网下邳故城资料](https://www.jsjc.gov.cn/zl/6736/202406/t20240611_189265.shtml)、邺城采用[河北省文物考古研究院遗址资料](https://www.hbswwkg.com/2021-04/16/content_8466360.html)、江陵与襄樊参考[湖北文旅厅荆楚名都资料](https://wlt.hubei.gov.cn/bmdt/ztzl/zshb/201912/t20191226_1799529.shtml)与[河南博物院襄阳资料](https://www.chnmus.net/ch/information/media/details.html?id=510165595310132831)。各点只作现代地名及遗址附近近似定位。
+
+## 三国中后期补编
+
+- 汉中、魏蜀吴建国及夷陵篇以[《三国志》武帝纪](https://zh.wikisource.org/wiki/三國志/卷01)、[文帝纪](https://zh.wikisource.org/wiki/三國志/卷02)、[先主传](https://zh.wikisource.org/wiki/三國志/卷32)、[法正传](https://zh.wikisource.org/wiki/三國志/卷37)、[陈群传](https://zh.wikisource.org/wiki/三國志/卷22)、[陆逊传](https://zh.wikisource.org/wiki/三國志/卷58)等纪传核查。七步诗采用[《世说新语》文学篇](https://zh.wikisource.org/wiki/世說新語/文學)辨析传说。各类军事叙事未把小说单挑等细部写成确证。
+- 白帝托孤、北伐和蜀汉后期执政参考[《三国志》诸葛亮传](https://zh.wikisource.org/wiki/三國志/卷35)、[李严与魏延传](https://zh.wikisource.org/wiki/三國志/卷40)、[蒋琬、费祎、姜维传](https://zh.wikisource.org/wiki/三國志/卷44)等。费祎遇刺在蜀传写郭循，魏纪写郭脩。马谡、魏延结局按各传叙述区分。
+- 魏廷变化和灭蜀参考[《三国志》三少帝纪](https://zh.wikisource.org/wiki/三國志/卷04)、[曹爽传](https://zh.wikisource.org/wiki/三國志/卷09)、[王凌等传](https://zh.wikisource.org/wiki/三國志/卷28)、[《晋书》宣帝纪](https://zh.wikisource.org/wiki/晉書/卷001)及[景帝、文帝纪](https://zh.wikisource.org/wiki/晉書/卷002)等。三次淮南动荡分列，曹髦与曹奂的更替另立事件。泰始元年按传统纪年列265年，并注明公历266年初。
+- 西陵与灭吴分别查[《三国志》陆抗传](https://zh.wikisource.org/wiki/三國志/卷58)、[《晋书》武帝纪](https://zh.wikisource.org/wiki/晉書/卷003)、[羊祜、杜预传](https://zh.wikisource.org/wiki/晉書/卷034)、[王濬传](https://zh.wikisource.org/wiki/晉書/卷042)。区分王濬、王浑所率军队，灭吴事件含279年开始出兵和280年归一。
+- 白帝城及永安采用[重庆市文旅委遗址说明](https://whlyw.cq.gov.cn/zjwl/yzq/cqwlzy/zqwwzy/202405/t20240507_13182414.html)、古绵竹定位参考[德阳市博物馆地名研究](https://deyangmuseum.cn/hdzx/427.html)。其余地名取现代附近区域的近似坐标，图中不复原战线、道路或边疆。
+
+## 两晋与南北朝补编
+
+- 西晋及十六国前期以[《晋书》惠帝纪](https://zh.wikisource.org/wiki/晉書/卷004)、[怀帝愍帝纪](https://zh.wikisource.org/wiki/晉書/卷005)、[八王传](https://zh.wikisource.org/wiki/晉書/卷059)、[刘元海载记](https://zh.wikisource.org/wiki/晉書/卷101)与[刘曜载记](https://zh.wikisource.org/wiki/晉書/卷103)等核查。刘渊的汉和刘曜改称赵的先后、石勒另建赵的年份分别注明。前秦的苻健、苻坚与汉末刘琮、汉赵刘聪使用不同人物 ID。
+- 东晋、前秦及淝水战事参考[《晋书》元帝纪](https://zh.wikisource.org/wiki/晉書/卷006)、[谢安等传](https://zh.wikisource.org/wiki/晉書/卷079)、[刘牢之传](https://zh.wikisource.org/wiki/晉書/卷084)、[苻坚载记](https://zh.wikisource.org/wiki/晉書/卷113)及[后续载记](https://zh.wikisource.org/wiki/晉書/卷114)。兵员总数与前线实到人马分别理解；草木皆兵和风声鹤唳作为史书叙事与后来典故。
+- 南北朝国号与继承核查[《宋书》武帝纪](https://zh.wikisource.org/wiki/宋書/卷1)、[魏书太祖纪](https://zh.wikisource.org/wiki/魏書/卷2)、[世祖纪下](https://zh.wikisource.org/wiki/魏書/卷4下)、[高祖纪下](https://zh.wikisource.org/wiki/魏書/卷7下)、[肃宗纪](https://zh.wikisource.org/wiki/魏書/卷9)及[北齐书神武纪](https://zh.wikisource.org/wiki/北齊書/卷1)、[周书文帝纪](https://zh.wikisource.org/wiki/周書/卷01)、[武帝纪下](https://zh.wikisource.org/wiki/周書/卷06)。六镇动荡与迁都之间的时间间隔、534—535年东西魏分立、550与557年齐周建立分别列明。
+- 侯景之乱和南朝更替参考[《梁书》侯景传](https://zh.wikisource.org/wiki/梁書/卷56)、[陈书高祖纪](https://zh.wikisource.org/wiki/陳書/卷1)、[资治通鉴卷167](https://zh.wikisource.org/wiki/資治通鑑/卷167)。隋代建国与统一的经过参考[隋书高祖纪](https://zh.wikisource.org/wiki/隋書/卷1)、[高祖纪下](https://zh.wikisource.org/wiki/隋書/卷2)等；统一后地方治理继续的事实与灭陈节点分开叙述。
+- 怀朔镇图上定位参考[固阳县人民政府怀朔古城资料](https://www.guyang.gov.cn/mlgy/qyly/y/202508/t20250807_90046.html)。武川等古地名按现代附近区域近似定位。9个政权快照用于同时期主要政治中心的比较，未作为精确疆域图。原文篇卷链接保存在各长文及人物条目。
+
+- 并立政权年表参考[香港教育局《三国两晋南北朝史》教材套](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/references-and-resources/chinese-history/three_kingdoms/11%20Tsing%20Shan%20Monastery.pdf#page=30)和[中国历代纪年表附录](https://dict.revised.moe.edu.tw/appendix.jsp?ID=21&la=1&powerMode=0&ver=4)。成汉以304年李雄称王为政权起点，306年为称帝年；西魏与北周交替采用公历557年口径。
+
+## 五代与宋辽夏金补编
+
+- 五代政权更替参考[《新五代史》庄宗纪](https://zh.wikisource.org/wiki/新五代史/卷04)、[晋本纪](https://zh.wikisource.org/wiki/新五代史/卷08)、[周本纪](https://zh.wikisource.org/wiki/新五代史/卷12)等本纪及世家。契丹源流、开国、后晋战争参考[《辽史》卷1](https://zh.wikisource.org/wiki/遼史/卷1)、[卷3](https://zh.wikisource.org/wiki/遼史/卷3)、[卷4](https://zh.wikisource.org/wiki/遼史/卷4)。明确区分907年契丹首领地位、916年称帝建元和之后国号变化。十国各自起止年参考[中国历代纪年表](https://dict.revised.moe.edu.tw/appendix.jsp?ID=1&la=0&ver=5)，部分政权以受封王爵年份起算，在时间线上另有说明。
+- 北宋建国、统一、宋辽和议及改革参考[《宋史》太祖纪](https://zh.wikisource.org/wiki/宋史/卷001)、[太宗纪](https://zh.wikisource.org/wiki/宋史/卷003)、[范仲淹传](https://zh.wikisource.org/wiki/宋史/卷314)、[王安石传](https://zh.wikisource.org/wiki/宋史/卷327)及[中国社会科学网宋辽夏金史研究](https://cssn.cn/lsx/lsx_zgs/202210/t20221024_5552450.shtml)。澶渊、庆历宋夏和议、绍兴与隆兴和议的财物和名分条件分开说明。
+- 金建国与灭辽参考[《金史》太祖纪](https://zh.wikisource.org/wiki/金史/卷2)、[太宗纪](https://zh.wikisource.org/wiki/金史/卷3)与《辽史》天祚纪。南宋初、岳飞案和宋金对峙结合《宋史》高宗纪、[岳飞传](https://zh.wikisource.org/wiki/宋史/卷365)、[虞允文传](https://zh.wikisource.org/wiki/宋史/卷383)等。首次围城撤军、第二次城陷、靖康十二月等年份口径区分；岳飞遇害按绍兴十一年十二月、公历1142年初书写。
+- 蒙古灭夏金、忽必烈建元与元灭宋以[《元史》太祖纪](https://zh.wikisource.org/wiki/元史/卷001)、[太宗纪](https://zh.wikisource.org/wiki/元史/卷002)、[世祖纪](https://zh.wikisource.org/wiki/元史/卷004)、[伯颜传](https://zh.wikisource.org/wiki/元史/卷127)、[《宋史》二王本纪](https://zh.wikisource.org/wiki/宋史/卷047)以及[中国国家博物馆辽宋夏金元陈列](https://www.chnmuseum.cn/portals/0/web/zt/gudai/detail7.html)等为依据。定大元国号、临安出降、崖山败亡分别记1271、1276、1279年。回回炮、军队规模、蒙哥死因、战役传说等按现有史料的局限叙述。
+- 20篇精读文章、87位新增或扩写传主各有篇卷出处。15组同年政权分布与17期地图使用主要政治中心及现代近似地理定位，未推断完整疆域。部分新增古地名的现代定位仍需结合历史地理研究继续细化。
+
+## 元明与清前期补编
+
+- 元明易代以[《元史》郭守敬传](https://zh.wikisource.org/wiki/元史/卷164)、[《新元史》卷225](https://zh.wikisource.org/wiki/新元史/卷225)、[《明史》太祖纪一](https://zh.wikisource.org/wiki/明史/卷1)、[太祖纪二](https://zh.wikisource.org/wiki/明史/卷2)、徐达常遇春传等为线索。红巾各部的政治组织、鄱阳湖及北伐分开；明建国和元廷北撤也分开记录。
+- 洪武、靖难依[《明史》卷308胡惟庸传](https://zh.wikisource.org/wiki/明史/卷308)、[成祖纪](https://zh.wikisource.org/wiki/明史/卷5)、[卷141齐泰黄子澄方孝孺传](https://zh.wikisource.org/wiki/明史/卷141)等核定。建文帝下落及方孝孺案的流传说法作异文提示。郑和航行与迁都分别参考《明史》郑和传、船队随行见闻及漕运资料。土木堡战事、英宗回归及夺门复位分别记1449、1450、1457。
+- 嘉靖抗倭与万历改革参考[《明史》卷212俞大猷戚继光等传](https://zh.wikisource.org/wiki/明史/卷212)、[卷213张居正传](https://zh.wikisource.org/wiki/明史/卷213)等；海禁、军事防卫、月港通商与赋役制度分段说明。辽东以[卷259杨镐熊廷弼袁崇焕等传](https://zh.wikisource.org/wiki/明史/卷259)及[《清史稿》太祖纪](https://zh.wikisource.org/wiki/清史稿/卷1)等核对。明代杨镐保留独立编号，与隋代秦王杨浩区别。
+- 明清易代参考[《明史》庄烈帝纪](https://zh.wikisource.org/wiki/明史/卷24)、[《清史稿》吴三桂耿精忠尚之信等传](https://zh.wikisource.org/wiki/清史稿/卷474)、[《南明史稿》卷3](https://zh.wikisource.org/wiki/南明史稿/卷003)等文献。正史及后来的史稿均有作者政治立场和材料范围，应与具体行政、军事时间对照。1636年改国号，1644年北京易手，1662年永历政权结束，1681年三藩主要战争结束，1683年澎湖战事与郑氏归降、1684年设台湾府分别记载。
+- 清朝海疆、边疆与财政改革参考[《清史稿》卷224](https://zh.wikisource.org/wiki/清史稿/卷224)、[康熙实录卷110](https://zh.wikisource.org/wiki/清實錄/聖祖仁皇帝實錄/卷之一百十)、[《清史稿》卷295年羹尧传](https://zh.wikisource.org/wiki/清史稿/卷295)、[故宫博物院滋生人丁条目](https://www.dpm.org.cn/lemmas/241567.html)、[人大清史所税制研究](https://iqh.ruc.edu.cn/kxyj/kydt/c5529c15e38f4d01a83a3ec4b6c5739b.htm)。1793年使团根据[故宫博物院马戛尔尼条目](https://www.dpm.org.cn/lemmas/245204.html)及馆刊论文核对热河会见和返程线路，外交礼仪的不同叙述另作提示。
+- 地名定位参考[辽宁文旅萨尔浒遗址](https://whly.ln.gov.cn/whly/wlzt/lnww/zdwwbhdw/69858A11AF304AD3B2FAFDF2A3295DE8/index.shtml)、[济宁市志南旺分水枢纽](https://shandong-chorography.org/database/b8/section/19/article/1361/)及[赫图阿拉古城地理资料](https://www.dili360.com/ch/article/p5350c3d934c5a17.htm)等。郑和航行图沿用项目保存的 Natural Earth 1:50m 公有领域海岸线原始数据，向西南扩展至印度洋；古里、满剌加、忽鲁谟斯等依现代港口附近区域定位。22期地图和13组政权对照以现代近似位置与主要政治中心作参照，未绘制历史精确疆界。部分古战场位置与史料异文仍待深入核查。
+
 ## 学习记录
 
 本地记录使用 v2 键。初次读取会保留 v1 的收藏、阅读设置与最近浏览，旧的自动已读归入曾浏览，保留原键。阅读位置与手动完成分开。复习题 181 道，每轮最多 3 道，间隔采用 1、3、7、14、30 天。秦末与楚汉的 15 道题可回到对应原文，另有 166 道题可回到相关事件。
@@ -62,3 +115,20 @@
 ## 0.6.0 疆域图与藩镇
 
 新增 7 幅外部地图，原图与应用自制的势力示意分开呈现。图源、作者、许可与个别地图的年代问题见[来源和校读说明](assets/suitang/atlas/SOURCES.md)。`src/data/suitang/territories.ts` 管理读图位置与图注，`commands.ts` 管理 7 个观察区域在 6 个年份的状态。灰色表示未作判断。图层与解说以静态资源随客户端发布，SQLite 继续提供篇章、事件与人物检索。
+
+## 晚清变局首轮补编
+
+- 对外战争与条约：以[南京条约](https://zh.wikisource.org/wiki/南京條約)、[虎门条约](https://zh.wikisource.org/wiki/虎門條約)、[中英天津条约](https://zh.wikisource.org/wiki/中英天津條約)、[瑷珲条约](https://zh.wikisource.org/zh-hans/瑷珲条约)、[中英北京条约](https://zh.wikisource.org/wiki/中英北京條約)、[马关条约](https://zh.wikisource.org/zh-hant/中日马关条约)及[辛丑条约](https://zh.wikisource.org/wiki/辛丑條約)分别查核条款和时间。虎门销烟在1839年，第一次战争自1840年开始。瑷珲条约的签订、清廷当时不批准和1860年确认应区分。黄海海战、威海卫战事、马关议约和还辽分别详写。
+- 人物与内部战事参考[清史稿卷369](https://zh.wikisource.org/wiki/清史稿/卷369)、[卷370](https://zh.wikisource.org/wiki/清史稿/卷370)、[卷475](https://zh.wikisource.org/wiki/清史稿/卷475)、[卷412](https://zh.wikisource.org/wiki/清史稿/卷412)、[卷413](https://zh.wikisource.org/wiki/清史稿/卷413)、[卷446](https://zh.wikisource.org/wiki/清史稿/卷446)、[卷454](https://zh.wikisource.org/wiki/清史稿/卷454)、[卷460](https://zh.wikisource.org/wiki/清史稿/卷460)、[卷462](https://zh.wikisource.org/wiki/清史稿/卷462)、[卷463](https://zh.wikisource.org/wiki/清史稿/卷463)等。《清史稿》按未定稿的历史文献使用，其编纂时代和对太平天国、辛亥革命等的立场须与其他记录互证。
+- 清末制度与革命从[故宫戊戌变法相关记录](https://www.dpm.org.cn/court/event/157160.html)、[中国社会科学网清末新政研究](https://www.cssn.cn/lsx/lsx_zgs/202303/t20230314_5607540.shtml)、[国家博物馆四川保路文物说明](https://www.chnmuseum.cn/portals/0/web/zt/fuxing/picture_atc_21.html)、[政协辛亥革命资料](https://www.cppcc.gov.cn/zxww/xinhai100/jlmg/index.shtml)、[退位诏书](https://zh.wikisource.org/wiki/清帝退位詔書)及[临时约法](https://zh.wikisource.org/wiki/中華民國臨時約法)查核。武昌起事首枪叙述存在差异，南京建政、退位、总统交接、约法日期分列。
+- 20期地图标示战场、通商及行政地点，以现代坐标近似定位；10个同年时局对照为不同地区或政策的同期事件，并不表示各栏都是独立政权。图录沿用既有意境插画和复兴之路史料入口。本批未制作新的历史实物照片或精确历史疆界。
+
+## 民国与近代转型首轮补编
+
+民初议会与护国运动参考[民国国会史料综述](https://www.gsrdw.gov.cn/html/2025/lnyj_0218/24683.html)、[上海档案史辛亥展览](https://www.shda.gov.cn/ggfw/wszl/web_xhzsh/fyzq.html)、[蔡锷资料](https://www.mod.gov.cn/2018gfbztlbmb/2018-04/21/content_4810077.htm)。新文化、五四、早期政党及合作参考[国家博物馆《新青年》](https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211208_252809.shtml)、[北大与五四运动](https://news.pku.edu.cn/info/1781/20191.htm)、[一大南湖资料](https://m.ccdi.gov.cn/content/d2/14/10650.html)、[第一次国共合作](https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202103/t20210329_382243.shtml)、[黄埔军校史](https://www.minge.gov.cn/n1/2024/0613/c415698-40255955.html)。纪念日和实际会议开幕日期分列。
+
+抗战部分参考[国博九一八事变展](https://www.chnmuseum.cn/zx/gbxw/202509/t20250918_272757.shtml)、[西安事变张学良手令](https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211207_252694.shtml)、[档案里的中国抗战](https://www.saac.gov.cn/zt/2014-09/03/content_65303.htm)、[南京大屠杀档案选萃](https://www.saac.gov.cn/daj/njdts/zt_njdtx.shtml)、[清华校史馆西南联大](https://xsg.tsinghua.edu.cn/info/1003/3035.htm)。战争阶段、南京受害群体与当时统计材料、内迁线路、两次国共合作分别说明。
+
+战后部分参考[日本正式投降书](https://www.archives.gov/milestone-documents/surrender-of-japan)、[重庆谈判](https://www.cqzx.gov.cn/web/article/1437105720511012864/web/content_1437105720511012864.html)、[三大战役](https://www.safe.gov.cn/shanghai/2021/0812/1582.html)、[全国政协1949年大事记](https://www.cppcc.gov.cn/zxww/2017/12/25/ARTI1514166497981494.shtml)。主日期与后续影响各有上下限；8月15日、9月2日、9月9日分别标注。首轮补编核对主线时间事实、人物与地点关联；并非全量文献校勘。
+
+江桥点以[现泰来县江桥蒙古族镇](https://zh.wikipedia.org/wiki/江桥蒙古族镇)中心附近作现代参照，表示嫩江桥一带战区，不标定具体战壕。保安按今陕西志丹县城定位。

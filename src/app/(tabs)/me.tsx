@@ -15,9 +15,13 @@ import { dayLabel, planReview, ROUND_SIZE } from '../../context/learning';
 import { StorageNotice } from '../../context/StorageNotice';
 import { tableRowCount } from '../../data/tables';
 import { QUIZ_QUESTIONS } from '../../data/quiz';
+import { eventArticles } from '../../data/eventArticles';
 import { CHAPTERS, findLibraryItem, type LibraryItem } from '../../data/shiji';
 
-const CHAPTER_INDEX = new Map(CHAPTERS.map((item) => [item.id, item]));
+function readingItem(id: string) {
+  const item = findLibraryItem(id);
+  return item?.type === 'person' ? undefined : item;
+}
 const FILTERS = ['最近浏览', '在读', '已读'] as const;
 type Filter = (typeof FILTERS)[number];
 const PAGE_SIZE = 4;
@@ -33,7 +37,7 @@ function StudyList({
 }) {
   const colors = useColors();
   const router = useRouter();
-  const { readItems, positions, toggleRead } = useApp();
+  const { readItems, positions, adjustedPositions, toggleRead } = useApp();
   const [limit, setLimit] = useState(PAGE_SIZE);
   if (!items.length)
     return (
@@ -48,6 +52,8 @@ function StudyList({
         const title = item.type === 'person' ? item.name : item.title;
         const done = readItems.includes(item.id);
         const block = positions[item.id];
+        const section = item.type === 'event' && block !== undefined
+          ? eventArticles[item.id.slice(6)]?.sections[block] : undefined;
         const progress =
           item.type === 'chapter' && block !== undefined
             ? item.category === '表'
@@ -62,7 +68,7 @@ function StudyList({
           item.type === 'person'
             ? '人物 · ' + item.role
             : item.type === 'event'
-              ? '事件 · ' + item.era
+              ? '事件 · ' + item.era + (done ? ' · 已读' : section && block !== undefined ? ' · 第 ' + (block + 1) + ' 节' : adjustedPositions.includes(item.id) ? ' · 内容已调整' : '')
               : '卷' + item.number + ' · ' + (done ? '已读' : progress);
         return (
           <View
@@ -75,15 +81,18 @@ function StudyList({
             <Pressable
               accessibilityRole="button"
               accessibilityLabel={title + '，' + label}
-              onPress={() => router.push({ pathname: '/detail/[id]', params: { id: item.id } })}
+              onPress={() => router.push({ pathname: '/detail/[id]', params: { id: item.id, ...(section && !done ? { section: String(block) } : {}) } })}
               style={s.itemLink}
             >
               <Text style={[s.caption, { color: colors.muted }]}>{label}</Text>
               <Text style={[s.name, { color: colors.ink }]}>{title}</Text>
+              {section && !done && (
+                <Text style={[s.caption, { color: colors.muted }]}>{section.title}</Text>
+              )}
             </Pressable>
             {favorites ? (
               <FavoriteButton id={item.id} />
-            ) : item.type === 'chapter' ? (
+            ) : item.type !== 'person' ? (
               <Pressable
                 accessibilityRole="button"
                 accessibilityLabel={title + (done ? '，取消已读' : '，标为已读')}
@@ -180,6 +189,8 @@ export default function MeScreen() {
     readItems,
     recentItems,
     positions,
+    adjustedPositions,
+    clearRecent,
     fontScale,
     darkMode,
     setDarkMode,
@@ -187,6 +198,7 @@ export default function MeScreen() {
     storageError,
   } = useApp();
   const [filter, setFilter] = useState<Filter>('最近浏览');
+  const [confirmClear, setConfirmClear] = useState(false);
   const favoriteItems = favorites
     .slice()
     .reverse()
@@ -196,21 +208,22 @@ export default function MeScreen() {
   const completed = readItems
     .slice()
     .reverse()
-    .map((id) => CHAPTER_INDEX.get(id))
+    .map(readingItem)
     .filter((item) => item !== undefined);
-  const reading = [...new Set([...recentItems, ...Object.keys(positions)])]
-    .filter((id) => positions[id] !== undefined && !readItems.includes(id))
-    .map((id) => CHAPTER_INDEX.get(id))
+  const readVolumes = completed.filter(item => item.type === 'chapter').length;
+  const reading = [...new Set([...recentItems, ...Object.keys(positions), ...adjustedPositions])]
+    .filter((id) => (positions[id] !== undefined || adjustedPositions.includes(id)) && !readItems.includes(id))
+    .map(readingItem)
     .filter((item) => item !== undefined);
   const list = { 最近浏览: history, 在读: reading, 已读: completed }[filter];
   const empty = {
     最近浏览: '打开人物、事件或篇目后，可以从这里返回。',
-    在读: '篇目留有阅读位置后，可以在这里接着读。',
-    已读: '手动标为已读的篇目会收在这里。',
+    在读: '切换事件小节或阅读古文后，可以在这里接着读。',
+    已读: '手动标为已读的事件和篇目会收在这里。',
   }[filter];
   const stats = [
-    { label: '在读篇目', count: reading.length, tone: colors.green },
-    { label: '已读篇目', count: completed.length, tone: colors.ink },
+    { label: '正在读', count: reading.length, tone: colors.green },
+    { label: '已读完', count: completed.length, tone: colors.ink },
     { label: '收藏条目', count: favoriteItems.length, tone: colors.accent },
   ];
   return (
@@ -236,12 +249,12 @@ export default function MeScreen() {
           <View
             style={[
               s.fill,
-              { backgroundColor: colors.green, width: `${(100 * completed.length) / CHAPTERS.length}%` },
+              { backgroundColor: colors.green, width: `${(100 * readVolumes) / CHAPTERS.length}%` },
             ]}
           />
         </View>
         <Text style={[s.caption, { color: colors.muted }]}>
-          《史记》已读 {completed.length} / {CHAPTERS.length} 篇 · 手动标记后计入
+          《史记》已读 {readVolumes} / {CHAPTERS.length} 篇 · 手动标记后计入
         </Text>
       </Card>
       <ReviewCard />
@@ -261,6 +274,13 @@ export default function MeScreen() {
           </Pressable>
         ))}
       </View>
+      {filter === '最近浏览' && history.length > 0 && (confirmClear ? <Card style={{ gap: 10 }}>
+        <Text style={{ color: colors.ink, lineHeight: 24 }}>仅清除最近浏览。收藏、已读、阅读位置和答题记录会保留。</Text>
+        <View style={{ flexDirection: 'row', gap: 20 }}>
+          <Pressable accessibilityRole="button" onPress={() => setConfirmClear(false)} style={{ minHeight: 44, justifyContent: 'center' }}><Text style={{ color: colors.green }}>取消</Text></Pressable>
+          <Pressable accessibilityRole="button" onPress={() => { clearRecent(); setConfirmClear(false); }} style={{ minHeight: 44, justifyContent: 'center' }}><Text style={{ color: colors.accent, fontWeight: '700' }}>确认清除</Text></Pressable>
+        </View>
+      </Card> : <Pressable accessibilityRole="button" onPress={() => setConfirmClear(true)} style={{ minHeight: 44, justifyContent: 'center', alignSelf: 'flex-end' }}><Text style={{ color: colors.accent }}>清除最近浏览</Text></Pressable>)}
       <StudyList key={filter} items={list} empty={empty} />
       <SectionHeading title="我的收藏" note={favoriteItems.length + ' 条'} />
       <StudyList items={favoriteItems} favorites empty="轻点书签，把想再看的事件、人物和篇目留在这里。" />

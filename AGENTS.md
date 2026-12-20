@@ -1,41 +1,16 @@
-This is an Expo/React Native mobile application. Prioritize mobile-first patterns, performance, and cross-platform compatibility.
+# 观史
 
-## Expo has changed — do not trust your training data
+## 目标
+让普通读者在手机上理解一段历史的前因、关键选择与影响，并能沿人物、地理和史书继续查阅。沿用中文界面、简约国风和离线阅读。项目与缓存优先放在 G 盘。
 
-Expo ships breaking changes every SDK release. APIs you remember are likely renamed, moved, or removed. Before writing any code that touches an Expo, EAS, or React Native API:
+## 交付
+按当前任务交付可运行的改动和可复查的结果。编辑内容时，维护原有条目 ID 和双向关联，保留收藏、阅读位置与既有改动。源码在 src/，Expo Router 页面在 src/app/，数据入口为 src/data/shiji.ts。更新数据后重建 assets/library.db。选题进度见 docs/history-roadmap.md。
 
-1. Read the major version of the `expo` package in `package.json`.
-2. Fetch the matching versioned docs: `https://docs.expo.dev/versions/v<major>.0.0/`
-3. For anything else, fetch https://docs.expo.dev/llms.txt — an index of all Expo docs with corrections to common LLM misconceptions. Follow its links to the specific page you need; never answer from memory.
+## 验收
+- 史实有可追溯依据。区分纪年口径、约年、传说与史料分歧。图片注明性质。导读问题有对应解说，选译能定位原文，明确区分选译与全译。古文默认折叠，明确查原文时直达目标。
+- 代码或数据变动运行 `npm run verify`，涵盖资料校验、类型检查、Lint 和离线库重建。按失败原因修复复验。纯文档按链接、命令和数据核对。
+- 界面变动通过 `.\start.ps1 web` 或已有预览服务，在手机宽度实测受影响的阅读路径、返回和布局。报告测试范围，区分浏览器模拟与真机。
+- 涉及新依赖或不确定的 Expo 接口时，核对 package.json 对应的 SDK 文档，使用 Expo 兼容的安装方式。原生配置通过应用配置和插件维护。
 
-## Commands
-
-Use `bunx` instead of `npx` if the project uses bun (`bun.lock` present).
-
-```bash
-npx expo install <package>  # ALWAYS use instead of npm/yarn/pnpm/bun add — resolves SDK-compatible versions
-npx expo start              # start the dev server
-npx expo lint               # lint
-npx tsc --noEmit            # typecheck
-npx expo-doctor             # diagnose dependency and config issues
-npx expo install --fix      # fix incompatible package versions
-```
-
-Run lint and typecheck before declaring any task done.
-
-## Navigation & Routing
-
-- Use **Expo Router** for all navigation. Routes live in `src/app/` — every file there is a screen, `_layout.tsx` files define navigators. Keep non-route code (components, hooks, utils) outside `src/app/`.
-- Import `Link`, `router`, and `useLocalSearchParams` from `expo-router`.
-- Docs: https://docs.expo.dev/router/introduction.md
-
-## Building with EAS
-
-Use EAS to build, sign, and submit the app in the cloud (`eas build`, `eas submit`) and to ship over-the-air updates (`eas update`) — no local Xcode or Android Studio required. Run EAS CLI as `bunx eas-cli <command>` in Bun projects, or `npx eas-cli@latest <command>` otherwise; substitute that for bare `eas` in docs examples.
-Docs: https://docs.expo.dev/eas/index.md
-
-## Rules
-
-- If `ios/` and `android/` directories do not exist, they are generated (Continuous Native Generation). Never create or edit them by hand — configure native behavior in `app.json` and config plugins.
-- Expo Go only includes its bundled native modules. After adding a library with native code, the app needs a development build: `npx expo run:ios|android` locally, or `eas build --profile development`.
-- Prefer recommended Expo modules over third-party libraries, and check your available skills before adding dependencies. Docs: https://docs.expo.dev/versions/latest/index.md
+## 任务简表
+目标写明哪个读者在什么场景遇到什么问题。交付说明改完能做什么。验收给出可复现的路径、期望结果和重要例外。已有上下文明确时直接执行。

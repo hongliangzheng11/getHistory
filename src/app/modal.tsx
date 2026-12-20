@@ -1,3 +1,4 @@
+import { selectionLabel } from '../data/readingGuides';
 import { UNITS } from '../data/units';
 import { Link, useRouter } from 'expo-router';
 import { CHAPTERS, PEOPLE, EVENTS } from '../data/shiji';
@@ -43,7 +44,8 @@ export default function AboutScreen() {
         <Text style={[styles.body, { color: colors.muted }]}>
           已为 {CHAPTERS.filter((v) => v.passages.length).length} 卷中的{' '}
           {CHAPTERS.reduce((n, v) => n + v.passages.length, 0)}{' '}
-          处选段撰写白话释义。原文按点校本保留，尚未逐字校勘。
+          处选段撰写白话释义。其中 {CHAPTERS.filter(v => selectionLabel(v) === '篇首选句').length} 卷仅译篇首短句。
+          在“读史”中选“多处选译”，可查看有两处及以上选译的篇目。原文按点校本保留，尚未逐字校勘。
         </Text>
       </Card>
       <View style={styles.spacer} />

@@ -9,6 +9,7 @@ import {
   StyleSheet,
   Image,
   PanResponder,
+  Platform,
   type ImageSourcePropType,
 } from 'react-native';
 import { useColors } from './AppUI';
@@ -195,7 +196,8 @@ function MapReader({ plate: p, onLocate }: { plate: (typeof plates)[number] } & 
             maxWidth: Math.max(180, (window.height - 268) * aspect),
             overflow: 'hidden',
             aspectRatio: aspect,
-            touchAction: camera.z > 1 ? 'none' : 'auto',
+            // Web uses the CSS touch-action property; native uses PanResponder.
+            ...(Platform.OS === 'web' ? { touchAction: camera.z > 1 ? 'none' : 'auto' } : {}),
           }}
         >
           {width > 0 && (

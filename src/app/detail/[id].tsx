@@ -1,4 +1,6 @@
 import { OriginalFold } from '../../components/OriginalFold';
+import { EventArticle } from '../../components/EventArticle';
+import { eventArticles } from '../../data/eventArticles';
 import { LongBiography, SpringContext } from '../../components/Spring';
 import { springById } from '../../data/spring';
 import { topicStudies } from '../../data/topics/studies';
@@ -13,7 +15,7 @@ import { names } from '../../data/suitang/family';
 import { TangContext } from '../../components/SuiTang';
 import { UNITS, unitHref } from '../../data/units';
 import { Link, useLocalSearchParams } from 'expo-router';
-import React, { useEffect } from 'react';
+import React, { useEffect, useRef } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { SectionHeading, Tag, useColors } from '../../components/AppUI';
@@ -25,7 +27,10 @@ import { QUIZ_QUESTIONS } from '../../data/quiz';
 import { findLibraryItem, nameOf, relatedPassages, type Event, type Person } from '../../data/shiji';
 import { RelationshipTree } from '../../components/UnitGuide';
 
-function Profile({ item }: { item: Person | Event }) {
+import type { EventTarget } from '../../data/search';
+
+function Profile({ item, target }: { item: Person | Event; target: EventTarget }) {
+  const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const c = useColors();
   const { fontScale } = useApp();
   const person = item.type === 'person' ? item : null;
@@ -41,9 +46,9 @@ function Profile({ item }: { item: Person | Event }) {
   const units = UNITS.filter(
     (u) => u.eventIds.includes(item.id) || person?.eventIds.some((e) => u.eventIds.includes(e)),
   );
-  const reviewTopic = QUIZ_QUESTIONS.find((q) => q.relatedId === item.id || q.topics.includes(item.id))?.unit;
+  const reviewTopic = person ? undefined : QUIZ_QUESTIONS.find((q) => q.relatedId === item.id || q.topics.includes(item.id))?.unit ?? 'chu';
   return (
-    <ScrollView contentContainerStyle={s.content}>
+    <ScrollView ref={scroll} contentContainerStyle={s.content}>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 9, flexWrap: 'wrap' }}>
         <Tag tone="accent">{person?.role ?? '事件'}</Tag>
         <Text style={[s.note, { color: c.accent, flexShrink: 1 }]}>
@@ -57,7 +62,7 @@ function Profile({ item }: { item: Person | Event }) {
           {[...new Set([person.courtesy, ...(person.aliases ?? [])].filter(Boolean))].join('　·　')}
         </Text>
       )}
-      {!springById.has(item.id) && <Text style={[body, { color: c.muted }]}>{item.summary}</Text>}
+      {!eventArticles[key] && !springById.has(item.id) && <Text style={[body, { color: c.muted }]}>{item.summary}</Text>}
       {territoryLinks[key] && (
         <Link
           push
@@ -116,7 +121,8 @@ function Profile({ item }: { item: Person | Event }) {
               在{u.title}地名图中查看　›
             </Link>
           ))}
-      {event && (
+      {event && eventArticles[key] && <EventArticle key={key} eventId={key} target={target} scrollTo={y => scroll.current?.scrollTo({ y, animated: false })} />}
+      {event && !eventArticles[key] && (
         <>
           <SectionHeading title="发生背景" />
           <Text selectable style={body}>
@@ -218,7 +224,7 @@ function Profile({ item }: { item: Person | Event }) {
               </Text>
             </View>
           ))}
-      {!springById.has(item.id) && !/对读|下方|史料线索|相关记载见|资料|参考/.test(item.readingNote) && (
+      {!!item.readingNote && !eventArticles[key]?.outlineOnly && key !== 'anshi-rebellion' && !springById.has(item.id) && !/对读|下方|史料线索|相关记载见|资料|参考/.test(item.readingNote) && (
         <Text style={[s.note, { color: c.muted, marginTop: 14 }]}>{item.readingNote}</Text>
       )}
       {!!event?.dateConfidence && (
@@ -242,7 +248,17 @@ function Profile({ item }: { item: Person | Event }) {
       {!!evidence.length && (
         <>
           <SectionHeading title="白话释义" note={evidence.length + ' 处选段'} />
-          {evidence.map(({ chapter, passage, index }) => (
+          {evidence.map(({ chapter, passage, index }, order) => evidence.length > 2 && order > 0 ? (
+            <Link
+              key={chapter.id + ':' + index}
+              href={{ pathname: '/detail/[id]', params: { id: chapter.id, translation: String(index) } }}
+              asChild
+            >
+              <Pressable style={StyleSheet.flatten([s.action, { backgroundColor: c.paper }])}>
+                <Text style={{ color: c.green, lineHeight: 23, fontSize: 15 * fontScale }}>卷 {chapter.number} · {passage.heading}　›</Text>
+              </Pressable>
+            </Link>
+          ) : (
             <Translation key={chapter.id + ':' + index} passage={passage} chapter={chapter} />
           ))}
         </>
@@ -250,7 +266,7 @@ function Profile({ item }: { item: Person | Event }) {
       {canReview && (
         <Link
           asChild
-          href={{ pathname: '/review', params: { relatedId: item.id, topic: reviewTopic ?? 'chu' } }}
+          href={{ pathname: '/review', params: { relatedId: item.id, ...(reviewTopic ? { topic: reviewTopic } : {}) } }}
         >
           <Pressable style={StyleSheet.flatten([s.action, { backgroundColor: c.ink }])}>
             <Text style={{ color: c.paper, fontWeight: '700' }}>复习相关内容　→</Text>
@@ -262,7 +278,7 @@ function Profile({ item }: { item: Person | Event }) {
 }
 
 export default function DetailScreen() {
-  const params = useLocalSearchParams<{ id: string } & ReaderTarget>();
+  const params = useLocalSearchParams<{ id: string } & ReaderTarget & EventTarget>();
   const item = findLibraryItem(params.id);
   const c = useColors();
   const { recordVisit } = useApp();
@@ -279,7 +295,7 @@ export default function DetailScreen() {
       ) : item.type === 'chapter' ? (
         <ChapterReader key={JSON.stringify(params)} chapter={item} target={params} />
       ) : (
-        <Profile key={item.id} item={item} />
+        <Profile key={JSON.stringify(params)} item={item} target={params} />
       )}
     </SafeAreaView>
   );

@@ -37,8 +37,10 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "lint": "expo lint",
+    "verify": "npm test && tsc --noEmit && npm run lint && npm run library",
     "library": "node scripts/build-library.cjs",
-    "test": "node scripts/check-learning.cjs && node scripts/check-topics.cjs"
+    "test:web": "node scripts/check-web.cjs",
+    "test": "node scripts/check-learning.cjs && node scripts/check-topics.cjs && node scripts/check-event-articles.cjs"
   },
   "private": true
 }

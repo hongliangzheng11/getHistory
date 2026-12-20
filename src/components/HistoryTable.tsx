@@ -3,35 +3,29 @@ import React, { useMemo, useState } from 'react';
 import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { useApp } from '../context/AppContext';
 import { matchRange } from '../data/normalize';
-import { getTable, tableFieldText, tableMatches } from '../data/tables';
+import { getTable, tableFieldText, tableMatches, tableSelection, type TableSelection } from '../data/tables';
 import { SectionHeading, useColors } from './AppUI';
 
-type Props = { volume: number; initialQuery?: string; initialRow?: number; onJump?: (index: number) => void };
+type Props = { volume: number; selection: TableSelection; onSelect: (selection: TableSelection) => void };
 
-export function HistoryTable(props: Props) {
-  return <Reader key={props.volume + ':' + (props.initialQuery ?? '')} {...props} />;
-}
-
-function Reader({ volume, initialQuery = '', initialRow = 0, onJump }: Props) {
+export function HistoryTable({ volume, selection, onSelect }: Props) {
   const colors = useColors();
   const { fontScale } = useApp();
   const table = getTable(volume);
-  const [query, setQuery] = useState(initialQuery);
-  const [position, setPosition] = useState(() => (!initialQuery && table?.rows[initialRow] ? initialRow : 0));
+  const { query, row: sourceRow } = selection;
   const [jump, setJump] = useState<string | null>(null);
   const matches = useMemo(() => tableMatches(volume, query), [volume, query]);
   if (!table) return null;
+  const position = sourceRow === undefined ? -1 : matches.indexOf(table.rows[sourceRow]);
   const row = matches[position];
   const jumpValid = Number(jump) >= 1 && Number(jump) <= matches.length;
   const change = (value: string) => {
-    setQuery(value);
-    setPosition(0);
+    onSelect(tableSelection(volume, value));
     setJump(null);
   };
   const goto = (index: number) => {
     const source = table.rows.indexOf(matches[index]);
-    if (source >= 0) onJump?.(source);
-    setPosition(index);
+    if (source >= 0) onSelect({ query, row: source });
     setJump(null);
   };
   const byYear = table.rows[0].fields[0][0] === '公元前';
@@ -71,10 +65,8 @@ function Reader({ volume, initialQuery = '', initialRow = 0, onJump }: Props) {
           />
           {query
             ? press('清除', () => {
-                const index = row ? table.rows.indexOf(row) : 0;
-                change('');
-                setPosition(index);
-                onJump?.(index);
+                onSelect(tableSelection(volume, '', sourceRow));
+                setJump(null);
               })
             : null}
         </View>
