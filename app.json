@@ -43,7 +43,8 @@
         }
       ],
       "expo-sqlite",
-      "expo-asset"
+      "expo-asset",
+      "./plugins/withWindowsCmakePathLimit"
     ],
     "experiments": {
       "typedRoutes": true

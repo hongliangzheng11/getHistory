@@ -12,7 +12,7 @@
 
 Android 应用包名为 app.visualshiji.mobile，版本 0.9.0（versionCode 9）。发布构建将 JavaScript、图片、历史正文和 assets/library.db 一起打入 APK。首次启动及离线阅读、收藏、古文搜索无需运行 Metro 或连接服务器。外部史料链接需要网络。
 
-由源码构建时先安装项目依赖、运行 npm run verify，再用 npx expo prebuild --platform android --no-install 生成原生工程，在 android 目录运行 gradlew :app:assembleRelease（Windows 使用 gradlew.bat）。Java、Android SDK、NDK、构建工具版本以生成工程和 React Native 版本目录为准。发布 APK 使用项目专用密钥签名，私钥与密码仅在本地安全保存。安装包可通过手机文件管理器打开安装。
+由源码构建时先安装项目依赖、运行 npm run verify，再用 npx expo prebuild --platform android --no-install 生成原生工程，在 android 目录运行 gradlew :app:assembleRelease（Windows 使用 gradlew.bat）。Java、Android SDK、NDK、构建工具版本以生成工程和 React Native 版本目录为准。发包前须用项目专用发布密钥签名：可配置 Gradle 的 release 签名，或在构建后使用 Android SDK 的 apksigner 重新签名。未配置 release 签名的默认生成工程可能使用调试证书，不要直接分发。用 apksigner verify --print-certs 核对最终 APK 的证书指纹；如果发过旧版，也须与旧版证书比对。私钥与密码仅在本地安全保存。安装包可通过手机文件管理器打开安装。
 
 ## 读史
 
