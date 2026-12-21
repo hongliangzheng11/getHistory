@@ -1,3 +1,5 @@
+import { lateTangSnapshots } from '../data/suitang/lateSnapshots';
+import { warTangSnapshots } from '../data/suitang/warSnapshots';
 import { midTangSnapshots } from '../data/suitang/midSnapshots';
 import { topicStudies } from '../data/topics/studies';
 import { earlyTangSnapshots } from '../data/suitang/earlySnapshots';
@@ -379,6 +381,22 @@ function People() {
               guoziyi: '郭子仪',
               'li-bai': '李白',
               'du-fu': '杜甫',
+              'ge-shuhan': '哥舒翰',
+              'yan-zhenqing': '颜真卿',
+              'li-guangbi': '李光弼',
+              'pugu-huaien': '仆固怀恩',
+              'liu-yan': '刘晏',
+              'yang-yan': '杨炎',
+              'li-sheng': '李晟',
+              'wei-gao': '韦皋',
+              'liu-zongyuan': '柳宗元',
+              'bai-juyi': '白居易',
+              'pei-du': '裴度',
+              'li-su': '李愬',
+              'li-deyu': '李德裕',
+              'zhang-yichao': '张议潮',
+              'huang-chao': '黄巢',
+              'li-keyong': '李克用',
             }).map(([id, name]) => (
               <Link key={id} href={toItem('person-' + id)} asChild>
                 <Pressable style={{ width: '25%', padding: 3 }}>
@@ -671,6 +689,8 @@ export function SuiTangGuide({
               )}
               {!focus && <DivisionComparison snapshots={earlyTangSnapshots} title="隋唐早期同年时局" description="581—645年 · 同时查看主要政治中心与战线" yearLabel="时局年份" />}
               {!focus && <DivisionComparison snapshots={midTangSnapshots} title="高宗至天宝同年时局" description="649—754年 · 对照宫廷、边疆与文化交流" yearLabel="时局年份" />}
+              {!focus && <DivisionComparison snapshots={warTangSnapshots} title="安史至中唐同年时局" description="755—794年 · 同看两京、地方军镇、财赋与西南外交" yearLabel="时局年份" />}
+              {!focus && <DivisionComparison snapshots={lateTangSnapshots} title="元和至唐末同年时局" description="805—907年 · 中央政务、边地与地方势力变化" yearLabel="时局年份" />}
               <SectionHeading title="十二阶段" note="点开查看事件" />
               <StageList key={focus ?? 'start'} start={focus} />
               <SectionHeading title="时代交接" />

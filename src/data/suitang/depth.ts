@@ -1,7 +1,9 @@
-import { tangDetailsById } from './midDetails';
+import { tangDetailsById } from './details';
 
 const xuanwu = tangDetailsById.get('xuanwu')!;
 const wuZhou = tangDetailsById.get('wu-zhou')!;
+const huangRise = tangDetailsById.get('huang-rise')!;
+const huangCapital = tangDetailsById.get('huang-capital')!;
 // The same text feeds event detail, local search and the SQLite build.
 type Essay = {
   background: string;
@@ -46,36 +48,19 @@ export const essays: Record<string, Essay> = {
     refs: ['t9', 't10', 't11', 't120', 't200上', 't141'],
   },
   'huang-rise': {
-    background:
-      '晚唐朝廷要供养军队，地方还要维持赋税和盐利。关东一带连年水旱，流民增多，许多家庭失去稳定生计。过往平定庞勋之乱已暴露出军队调度和供饷的问题。王仙芝、黄巢等人有贩盐经历，能够借助既有的人际联系聚集队伍。',
-    course: [
-      '874年前后，王仙芝在长垣一带起事。875年，曹州冤句人黄巢也聚众响应。两支队伍时而会合，时而分开，在河南、山东及淮河流域辗转，各地官军难以同时堵截。',
-      '起事者攻击州县，征取物资，吸收流民。官府既调兵围剿，也试图以授官换取解散。地方守军更关心本境能否保住，跨州追击常在交界处中断。',
-      '在蕲州，王仙芝一度准备接受朝廷授官。黄巢等人反对，担心少数首领得官后，其余人的去向没有着落。招安未成，两支队伍分开行动。',
-      '此后双方又有联络。王仙芝派人接洽归降，来使却被唐军将领当作俘虏处置。谈判前景破灭后，王仙芝再次同官军交战。',
-      '878年，王仙芝在黄梅一带失败身亡。尚让等率余部与黄巢会合，黄巢被推为首领。原先分散的起事力量由此有了新的领导中心。',
-    ],
-    turn: '蕲州招安暴露出首领和普通参与者的利益差别。王仙芝死后，队伍仍能重组，说明这场动乱已经超出了个别首领的去留。',
-    outcome:
-      '黄巢随后率军渡江南下，进入福建、广东，879年攻入广州，继而北返。此后的重点从流动作战转向争夺两京和建立政权。沿途人口伤亡和城市破坏，也是理解这场动乱不可忽视的一面。',
-    question:
-      '从蕲州招安到黄梅兵败，唐廷采取了哪些不同手段？接着读黄巢进入长安，看看占有城市后又出现了哪些困难。',
+    background: huangRise.background,
+    course: huangRise.course,
+    outcome: huangRise.outcome,
+    turn: huangRise.study.turn,
+    question: huangRise.study.question,
     refs: ['t19下', 't200下', 'z252', 'z253'],
   },
   'huang-capital': {
-    background:
-      '黄巢占领广州后，军中疫病和补给压力加重。队伍转向北方，沿湘江、长江流域辗转，重新进入江淮。各地军镇保存实力、调度不一，朝廷迟迟未能建立稳定的防线。',
-    course: [
-      '880年，黄巢军渡过长江、淮河，进入洛阳，向西进逼潼关。守关军队仓促集结，粮饷和装备不足，关防很快崩溃。',
-      '唐僖宗离开长安，辗转入蜀。按唐历广明元年十二月，黄巢进入长安，换算到公历已是881年初。他建立大齐政权，任命官员，试图接管原有的都城。',
-      '长安需要从外地持续输入粮食。唐军从外围反攻，大齐难以稳住交通和税源。城池易手、报复杀戮与饥荒接连发生，长安居民付出沉重代价。',
-      '882年，黄巢部将朱温在同州降唐，被赐名全忠。随后沙陀首领李克用率部入援，唐军对关中的压力不断加强。',
-      '883年，黄巢放弃长安，转向河南。次年围攻陈州失败，东撤途中败亡。僖宗直到885年才返回长安。',
-    ],
-    turn: '占据宫城可以宣布改朝换代，却不能保证城外有稳定的粮道。朱温倒戈和李克用入援又改变了双方的兵力对比。',
-    outcome:
-      '唐廷收回都城，却更加依赖带兵入援的地方势力。朱温在汴州、李克用在太原逐渐形成相互竞争的军政集团。二十多年后，朱温取代唐朝。',
-    question: '安史之乱和黄巢起义中，皇帝都曾离开长安。比较两次收复都城后，朝廷依靠的是哪些力量。',
+    background: huangCapital.background,
+    course: huangCapital.course,
+    outcome: huangCapital.outcome,
+    turn: huangCapital.study.turn,
+    question: huangCapital.study.question,
     refs: ['t19下', 't200下', 't182'],
   },
 };

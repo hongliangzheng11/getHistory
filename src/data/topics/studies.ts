@@ -1,4 +1,5 @@
-import { tangDetailEntries } from '../suitang/midDetails';
+import { essays } from '../suitang/depth';
+import { tangDetailEntries } from '../suitang/details';
 import { ancientEntries } from '../ancientEntries';
 import { republicEntries } from '../republicEntries';
 import { lateQingEntries } from '../lateQingEntries';
@@ -284,6 +285,7 @@ const rows: [string, string, string, string, string?][] = [
 export const topicStudies: Record<string, Study> = Object.fromEntries(
   [
     ...rows.map(([id, turn, impact, question, focus]) => [id, { turn, impact, question, focus }]),
+    ['anshi-rebellion', { turn: essays['anshi-rebellion'].turn, impact: essays['anshi-rebellion'].outcome, question: '为什么757年已收复两京，安史之乱却到763年才结束？', focus: '过程与关键选择' }],
     ...threeLaterEntries.map(entry => [entry.id, entry.study]),
     ...divisionEntries.map(entry => [entry.id, entry.study]),
     ...songEntries.map(entry => [entry.id, entry.study]),

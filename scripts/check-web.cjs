@@ -6,6 +6,10 @@ const ts = require('typescript');
 require.extensions['.ts'] = (m,f) => m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:1,esModuleInterop:true}}).outputText,f);
 const { sections: tangSections } = require('../src/data/suitang/stages.ts');
 const { topicStudies } = require('../src/data/topics/studies.ts');
+const { lateTangFrames } = require('../src/data/suitang/lateAtlas.ts');
+const { lateTangSnapshots } = require('../src/data/suitang/lateSnapshots.ts');
+const { warTangFrames } = require('../src/data/suitang/warAtlas.ts');
+const { warTangSnapshots } = require('../src/data/suitang/warSnapshots.ts');
 const { midTangFrames } = require('../src/data/suitang/midAtlas.ts');
 const { midTangSnapshots } = require('../src/data/suitang/midSnapshots.ts');
 const { earlyTangFrames } = require('../src/data/suitang/earlyAtlas.ts');
@@ -278,7 +282,7 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     await back();
     await page.waitForURL('**/detail/event-shang-yang**');
     await capture('states-shangyang-reading');
-    for (const stage of tangSections.slice(0, 7)) {
+    for (const stage of tangSections) {
       await go('unit?topic=tang&chapter=' + stage.keys[0]);
       for (const slug of stage.keys) {
         const study = topicStudies[slug];
@@ -301,10 +305,20 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
       await button('时局年份 ' + snapshot.year).click();
       await see(snapshot.note);
     }
+    await button('安史至中唐同年时局').click();
+    for (const snapshot of warTangSnapshots) {
+      await button('时局年份 ' + snapshot.year).click();
+      await see(snapshot.note);
+    }
+    await button('元和至唐末同年时局').click();
+    for (const snapshot of lateTangSnapshots) {
+      await button('时局年份 ' + snapshot.year).click();
+      await see(snapshot.note);
+    }
     await go('unit?topic=tang&view=early-map');
-    for (const frame of [...earlyTangFrames, ...midTangFrames]) {
+    for (const frame of [...earlyTangFrames, ...midTangFrames, ...warTangFrames, ...lateTangFrames]) {
       const year = Number.parseInt(frame.date, 10);
-      await button('地图分期 ' + (year < 604 ? '开皇' : year < 618 ? '大业' : year < 627 ? '武德' : year < 649 ? '贞观' : year < 705 ? '高宗武周' : year < 742 ? '复唐开元' : '天宝')).click();
+      await button('地图分期 ' + (year < 604 ? '开皇' : year < 618 ? '大业' : year < 627 ? '武德' : year < 649 ? '贞观' : year < 705 ? '高宗武周' : year < 742 ? '复唐开元' : year < 755 ? '天宝' : year < 763 ? '安史之乱' : year < 805 ? '军镇财赋' : year < 820 ? '永贞元和' : year < 859 ? '晚唐朝局' : '唐末易代')).click();
       await button(frame.date + ' ' + frame.title).click();
       await see(frame.note);
       for (const [name,,note] of frame.spots) {
@@ -334,13 +348,48 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     await see('薛仁贵');
     await back();
     await page.waitForURL('**/detail/event-goguryeo-end**');
+    await go('detail/event-anshi-rebellion');
+    await see('两京之外的抵抗与民生');
+    await page.getByRole('button', { name: /查看事件顺序/ }).click();
+    await tap('唐军收复长安、洛阳　›');
+    await page.waitForURL('**/detail/event-capitals**');
+    await page.getByRole('link', { name: /查看安史至中唐地名图/ }).click();
+    await see('中文事件地名图');
+    await see(/唐军从凤翔方向向京城推进/);
+    await back();
+    await page.getByRole('button', { name: /查看事件顺序/ }).click();
+    await page.getByRole('link', { name: /读传记 · 李嗣业/ }).click();
+    await page.waitForURL('**/detail/person-li-siye**');
+    await see('李嗣业');
+    await back();
+    await page.waitForURL('**/detail/event-capitals**');
+    await go('detail/event-huaixi');
+    await page.getByRole('link', { name: /查看中晚唐地名图/ }).click();
+    await see('中文事件地名图');
+    await see(/唐军从外围牵制淮西主力/);
+    await back();
+    await page.getByRole('button', { name: /查看事件顺序/ }).click();
+    await page.getByRole('link', { name: /读传记 · 李祐/ }).click();
+    await page.waitForURL('**/detail/person-li-you-huaixi**');
+    await see('李祐');
+    await back();
+    await page.waitForURL('**/detail/event-huaixi**');
+    await go('detail/event-diamond');
+    await see('实物能证明什么');
+    await page.getByRole('button', { name: /查看事件顺序/ }).click();
+    await page.getByRole('link', { name: /读传记 · 王玠/ }).click();
+    await page.waitForURL('**/detail/person-wang-jie**');
     await go('search');
+    await fill('朱邪赤心');
+    await see('李国昌');
+    await fill('颜鲁公');
+    await see('颜真卿');
     await fill('上官婉儿');
     await see('上官婉儿');
     await fill('禄东赞');
     await see('禄东赞');
     assert.deepEqual(errors, []);
-    console.log('Web regression passed: core repairs, modern and ancient 116 guide entries, 109 maps, 21 Tang snapshots, biography return paths.');
+    console.log('Web regression passed: core repairs, modern and ancient 147 guide entries, 143 maps, 47 Tang snapshots, biography return paths.');
     await context.close();
   } finally {
     await browser.close();

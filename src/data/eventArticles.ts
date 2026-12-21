@@ -1,4 +1,4 @@
-import { tangDetailEntries } from './suitang/midDetails';
+import { tangDetailEntries } from './suitang/details';
 import { ancientEntries } from './ancientEntries';
 import { earlyArticles } from './earlyArticles';
 import { annotatedArticles } from './annotatedArticles';

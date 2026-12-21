@@ -1,12 +1,18 @@
-# 观史 · 手机试读版 0.8.0
+# 观史 · 手机试读版 0.9.0
 
 ## 当前版本进度
 
-覆盖19个历史分期、12个专题，收录《史记》130卷、349个事件、1030位人物和213个精读问题。事件中219篇已完成独立分节解说，余130篇待继续深化。
+覆盖19个历史分期、12个专题，收录《史记》130卷、349个事件、1130位人物和243个精读问题。事件中248篇已完成独立分节解说，余101篇春秋事件待继续深化。
 
-最新完成隋唐专题581—754年前七阶段的44篇独立正文，包含高宗与武周、复唐与开元及盛唐内外。隋唐专题合计75个事件、193位关联人物，分期中文地名图43期、同年时局21组。下一阶段为安史之乱及战后军镇与财赋。
+隋唐专题581—907年全部12阶段已完成，75篇独立事件正文、293位关联人物、251条人物关系、77期分期中文地名图、47组同年时局。下一阶段为春秋101篇旧提纲的逐篇深化。
 
-本次提交包含应用源码、离线数据库 `assets/library.db`、数据来源记录和开发路线。`npm run verify` 与390×844手机宽度下的 `npm run test:web` 均已通过，SQLite完整性正常、无外键异常。验收详情见 [阅读验收记录](docs/reading-check.md)。
+当前版本包含应用源码、离线数据库 `assets/library.db`、数据来源记录和开发路线。`npm run verify` 与390×844手机宽度下的 `npm run test:web` 均已通过，SQLite完整性正常、无外键异常。验收详情见 [阅读验收记录](docs/reading-check.md)。
+
+## Android 离线安装版
+
+Android 应用包名为 app.visualshiji.mobile，版本 0.9.0（versionCode 9）。发布构建将 JavaScript、图片、历史正文和 assets/library.db 一起打入 APK。首次启动及离线阅读、收藏、古文搜索无需运行 Metro 或连接服务器。外部史料链接需要网络。
+
+由源码构建时先安装项目依赖、运行 npm run verify，再用 npx expo prebuild --platform android --no-install 生成原生工程，在 android 目录运行 gradlew :app:assembleRelease（Windows 使用 gradlew.bat）。Java、Android SDK、NDK、构建工具版本以生成工程和 React Native 版本目录为准。发布 APK 使用项目专用密钥签名，私钥与密码仅在本地安全保存。安装包可通过手机文件管理器打开安装。
 
 ## 读史
 
@@ -15,7 +21,7 @@
 - 十篇表各配一个读表示范。[十二诸侯年表](http://localhost:8081/detail/shiji-014)的示范可跳至原表第 210 行，横看前 632 年周、鲁、晋、楚各栏的记事。翻行后收起再展开，可接着读。
 - 八篇书各增两段正文选译与难点说明。从[礼书](http://localhost:8081/detail/shiji-023)选“人有所求，为什么要制礼”，点“查看对应古文”可核原段。
 - [廉颇蔺相如列传](http://localhost:8081/detail/shiji-081)补齐从出使到将相和好的八段选译。可从目录直达，也可搜索“完璧归赵”“渑池之会”“负荆请罪”。
-- [人物](http://localhost:8081/people)共 1030 位。帝辛归先秦，苻坚归三国两晋，刘备在秦汉和三国两晋均可查。黄巾起义的月份节点可以进入卢植、皇甫嵩、朱儁等人的传记。
+- [人物](http://localhost:8081/people)共 1130 位。帝辛归先秦，苻坚归三国两晋，刘备在秦汉和三国两晋均可查。黄巾起义的月份节点可以进入卢植、皇甫嵩、朱儁等人的传记。
 
 ## 事件长文
 
@@ -52,9 +58,9 @@
 - 新增：[八王之乱](http://localhost:8081/detail/event-eight-princes)、[汉赵与成汉](http://localhost:8081/detail/event-sixteen-beginnings)、[前秦统一北方](http://localhost:8081/detail/event-former-qin-unified)、[宋齐梁更替](http://localhost:8081/detail/event-southern-succession)、[六镇与东西魏](http://localhost:8081/detail/event-six-towns)、[侯景之乱](http://localhost:8081/detail/event-houjing)、[北周灭齐](http://localhost:8081/detail/event-north-qi-zhou)。
 - 深化：[永嘉之乱](http://localhost:8081/detail/event-yongjia)、[东晋建立](http://localhost:8081/detail/event-eastern-jin)、[淝水之战](http://localhost:8081/detail/event-fei-river)、[刘裕建宋](http://localhost:8081/detail/event-liu-song)、[北魏统一北方](http://localhost:8081/detail/event-north-unified)、[孝文帝迁洛](http://localhost:8081/detail/event-luoyang-move)、[杨坚建隋](http://localhost:8081/detail/event-sui-start)、[隋灭陈](http://localhost:8081/detail/event-sui-unification)。
 
-全库 349 个事件均有分节解说，支持全文检索。其中 219 篇为独立分节解说，其余 130 篇以三点提纲引入，并在背景、经过和结果上补编为五节。[安史之乱](http://localhost:8081/detail/event-anshi-rebellion)另设 755—763 年的 13 个节点，6 处可直接打开分事件。接续阅读按专题阶段和具体关联安排。出处保存在数据文件，前端不显示参考列表。运行 `npm run library` 会将全部 349 篇写入 `assets/library.db` 的 `event_articles` 表。春秋事件另有史料选段、典故与专题导读，隋唐事件另有名词和前因后续。
+全库 349 个事件均有分节解说，支持全文检索。其中 248 篇为独立分节解说，其余 101 篇以三点提纲引入，并在背景、经过和结果上补编为五节。[安史之乱](http://localhost:8081/detail/event-anshi-rebellion)另设 755—763 年的 13 个节点，6 处可直接打开分事件。接续阅读按专题阶段和具体关联安排。出处保存在数据文件，前端不显示参考列表。运行 `npm run library` 会将全部 349 篇写入 `assets/library.db` 的 `event_articles` 表。春秋事件另有史料选段、典故与专题导读，隋唐事件另有名词和前因后续。
 
-晚唐从河朔再变到唐亡的 15 篇另增具体过程、制度背景及史料辨析，见 `src/data/lateTangDeepening.ts`；编辑时合并了重复的事件摘要。这组正文约 500—900 字，可从[河朔再变](http://localhost:8081/detail/event-three-return)、[甘露之变](http://localhost:8081/detail/event-ganlu)、[黄巢入长安](http://localhost:8081/detail/event-huang-capital)和[唐亡](http://localhost:8081/detail/event-tang-end)连续阅读。
+中晚唐从永贞革新到迫迁洛阳、白马驿之祸的18篇均有六节独立解说，含事件起因、关键选择、后续影响、时间节点及相关人物，见 `src/data/suitang/yuanheDetails.ts`、`lateCourtDetails.ts`、`lateTangDetails.ts`，另与既有唐亡篇联读。可从[河朔再变](http://localhost:8081/detail/event-three-return)、[甘露之变](http://localhost:8081/detail/event-ganlu)、[黄巢入长安](http://localhost:8081/detail/event-huang-capital)和[唐亡](http://localhost:8081/detail/event-tang-end)连续阅读。
 
 项目在 `G:\history_app`，基于 Expo SDK 58、React Native 和 Expo Router。手机竖屏为主，浏览器预览内容宽度上限为 480 像素。
 
@@ -173,4 +179,19 @@
 - [隋唐兴亡](http://localhost:8081/unit?topic=tang)的第五至七阶段新编18篇独立事件详解，108节正文、163个时间节点。高宗辅政、永徽律疏、武周政局、复唐政变、开元治理和盛唐交流均补足缘由、经过及长期影响。
 - 新增36位人物传记及事件关联，包括王皇后、李弘、薛仁贵、上官婉儿、神龙政变五王、张说、裴耀卿等。新稿保留既有事件 ID。
 - [分期地名图](http://localhost:8081/unit?topic=tang&view=early-map)新增高宗武周、复唐开元、天宝三组18期地图，共43期。新增11组同年时局，共21组。
-- 全库尚余130篇旧提纲，隋唐29篇、春秋101篇。下一轮优先安史之乱及战后军镇、财赋。
+- 当阶段尚余130篇旧提纲，随后继续安史之乱及战后军镇、财赋。
+
+### 安史之乱及战后军镇与财赋（755—794年）
+
+- [安史之乱](http://localhost:8081/detail/event-anshi-rebellion)总述保留13个时间节点与6条分事件入口，增加河北、睢阳抵抗及战乱民生一节。第八、九阶段完成11篇原提纲重写，共66节、126个顺序节点，详细解说马嵬、灵武、两京收复、燕政权内变、河朔三镇、吐蕃入长安、盐政漕运、两税法、奉天之难及苍山会盟。
+- 新增41位人物并深化20位已有传主，补充哥舒翰、颜真卿、张巡、李嗣业、仆固怀恩、李晟等传记及20条可追读的人物关系。
+- [安史至中唐地名图](http://localhost:8081/unit?topic=tang&view=early-map&anchor=anshi-rebellion)新增13期，可分期查看两京、不同军镇、财赋运输与南诏外交地点。新增10组同年时局，隋唐分期地图共56期、同年时局31组。
+- 当阶段尚余119篇旧提纲，随后18篇隋唐提纲全部补齐。
+
+### 永贞至元和、晚唐朝局与边地、民变与唐亡（805—907年）
+
+- [隋唐专题](http://localhost:8081/unit?topic=tang)最后三阶段18篇原提纲全部换为独立详解，108节、182个时间节点，另联读原有907年唐亡篇。全专题75篇均有独立正文。
+- 新增59位人物、扩写41位既有传主、增44条人物关系，从王叔文、裴度、李愬到张议潮、王仙芝、黄巢、田令孜与朱温等，可由事件上的节点进入传记。
+- [中晚唐分期地名图](http://localhost:8081/unit?topic=tang&view=early-map&anchor=yongzhen)新增21期地名图、16组同年时局，覆盖元和削藩、唐蕃会盟、归义军、黄巢南下与入长安、凤翔与东迁洛阳等历史空间。
+- 新增唐蕃会盟碑、张议潮出行图局部及868年《金刚经》卷首、卷末题记四幅历史实物与壁画图，出处及许可见 [图录来源](assets/suitang/SOURCES.md)。
+- 全库剩余101篇旧提纲皆属春秋专题。离线资料随 assets/library.db 更新。

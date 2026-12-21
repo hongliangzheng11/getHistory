@@ -1,5 +1,8 @@
-import { tangDetailsById } from './suitang/midDetails';
+import { tangDetailsById } from './suitang/details';
 import { midTangPeople } from './suitang/midPeople';
+import { warPeople } from './suitang/warPeople';
+import { lateTangPeople } from './suitang/latePeople';
+import { anshiWiderSources } from './tangReading';
 import { earlySuiTangPeople } from './suitang/earlyPeople';
 import { chuPeople } from './chuPeople';
 import { ancientEntries } from './ancientEntries';
@@ -1756,6 +1759,9 @@ function replaceHistoricalSequence(base: Event[], entries: HistoricalEntry[], pe
 
 export function withDeepenedEvents(base: Event[]): Event[] {
   const tang = base.map(old => {
+    if (old.id === 'event-anshi-rebellion') {
+      return { ...old, sourceIds: [...new Set([...(old.sourceIds ?? []), ...anshiWiderSources.map(sourceId)])] };
+    }
     const entry = tangDetailsById.get(old.id.slice(6));
     if (!entry || old.laterEraId !== 'sui-tang') return old;
     return {
@@ -1779,7 +1785,7 @@ export function withDeepenedEvents(base: Event[]): Event[] {
 
 export function withDeepenedPeople(base: Person[]): Person[] {
   const people = new Map(base.map(item => [item.id, item]));
-  for (const profile of [...ancientPeople, ...chuPeople, ...earlySuiTangPeople, ...midTangPeople, ...songPeople, ...empirePeople, ...lateQingPeople, ...republicPeople]) {
+  for (const profile of [...ancientPeople, ...chuPeople, ...earlySuiTangPeople, ...midTangPeople, ...warPeople, ...lateTangPeople, ...songPeople, ...empirePeople, ...lateQingPeople, ...republicPeople]) {
     const record = person(profile.id, profile.name, profile.role, profile.era ?? '北宋', profile.summary,
       profile.biography, profile.events, profile.aliases, profile.courtesy);
     const old = people.get(record.id);

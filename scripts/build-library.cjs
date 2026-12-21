@@ -30,6 +30,8 @@ const { republicSnapshots } = require('../src/data/republicSnapshots.ts');
 const { lateQingSnapshots } = require('../src/data/lateQingSnapshots.ts');
 const { empireSnapshots } = require('../src/data/empireSnapshots.ts');
 const { songSnapshots } = require('../src/data/songSnapshots.ts');
+const { lateTangSnapshots } = require('../src/data/suitang/lateSnapshots.ts');
+const { warTangSnapshots } = require('../src/data/suitang/warSnapshots.ts');
 const { midTangSnapshots } = require('../src/data/suitang/midSnapshots.ts');
 const { earlyTangSnapshots } = require('../src/data/suitang/earlySnapshots.ts');
 const { terms: tangTerms } = require('../src/data/suitang/terms.ts');
@@ -155,7 +157,7 @@ function populate(db) {
   }
   const tangUnit = UNITS.find(unit => unit.id === 'tang');
   insert('topic_guides', tangUnit.id, tangUnit.title, JSON.stringify({
-    unit: tangUnit, snapshots: [...earlyTangSnapshots, ...midTangSnapshots], frames: topicFrames.tang,
+    unit: tangUnit, snapshots: [...earlyTangSnapshots, ...midTangSnapshots, ...warTangSnapshots, ...lateTangSnapshots], frames: topicFrames.tang,
     coordinates: topicCoordinates.tang, terms: tangTerms, storyLinks: tangStoryLinks,
   }));
   for (const unit of UNITS.filter((u) => u.id !== 'tang'))

@@ -1,5 +1,7 @@
-import { midTangCoordinates, midTangFrames } from '../suitang/midAtlas';
-import { earlyTangCoordinates, earlyTangFrames } from '../suitang/earlyAtlas';
+import { lateTangCoordinates, lateTangFrames } from '../suitang/lateAtlas';
+import { warTangFrames } from '../suitang/warAtlas';
+import { midTangFrames } from '../suitang/midAtlas';
+import { earlyTangFrames } from '../suitang/earlyAtlas';
 import { chuCoordinates, chuFrames } from '../chuAtlas';
 import { statesCoordinates, statesFrames, hanCoordinates, hanFrames } from '../ancientAtlas';
 import { republicCoordinates, republicFrames } from '../republicAtlas';
@@ -8,7 +10,7 @@ import { empireCoordinates, empireFrames } from '../empireAtlas';
 
 // Modern coordinates locate historical sites approximately. They do not define ancient city limits.
 export const topicCoordinates: Record<string, Record<string, [number, number]>> = {
-  tang: { ...earlyTangCoordinates, ...midTangCoordinates },
+  tang: lateTangCoordinates,
   origins: {
     殷: [114.35, 36.1],
     牧野: [113.9, 35.3],
@@ -127,7 +129,7 @@ export type TopicFrame = {
   spots: [place: string, event: string, context?: string][];
 };
 export const topicFrames: Record<string, TopicFrame[]> = {
-  tang: [...earlyTangFrames, ...midTangFrames],
+  tang: [...earlyTangFrames, ...midTangFrames, ...warTangFrames, ...lateTangFrames],
   origins: [
     {
       date: '商代晚期',

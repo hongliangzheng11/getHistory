@@ -1,7 +1,7 @@
 import { springOutlines } from './springOutlines';
 import { tangOutlines } from './tangOutlines';
 import { historyOutlines } from './historyOutlines';
-import { anshiChronology, anshiMilestones, readingPaths } from './tangReading';
+import { anshiChronology, anshiMilestones, anshiWiderFront, readingPaths } from './tangReading';
 import { UNITS } from './units';
 import { HISTORY_SOURCES } from './history';
 import { CHAPTERS, EVENTS, PEOPLE } from './shiji';
@@ -94,6 +94,7 @@ for (const event of EVENTS) {
       { title: artifact ? '实物能证明什么' : '结果与后续影响', paragraphs: [event.outcome ?? event.summary, deepening?.consequence ?? note.consequence] },
       { title: '怎样读这段史事', paragraphs: deepening ? [note.nuance, deepening.context] : [note.nuance, guide] },
       { title: artifact ? '施印者' : '人物线索', paragraphs: actors.map((person) => `${person.name}：${person.summary}`) },
+      ...(key === 'anshi-rebellion' ? [anshiWiderFront] : []),
     ],
     chronology: key === 'anshi-rebellion'
       ? anshiChronology

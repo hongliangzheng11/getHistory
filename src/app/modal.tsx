@@ -1,6 +1,7 @@
 import { selectionLabel } from '../data/readingGuides';
 import { UNITS } from '../data/units';
 import { Link, useRouter } from 'expo-router';
+import Constants from 'expo-constants';
 import { CHAPTERS, PEOPLE, EVENTS } from '../data/shiji';
 import React from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
@@ -63,7 +64,7 @@ export default function AboutScreen() {
         OpenCC 字表来源 · Apache 2.0 ↗
       </Link>
       <View style={styles.versionRow}>
-        <Text style={[styles.body, { color: colors.muted }]}>版本 0.8.0 · 手机试读版</Text>
+        <Text style={[styles.body, { color: colors.muted }]}>版本 {Constants.expoConfig?.version ?? '0.9.0'} · 手机试读版</Text>
         <Text style={[styles.body, { color: colors.muted }]}>离线内容 · 本机保存</Text>
       </View>
     </AppScreen>

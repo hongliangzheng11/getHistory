@@ -41,13 +41,13 @@
 
 ## 时间线与人物
 
-隋唐专题覆盖 581—907 年，分 12 节，收录 75 件事、193 位人物、187 条人物关系、20 个制度与历史用语、100 道复习题。唐亡与后梁建立由相邻专题共用事件。帝王在位年按传统纪年，隋末并立和唐中宗、睿宗复位分列。隋唐地图的十个年份共有 41 个地名标记，坐标取现代城市或遗址附近的近似位置，只表示局部地理关系。海岸、河流与艺术复原的边界说明见[图录来源](assets/suitang/SOURCES.md)。李唐家谱选列 30 人，皇后与妃嫔、父母与配偶、血缘与传位分开记录。帝王年表中的再度即位只在家谱中保留一个人物节点，李裕短暂被立的情况在昭宗条说明。事件间的对照用于比较，不能直接理解为因果推断。
+隋唐专题覆盖 581—907 年，分 12 节，收录 75 件事、293 位人物、251 条人物关系、20 个制度与历史用语、100 道复习题。唐亡与后梁建立由相邻专题共用事件。帝王在位年按传统纪年，隋末并立和唐中宗、睿宗复位分列。隋唐地图的十个年份共有 41 个地名标记，坐标取现代城市或遗址附近的近似位置，只表示局部地理关系。海岸、河流与艺术复原的边界说明见[图录来源](assets/suitang/SOURCES.md)。李唐家谱选列 30 人，皇后与妃嫔、父母与配偶、血缘与传位分开记录。帝王年表中的再度即位只在家谱中保留一个人物节点，李裕短暂被立的情况在昭宗条说明。事件间的对照用于比较，不能直接理解为因果推断。
 
 东汉末人物据[《后汉书》卷六十四](https://zh.wikisource.org/wiki/後漢書/卷64)与[卷七十一](https://zh.wikisource.org/wiki/後漢書/卷71)核卢植、皇甫嵩与朱儁，按[灵帝纪](https://zh.wikisource.org/wiki/後漢書_(維基文庫點校本)/卷8)分辨广宗换将的次序。按[献帝纪](https://zh.wikisource.org/wiki/後漢書/卷9)区分关东起兵、迁都与献帝抵达长安。
 
 人物与年代采用抽查。建隋部分据[《周书》卷八](https://zh.wikisource.org/wiki/周書/卷08)区分北周静帝受禅与宣帝去世的年份，按[《周书》卷九](https://zh.wikisource.org/wiki/周書/卷09)区分朱满月与杨丽华。中宗两次即位参照[《旧唐书》卷七](https://zh.wikisource.org/wiki/舊唐書/卷7)。其余引文索引见 `src/data/suitang/sources.ts`。程序检查能发现缺失的关联和出处编号，尚需逐条核对史料、现代转述与配图。
 
-现收录 19 个时期、12 个专题、349 件事、1030 位人物，其中《史记》时期及其分期 157 件事，延伸阅读 192 件事。原始文献、百科、博物馆和地方史的来源按条目列出，现代事件不再使用古籍来源模板。
+现收录 19 个时期、12 个专题、349 件事、1130 位人物，其中《史记》时期及其分期 157 件事，延伸阅读 192 件事。原始文献、百科、博物馆和地方史的来源按条目列出，现代事件不再使用古籍来源模板。
 
 重点核对[卷七](https://zh.wikisource.org/wiki/史記/卷007)和[卷八](https://zh.wikisource.org/wiki/史記/卷008)的鸿门宴与秦汉之际纪年、[卷二十六](https://zh.wikisource.org/wiki/史記/卷026)的太初改历、[卷八十六](https://zh.wikisource.org/wiki/史記/卷086)的荆轲入秦。上古叙事与约数单独标注。汉元年以十月为岁首，个别节点保留原书月序。较晚的史事补充参考[三国志](https://zh.wikisource.org/wiki/三國志/卷01)、[晋书](https://zh.wikisource.org/wiki/晉書/卷003)、[中国国家博物馆](https://m.chnmuseum.cn/portals/0/web/zt/gudai/detail4.html)、地方志和百科条目。人物与事件的关系采用资料内的明确关联，尚未为全书每一个出现的姓名建立人物传记。
 
@@ -161,3 +161,23 @@
 - 高宗初政、废后、帝后尊号、武周、神龙及唐隆先天政变，依《旧唐书》[卷4](https://zh.wikisource.org/wiki/舊唐書/卷4)、[卷5](https://zh.wikisource.org/wiki/舊唐書/卷5)、[卷6](https://zh.wikisource.org/wiki/舊唐書/卷6)、[卷7](https://zh.wikisource.org/wiki/舊唐書/卷7)、[卷8](https://zh.wikisource.org/wiki/舊唐書/卷8)、[卷91](https://zh.wikisource.org/wiki/舊唐書/卷91)。中宗死因、后妃和李弘死因等争议保留史载与可确定事实的区别。
 - 永徽律的颁行、律疏编订与条文数量参考[西安地方志](https://xadfz.xa.gov.cn/xadq/yxxa/2064527733514407937.html)、[山东法院](https://www.sdcourt.gov.cn/wfwcqfy/443527/443493/6519925/index.html)。高句丽、百济与新罗参照[《旧唐书》卷199上](https://zh.wikisource.org/wiki/舊唐書/卷199上)。安西四镇中碎叶与焉耆的交替参考[北大学术期刊网论文](https://ccj.pku.edu.cn/article/info?aid=271014983)。黔州治所依据[重庆地方沿革](https://www.qianjiang.gov.cn/zjqj/lsyg/)近似标示。
 - 括户与漕运对应《旧唐书》[卷48](https://zh.wikisource.org/wiki/舊唐書/卷48)、[卷105](https://zh.wikisource.org/wiki/舊唐書/卷105)、[卷98](https://zh.wikisource.org/wiki/舊唐書/卷98)。李杜交游参考[泰安地方文化资料](https://slj.taian.gov.cn/art/2026/8/20/art_253603_10302503.html)，鉴真参考[《唐大和上东征传》](https://zh.wikisource.org/wiki/唐大和上東征傳)、[外交部历史资料](https://www.mfa.gov.cn/ziliao_674904/historytoday_674971/200301/t20030123_9284495.shtml)。鉴真航行按753—754年记述，并区分传统岁末与公历跨年。
+
+## 安史之乱与战后军镇财赋（755—794年）
+
+- 潼关、马嵬、灵武及两京收复以《旧唐书》[卷9](https://zh.wikisource.org/wiki/舊唐書/卷9)、[卷10](https://zh.wikisource.org/wiki/舊唐書/卷10)、[卷11](https://zh.wikisource.org/wiki/舊唐書/卷11)、[卷104](https://zh.wikisource.org/wiki/舊唐書/卷104)、[卷109](https://zh.wikisource.org/wiki/舊唐書/卷109)、[卷110](https://zh.wikisource.org/wiki/舊唐書/卷110)及[卷200上](https://zh.wikisource.org/wiki/舊唐書/卷200上)核对。封常清、高仙芝被杀标为天宝十四载十二月，避免将唐历岁末直接等同公历年底。河北和睢阳抵抗参照[《新唐书》卷192](https://zh.wikisource.org/wiki/新唐書/卷192)，两京失守及燕政权更替按原有13节点保留。
+- 灵武近似位置参照[灵州治城变迁研究](https://www.nopss.gov.cn/NMediaFile/2013/0402/MAIN201304021557000480494521470.pdf#page=5)。邺城会战涉及唐相州安阳城，与早期临漳邺城遗址区别定位，依据[安阳市政协地方史资料](https://ay.hnzx.gov.cn/2022/07/15/4286285.html)。彭原郡按宁州、今甘肃宁县一带标示。各军事点位均为地理参照。
+- 河北降将任命与后续承袭问题参照《旧唐书》[卷11](https://zh.wikisource.org/wiki/舊唐書/卷11)、[卷124](https://zh.wikisource.org/wiki/舊唐書/卷124)、[卷141](https://zh.wikisource.org/wiki/舊唐書/卷141)、[卷142](https://zh.wikisource.org/wiki/舊唐書/卷142)。吐蕃入长安、郭子仪收拢军队及李承宏处境参照[《资治通鉴》卷223](https://zh.wikisource.org/wiki/資治通鑑/卷223)、[《旧唐书》卷86](https://zh.wikisource.org/wiki/舊唐書/卷86)。
+- 盐政、漕运、两税法以《旧唐书》[卷123](https://zh.wikisource.org/wiki/舊唐書/卷123)、[卷118](https://zh.wikisource.org/wiki/舊唐書/卷118)及《资治通鉴》卷223等为依据。奉天之难区分783年出奔奉天、784年赴梁州及归京，参见《旧唐书》[卷121](https://zh.wikisource.org/wiki/舊唐書/卷121)、[卷139](https://zh.wikisource.org/wiki/舊唐書/卷139)和[卷200下](https://zh.wikisource.org/wiki/舊唐書/卷200下)。
+- 南诏及唐蕃关系参考[《旧唐书》卷197](https://zh.wikisource.org/wiki/舊唐書/卷197)、[《新唐书》卷222上](https://zh.wikisource.org/wiki/新唐書/卷222上)及[《蛮书》介绍和袁滋摩崖题记](https://www.nationalreading.gov.cn/tshzx/202404/t20240417_843326.html)。袁滋本传所记年份与794年碑刻有出入，按贞元十年题记和南诏传相关记载校正。
+
+## 隋唐最后三阶段（805—907年）
+
+18篇旧提纲均完成独立深化，907年唐亡沿用与五代专题共用的独立解说。按《旧唐书》各朝本纪、人物列传及《资治通鉴》卷236—265相应段落查核政治和军事事件，辅以《新唐书》等记载。人物传记与事件共用原有 ID，分清同名、改名、赐姓与皇帝年号。
+
+- 永贞革新保留韦执谊贬授崖州职名在纪传间的差异。唐代崖州在今海口琼山区附近，参见[海南建置沿革资料](https://www.gdwsw.gov.cn/shsy/content/post_27283.html)，地图采用现代近似位置。
+- 元和削藩区分平刘辟、平吴元济及河朔重新脱离实际控制的不同阶段。淮西事件对应蔡州、郾城和唐州，使用今地近似坐标。
+- 长庆会盟分821年长安结盟、822年逻些会盟和823年立碑，参照[地方政府文物介绍](https://www.gaer.gov.cn/info/1017/11690.htm)。张议潮收复沙州、唐廷授归义军节度使与河西诸州后续归属分别叙述。
+- 敬宗遇害及黄巢进入长安均保留唐历纪月与公历跨年的情况。王仙芝起事年份及黄巢死亡方式在史籍之间存在差异，正文保留辨析。
+- 敦煌印本馆藏号 Or.8210/P.2，咸通九年四月十五日对应868年5月11日，题记所载王玠身份为施印者。参见[英国图书馆数字馆藏](https://idp.bl.uk/collection/51FDAEAFB4A24E2E9981692A98130BC8/)。四幅实物和壁画图片的原文件、作者及许可见[图录来源](assets/suitang/SOURCES.md)。
+
+新增地图为古地名与现代近似位置的关系图。晚唐地图包括21期新增场景和16组同年时局，隋唐总计77期、47组。

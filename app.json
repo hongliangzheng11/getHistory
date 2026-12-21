@@ -2,7 +2,7 @@
   "expo": {
     "name": "观史",
     "slug": "visual-shiji",
-    "version": "0.8.0",
+    "version": "0.9.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "visualshiji",
@@ -19,7 +19,8 @@
         "monochromeImage": "./assets/images/android-icon-foreground.png"
       },
       "package": "app.visualshiji.mobile",
-      "predictiveBackGestureEnabled": true
+      "predictiveBackGestureEnabled": true,
+      "versionCode": 9
     },
     "web": {
       "bundler": "metro",

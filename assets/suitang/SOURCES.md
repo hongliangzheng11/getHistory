@@ -7,6 +7,15 @@
 - [唐三彩马](https://www.metmuseum.org/art/collection/search/42189)约为7世纪末到8世纪上半叶，馆方条目 42189，对应 [met-42189.jpg](met-42189.jpg)。
 - [海兽葡萄镜](https://www.metmuseum.org/art/collection/search/49587)为8世纪铜镜，馆方条目 49587，对应 [met-49587.jpg](met-49587.jpg)。
 
+### 中晚唐实物与壁画
+
+新增四幅原始文件，未裁剪、未改色。应用内图注与来源、许可链接可查。
+
+- [唐蕃会盟碑](https://commons.wikimedia.org/wiki/File:Tang-Tibetan_alliance_stele.jpg)：823年拉萨立碑，拍摄于2006年7月29日。摄影者 Inhorw，[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)，[tang-tibetan-stele.jpg](tang-tibetan-stele.jpg)。
+- [张议潮出行图局部](https://commons.wikimedia.org/wiki/File:Dunhuang_Zhang_Yichao_army.jpg)：晚唐敦煌莫高窟第156窟壁画，原作者不详，公共领域标记，[zhang-yichao-mural.jpg](zhang-yichao-mural.jpg)。
+- [868年金刚经卷首](https://commons.wikimedia.org/wiki/File:Diamond_Sutra_of_868_AD_-_The_Diamond_Sutra_(868),_frontispiece_and_text_-_BL_Or._8210-P.2.jpg)：英国图书馆数字馆藏 Or.8210/P.2，[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)，[diamond-sutra.jpg](diamond-sutra.jpg)。
+- [金刚经卷末题记](https://commons.wikimedia.org/wiki/File:Colophon_(end_note)_to_the_printed_copy_of_the_Diamond_Sutra,_(_Dunhuang).jpg)：国际敦煌项目，摄影作者不详，[CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)，[diamond-colophon.jpg](diamond-colophon.jpg)。[英国图书馆藏品说明](https://idp.bl.uk/collection/51FDAEAFB4A24E2E9981692A98130BC8/)可核对纪年和经卷身份。
+
 ## 艺术图像
 
 以下各图由内置 imagegen 工具生成。人物容貌、服装细节、场所布局和光照均含想象。关于宫城，参见[文化和旅游部网站刊载的含元殿遗址资料](https://www.mct.gov.cn/whzx/whyw/201112/t20111201_707767.htm)。含元殿建成于663年。626年玄武门事件发生于太极宫，故另配宫门场景。两图不应用于推断建筑尺寸或路线。

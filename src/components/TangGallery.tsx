@@ -53,6 +53,50 @@ const plates = [
     events: ['poets'],
     people: ['li-bai', 'du-fu'],
   },
+  {
+    title: '唐蕃会盟碑',
+    kind: '文物实拍',
+    image: require('../../assets/suitang/tang-tibetan-stele.jpg'),
+    note: '拉萨大昭寺前的会盟碑正面，823年立。碑文以藏、汉文字记载盟约，照片摄于2006年。',
+    credit: 'Inhorw · Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Tang-Tibetan_alliance_stele.jpg',
+    license: 'CC BY-SA 3.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/',
+    events: ['treaty'],
+    people: ['ralpacan', 'liu-yuanding'],
+  },
+  {
+    title: '张议潮出行图局部',
+    kind: '文物实拍',
+    image: require('../../assets/suitang/zhang-yichao-mural.jpg'),
+    note: '敦煌莫高窟第156窟晚唐壁画，描绘归义军首领张议潮的出行仪仗。细看旗帜、骑兵与乐队，这是纪功画的历史表现。',
+    credit: '莫高窟壁画 · 公共领域',
+    url: 'https://commons.wikimedia.org/wiki/File:Dunhuang_Zhang_Yichao_army.jpg',
+    events: ['guiyi'],
+    people: ['zhang-yichao'],
+  },
+  {
+    title: '咸通九年金刚经卷首',
+    kind: '文物实拍',
+    image: require('../../assets/suitang/diamond-sutra.jpg'),
+    note: '868年印本的卷首说法图与部分经文，英国图书馆馆藏号 Or.8210/P.2。纪年与施印者姓名见下一图的卷末题记。',
+    credit: '英国图书馆 · CC0 1.0',
+    url: 'https://commons.wikimedia.org/wiki/File:Diamond_Sutra_of_868_AD_-_The_Diamond_Sutra_(868),_frontispiece_and_text_-_BL_Or._8210-P.2.jpg',
+    events: ['diamond'],
+    people: ['wang-jie'],
+  },
+  {
+    title: '金刚经卷末纪年题记',
+    kind: '文物实拍',
+    image: require('../../assets/suitang/diamond-colophon.jpg'),
+    note: '卷末右侧印经区的最后一列记载咸通九年四月十五日、王玠为父母施印。此唐历日期对应868年5月11日。',
+    credit: '国际敦煌项目 · 摄影作者不详',
+    url: 'https://commons.wikimedia.org/wiki/File:Colophon_(end_note)_to_the_printed_copy_of_the_Diamond_Sutra,_(_Dunhuang).jpg',
+    license: 'CC BY 2.5',
+    licenseUrl: 'https://creativecommons.org/licenses/by/2.5/',
+    events: ['diamond'],
+    people: ['wang-jie'],
+  },
 ];
 export const cover = plates[1].image;
 export function TangGallery({ itemId }: { itemId?: string }) {
@@ -141,6 +185,11 @@ function Plate({ plate: p, related }: { plate: (typeof plates)[number]; related:
           </Link>
         ) : (
           <Text style={{ color: c.muted, fontSize: 12 }}>{p.credit}</Text>
+        )}
+        {p.licenseUrl && (
+          <Link href={p.licenseUrl as Href} style={[styles.link, { color: c.green }]}>
+            {p.license} · 原图未改动
+          </Link>
         )}
         {related && (
           <Link

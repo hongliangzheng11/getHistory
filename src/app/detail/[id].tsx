@@ -1,3 +1,5 @@
+import { lateTangFrames } from '../../data/suitang/lateAtlas';
+import { warTangFrames } from '../../data/suitang/warAtlas';
 import { midTangFrames } from '../../data/suitang/midAtlas';
 import { earlyTangFrames } from '../../data/suitang/earlyAtlas';
 import { OriginalFold } from '../../components/OriginalFold';
@@ -41,6 +43,8 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
   const year = mapForEvent[key];
   const earlyMap = earlyTangFrames.some(frame => frame.spots.some(([, slug]) => slug === key));
   const midMap = midTangFrames.some(frame => frame.spots.some(([, slug]) => slug === key));
+  const warMap = warTangFrames.some(frame => frame.spots.some(([, slug]) => slug === key));
+  const lateMap = lateTangFrames.some(frame => frame.spots.some(([, slug]) => slug === key));
   const study = topicStudies[key];
   const deep = essays[key] ?? study;
   const royal = person?.id.slice(7);
@@ -91,10 +95,10 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
           查看 {commandLinks[key]} 年藩镇变迁　›
         </Link>
       )}
-      {(earlyMap || midMap) && (
+      {(earlyMap || midMap || warMap || lateMap) && (
         <Link push href={{ pathname: '/unit', params: { topic: 'tang', view: 'early-map', anchor: key } }}
           style={{ color: c.green, paddingVertical: 14, fontWeight: '600' }}>
-          {midMap ? '查看高宗至天宝地名图' : '查看隋唐早期地名图'}　›
+          {lateMap ? '查看中晚唐地名图' : warMap ? '查看安史至中唐地名图' : midMap ? '查看高宗至天宝地名图' : '查看隋唐早期地名图'}　›
         </Link>
       )}
       {year && !earlyMap && !midMap && (

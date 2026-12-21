@@ -76,3 +76,19 @@ export const readingPaths: Record<string, [string, string][]> = {
   salt: [['财政变革 · 盐利之外，朝廷怎样重订户税和田税？', 'event-two-tax']],
   'two-tax': [['三年后 · 战事如何让朝廷再度面临军费与供给难题？', 'event-fengtian']],
 };
+
+// The local resistance and civilian experience complement the route through the two capitals.
+export const anshiWiderSources = [
+  'https://zh.wikisource.org/wiki/舊唐書/卷104',
+  'https://zh.wikisource.org/wiki/舊唐書/卷128',
+  'https://zh.wikisource.org/wiki/新唐書/卷192',
+  'https://zh.wikisource.org/wiki/石壕吏',
+];
+export const anshiWiderFront = {
+  title: '两京之外的抵抗与民生',
+  paragraphs: [
+    '战争初期，封常清在洛阳组织新军、高仙芝退守潼关，两人于天宝十四载十二月奉诏被杀。哥舒翰接掌关防后在756年出战失利。与此同时颜杲卿与颜真卿在常山、平原等地举兵抵抗，影响燕军在河北的交通和征调。',
+    '757年张巡、许远在睢阳长期守城，牵制燕军向江淮扩张，城内军民遭受严重饥荒，最终城陷。各地攻守与两京反攻彼此影响。759年邺城战败后，招募和征发又加重普通家庭的负担，杜甫行经华州、洛阳等地留下表现征兵与离别的诗篇。',
+    '战争的代价包括死亡、迁徙、土地荒废和户籍缺失。战后官方户数下降也受到登记范围变化影响，不能直接将消失的户籍人口都当成战争死亡人数。应结合地方治理、农业恢复和财赋运输观察长期社会后果。',
+  ],
+};
