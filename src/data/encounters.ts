@@ -1,3 +1,4 @@
+import { ancientEntries } from './ancientEntries';
 import { addSpringTimeline } from './spring';
 import { INSERTIONS } from './expansion';
 import { TIMELINE_ERAS, type TimelineEra } from './timeline';
@@ -187,4 +188,25 @@ export const ERAS_WITH_STORIES: TimelineEra[] = TIMELINE_ERAS.map((era) => ({
       ];
     }),
   ]),
-})).map(addSpringTimeline);
+ })).map(addSpringTimeline).map(era => {
+  const entries = ancientEntries.filter(entry => entry.period === era.id);
+  if (!entries.length) return era;
+  const previous = new Map(era.milestones.map(item => [item.eventId ?? 'event-' + item.id, item]));
+  const milestones = entries.map(entry => {
+    const id = 'event-' + entry.id;
+    const old = previous.get(id);
+    previous.delete(id);
+    return {
+      ...old,
+      id: entry.id,
+      eventId: id,
+      date: entry.date,
+      title: entry.title,
+      summary: entry.summary,
+      basis: old?.basis ?? '史籍纪传与年表',
+      chapterId: old?.chapterId ?? entry.chapterIds[0],
+      chapterTitle: old?.chapterTitle ?? '相关史记篇目',
+    };
+  });
+  return { ...era, milestones: [...milestones, ...previous.values()] };
+});

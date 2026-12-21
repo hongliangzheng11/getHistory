@@ -13,7 +13,7 @@ import { BIOS, EXTRA_PEOPLE, PASSAGES } from './chu';
 import { EPISODES, ERAS_WITH_STORIES } from './encounters';
 import CLASSICAL_BOOK from './classical-shiji.json';
 import CLASSICAL_AUDIT from './classical-audit.json';
-import { HISTORY_EVENTS, HISTORY_PEOPLE, withDeepenedEvents, withDeepenedPeople } from './history';
+import { HISTORY_EVENTS, HISTORY_PEOPLE, withDeepenedEvents, withDeepenedPeople, withAncientEarlyEvents } from './history';
 import { TIMELINE_ERAS } from './timeline';
 import { TIMELINE_EVENT_DETAILS } from './timeline-event-details';
 
@@ -30,6 +30,7 @@ export type Person = {
     | '谋士'
     | '将领'
     | '宗亲'
+    | '宫廷人物'
     | '将相'
     | '思想家'
     | '改革者'
@@ -1009,13 +1010,13 @@ const people = withDeepenedPeople(withSpringPeople(
   withSuiTangPeople([...SHIJI_PEOPLE, ...EXTRA_PEOPLE, ...HISTORY_PEOPLE, ...PERIOD_PEOPLE]),
 ));
 const laterEvents = withDeepenedEvents(withSuiTang(withLaterEvents(HISTORY_EVENTS)));
-const events = withSpringEvents([
+const events = withAncientEarlyEvents(withSpringEvents([
   ...SHIJI_EVENTS,
   ...TIMELINE_EVENTS,
   ...EPISODES,
   ...INSERTIONS.filter((x) => !x.event.laterEraId).map((x) => x.event),
   ...laterEvents,
-]);
+]));
 const unique = (ids: string[]) => [...new Set(ids)];
 export const TIMELINE_IDS = [
   ...ERAS_WITH_STORIES.flatMap((era) => era.milestones.map((m) => m.eventId ?? 'event-' + m.id)),

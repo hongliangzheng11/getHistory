@@ -8,8 +8,6 @@ import { CHAPTERS, EVENTS, PEOPLE } from './shiji';
 import { springById } from './spring';
 import type { EventArticle } from './lateHanArticles';
 import { springExpansionNotes } from './springExpansionNotes';
-import { warringExpansionNotes } from './warringExpansionNotes';
-import { qinHanExpansionNotes } from './qinHanExpansionNotes';
 import { postTangExpansionNotes } from './postTangExpansionNotes';
 import { suiTangExpansionNotes } from './suiTangExpansionNotes';
 import { lateTangDeepening } from './lateTangDeepening';
@@ -26,8 +24,6 @@ const chapterUrls = new Map(CHAPTERS.map((chapter) => [chapter.id, chapter.class
 const peopleById = new Map(PEOPLE.map((person) => [person.id, person]));
 const notes: Record<string, ExpansionNote> = {
   ...springExpansionNotes,
-  ...warringExpansionNotes,
-  ...qinHanExpansionNotes,
   ...postTangExpansionNotes,
   ...suiTangExpansionNotes,
 };

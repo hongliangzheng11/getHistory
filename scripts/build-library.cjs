@@ -30,6 +30,12 @@ const { republicSnapshots } = require('../src/data/republicSnapshots.ts');
 const { lateQingSnapshots } = require('../src/data/lateQingSnapshots.ts');
 const { empireSnapshots } = require('../src/data/empireSnapshots.ts');
 const { songSnapshots } = require('../src/data/songSnapshots.ts');
+const { midTangSnapshots } = require('../src/data/suitang/midSnapshots.ts');
+const { earlyTangSnapshots } = require('../src/data/suitang/earlySnapshots.ts');
+const { terms: tangTerms } = require('../src/data/suitang/terms.ts');
+const { storyLinks: tangStoryLinks } = require('../src/data/suitang/links.ts');
+const { chuSnapshots } = require('../src/data/chuSnapshots.ts');
+const { statesSnapshots, hanSnapshots } = require('../src/data/ancientSnapshots.ts');
 const { divisionSnapshots } = require('../src/data/divisionSnapshots.ts');
 const { topicFrames, topicCoordinates } = require('../src/data/topics/atlas.ts');
 const { topicVisuals } = require('../src/data/topics/visuals.ts');
@@ -147,6 +153,11 @@ function populate(db) {
       insert('event_milestones', id, index + 1, person ? null : target, person ? target : null);
     }
   }
+  const tangUnit = UNITS.find(unit => unit.id === 'tang');
+  insert('topic_guides', tangUnit.id, tangUnit.title, JSON.stringify({
+    unit: tangUnit, snapshots: [...earlyTangSnapshots, ...midTangSnapshots], frames: topicFrames.tang,
+    coordinates: topicCoordinates.tang, terms: tangTerms, storyLinks: tangStoryLinks,
+  }));
   for (const unit of UNITS.filter((u) => u.id !== 'tang'))
     insert(
       'topic_guides',
@@ -161,7 +172,7 @@ function populate(db) {
               chronology: require('../src/data/spring/index.ts').springEntries,
             }
           : {}),
-        ...(unit.id === 'division' ? { snapshots: divisionSnapshots } : unit.id === 'song' ? { snapshots: songSnapshots } : unit.id === 'empire' ? { snapshots: empireSnapshots } : unit.id === 'qing' ? { snapshots: lateQingSnapshots } : unit.id === 'modern' ? { snapshots: republicSnapshots } : {}),
+        ...(unit.id === 'chu' ? { snapshots: chuSnapshots } : unit.id === 'states' ? { snapshots: statesSnapshots } : unit.id === 'han' ? { snapshots: hanSnapshots } : unit.id === 'division' ? { snapshots: divisionSnapshots } : unit.id === 'song' ? { snapshots: songSnapshots } : unit.id === 'empire' ? { snapshots: empireSnapshots } : unit.id === 'qing' ? { snapshots: lateQingSnapshots } : unit.id === 'modern' ? { snapshots: republicSnapshots } : {}),
         frames: topicFrames[unit.id],
         coordinates: topicCoordinates[unit.id],
         terms: topicTerms[unit.id],

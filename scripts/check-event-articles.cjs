@@ -16,6 +16,96 @@ const { eventYears } = require('../src/data/eventYears.ts');
 const { anshiMilestones } = require('../src/data/tangReading.ts');
 const { eventArticles } = require('../src/data/eventArticles.ts');
 const { lateTangDeepening } = require('../src/data/lateTangDeepening.ts');
+const { statesEntries, hanEntries, chuEntries } = require('../src/data/ancientEntries.ts');
+const { chuPeople } = require('../src/data/chuPeople.ts');
+const { ancientPeople } = require('../src/data/ancientPeople.ts');
+const { topicStudies } = require('../src/data/topics/studies.ts');
+const { topicFrames } = require('../src/data/topics/atlas.ts');
+for (const [id, entries] of [['states', statesEntries], ['han', hanEntries], ['chu', chuEntries]]) {
+  const unit = UNITS.find(unit => unit.id === id);
+  assert.deepEqual(unit.eventIds, entries.map(entry => 'event-' + entry.id));
+  const mapped = new Set(topicFrames[id].flatMap(frame => frame.spots.map(spot => spot[1])));
+  for (const entry of entries) {
+    const article = eventArticles[entry.id];
+    const event = findLibraryItem('event-' + entry.id);
+    assert.ok(event && mapped.has(entry.id), 'Missing map or event ' + entry.id);
+    assert.ok(!article.outlineOnly && article.sections.length === 6 && article.chronology.length >= 7, entry.id);
+    assert.ok(article.sections.flatMap(section => section.paragraphs).join('').length >= (id === 'chu' && entry.id !== 'han-founded' ? 800 : 590), entry.id);
+    assert.ok(article.sections.some(section => section.title === topicStudies[entry.id].focus), entry.id);
+  }
+}
+for (const profile of [...ancientPeople, ...chuPeople]) {
+  const person = findLibraryItem('person-' + profile.id);
+  assert.equal(person?.name, profile.name);
+  assert.ok(person.biography.length >= 3 && person.sourceIds.length && person.eventIds.length);
+  for (const event of profile.events) {
+    assert.ok(findLibraryItem('event-' + event).personIds.includes(person.id), profile.id);
+    if (event !== 'chu-partition') assert.ok(Object.values(eventArticles[event].milestones).includes(person.id), profile.id);
+  }
+}
+const { earlySuiTangEntries } = require('../src/data/suitang/earlyDetails.ts');
+const { earlySuiTangPeople } = require('../src/data/suitang/earlyPeople.ts');
+const { earlyTangFrames, earlyTangCoordinates } = require('../src/data/suitang/earlyAtlas.ts');
+const { earlyTangSnapshots } = require('../src/data/suitang/earlySnapshots.ts');
+const earlyTang = UNITS.find(unit => unit.id === 'tang').stages.slice(0, 4).flatMap(stage => stage.keys);
+assert.equal(earlyTang.length, 26);
+assert.equal(earlySuiTangEntries.length, 24);
+for (const key of earlyTang) {
+  const article = eventArticles[key];
+  assert.ok(!article.outlineOnly && article.sections.length >= 6 && article.chronology.length >= 7, key);
+  assert.ok(article.sections.flatMap(section => section.paragraphs).join('').length >= 600, key);
+  assert.ok(article.sections.some(section => section.title === topicStudies[key].focus), key);
+  assert.ok(earlyTangFrames.some(frame => frame.spots.some(spot => spot[1] === key)), key);
+}
+for (const frame of earlyTangFrames) {
+  assert.equal(new Set(frame.spots.map(spot => spot[0])).size, frame.spots.length);
+  for (const [place, slug, note] of frame.spots) {
+    assert.ok(earlyTangCoordinates[place]?.every(Number.isFinite) && earlyTang.includes(slug) && note.length > 10, place);
+  }
+}
+for (const snapshot of earlyTangSnapshots) for (const [, title, detail, slug] of snapshot.lanes) {
+  assert.ok(title && detail && earlyTang.includes(slug), snapshot.year);
+}
+for (const profile of earlySuiTangPeople) {
+  const person = findLibraryItem('person-' + profile.id);
+  assert.ok(person?.biography.length >= 3 && person.sourceIds.length && person.eventIds.length, profile.id);
+  for (const slug of profile.events) {
+    assert.ok(findLibraryItem('event-' + slug).personIds.includes(person.id), profile.id);
+    assert.ok(Object.values(eventArticles[slug].milestones).includes(person.id), profile.id);
+  }
+}
+const { midTangEntries } = require('../src/data/suitang/midDetails.ts');
+const { midTangPeople } = require('../src/data/suitang/midPeople.ts');
+const { midTangFrames, midTangCoordinates } = require('../src/data/suitang/midAtlas.ts');
+const { midTangSnapshots } = require('../src/data/suitang/midSnapshots.ts');
+const midTang = UNITS.find(unit => unit.id === 'tang').stages.slice(4, 7).flatMap(stage => stage.keys);
+assert.deepEqual(midTangEntries.map(entry => entry.id), midTang);
+assert.equal(midTang.length, 18);
+for (const key of midTang) {
+  const article = eventArticles[key];
+  assert.ok(!article.outlineOnly && article.sections.length === 6 && article.chronology.length >= 7, key);
+  assert.ok(article.sections.flatMap(section => section.paragraphs).join('').length >= 600, key);
+  assert.ok(article.sections.some(section => section.title === topicStudies[key].focus), key);
+  assert.ok(midTangFrames.some(frame => frame.spots.some(spot => spot[1] === key)), key);
+}
+for (const frame of midTangFrames) {
+  assert.equal(new Set(frame.spots.map(spot => spot[0])).size, frame.spots.length);
+  for (const [place, slug, note] of frame.spots) {
+    assert.ok(midTangCoordinates[place]?.every(Number.isFinite) && midTang.includes(slug) && note.length > 10, place);
+  }
+}
+for (const snapshot of midTangSnapshots) for (const [, title, detail, slug] of snapshot.lanes) {
+  assert.ok(title && detail && midTang.includes(slug), snapshot.year);
+}
+for (const profile of midTangPeople) {
+  const person = findLibraryItem('person-' + profile.id);
+  assert.ok(person?.biography.length >= 3 && person.sourceIds.length && person.eventIds.length, profile.id);
+  assert.equal(person.name, profile.name);
+  for (const slug of profile.events) {
+    assert.ok(findLibraryItem('event-' + slug).personIds.includes(person.id), profile.id);
+    assert.ok(Object.values(eventArticles[slug].milestones).includes(person.id), profile.id);
+  }
+}
 const eventIds = new Set(EVENTS.map((item) => item.id));
 const stages = UNITS.flatMap(unit => unit.stages);
 const outlines = [
@@ -112,7 +202,7 @@ for (const [from, to] of [
 // guide questions and at least one related event on the city map.
 const { threeLaterEntries } = require('../src/data/threeLater.ts');
 const { threeLaterPeople } = require('../src/data/threeLaterPeople.ts');
-const { topicFrames } = require('../src/data/topics/atlas.ts');
+
 for (const entry of threeLaterEntries) {
   const e = findLibraryItem('event-' + entry.id);
   const a = eventArticles[entry.id];

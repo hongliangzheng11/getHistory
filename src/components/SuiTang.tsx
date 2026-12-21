@@ -1,3 +1,8 @@
+import { midTangSnapshots } from '../data/suitang/midSnapshots';
+import { topicStudies } from '../data/topics/studies';
+import { earlyTangSnapshots } from '../data/suitang/earlySnapshots';
+import { DivisionComparison } from './DivisionComparison';
+import { TopicAtlas } from './TopicAtlas';
 import { anshiMilestones } from '../data/tangReading';
 import { eventArticles } from '../data/eventArticles';
 import { TangTerritory } from './TangTerritory';
@@ -100,8 +105,11 @@ export function StageList({ compact = false, start }: { compact?: boolean; start
                 </Text>
                 {s.keys.map((k) => {
                   const e = getEvent(k);
+                  const study = topicStudies[k];
+                  const answer = study ? eventArticles[k].sections.findIndex(section => section.title === study.focus) : -1;
                   return (
-                    <Link key={k} asChild href={toItem(e.id)}>
+                    <View key={k}>
+                    <Link asChild href={toItem(e.id)}>
                       <Pressable
                         style={{ paddingVertical: 12, borderTopWidth: 1, borderColor: c.line, gap: 4 }}
                       >
@@ -115,6 +123,13 @@ export function StageList({ compact = false, start }: { compact?: boolean; start
                         <Text style={{ color: c.muted, lineHeight: 21, fontSize: 13 }}>{e.summary}</Text>
                       </Pressable>
                     </Link>
+                    {study && answer >= 0 && (
+                      <Link push href={{ pathname: '/detail/[id]', params: { id: e.id, section: String(answer) } }}
+                        style={{ color: c.green, fontWeight: '600', paddingVertical: 12, lineHeight: 22 }}>
+                        {study.question}　›
+                      </Link>
+                    )}
+                    </View>
                   );
                 })}
                 <Link asChild href={review(s.keys[0])}>
@@ -433,7 +448,7 @@ export function SuiTangGuide({
   const c = useColors(),
     app = useApp(),
     [panel, set] = useState(
-      year || view === 'map' || view === 'territory' || view === 'commands'
+      year || view === 'map' || view === 'territory' || view === 'commands' || view === 'early-map'
         ? 4
         : royal || view === 'family'
           ? 1
@@ -445,7 +460,9 @@ export function SuiTangGuide({
     );
   const panelOffset = useRef(0);
   const [layer, setLayer] = useState(
-    view === 'commands'
+    view === 'early-map'
+      ? 'early'
+      : view === 'commands'
       ? 'commands'
       : view === 'territory'
         ? 'territory'
@@ -652,6 +669,8 @@ export function SuiTangGuide({
                   </View>
                 </>
               )}
+              {!focus && <DivisionComparison snapshots={earlyTangSnapshots} title="隋唐早期同年时局" description="581—645年 · 同时查看主要政治中心与战线" yearLabel="时局年份" />}
+              {!focus && <DivisionComparison snapshots={midTangSnapshots} title="高宗至天宝同年时局" description="649—754年 · 对照宫廷、边疆与文化交流" yearLabel="时局年份" />}
               <SectionHeading title="十二阶段" note="点开查看事件" />
               <StageList key={focus ?? 'start'} start={focus} />
               <SectionHeading title="时代交接" />
@@ -686,6 +705,7 @@ export function SuiTangGuide({
                   ['territory', '疆域图'],
                   ['commands', '藩镇变迁'],
                   ['events', '事件图'],
+                  ['early', '分期地名'],
                 ].map(([id, label]) => (
                   <Pressable
                     key={id}
@@ -726,6 +746,7 @@ export function SuiTangGuide({
                   year={view === 'commands' ? year : undefined}
                 />
               )}
+              {layer === 'early' && <TopicAtlas unit={unit} anchor={anchor} />}
               {layer === 'events' && (
                 <>
                   <TangAtlas year={year} anchor={anchor} />

@@ -1,3 +1,5 @@
+import { chuSnapshots } from '../data/chuSnapshots';
+import { statesSnapshots, hanSnapshots } from '../data/ancientSnapshots';
 import { republicSnapshots } from '../data/republicSnapshots';
 import { lateQingSnapshots } from '../data/lateQingSnapshots';
 import { DivisionComparison } from './DivisionComparison';
@@ -64,7 +66,7 @@ export function TopicGuide({
     { recentItems, readItems, positions, adjustedPositions, fontScale } = useApp();
   const spring = unit.id === 'spring';
   const division = unit.id === 'division';
-  const comparison = division ? divisionSnapshots : unit.id === 'song' ? songSnapshots : unit.id === 'empire' ? empireSnapshots : unit.id === 'qing' ? lateQingSnapshots : unit.id === 'modern' ? republicSnapshots : undefined;
+  const comparison = unit.id === 'chu' ? chuSnapshots : unit.id === 'states' ? statesSnapshots : unit.id === 'han' ? hanSnapshots : division ? divisionSnapshots : unit.id === 'song' ? songSnapshots : unit.id === 'empire' ? empireSnapshots : unit.id === 'qing' ? lateQingSnapshots : unit.id === 'modern' ? republicSnapshots : undefined;
   const questionMode = unit.id === 'three' || !!comparison;
   const [questions, showQuestions] = useState(questionMode && view === 'questions');
   const panels = spring
@@ -253,7 +255,7 @@ export function TopicGuide({
                 分章循着人物和国家讲述，时间会有回溯。最后几章延伸到战国初年，逐年顺读请看时间线。
               </Text>
             )}
-            {comparison && !questions && <DivisionComparison snapshots={comparison} {...(['qing', 'modern'].includes(unit.id) ? { title: '同年时局对照', description: '并看当时的战争、改革与政治局势', yearLabel: '时局年份' } : {})} />}
+            {comparison && !questions && <DivisionComparison snapshots={comparison} {...(unit.id === 'states' ? { title: '同年列国时局', description: '查看同一年各诸侯国的政治与军事变化', yearLabel: '列国年份' } : ['chu', 'han', 'qing', 'modern'].includes(unit.id) ? { title: '同年时局对照', description: '并看当时的战争、改革与政治局势', yearLabel: '时局年份' } : {})} />}
             {questionMode ? (
               <View style={{ flexDirection: 'row', backgroundColor: c.paper, borderRadius: 12, padding: 4 }}>
                 {[false, true].map(byQuestion => (

@@ -561,6 +561,17 @@ async function check() {
   assert.equal(resolveEventPosition([{title:'新节'}],0,'旧节'),undefined);
   assert.equal(resolveEventPosition([{title:'旧节'}],9),undefined);
   assert.equal(migrateEventHeadings({'event-guandu':4},{})['event-guandu'],'乌巢告急，救粮队还是攻曹营');
+  const oldAncient = migrateEventHeadings({'event-wudi':1,'event-han-founded':2},{});
+  assert.equal(oldAncient['event-wudi'],'过程与关键选择');
+  assert.equal(oldAncient['event-han-founded'],'战争后的社会恢复');
+  const oldChu = migrateEventHeadings({'event-julu':2,'event-hongmen':1},{});
+  assert.equal(oldChu['event-julu'],'战场胜负与秦军分裂');
+  const chuProgress = readingPositions({'event-julu':2,'event-hongmen':1},oldChu);
+  assert.equal(chuProgress.positions['event-julu'],3);
+  assert.ok(chuProgress.adjustedPositions.includes('event-hongmen'));
+  const ancientProgress = readingPositions({'event-wudi':1,'event-han-founded':2},oldAncient);
+  assert.ok(ancientProgress.adjustedPositions.includes('event-wudi'));
+  assert.equal(ancientProgress.positions['event-han-founded'],3);
   assert.deepEqual(readingPositions({'event-guandu':999},{}).adjustedPositions,['event-guandu']);
   const q = QUIZ_QUESTIONS[0];
   const wrong = recordAnswer(migrated, q.id, false, 100);

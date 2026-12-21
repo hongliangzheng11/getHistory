@@ -1,3 +1,9 @@
+import { tangDetailsById } from './suitang/midDetails';
+import { midTangPeople } from './suitang/midPeople';
+import { earlySuiTangPeople } from './suitang/earlyPeople';
+import { chuPeople } from './chuPeople';
+import { ancientEntries } from './ancientEntries';
+import { ancientPeople } from './ancientPeople';
 import { republicEntries } from './republicEntries';
 import { republicPeople } from './republicPeople';
 import { lateQingEntries } from './lateQingEntries';
@@ -1749,7 +1755,23 @@ function replaceHistoricalSequence(base: Event[], entries: HistoricalEntry[], pe
 }
 
 export function withDeepenedEvents(base: Event[]): Event[] {
-  const song = replaceHistoricalSequence(base, songEntries, index => index < 6 ? 'five-dynasties' : 'song-liao-xia-jin');
+  const tang = base.map(old => {
+    const entry = tangDetailsById.get(old.id.slice(6));
+    if (!entry || old.laterEraId !== 'sui-tang') return old;
+    return {
+      ...old,
+      summary: entry.summary,
+      era: entry.era,
+      background: entry.background,
+      course: entry.course,
+      outcome: entry.outcome,
+      readingNote: entry.study.question,
+      personIds: [...new Set([...old.personIds, ...entry.people.map(person => 'person-' + person)])],
+      sourceIds: [...new Set([...(old.sourceIds ?? []), ...entry.article.sources.map(sourceId)])],
+    };
+  });
+  const han = replaceHistoricalSequence(tang, ancientEntries.filter(entry => entry.period === 'han-after-shiji'), () => 'han-after-shiji');
+  const song = replaceHistoricalSequence(han, songEntries, index => index < 6 ? 'five-dynasties' : 'song-liao-xia-jin');
   const empire = replaceHistoricalSequence(song, empireEntries, () => 'yuan-ming-qing');
   const qing = replaceHistoricalSequence(empire, lateQingEntries, () => 'late-qing');
   return replaceHistoricalSequence(qing, republicEntries, () => 'republic');
@@ -1757,14 +1779,14 @@ export function withDeepenedEvents(base: Event[]): Event[] {
 
 export function withDeepenedPeople(base: Person[]): Person[] {
   const people = new Map(base.map(item => [item.id, item]));
-  for (const profile of [...songPeople, ...empirePeople, ...lateQingPeople, ...republicPeople]) {
+  for (const profile of [...ancientPeople, ...chuPeople, ...earlySuiTangPeople, ...midTangPeople, ...songPeople, ...empirePeople, ...lateQingPeople, ...republicPeople]) {
     const record = person(profile.id, profile.name, profile.role, profile.era ?? '北宋', profile.summary,
       profile.biography, profile.events, profile.aliases, profile.courtesy);
     const old = people.get(record.id);
     people.set(record.id, {
       ...old,
       ...record,
-      chapterIds: old?.chapterIds ?? [],
+      chapterIds: [...new Set([...(old?.chapterIds ?? []), ...('chapterIds' in profile ? profile.chapterIds as string[] : [])])],
       aliases: [...new Set([...(record.aliases ?? []), ...(old?.aliases ?? [])])],
       eventIds: [...new Set([...(record.eventIds ?? []), ...(old?.eventIds ?? [])])],
       sourceIds: [...new Set([...profile.sources.map(sourceId), ...(old?.sourceIds ?? [])])],
@@ -1772,4 +1794,25 @@ export function withDeepenedPeople(base: Person[]): Person[] {
     });
   }
   return [...people.values()];
+}
+
+export function withAncientEarlyEvents(base: Event[]): Event[] {
+  const events = new Map(base.map(item => [item.id, item]));
+  for (const entry of ancientEntries.filter(item => item.period !== 'han-after-shiji')) {
+    const old = events.get('event-' + entry.id);
+    const record = event(entry.id, entry.period, entry.date, entry.era, entry.title, entry.summary,
+      entry.background, entry.course, entry.outcome, entry.people, entry.article.sources.map(sourceId), entry.confidence);
+    events.set(record.id, {
+      ...old,
+      ...record,
+      laterEraId: undefined,
+      marker: old?.marker ?? record.marker,
+      dateConfidence: entry.confidence ?? old?.dateConfidence,
+      readingNote: entry.study.question,
+      chapterIds: [...new Set([...(old?.chapterIds ?? []), ...entry.chapterIds])],
+      personIds: [...new Set([...(old?.personIds ?? []), ...record.personIds])],
+      sourceIds: [...new Set([...(old?.sourceIds ?? []), ...(record.sourceIds ?? [])])],
+    });
+  }
+  return [...events.values()];
 }

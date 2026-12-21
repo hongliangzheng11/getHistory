@@ -3,13 +3,13 @@
   "scope": "《观史》第二阶段选题快照，仅供编辑排期。候选题与查核线索尚未刊发。",
   "totals": {
     "units": 12,
-    "existingEvents": 336,
-    "existingPeople": 861,
-    "proposedEvents": 15,
-    "proposedPeople": 28
+    "existingEvents": 349,
+    "existingPeople": 1030,
+    "proposedEvents": 6,
+    "proposedPeople": 9
   },
   "priority": {
-    "P0": "战国与秦统一、西汉与东汉，优先补全明显的制度变迁和年代断层，深化现有提纲。",
+    "P0": "隋唐兴亡，剩余29篇旧提纲；下一轮深化安史之乱、军镇与财赋，再向中晚唐推进。",
     "P1": "补足明显时段断层，先核主线，再排专题新稿。",
     "P2": "增加政治、社会和实物材料，补充原有叙述的角度。",
     "P3": "先核对现有内容的一致性，再增加条目。"
@@ -95,7 +95,7 @@
     {
       "unitId": "spring",
       "title": "春秋诸侯",
-      "priority": "P3",
+      "priority": "P1",
       "goal": "优先解释制度与社会变迁，减少只记诸侯会盟的负担。",
       "current": {
         "range": "前770年 — 春秋末年",
@@ -479,23 +479,27 @@
     {
       "unitId": "states",
       "title": "战国与秦统一",
-      "priority": "P0",
+      "priority": "P3",
       "goal": "补全从魏国强盛到秦统一之间的转折。",
       "current": {
-        "range": "战国 — 前210年",
-        "eventCount": 18,
-        "personCount": 34,
+        "range": "前473年 — 前210年",
+        "eventCount": 22,
+        "personCount": 76,
         "eventIds": [
           "event-wu-yue",
           "event-sp-fanli",
           "event-sp-jinyang",
+          "event-wei-reforms",
           "event-three-jins",
           "event-sp-tian",
           "event-sp-jinf",
           "event-shang-yang",
+          "event-qi-wei-wars",
           "event-story-suqin",
+          "event-qin-bashu",
           "event-story-zhangyi",
           "event-story-mengchang",
+          "event-yan-qi-war",
           "event-story-quyuan",
           "event-story-linxiangru",
           "event-changping",
@@ -506,6 +510,7 @@
           "event-qin-death"
         ],
         "personIds": [
+          "person-ziying",
           "person-shangyang",
           "person-suqin",
           "person-zhangyi",
@@ -539,70 +544,107 @@
           "person-sp-8d75-656c-4faf",
           "person-sp-7530-548c",
           "person-sp-9f50-5eb7-516c",
-          "person-sp-5468-5b89-738b"
+          "person-sp-5468-5b89-738b",
+          "person-li-kui",
+          "person-ximen-bao",
+          "person-wu-qi",
+          "person-qin-xiaogong",
+          "person-qin-huiwen",
+          "person-qi-weiwang",
+          "person-tian-ji",
+          "person-sun-bin",
+          "person-pang-juan",
+          "person-sima-cuo",
+          "person-chu-huai-wang",
+          "person-chen-zhen",
+          "person-yan-zhaowang",
+          "person-le-yi",
+          "person-qi-minwang",
+          "person-yan-huiwang",
+          "person-tian-dan",
+          "person-qi-xiangwang",
+          "person-chu-qingxiang",
+          "person-zhao-huiwen",
+          "person-qin-zhaoxiang",
+          "person-feng-ting",
+          "person-zhao-xiaocheng",
+          "person-wang-he",
+          "person-zhao-kuo",
+          "person-mao-sui",
+          "person-chunshen-jun",
+          "person-jin-bi",
+          "person-hou-ying",
+          "person-ru-ji",
+          "person-zhu-hai",
+          "person-yan-dan",
+          "person-fan-yuqi",
+          "person-qin-wuyang",
+          "person-neishi-teng",
+          "person-wang-ben",
+          "person-wang-jian",
+          "person-meng-tian",
+          "person-zhao-gao",
+          "person-fu-su",
+          "person-hu-hai"
         ]
       },
       "revise": {
         "eventIds": [
+          "event-wu-yue",
+          "event-sp-fanli",
+          "event-sp-jinyang",
+          "event-wei-reforms",
+          "event-three-jins",
+          "event-sp-tian",
+          "event-sp-jinf",
           "event-shang-yang",
+          "event-qi-wei-wars",
+          "event-story-suqin",
+          "event-qin-bashu",
+          "event-story-zhangyi",
+          "event-story-mengchang",
+          "event-yan-qi-war",
+          "event-story-quyuan",
+          "event-story-linxiangru",
           "event-changping",
-          "event-qin-unification"
+          "event-story-pingyuan",
+          "event-story-xinling",
+          "event-jingke",
+          "event-qin-unification",
+          "event-qin-death"
         ],
-        "scope": "在商鞅变法与长平之间标明各国变化，避免把秦的优势提前视作定局。",
+        "scope": "首轮补编已完成，后续继续核查细节、补充社会经济和考古材料。",
         "personLinks": []
       },
       "proposed": {
-        "eventCount": 3,
-        "personCount": 6,
-        "events": [
-          {
-            "title": "魏文侯时期的改革与用人",
-            "newPeople": [
-              "李悝",
-              "西门豹"
-            ],
-            "scope": "区分魏文侯任用诸人的记载与后世归纳的改革体系。"
-          },
-          {
-            "title": "桂陵和马陵两次齐魏交锋",
-            "newPeople": [
-              "孙膑",
-              "庞涓"
-            ],
-            "scope": "分清两次冲突的先后、牵涉国家和战后格局。"
-          },
-          {
-            "title": "燕国联合诸侯伐齐与齐地恢复",
-            "newPeople": [
-              "乐毅",
-              "田单"
-            ],
-            "scope": "分别从燕、齐两国解释人事更替造成的影响。"
-          }
-        ]
+        "eventCount": 0,
+        "personCount": 0,
+        "events": []
       }
     },
     {
       "unitId": "chu",
       "title": "秦末与楚汉",
-      "priority": "P2",
+      "priority": "P3",
       "goal": "补上诸侯在秦亡之后为何反复改变立场。",
       "current": {
         "range": "前209年 — 前202年",
-        "eventCount": 14,
-        "personCount": 20,
+        "eventCount": 16,
+        "personCount": 59,
         "eventIds": [
           "event-chen-she",
           "event-xiangliang",
           "event-julu",
           "event-entry",
           "event-hongmen",
+          "event-chu-partition",
           "event-westward",
           "event-hanxin-appointed",
           "event-sanqin",
           "event-pengcheng",
           "event-xingyang",
           "event-jingxing",
+          "event-hanxin-qi",
           "event-honggou",
           "event-gaixia",
           "event-han-founded"
@@ -627,50 +669,85 @@
           "person-chenping",
           "person-pengyue",
           "person-yingbu",
-          "person-zhanger"
+          "person-zhanger",
+          "person-wu-chen",
+          "person-zhou-wen-qin",
+          "person-tian-zang",
+          "person-chen-ying",
+          "person-tian-rong",
+          "person-song-yi",
+          "person-zhao-xie",
+          "person-wang-li",
+          "person-chen-yu",
+          "person-sima-xin",
+          "person-li-yiji",
+          "person-cao-wushang",
+          "person-tian-heng",
+          "person-xiahou-ying",
+          "person-dong-yi",
+          "person-dong-gong",
+          "person-ji-xin",
+          "person-zhou-ke",
+          "person-cao-jiu",
+          "person-wei-bao",
+          "person-li-zuoche",
+          "person-tian-guang",
+          "person-kuai-tong",
+          "person-long-ju",
+          "person-liu-jia",
+          "person-guan-ying",
+          "person-shen-yang",
+          "person-han-wang-cheng",
+          "person-sima-ang",
+          "person-zang-tu",
+          "person-han-guang",
+          "person-tian-shi",
+          "person-tian-du",
+          "person-tian-an",
+          "person-wu-rui",
+          "person-gong-ao",
+          "person-cao-can",
+          "person-han-wang-xin",
+          "person-yu-ji"
         ]
       },
       "revise": {
         "eventIds": [
+          "event-chen-she",
+          "event-xiangliang",
+          "event-julu",
+          "event-entry",
           "event-hongmen",
+          "event-chu-partition",
+          "event-westward",
+          "event-hanxin-appointed",
+          "event-sanqin",
           "event-pengcheng",
-          "event-xingyang"
+          "event-xingyang",
+          "event-jingxing",
+          "event-hanxin-qi",
+          "event-honggou",
+          "event-gaixia",
+          "event-han-founded"
         ],
-        "scope": "鸿门宴、彭城、荥阳以各方当时掌握的信息解释选择，区分传记对白与可以互证的行动。",
+        "scope": "首轮补编完成，后续继续复核秦汉岁首、十八王领地、古道路与多线战事细节。",
         "personLinks": []
       },
       "proposed": {
-        "eventCount": 2,
-        "personCount": 4,
-        "events": [
-          {
-            "title": "项羽分封诸侯与齐地反抗",
-            "newPeople": [
-              "田荣",
-              "田横"
-            ],
-            "scope": "从各王所获封地说清分封后的争议。"
-          },
-          {
-            "title": "韩信入齐与郦食其之死",
-            "newPeople": [
-              "郦食其",
-              "蒯通"
-            ],
-            "scope": "区分游说、进兵、请封三个阶段，核实蒯通与蒯彻的别称。"
-          }
-        ]
+        "eventCount": 0,
+        "personCount": 0,
+        "events": []
       }
     },
     {
       "unitId": "han",
       "title": "西汉与东汉",
-      "priority": "P0",
+      "priority": "P3",
       "goal": "用东汉后期党锢等内容衔接目前止于公元105年的专题和184年起的下一个专题，刊发时再更新跨度。",
       "current": {
-        "range": "前202年 — 公元105年",
-        "eventCount": 11,
-        "personCount": 18,
+        "range": "前202年 — 公元184年",
+        "eventCount": 18,
+        "personCount": 56,
         "eventIds": [
           "event-han-founded",
           "event-lu-hou",
@@ -678,14 +755,22 @@
           "event-seven-states",
           "event-wudi",
           "event-western-envoy",
+          "event-han-xiongnu",
+          "event-han-fief",
           "event-taichu-calendar-event",
+          "event-han-huo-regency",
+          "event-han-salt-iron",
+          "event-han-protectorate",
           "event-xin-dynasty",
           "event-eastern-han",
           "event-ban-chao",
-          "event-paper"
+          "event-paper",
+          "event-eastern-han-court",
+          "event-partisan-ban"
         ],
         "personIds": [
           "person-hanxin",
+          "person-xiaohe",
           "person-luhou",
           "person-wendi",
           "person-jingdi",
@@ -702,56 +787,74 @@
           "person-gan-ying",
           "person-cai-lun",
           "person-han-he",
-          "person-zhou-yafu"
+          "person-zhou-yafu",
+          "person-han-huidi",
+          "person-zhou-bo",
+          "person-liu-bi",
+          "person-chao-cuo",
+          "person-liang-xiaowang",
+          "person-sang-hongyang",
+          "person-liu-ju",
+          "person-han-zhaodi",
+          "person-tangyi-fu",
+          "person-wei-qing",
+          "person-huo-qubing",
+          "person-li-guang",
+          "person-zhu-fu-yan",
+          "person-luo-xiahong",
+          "person-tang-du",
+          "person-liu-he",
+          "person-han-xuandi",
+          "person-huo-guang",
+          "person-huan-kuan",
+          "person-zheng-ji",
+          "person-huhanye",
+          "person-wang-zhaojun",
+          "person-gongsun-shu",
+          "person-dou-gu",
+          "person-deng-sui",
+          "person-han-huandi",
+          "person-liang-ji",
+          "person-li-ying",
+          "person-shangguan-jie",
+          "person-wang-zhengjun",
+          "person-liu-xuan",
+          "person-wang-lang",
+          "person-shan-chao",
+          "person-dou-wu",
+          "person-fan-pang",
+          "person-han-zhang-jian",
+          "person-chen-fan"
         ]
       },
       "revise": {
         "eventIds": [
+          "event-han-founded",
+          "event-lu-hou",
+          "event-wen-jing",
+          "event-seven-states",
           "event-wudi",
           "event-western-envoy",
-          "event-eastern-han"
+          "event-han-xiongnu",
+          "event-han-fief",
+          "event-taichu-calendar-event",
+          "event-han-huo-regency",
+          "event-han-salt-iron",
+          "event-han-protectorate",
+          "event-xin-dynasty",
+          "event-eastern-han",
+          "event-ban-chao",
+          "event-paper",
+          "event-eastern-han-court",
+          "event-partisan-ban"
         ],
-        "scope": "把武帝时期总述、张骞出使和东汉建立拆成可继续追读的分支。",
+        "scope": "首轮补编已完成，后续继续核查细节、补充社会经济和考古材料。",
         "personLinks": []
       },
       "proposed": {
-        "eventCount": 4,
-        "personCount": 9,
-        "events": [
-          {
-            "title": "推恩令与诸侯王国的分割",
-            "newPeople": [
-              "主父偃"
-            ],
-            "scope": "示范同一王国分封前后的变化，关联卷二十一。"
-          },
-          {
-            "title": "盐铁会议与边费之争",
-            "newPeople": [
-              "桑弘羊",
-              "桓宽"
-            ],
-            "scope": "分清发言者、记录整理者及各自主张。"
-          },
-          {
-            "title": "东汉外戚、宦官与皇位继承",
-            "newPeople": [
-              "邓绥",
-              "梁冀",
-              "汉桓帝"
-            ],
-            "scope": "分别查核幼主继位、太后临朝、外戚专权与皇帝借宦官除外戚的背景。"
-          },
-          {
-            "title": "东汉党锢之祸",
-            "newPeople": [
-              "李膺",
-              "范滂",
-              "陈蕃"
-            ],
-            "scope": "分开两次党锢，衔接黄巾前的政局。"
-          }
-        ]
+        "eventCount": 0,
+        "personCount": 0,
+        "events": []
       }
     },
     {
@@ -1000,12 +1103,12 @@
     {
       "unitId": "tang",
       "title": "隋唐兴亡",
-      "priority": "P3",
+      "priority": "P0",
       "goal": "补强已有事件之间的时序，以及战争之外的社会史。",
       "current": {
         "range": "581 — 907年",
         "eventCount": 75,
-        "personCount": 141,
+        "personCount": 193,
         "eventIds": [
           "event-sui-start",
           "event-daxing",
@@ -1224,20 +1327,94 @@
           "person-cui-yin",
           "person-han-quanhui",
           "person-li-zhu",
+          "person-yang-liang",
+          "person-lai-huer",
+          "person-eulji",
+          "person-fan-zigai",
+          "person-liu-wenjing",
+          "person-sima-dekan",
+          "person-li-xiaogong",
+          "person-liu-wuzhou",
+          "person-xiao-xian",
+          "person-liu-heita",
+          "person-wen-yanbo",
+          "person-qu-zhisheng",
+          "person-gar-tongtsen",
+          "person-li-daozong",
+          "person-shilabhadra",
+          "person-harsha",
+          "person-wang-empress",
+          "person-xiao-consort",
+          "person-xu-jingzong",
+          "person-li-hong",
+          "person-li-xian",
+          "person-su-dingfang",
+          "person-kim-chunchu",
+          "person-quan-gaesowun",
+          "person-quan-nansheng",
+          "person-go-jang",
+          "person-xue-rengui",
+          "person-shangguan-yi",
+          "person-xu-jingye",
+          "person-luo-binwang",
+          "person-lai-junchen",
+          "person-zhou-xing",
+          "person-wu-chengsi",
+          "person-wu-sansi",
+          "person-li-duozuo",
+          "person-huan-yanfan",
+          "person-jing-hui",
+          "person-cui-xuanwei",
+          "person-yuan-shuji",
+          "person-zhang-yizhi",
+          "person-zhang-changzong",
+          "person-liu-youqiu",
+          "person-ge-fushun",
+          "person-shangguan-waner",
+          "person-anle-princess",
+          "person-dou-huaizhen",
+          "person-zhang-yue",
+          "person-pei-yaoqing",
+          "person-li-ying-tang",
+          "person-li-mao",
+          "person-zhang-shougui",
+          "person-fujiwara-kiyokawa",
           "person-wang-jian-shu"
         ]
       },
       "revise": {
         "eventIds": [
-          "event-anshi-rebellion",
           "event-mawei",
           "event-lingwu",
           "event-capitals",
           "event-shi-return",
           "event-end-rebellion",
-          "event-two-tax"
+          "event-hebei",
+          "event-tubo-capital",
+          "event-salt",
+          "event-two-tax",
+          "event-fengtian",
+          "event-nanzhao",
+          "event-yongzhen",
+          "event-yuanhe",
+          "event-new-yuefu",
+          "event-huaixi",
+          "event-three-return",
+          "event-treaty",
+          "event-jingzong",
+          "event-ganlu",
+          "event-huichang",
+          "event-xuanzong-late",
+          "event-guiyi",
+          "event-diamond",
+          "event-pangxun",
+          "event-huang-rise",
+          "event-huang-capital",
+          "event-rivals",
+          "event-court",
+          "event-move-luoyang"
         ],
-        "scope": "安史之乱摘要依次交代长安和洛阳失守、初次收复、洛阳再度易手与再复，区分两座都城的处境。",
+        "scope": "581—754年前七阶段44篇独立解说已完成。剩余29篇旧提纲依安史之乱、战后军镇与财赋、中晚唐逐步补编。",
         "personLinks": []
       },
       "proposed": {

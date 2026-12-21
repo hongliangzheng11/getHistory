@@ -16,6 +16,8 @@ const { republicSnapshots } = require('../src/data/republicSnapshots.ts');
 const { lateQingSnapshots } = require('../src/data/lateQingSnapshots.ts');
 const { empireSnapshots } = require('../src/data/empireSnapshots.ts');
 const { songSnapshots } = require('../src/data/songSnapshots.ts');
+const { chuSnapshots } = require('../src/data/chuSnapshots.ts');
+const { statesSnapshots, hanSnapshots } = require('../src/data/ancientSnapshots.ts');
 const { divisionSnapshots } = require('../src/data/divisionSnapshots.ts');
 const { topicFrames, topicCoordinates } = require('../src/data/topics/atlas.ts');
 const { topicTerms } = require('../src/data/topics/terms.ts'),
@@ -30,7 +32,7 @@ let frames = 0,
   locations = 0;
 for (const u of UNITS.filter((u) => u.id !== 'tang')) {
   const owned = new Set(u.eventIds.map((id) => id.slice(6)));
-  assert.equal(topicFrames[u.id].length, u.id === 'three' ? 13 : u.id === 'division' ? 11 : u.id === 'song' ? 17 : u.id === 'empire' ? 22 : u.id === 'qing' ? 20 : u.id === 'modern' ? 17 : 3, u.id + ' has incomplete map periods');
+  assert.equal(topicFrames[u.id].length, u.id === 'chu' ? 15 : u.id === 'states' ? 16 : u.id === 'han' ? 18 : u.id === 'three' ? 13 : u.id === 'division' ? 11 : u.id === 'song' ? 17 : u.id === 'empire' ? 22 : u.id === 'qing' ? 20 : u.id === 'modern' ? 17 : 3, u.id + ' has incomplete map periods');
   assert.ok(topicTerms[u.id].length >= 3);
   assert.ok(u.eventIds.filter((id) => topicStudies[id.slice(6)]).length >= 3, u.id + ' lacks event studies');
   for (const f of topicFrames[u.id]) {
@@ -67,6 +69,22 @@ for (const u of UNITS.filter((u) => u.id !== 'tang')) {
 const jiangling = topicFrames.three.flatMap(frame => frame.spots.filter(([place]) => place === '江陵'));
 assert.deepEqual(jiangling.map(([, slug]) => slug), ['red-cliffs', 'xiangshui', 'jingzhou', 'jin-unification']);
 assert.equal(new Set(jiangling.map(([, , note]) => note)).size, 4);
+for (const [unitId, snapshots, years] of [
+  ['chu', chuSnapshots, ['前209年','前208年','约前207年','前206年春','前206年秋','前205年','约前204年','前203年','前202年']],
+  ['states', statesSnapshots, ['前453年','前403年','前356年','前316年','前284年','前260年','前257年','前221年']],
+  ['han', hanSnapshots, ['前180年','前154年','前127年','前81年','前60年','23年','91年','159年','184年']],
+]) {
+  const unit = UNITS.find(item => item.id === unitId);
+  assert.deepEqual(snapshots.map(snapshot => snapshot.year), years);
+  for (const snapshot of snapshots) {
+    assert.ok(snapshot.note.length > 10 && snapshot.lanes.length >= 2);
+    assert.equal(new Set(snapshot.lanes.map(lane => lane[0])).size, snapshot.lanes.length);
+    for (const [region, title, detail, slug] of snapshot.lanes) {
+      assert.ok(region && title && detail && unit.eventIds.includes('event-' + slug));
+      exists(slug, 'event');
+    }
+  }
+}
 const divisionUnit = UNITS.find(u => u.id === 'division');
 assert.deepEqual(divisionSnapshots.map(s => Number.parseInt(s.year)), [304,318,376,383,439,535,557,577,589]);
 for (const s of divisionSnapshots) {

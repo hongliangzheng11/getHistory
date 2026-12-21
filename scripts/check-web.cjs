@@ -4,6 +4,15 @@ const fs = require('node:fs');
 const path = require('node:path');
 const ts = require('typescript');
 require.extensions['.ts'] = (m,f) => m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:1,esModuleInterop:true}}).outputText,f);
+const { sections: tangSections } = require('../src/data/suitang/stages.ts');
+const { topicStudies } = require('../src/data/topics/studies.ts');
+const { midTangFrames } = require('../src/data/suitang/midAtlas.ts');
+const { midTangSnapshots } = require('../src/data/suitang/midSnapshots.ts');
+const { earlyTangFrames } = require('../src/data/suitang/earlyAtlas.ts');
+const { earlyTangSnapshots } = require('../src/data/suitang/earlySnapshots.ts');
+const { chuFrames } = require('../src/data/chuAtlas.ts');
+const { statesEntries, hanEntries, chuEntries } = require('../src/data/ancientEntries.ts');
+const { statesFrames, hanFrames } = require('../src/data/ancientAtlas.ts');
 const { PEOPLE } = require('../src/data/shiji.ts');
 const { republicEntries } = require('../src/data/republicEntries.ts');
 const { lateQingEntries } = require('../src/data/lateQingEntries.ts');
@@ -54,6 +63,18 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     await see(/找到 \d+ 条相关内容/);
     assert.ok(await page.locator('a[href*="/detail/"]').count() < 40);
 
+    // New articles are discoverable in the expandable timeline.
+    await go('');
+    await button('战国 展开').click();
+    await see('魏文侯改革、用人与魏国崛起　›');
+    await tap('齐魏交锋：桂陵与马陵之战　›');
+    await see('按过程阅读');
+    await go('');
+    await button('西汉 · 高祖至武帝 展开').click();
+    await see('推恩令与西汉王国分割　›');
+    await go('');
+    await button('西汉后期至东汉 展开').click();
+    await see('党锢之祸：士人清议与东汉政治冲突　›');
     // The timeline uses start years; the topic has its own editorial sequence.
     await go('');
     await button('元明清 展开').click();
@@ -97,9 +118,28 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     await tap(/复习 · 15题/);
     await see('1 / 3');
     await go('unit?topic=chu');
+    await tap(/重点事件精读/);
     await tap(/巨鹿战场上的王离/);
     await see('战场胜负与秦军分裂');
     await see(/王离的围城部队在巨鹿败北/);
+    await go('');
+    await button('楚汉相争 展开').click();
+    await see('项羽分封十八王与齐地反抗　›');
+    await tap('韩信攻齐、潍水之战与郦食其之死　›');
+    await see('按过程阅读');
+    await tap(/查看事件顺序/);
+    await tap('读传记 · 郦食其　›');
+    await see('郦食其');
+    await page.waitForURL('**/detail/person-li-yiji**');
+    await go('search');
+    await fill('蒯彻');
+    await see('蒯通');
+    await fill('韩王信');
+    await see('韩王信');
+    await go('unit?topic=chu');
+    await tap(/同年时局对照/);
+    await button('时局年份 前206年春').click();
+    await see(/九江王英布、衡山王吴芮、临江王共敖/);
     // Cross-topic related reviews.
     await go('detail/person-sun-yat-sen');
     await tap(/复习相关内容/);
@@ -188,8 +228,119 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
       }
     }
     assert.equal(seen.size, republicPeople.length);
+    // Open the depth questions and map from each normal ancient-history topic.
+    for (const [topic, entries, frames, summary, phases, boundaries] of [
+      ['chu', chuEntries, chuFrames, '6个阶段 · 16个事件 · 59位关联人物', ['反秦灭秦','分封东进','相持决胜'], [5,9]],
+      ['states', statesEntries, statesFrames, '6个阶段 · 22个事件 · 76位关联人物', ['早期变法','列国外交','秦统一'], [6,12]],
+      ['han', hanEntries, hanFrames, '6个阶段 · 18个事件 · 56位关联人物', ['汉初','武帝与昭宣','新朝与东汉'], [4,12]],
+    ]) {
+      await go('unit?topic=' + topic);
+      // The topic UI may include leaders whose profile links cross stages.
+      await see(new RegExp(summary.slice(0,summary.indexOf(' · ', summary.indexOf(' · ')+3))));
+      await capture(topic + '-home');
+      await tap(/重点事件精读/);
+      for (const entry of entries) {
+        await page.getByText(entry.study.question, { exact: false }).first().click();
+        await see(entry.study.focus);
+        assert.ok(page.url().includes('event-' + entry.id), entry.id);
+        assert.equal(await page.locator('body').evaluate(el => el.scrollWidth > innerWidth + 2), false);
+        await back();
+        await see(/重点事件精读/);
+      }
+      await go('unit?topic=' + topic + '&view=map');
+      for (const [index, frame] of frames.entries()) {
+        await button('地图分期 ' + phases[index < boundaries[0] ? 0 : index < boundaries[1] ? 1 : 2]).click();
+        await button(frame.date + ' ' + frame.title).click();
+        await see(frame.note);
+        for (const [name,,note] of frame.spots) {
+          await button('地图地点 ' + name).click();
+          await see(note);
+        }
+        if (index === frames.length - 1) await capture(topic + '-map-last');
+      }
+    }
+    await go('detail/event-partisan-ban');
+    await tap(/查看事件顺序/);
+    await tap('读传记 · 张俭　›');
+    await page.waitForURL('**/detail/person-han-zhang-jian**');
+    await see('张俭');
+    await back();
+    await page.waitForURL('**/detail/event-partisan-ban**');
+    await go('search');
+    await fill('张俭');
+    await see('张俭');
+    await fill('张謇');
+    await see('张謇');
+    await go('detail/event-shang-yang');
+    await tap(/查看事件顺序/);
+    await tap('读传记 · 秦孝公　›');
+    await see('秦孝公');
+    await back();
+    await page.waitForURL('**/detail/event-shang-yang**');
+    await capture('states-shangyang-reading');
+    for (const stage of tangSections.slice(0, 7)) {
+      await go('unit?topic=tang&chapter=' + stage.keys[0]);
+      for (const slug of stage.keys) {
+        const study = topicStudies[slug];
+        await page.getByText(study.question, { exact: false }).first().click();
+        await see(study.focus);
+        assert.ok(page.url().includes('event-' + slug), slug);
+        assert.equal(await page.locator('body').evaluate(el => el.scrollWidth > innerWidth + 2), false);
+        await back();
+        await see(/查看全部阶段/);
+      }
+    }
+    await go('unit?topic=tang');
+    await button('隋唐早期同年时局').click();
+    for (const snapshot of earlyTangSnapshots) {
+      await button('时局年份 ' + snapshot.year).click();
+      await see(snapshot.note);
+    }
+    await button('高宗至天宝同年时局').click();
+    for (const snapshot of midTangSnapshots) {
+      await button('时局年份 ' + snapshot.year).click();
+      await see(snapshot.note);
+    }
+    await go('unit?topic=tang&view=early-map');
+    for (const frame of [...earlyTangFrames, ...midTangFrames]) {
+      const year = Number.parseInt(frame.date, 10);
+      await button('地图分期 ' + (year < 604 ? '开皇' : year < 618 ? '大业' : year < 627 ? '武德' : year < 649 ? '贞观' : year < 705 ? '高宗武周' : year < 742 ? '复唐开元' : '天宝')).click();
+      await button(frame.date + ' ' + frame.title).click();
+      await see(frame.note);
+      for (const [name,,note] of frame.spots) {
+        await button('地图地点 ' + name).click();
+        await see(note);
+      }
+    }
+    await go('detail/event-goguryeo');
+    await tap(/查看隋唐早期地名图/);
+    await see('中文事件地名图');
+    await see(/隋军自北方集结出征/);
+    await back();
+    await tap(/查看事件顺序/);
+    await tap('读传记 · 乙支文德　›');
+    await page.waitForURL('**/detail/person-eulji**');
+    await see('乙支文德');
+    await back();
+    await page.waitForURL('**/detail/event-goguryeo**');
+    await go('detail/event-goguryeo-end');
+    await tap(/查看高宗至天宝地名图/);
+    await see('中文事件地名图');
+    await see(/唐与新罗的战争由百济方向/);
+    await back();
+    await tap(/查看事件顺序/);
+    await tap('读传记 · 薛仁贵　›');
+    await page.waitForURL('**/detail/person-xue-rengui**');
+    await see('薛仁贵');
+    await back();
+    await page.waitForURL('**/detail/event-goguryeo-end**');
+    await go('search');
+    await fill('上官婉儿');
+    await see('上官婉儿');
+    await fill('禄东赞');
+    await see('禄东赞');
     assert.deepEqual(errors, []);
-    console.log('Web regression passed: core repairs, modern 16 guide entries, 17 maps, and 36 biographies.');
+    console.log('Web regression passed: core repairs, modern and ancient 116 guide entries, 109 maps, 21 Tang snapshots, biography return paths.');
     await context.close();
   } finally {
     await browser.close();

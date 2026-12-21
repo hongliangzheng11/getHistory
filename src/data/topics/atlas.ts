@@ -1,9 +1,14 @@
+import { midTangCoordinates, midTangFrames } from '../suitang/midAtlas';
+import { earlyTangCoordinates, earlyTangFrames } from '../suitang/earlyAtlas';
+import { chuCoordinates, chuFrames } from '../chuAtlas';
+import { statesCoordinates, statesFrames, hanCoordinates, hanFrames } from '../ancientAtlas';
 import { republicCoordinates, republicFrames } from '../republicAtlas';
 import { lateQingCoordinates, lateQingFrames } from '../lateQingAtlas';
 import { empireCoordinates, empireFrames } from '../empireAtlas';
 
 // Modern coordinates locate historical sites approximately. They do not define ancient city limits.
 export const topicCoordinates: Record<string, Record<string, [number, number]>> = {
+  tang: { ...earlyTangCoordinates, ...midTangCoordinates },
   origins: {
     殷: [114.35, 36.1],
     牧野: [113.9, 35.3],
@@ -18,30 +23,9 @@ export const topicCoordinates: Record<string, Record<string, [number, number]>> 
     曲阜: [116.99, 35.59],
     会稽: [120.58, 30],
   },
-  states: {
-    咸阳: [108.7, 34.33],
-    长平: [112.92, 35.8],
-    邯郸: [114.49, 36.6],
-    大梁: [114.31, 34.8],
-    蓟: [116.4, 39.9],
-  },
-  chu: {
-    大泽乡: [117.05, 33.55],
-    巨鹿: [115.03, 37.05],
-    咸阳: [108.7, 34.33],
-    南郑: [106.94, 33.0],
-    荥阳: [113.35, 34.8],
-    彭城: [117.18, 34.26],
-    垓下: [117.3, 33.3],
-  },
-  han: {
-    长安: [108.9, 34.27],
-    洛阳: [112.45, 34.65],
-    昌邑: [116.1, 35.4],
-    河西: [100.45, 38.93],
-    大宛: [71.8, 40.4],
-    龟兹: [82.96, 41.72],
-  },
+  states: statesCoordinates,
+  chu: chuCoordinates,
+  han: hanCoordinates,
   three: {
     汉中: [107.02, 33.07],
     定军山: [106.64, 33.12],
@@ -143,6 +127,7 @@ export type TopicFrame = {
   spots: [place: string, event: string, context?: string][];
 };
 export const topicFrames: Record<string, TopicFrame[]> = {
+  tang: [...earlyTangFrames, ...midTangFrames],
   origins: [
     {
       date: '商代晚期',
@@ -200,95 +185,9 @@ export const topicFrames: Record<string, TopicFrame[]> = {
       ],
     },
   ],
-  states: [
-    {
-      date: '前4世纪',
-      title: '改革与竞争',
-      note: '秦国的改革与诸侯间的结盟、拆盟共同发生。图中的都城位置服务于事件对读。',
-      spots: [['咸阳', 'shang-yang']],
-    },
-    {
-      date: '约前260年',
-      title: '赵国危局',
-      note: '长平战败以后，秦军进一步进逼邯郸。魏、楚救赵体现了列国关系对战争的影响。',
-      spots: [
-        ['长平', 'changping'],
-        ['邯郸', 'story-pingyuan'],
-        ['大梁', 'story-xinling'],
-      ],
-    },
-    {
-      date: '前227—前221年',
-      title: '从刺秦到统一',
-      note: '荆轲受燕太子丹委托入秦，行刺未成。六国灭亡是随后数年相继完成的过程。',
-      spots: [
-        ['蓟', 'jingke'],
-        ['咸阳', 'qin-unification'],
-      ],
-    },
-  ],
-  chu: [
-    {
-      date: '前209—前207年',
-      title: '反秦战争',
-      note: '大泽乡起事、巨鹿救赵和刘邦入关，发生在不同时间与战线。',
-      spots: [
-        ['大泽乡', 'chen-she'],
-        ['巨鹿', 'julu'],
-        ['咸阳', 'entry'],
-      ],
-    },
-    {
-      date: '前206—前203年',
-      title: '关中与中原相持',
-      note: '汉军自汉中重返关中，向东争夺彭城与荥阳。这里只关联关键地点，未复原每次行军路线。',
-      spots: [
-        ['南郑', 'westward'],
-        ['咸阳', 'sanqin'],
-        ['荥阳', 'xingyang'],
-        ['彭城', 'pengcheng'],
-      ],
-    },
-    {
-      date: '约前202年',
-      title: '诸侯合兵与楚汉决胜',
-      note: '垓下合围与项羽败亡之后，刘邦称帝。垓下古战场位置有不同说法，采用固镇一带示意。',
-      spots: [
-        ['垓下', 'gaixia'],
-        ['荥阳', 'honggou'],
-      ],
-    },
-  ],
-  han: [
-    {
-      date: '前180—前141年',
-      title: '汉初治理',
-      note: '长安是朝廷中心。昌邑用于定位周亚夫牵制吴楚军的行动，地图不表示诸侯国边界。',
-      spots: [
-        ['长安', 'wen-jing'],
-        ['昌邑', 'seven-states'],
-      ],
-    },
-    {
-      date: '约前138—前126年',
-      title: '张骞西行',
-      note: '河西是交通走廊，大宛约在费尔干纳盆地。使团曾遭扣留，不能将两点直线理解为完整出使路线。',
-      spots: [
-        ['长安', 'western-envoy'],
-        ['河西', 'western-envoy'],
-        ['大宛', 'western-envoy'],
-      ],
-    },
-    {
-      date: '25—105年',
-      title: '东汉朝廷与西域',
-      note: '洛阳是东汉朝廷中心，龟兹定位班超经营西域的相关区域。两个事件的时间需分别阅读。',
-      spots: [
-        ['洛阳', 'eastern-han'],
-        ['龟兹', 'ban-chao'],
-      ],
-    },
-  ],
+  states: statesFrames,
+  chu: chuFrames,
+  han: hanFrames,
   three: [
     {
       date: '194—200年',

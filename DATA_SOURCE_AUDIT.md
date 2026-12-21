@@ -12,7 +12,7 @@
 
 ## 0.7.0专题扩展校读
 
-既有11个非隋唐专题现有126篇重点事件补充、42位专题传主的三段生平（另有分批新增和扩写传记）、91条制度词条与115组地图阶段。补充文字由项目独立整理，参考来源与原典在条目中链接，既有百度百科等出处仍保留。传说不补精确年代，古籍叙述与后世文学分别说明。
+既有11个非隋唐专题现有171篇重点事件补充、42位专题传主的三段生平（另有分批新增和扩写传记）、102条制度词条与155组地图阶段。补充文字由项目独立整理，参考来源与原典在条目中链接，既有百度百科等出处仍保留。传说不补精确年代，古籍叙述与后世文学分别说明。
 
 地图以现代近似坐标定位古地名，采用Natural Earth公有领域海岸和部分河流数据。现代黄河下游没有用作古河道。各阶段可跨多年，地点提示与所关联事件的具体年份须合看。没有新增未经核定的古代国界。
 
@@ -41,13 +41,13 @@
 
 ## 时间线与人物
 
-隋唐专题覆盖 581—907 年，分 12 节，收录 75 件事、141 位人物、171 条人物关系、20 个制度与历史用语、100 道复习题。唐亡与后梁建立由相邻专题共用事件。帝王在位年按传统纪年，隋末并立和唐中宗、睿宗复位分列。隋唐地图的十个年份共有 41 个地名标记，坐标取现代城市或遗址附近的近似位置，只表示局部地理关系。海岸、河流与艺术复原的边界说明见[图录来源](assets/suitang/SOURCES.md)。李唐家谱选列 30 人，皇后与妃嫔、父母与配偶、血缘与传位分开记录。帝王年表中的再度即位只在家谱中保留一个人物节点，李裕短暂被立的情况在昭宗条说明。事件间的对照用于比较，不能直接理解为因果推断。
+隋唐专题覆盖 581—907 年，分 12 节，收录 75 件事、193 位人物、187 条人物关系、20 个制度与历史用语、100 道复习题。唐亡与后梁建立由相邻专题共用事件。帝王在位年按传统纪年，隋末并立和唐中宗、睿宗复位分列。隋唐地图的十个年份共有 41 个地名标记，坐标取现代城市或遗址附近的近似位置，只表示局部地理关系。海岸、河流与艺术复原的边界说明见[图录来源](assets/suitang/SOURCES.md)。李唐家谱选列 30 人，皇后与妃嫔、父母与配偶、血缘与传位分开记录。帝王年表中的再度即位只在家谱中保留一个人物节点，李裕短暂被立的情况在昭宗条说明。事件间的对照用于比较，不能直接理解为因果推断。
 
 东汉末人物据[《后汉书》卷六十四](https://zh.wikisource.org/wiki/後漢書/卷64)与[卷七十一](https://zh.wikisource.org/wiki/後漢書/卷71)核卢植、皇甫嵩与朱儁，按[灵帝纪](https://zh.wikisource.org/wiki/後漢書_(維基文庫點校本)/卷8)分辨广宗换将的次序。按[献帝纪](https://zh.wikisource.org/wiki/後漢書/卷9)区分关东起兵、迁都与献帝抵达长安。
 
 人物与年代采用抽查。建隋部分据[《周书》卷八](https://zh.wikisource.org/wiki/周書/卷08)区分北周静帝受禅与宣帝去世的年份，按[《周书》卷九](https://zh.wikisource.org/wiki/周書/卷09)区分朱满月与杨丽华。中宗两次即位参照[《旧唐书》卷七](https://zh.wikisource.org/wiki/舊唐書/卷7)。其余引文索引见 `src/data/suitang/sources.ts`。程序检查能发现缺失的关联和出处编号，尚需逐条核对史料、现代转述与配图。
 
-现收录 19 个时期、12 个专题、336 件事、861 位人物，其中《史记》时期 149 件事，延伸阅读 187 件事。原始文献、百科、博物馆和地方史的来源按条目列出，现代事件不再使用古籍来源模板。
+现收录 19 个时期、12 个专题、349 件事、1030 位人物，其中《史记》时期及其分期 157 件事，延伸阅读 192 件事。原始文献、百科、博物馆和地方史的来源按条目列出，现代事件不再使用古籍来源模板。
 
 重点核对[卷七](https://zh.wikisource.org/wiki/史記/卷007)和[卷八](https://zh.wikisource.org/wiki/史記/卷008)的鸿门宴与秦汉之际纪年、[卷二十六](https://zh.wikisource.org/wiki/史記/卷026)的太初改历、[卷八十六](https://zh.wikisource.org/wiki/史記/卷086)的荆轲入秦。上古叙事与约数单独标注。汉元年以十月为岁首，个别节点保留原书月序。较晚的史事补充参考[三国志](https://zh.wikisource.org/wiki/三國志/卷01)、[晋书](https://zh.wikisource.org/wiki/晉書/卷003)、[中国国家博物馆](https://m.chnmuseum.cn/portals/0/web/zt/gudai/detail4.html)、地方志和百科条目。人物与事件的关系采用资料内的明确关联，尚未为全书每一个出现的姓名建立人物传记。
 
@@ -132,3 +132,32 @@
 战后部分参考[日本正式投降书](https://www.archives.gov/milestone-documents/surrender-of-japan)、[重庆谈判](https://www.cqzx.gov.cn/web/article/1437105720511012864/web/content_1437105720511012864.html)、[三大战役](https://www.safe.gov.cn/shanghai/2021/0812/1582.html)、[全国政协1949年大事记](https://www.cppcc.gov.cn/zxww/2017/12/25/ARTI1514166497981494.shtml)。主日期与后续影响各有上下限；8月15日、9月2日、9月9日分别标注。首轮补编核对主线时间事实、人物与地点关联；并非全量文献校勘。
 
 江桥点以[现泰来县江桥蒙古族镇](https://zh.wikipedia.org/wiki/江桥蒙古族镇)中心附近作现代参照，表示嫩江桥一带战区，不标定具体战壕。保安按今陕西志丹县城定位。
+
+
+## 战国与秦汉事件补编
+
+- 战国22篇、西汉与东汉18篇，参照《史记》的本纪、世家、列传与六国年表，并补入《汉书》《后汉书》《盐铁论》的对应篇卷。各篇保存独立出处清单，相关原文卷 ID 显式绑定。
+- 三家分晋区分晋阳之围、周王册命和晋国退出。苏秦事迹参照[中国社会科学网的传世与出土文献讨论](https://www.cssn.cn/dfpd/djbd/202506/t20250619_5880548.shtml)与[湖北师范大学相关研究](https://chl.hbnu.edu.cn/2023/1016/c448a151480/page.htm)。商鞅变法参考[上海博物馆藏商鞅方升](https://www.shanghaimuseum.net/resource/museum_files/show_files/20180903105852824/index.html)；桂陵、马陵位置注明异说，即墨按[平度即墨故城遗址](https://www.qingdao.gov.cn/lslm/zt/whyc/wwzl/202111/t20211126_3877114.shtml)近似定位。
+- 两汉新增制度与政局篇卷含[《汉书》食货志](https://zh.wikisource.org/wiki/漢書/卷024下)、[霍光金日磾传](https://zh.wikisource.org/wiki/漢書/卷068)、[《盐铁论》](https://zh.wikisource.org/zh-hant/鹽鐵論)、[《汉书》郑吉传卷](https://zh.wikisource.org/wiki/漢書/卷070)、[《后汉书》党锢列传](https://zh.wikisource.org/wiki/後漢書/卷67)。造纸技术区分早期西汉纸张考古与105年改进，参考[中国国家博物馆科技主题展](https://www.chnmuseum.cn/portals/0/web/zt/202012kxyjs/)。
+- 78位新增传主分别对应史籍篇卷及明确事件节点。东汉张俭与民国张謇使用不同条目 ID。未确定的古战场坐标和传记纪年按 近似历史时段 标示并解释。
+
+
+## 秦末楚汉事件补编
+
+- 以《史记》[项羽本纪](https://zh.wikisource.org/wiki/史記/卷007)、[高祖本纪](https://zh.wikisource.org/wiki/史記/卷008)、[秦楚之际月表](https://ctext.org/shiji/qin-chu-zhi-ji-yue-biao/zhs)、[陈涉世家](https://zh.wikisource.org/wiki/史記/卷048)、[淮阴侯列传](https://zh.wikisource.org/wiki/史記/卷092)、[田儋列传](https://zh.wikisource.org/wiki/史記/卷094)、[郦生陆贾列传](https://zh.wikisource.org/wiki/史記/卷097)等为主，按事件对应卷号绑定本地篇目。前209年大泽乡误期处罚参照[复旦大学出土文献中心](https://www.fdgwz.org.cn/Web/Show/2435)及[秦简研究论文](https://law.synu.edu.cn/_upload/article/files/30/09/5520b9cd4cbc895f2155753dd148/fb990e96-ca3b-4707-9eb8-a41a2aecb623.pdf#page=3)说明争议。
+- 地名示意采用古称及今地近似位置。宋义停军安阳参考[《文汇报》古地理讨论](https://wenhui.whb.cn/third/jinri/201906/17/270913.html)标示巨野一带的一个推定，兼注其他说法；陈仓还定三秦参考[宝鸡市政府历史兵事](https://www.baoji.gov.cn/col26/col95/201506/t20150629_10328.html)；垓下按固镇一带作示意，保留灵璧等定位争议。
+- 十八王分封逐王列出初封安排，战后变化按不同事件说明。郦食其被杀、韩信受封、齐楚潍水之战按先后及相关史传分别处理；汉元年与汉五年保留原书纪年说明。
+
+
+## 隋唐早期事件补编
+
+- 开皇律、户籍义仓、废立与继位主要依据《隋书》[食货志](https://zh.wikisource.org/wiki/隋書/卷24)、[刑法志](https://zh.wikisource.org/wiki/隋書/卷25)、[诸王传](https://zh.wikisource.org/wiki/隋書/卷45)等；运河建设参照[隋唐大运河各段开凿纪年](https://www.nationalreading.gov.cn/tshzx/202405/t20240517_848523.html)与[通济渠郑州段遗址](https://wwj.zhengzhou.gov.cn/country/3176770.jhtml)。
+- 大业征辽以[隋书炀帝纪](https://zh.wikisource.org/wiki/隋書/卷04)、[高句丽传](https://zh.wikisource.org/wiki/隋書/卷81)为主，补充乙支文德传记；唐初统一与储位交接参考[旧唐书卷55](https://zh.wikisource.org/wiki/舊唐書/卷55)及[资治通鉴卷191](https://zh.wikisource.org/wiki/資治通鑑/卷191)。武德开元通宝核对[中国国家博物馆藏品](https://www.chnmuseum.cn/zp/zpml/hb/202208/t20220810_256911.shtml)。
+- 贞观时期的行政与对外关系据[旧唐书太宗下](https://zh.wikisource.org/wiki/舊唐書/卷3)、《贞观政要》及相应列传；玄奘游学与译经依据[大唐慈恩寺三藏法师传](https://zh.wikisource.org/wiki/大唐大慈恩寺三藏法師傳/卷01)及《大唐西域记》。
+- 早期25期地名图按现代城市、古城遗址和历史区域近似定位。运河具体水道、萨水古战场及和亲路线的分歧在相应说明中标注。10个同年时局对照区分隋末诸政治中心、唐统一过程和贞观时期对外关系。
+
+## 高宗至天宝（649—754年）
+
+- 高宗初政、废后、帝后尊号、武周、神龙及唐隆先天政变，依《旧唐书》[卷4](https://zh.wikisource.org/wiki/舊唐書/卷4)、[卷5](https://zh.wikisource.org/wiki/舊唐書/卷5)、[卷6](https://zh.wikisource.org/wiki/舊唐書/卷6)、[卷7](https://zh.wikisource.org/wiki/舊唐書/卷7)、[卷8](https://zh.wikisource.org/wiki/舊唐書/卷8)、[卷91](https://zh.wikisource.org/wiki/舊唐書/卷91)。中宗死因、后妃和李弘死因等争议保留史载与可确定事实的区别。
+- 永徽律的颁行、律疏编订与条文数量参考[西安地方志](https://xadfz.xa.gov.cn/xadq/yxxa/2064527733514407937.html)、[山东法院](https://www.sdcourt.gov.cn/wfwcqfy/443527/443493/6519925/index.html)。高句丽、百济与新罗参照[《旧唐书》卷199上](https://zh.wikisource.org/wiki/舊唐書/卷199上)。安西四镇中碎叶与焉耆的交替参考[北大学术期刊网论文](https://ccj.pku.edu.cn/article/info?aid=271014983)。黔州治所依据[重庆地方沿革](https://www.qianjiang.gov.cn/zjqj/lsyg/)近似标示。
+- 括户与漕运对应《旧唐书》[卷48](https://zh.wikisource.org/wiki/舊唐書/卷48)、[卷105](https://zh.wikisource.org/wiki/舊唐書/卷105)、[卷98](https://zh.wikisource.org/wiki/舊唐書/卷98)。李杜交游参考[泰安地方文化资料](https://slj.taian.gov.cn/art/2026/8/20/art_253603_10302503.html)，鉴真参考[《唐大和上东征传》](https://zh.wikisource.org/wiki/唐大和上東征傳)、[外交部历史资料](https://www.mfa.gov.cn/ziliao_674904/historytoday_674971/200301/t20030123_9284495.shtml)。鉴真航行按753—754年记述，并区分传统岁末与公历跨年。

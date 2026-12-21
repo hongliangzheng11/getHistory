@@ -1,17 +1,16 @@
+import { tangDetailEntries } from './suitang/midDetails';
+import { ancientEntries } from './ancientEntries';
 import { earlyArticles } from './earlyArticles';
 import { annotatedArticles } from './annotatedArticles';
 import { lateHanArticles, type EventArticle } from './lateHanArticles';
 import { medievalArticles } from './medievalArticles';
-import { middleArticles } from './middleArticles';
 import { modernArticles } from './modernArticles';
-import { qinHanArticles } from './qinHanArticles';
 import { republicArticles } from './republicArticles';
 import { yellowTurbanChronology, yellowTurbanNext, yellowTurbanOverview, yellowTurbanSections, yellowTurbanSources } from './yellowTurban';
 
 export const eventArticles: Record<string, EventArticle> = {
   ...annotatedArticles,
   ...earlyArticles,
-  ...qinHanArticles,
   'yellow-turban': {
     overview: yellowTurbanOverview,
     sections: yellowTurbanSections,
@@ -28,8 +27,9 @@ export const eventArticles: Record<string, EventArticle> = {
     sources: yellowTurbanSources,
   },
   ...lateHanArticles,
-  ...middleArticles,
   ...medievalArticles,
   ...modernArticles,
   ...republicArticles,
+  ...Object.fromEntries(ancientEntries.map(entry => [entry.id, entry.article])),
+  ...Object.fromEntries(tangDetailEntries.map(entry => [entry.id, entry.article])),
 };

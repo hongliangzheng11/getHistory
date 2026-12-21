@@ -34,9 +34,19 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
   const empire = unit.id === 'empire';
   const qing = unit.id === 'qing';
   const modern = unit.id === 'modern';
-  const regional = unit.id === 'three' || division || song || empire || qing || modern;
+  const states = unit.id === 'states';
+  const han = unit.id === 'han';
+  const chu = unit.id === 'chu';
+  const tang = unit.id === 'tang';
+  const regional = tang || states || han || chu || unit.id === 'three' || division || song || empire || qing || modern;
   const phaseOf = (year: string) => {
+    if (states || han || chu) {
+      const index = frames.findIndex(frame => frame.date === year);
+      if (chu) return index < 5 ? 0 : index < 9 ? 1 : 2;
+      return states ? (index < 6 ? 0 : index < 12 ? 1 : 2) : (index < 4 ? 0 : index < 12 ? 1 : 2);
+    }
     const start = Number.parseInt(year, 10);
+    if (tang) return start < 604 ? 0 : start < 618 ? 1 : start < 627 ? 2 : start < 649 ? 3 : start < 705 ? 4 : start < 742 ? 5 : 6;
     if (modern) return start < 1931 ? 0 : start < 1945 ? 1 : 2;
     if (qing) return start < 1861 ? 0 : start < 1900 ? 1 : 2;
     if (empire) return start < 1405 ? 0 : start < 1616 ? 1 : start < 1685 ? 2 : 3;
@@ -126,15 +136,15 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
     <View style={{ gap: 12 }}>
       <Text style={{ color: c.ink, fontSize: 21, fontWeight: '700' }}>中文事件地名图</Text>
       {regional && (
-        <View style={{ flexDirection: 'row', gap: 6 }}>
-          {(division ? ['西晋', '东晋十六国', '南北朝'] : song ? ['五代十国', '北宋', '宋金与元'] : empire ? ['元与明初', '明代', '明清易代', '清前期'] : qing ? ['内外战争', '洋务与甲午', '清末变革'] : modern ? ['民初与北伐', '抗战时期', '战后政局'] : ['东汉末', '三国', '西晋']).map((label, i) => (
+        <View style={{ flexDirection: 'row', flexWrap: tang ? 'wrap' : 'nowrap', gap: 6 }}>
+          {(tang ? ['开皇','大业','武德','贞观','高宗武周','复唐开元','天宝'] : states ? ['早期变法', '列国外交', '秦统一'] : han ? ['汉初', '武帝与昭宣', '新朝与东汉'] : chu ? ['反秦灭秦','分封东进','相持决胜'] : division ? ['西晋', '东晋十六国', '南北朝'] : song ? ['五代十国', '北宋', '宋金与元'] : empire ? ['元与明初', '明代', '明清易代', '清前期'] : qing ? ['内外战争', '洋务与甲午', '清末变革'] : modern ? ['民初与北伐', '抗战时期', '战后政局'] : ['东汉末', '三国', '西晋']).map((label, i) => (
             <Pressable
               key={label}
               accessibilityRole="button"
               accessibilityLabel={'地图分期 ' + label}
               accessibilityState={{ selected: phase === i }}
               onPress={() => selectFrame(frames.findIndex(f => phaseOf(f.date) === i))}
-              style={{ flex: 1, minHeight: 44, alignItems: 'center', justifyContent: 'center',
+              style={{ flex: 1, flexBasis: tang ? '21%' : 0, minHeight: 44, alignItems: 'center', justifyContent: 'center',
                 backgroundColor: phase === i ? c.green : c.paper, borderRadius: 9 }}
             >
               <Text style={{ color: phase === i ? c.background : c.green, fontWeight: '700' }}>{label}</Text>

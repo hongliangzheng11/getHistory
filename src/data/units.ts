@@ -1,6 +1,6 @@
 import { republicTies } from './republicTies';
 import { lateQingTies } from './lateQingTies';
-import { springStages, springTies, springChapters, transitionKeys } from './spring';
+import { springStages, springTies, springChapters } from './spring';
 import { sections } from './suitang/stages';
 import { empireTies } from './empireTies';
 import { tangTies } from './suitang/ties';
@@ -96,34 +96,20 @@ const syllabus: Unit[] = [
   {
     id: 'states',
     title: '战国与秦统一',
-    range: '战国 — 前210年',
+    range: '前473年 — 前210年',
     question: '秦如何从列国中胜出？',
     eras: ['warring-states', 'qin'],
-    leaders: ['qinshihuang', 'lianpo', 'pingyuan', 'jingke'],
+    leaders: ['qinshihuang', 'qin-xiaogong', 'shangyang', 'sun-bin', 'lianpo', 'pingyuan', 'jingke', 'tian-dan'],
     chapters: ['shiji-015', 'shiji-068', 'shiji-081', 'shiji-086', 'shiji-006'],
     art: 'gate',
     tone: '#725247',
     stages: [
-      {
-        title: '诸侯重组',
-        note: '三家分晋的关键在于周王室承认韩赵魏的地位。再看商鞅如何改变秦国的制度。',
-        keys: [...transitionKeys, 'shang-yang'],
-      },
-      {
-        title: '结盟与拆盟',
-        note: '游说、出使和入秦为质各有什么风险？人物故事按主题并读，部分年代有争议。',
-        keys: ['story-suqin', 'story-zhangyi', 'story-mengchang', 'story-quyuan', 'story-linxiangru'],
-      },
-      {
-        title: '赵国危局',
-        note: '长平失利之后，赵国向谁求援？从楚、魏两条线看邯郸解围。',
-        keys: ['changping', 'story-pingyuan', 'story-xinling'],
-      },
-      {
-        title: '从秦王到皇帝',
-        note: '先看燕国的最后尝试，再看秦统一后如何治理各地。始皇出巡途中去世，又留下了什么问题？',
-        keys: ['jingke', 'qin-unification', 'qin-death'],
-      },
+      {title:'春秋秩序的解体',note:'吴越消长、晋国卿族争斗与韩赵魏列侯，区分事实控制与名分承认。',keys:['wu-yue','sp-fanli','sp-jinyang','wei-reforms','three-jins','sp-tian','sp-jinf']},
+      {title:'变法和军事竞争',note:'从商鞅改革到齐魏战事，观察国家动员与各国军力变化。',keys:['shang-yang','qi-wei-wars']},
+      {title:'合纵连横与西南扩张',note:'阅读游说、秦取巴蜀、楚国外交与孟尝君门客故事，注意纪年分歧。',keys:['story-suqin','qin-bashu','story-zhangyi','story-mengchang']},
+      {title:'燕齐战争与赵楚外交',note:'观察五国伐齐和齐地恢复、中后期楚赵所处局势。',keys:['yan-qi-war','story-quyuan','story-linxiangru']},
+      {title:'长平与邯郸危局',note:'上党归赵、长平战败后，楚魏如何通过外交和军事力量援赵？',keys:['changping','story-pingyuan','story-xinling']},
+      {title:'从秦王到皇帝',note:'燕国刺秦失败、秦完成兼并，帝国治理及皇权继承面临新问题。',keys:['jingke','qin-unification','qin-death']},
     ],
     places: [
       ['咸阳', 13, 65, 'qin-unification', '秦国都城，在今陕西关中。统一后政令从此传向各郡县。'],
@@ -133,6 +119,9 @@ const syllabus: Unit[] = [
       ['蓟', 85, 13, 'jingke', '今北京一带，燕都。荆轲受燕太子丹之托西行入秦。'],
     ],
     ties: [
+      ['qin-xiaogong','shangyang','任用变法','主持变法'],
+      ['sun-bin','tian-ji','谋划齐军作战','采纳孙膑谋划'],
+      ['tian-dan','yan-huiwang','击退其燕军','攻齐受挫'],
       ['qinshihuang', 'lisi', '任为丞相', '辅佐秦政'],
       ['qinshihuang', 'jingke', '遇刺脱险', '入秦行刺'],
       ['lianpo', 'linxiangru', '负荆请罪', '与廉颇和解'],
@@ -145,31 +134,17 @@ const syllabus: Unit[] = [
     range: '前209年 — 前202年',
     question: '秦亡以后，谁主天下？',
     eras: ['qin', 'chu-han'],
-    leaders: ['liubang', 'xiangyu', 'hanxin', 'zhangliang'],
-    chapters: ['shiji-016', 'shiji-048', 'chapter-xiangyu', 'chapter-gaozu', 'chapter-liuhou', 'shiji-092'],
+    leaders: ['liubang', 'xiangyu', 'hanxin', 'zhangliang', 'xiaohe', 'chensheng', 'zhanghan', 'tian-rong', 'pengyue', 'yingbu'],
+    chapters: ['shiji-016', 'shiji-048', 'chapter-xiangyu', 'chapter-gaozu', 'chapter-liuhou', 'shiji-053', 'shiji-089', 'shiji-090', 'shiji-091', 'shiji-092', 'shiji-094', 'shiji-097'],
     art: 'camp',
     tone: '#6A4932',
     stages: [
-      {
-        title: '天下响应',
-        note: '一支误期的戍卒队伍起事后，为什么会出现各自为政的反秦力量？',
-        keys: ['chen-she', 'xiangliang', 'julu'],
-      },
-      {
-        title: '关中之约',
-        note: '刘邦先入关中，项羽掌握分封大权。两人的分歧如何发展到鸿门之会？',
-        keys: ['entry', 'hongmen', 'westward'],
-      },
-      {
-        title: '楚汉相持',
-        note: '把彭城的胜负和关中、荥阳的粮道放在一起读，就能理解胜败为何反复。',
-        keys: ['hanxin-appointed', 'sanqin', 'pengcheng', 'xingyang', 'jingxing'],
-      },
-      {
-        title: '从议和到称帝',
-        note: '鸿沟和议为何没能维持？留意诸侯的选择和刘邦称帝后的分封。',
-        keys: ['honggou', 'gaixia', 'han-founded'],
-      },
+      {title:'秦末反抗与张楚兴亡',note:'从大泽乡到张楚覆亡，理解地方力量扩张和秦军反击。',keys:['chen-she','xiangliang']},
+      {title:'兵分两路灭秦',note:'巨鹿救赵与刘邦入关是两条同时推进的战线。',keys:['julu','entry']},
+      {title:'关中之争与十八王',note:'从鸿门宴、分封争议到汉王入汉中，比较军事领导权与领地分配。',keys:['hongmen','chu-partition','westward']},
+      {title:'重返关中与彭城败局',note:'从拜将、还定三秦到彭城溃败，理解军队、后方与诸侯联盟。',keys:['hanxin-appointed','sanqin','pengcheng']},
+      {title:'多线相持、破赵与攻齐',note:'荥阳粮道、河北作战和齐地外交如何同步改变战局？',keys:['xingyang','jingxing','hanxin-qi']},
+      {title:'议和破裂与建汉',note:'鸿沟、固陵及垓下分别是议和、失利、合围和新王朝建立的阶段。',keys:['honggou','gaixia','han-founded']},
     ],
     places: [
       ['大泽乡', 78, 68, 'chen-she', '今安徽宿州一带。陈胜、吴广在这里起事。'],
@@ -181,6 +156,15 @@ const syllabus: Unit[] = [
       ['垓下', 87, 89, 'gaixia', '在今安徽境内，图中按固镇一带示意。古战场确切位置有不同说法。'],
     ],
     ties: [
+      ['chensheng','wu-chen','命其攻赵','受命攻赵后自立'],
+      ['zhanghan','sima-xin','秦军同僚，后同降楚','随章邯归楚'],
+      ['xiangyu','song-yi','杀宋义接掌救赵军队','原任上将军'],
+      ['xiangyu','tian-rong','分封后攻齐','反抗其分封'],
+      ['tian-rong','tian-heng','兄长','弟弟'],
+      ['hanxin','li-zuoche','战后礼遇并请教','向其陈说燕齐方略'],
+      ['hanxin','kuai-tong','听取攻齐建议','向其进言'],
+      ['hanxin','long-ju','潍水战场交锋','败于汉军'],
+      ['liubang','li-yiji','派其出使齐国','奉命出使'],
       ['hanxin', 'xiaohe', '获其举荐', '举荐'],
       ['hanxin', 'liubang', '受命为将', '拜其为将'],
       ['hanxin', 'xiangyu', '曾追随，后归汉', '曾为其主'],
@@ -207,39 +191,20 @@ const syllabus: Unit[] = [
   {
     id: 'han',
     title: '西汉与东汉',
-    range: '前202年 — 公元105年',
+    range: '前202年 — 公元184年',
     question: '汉朝怎样治理内外？',
     eras: ['western-han', 'han-after-shiji'],
-    leaders: ['luhou', 'jingdi', 'wudi', 'guangwudi', 'banchao', 'cai-lun'],
+    leaders: ['luhou', 'jingdi', 'wudi', 'wei-qing', 'huo-guang', 'han-xuandi', 'guangwudi', 'banchao', 'cai-lun', 'deng-sui'],
     chapters: ['chapter-gaozu', 'shiji-009', 'shiji-010', 'shiji-106', 'shiji-123', 'shiji-026'],
     art: 'mountain',
     tone: '#635939',
     stages: [
-      {
-        title: '汉初的权力安排',
-        note: '从刘邦称帝到吕后临朝，留意功臣、皇室和诸侯王各自的选择。',
-        keys: ['han-founded', 'lu-hou'],
-      },
-      {
-        title: '休养与削藩',
-        note: '文景之治中也有叛乱。景帝怎样处理日益强大的诸侯国？',
-        keys: ['wen-jing', 'seven-states'],
-      },
-      {
-        title: '武帝时代的远近',
-        note: '对外，张骞带回了哪些消息？对内，朝廷为什么要重新厘定历法？',
-        keys: ['wudi', 'western-envoy', 'taichu-calendar-event'],
-      },
-      {
-        title: '王朝断裂与重建',
-        note: '下两条已超出《史记》的主要记事范围。比较王莽与刘秀各自如何解释新政权的来历。',
-        keys: ['xin-dynasty', 'eastern-han'],
-      },
-      {
-        title: '出使与造纸',
-        note: '把班超和张骞的西行放到两汉对照。再回到洛阳，看日常书写材料怎样改变。',
-        keys: ['ban-chao', 'paper'],
-      },
+      {title:'汉初郡国与权力承继',note:'从刘邦称帝到吕后临朝，观察功臣、皇室及诸侯。',keys:['han-founded','lu-hou']},
+      {title:'文景时期与削藩',note:'中央与诸侯王国的权力矛盾如何走向战争？',keys:['wen-jing','seven-states']},
+      {title:'武帝时期的国家动员',note:'边疆交通、汉匈战争、推恩及历法制度，理解资源动员与治理。',keys:['wudi','western-envoy','han-xiongnu','han-fief','taichu-calendar-event']},
+      {title:'昭宣时期的调整',note:'辅政与废立、盐铁政策及西域都护的设置。',keys:['han-huo-regency','han-salt-iron','han-protectorate']},
+      {title:'新朝覆亡与东汉重建',note:'观察改制、区域战争、重新统一，以及东汉西域经营。',keys:['xin-dynasty','eastern-han','ban-chao','paper']},
+      {title:'内廷权力与东汉危机',note:'太后临朝、外戚宦官与党锢之祸如何影响东汉末年的政治。',keys:['eastern-han-court','partisan-ban']},
     ],
     places: [
       ['长安', 47, 59, 'wen-jing', '西汉都城，在今陕西西安。由此向东可达关东诸侯国。'],
@@ -255,6 +220,9 @@ const syllabus: Unit[] = [
       ['jingdi', 'wendi', '儿子', '父亲'],
       ['jingdi', 'wudi', '父亲', '儿子'],
       ['jingdi', 'zhou-yafu', '命其平叛', '受命平叛'],
+      ['wudi','wei-qing','命将抗击匈奴','奉命统兵'],
+      ['huo-guang','han-xuandi','参与迎立','初期由其辅政'],
+      ['deng-sui','han-he','皇后','配偶'],
       ['wudi', 'zhangqian', '遣使西域', '奉命出使'],
       ['wudi', 'simaqian', '在位时的史官', '参与改历'],
       ['guangwudi', 'wangmang', '曾起兵反新', '其政权遭刘秀等反抗'],

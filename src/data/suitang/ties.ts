@@ -1,5 +1,22 @@
 import type { Tie } from '../units';
 export const tangTies: Tie[] = [
+  ['yangjian','yang-liang','父亲（汉王之父）','儿子'],
+  ['yang-guang','lai-huer','派其参与征辽','奉命出征'],
+  ['yuwenshu','eulji','辽东战线交锋','反击隋军'],
+  ['yang-xuangan','fan-zigai','攻东都','组织东都防守'],
+  ['liyuan','liu-wenjing','起兵合作者','参与建唐筹划'],
+  ['yuwen-huaji','sima-dekan','参与江都兵变，后冲突','兵变合作后反目'],
+  ['liyuan','li-xiaogong','命其经营江南','受命平定地方'],
+  ['li-xiaogong','xiao-xian','率唐军攻江陵','向唐军出降'],
+  ['li-shimin','liu-wuzhou','参与平定河东','败于唐军'],
+  ['dou-jiande','liu-heita','夏政权旧主','窦建德旧部'],
+  ['li-shimin','wen-yanbo','采纳部分归附部众安置意见','参与安置讨论'],
+  ['qu-wentai','qu-zhisheng','父亲','儿子、继位者'],
+  ['songtsen','gar-tongtsen','任其为重臣并遣使','受命使唐'],
+  ['wencheng','li-daozong','受其护送','奉命护送'],
+  ['xuanzang','shilabhadra','向其学习','教授佛学'],
+  ['xuanzang','harsha','受其接待','接待玄奘'],
+
   ['yangjian', 'dugu', '皇后', '夫君'],
   ['yangjian', 'yuwen-chan', '让位给他的幼主', '辅政后受禅的大臣'],
   ['yangjian', 'yang-guang', '次子', '父亲'],
