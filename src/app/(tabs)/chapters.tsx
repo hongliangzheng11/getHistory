@@ -128,7 +128,7 @@ export default function ChaptersScreen() {
                       : adjustedPositions.includes(chapter.id) ? '原位置已失效 · 重新选择' : coverage}
                 </Text>
                 <Text style={[styles.arrow, { color: colors.accent }]}>
-                  {read ? '重新阅读' : started ? '继续阅读' : rowCount ? '学读此表' : '开始阅读'}　↗
+                  {read ? '重新阅读' : started ? '继续阅读' : rowCount ? '学读此表' : '开始阅读'}　›
                 </Text>
               </Pressable>
             </Card>

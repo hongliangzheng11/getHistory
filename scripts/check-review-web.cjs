@@ -108,7 +108,7 @@ const monitor = page => {page.setDefaultTimeout(22000); page.on('pageerror',e=>e
   for(const slug of ['eastward-move','sp-huangchi','julu']){
     await go(a,'detail/event-'+slug);
     await btn(a,/本文依据/).click();
-    await see(a,/文献出处 · 需联网/);
+    assert.equal(await a.getByText(/打开文献出处|需联网/).count(), 0);
     await a.getByText('离线查看原典　›',{exact:true}).first().click();
     await a.waitForURL(/detail\/(shiji-|chapter-)/);
   }

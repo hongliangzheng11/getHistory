@@ -164,7 +164,7 @@ export default function SearchScreen() {
                         <Mark text={preview} query={query} />
                       </Text>
                     </View>
-                    <Text style={[styles.arrow, { color: colors.accent }]}>↗</Text>
+                    <Text style={[styles.arrow, { color: colors.accent }]}>›</Text>
                   </Card>
                 </Pressable>
               </Link>
@@ -205,7 +205,7 @@ export default function SearchScreen() {
                   >
                     <Text style={[styles.suggestionIndex, { color: colors.gold }]}>0{index + 1}</Text>
                     <Text style={[styles.suggestionText, { color: colors.ink }]}>{word}</Text>
-                    <Text style={[styles.suggestionArrow, { color: colors.accent }]}>↗</Text>
+                    <Text style={[styles.suggestionArrow, { color: colors.accent }]}>›</Text>
                   </Pressable>
                 ))}
               </View>

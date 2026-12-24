@@ -7,7 +7,7 @@ const notes: Record<string, Record<string, string>> = {
     '4': '周平王被拥立并东迁洛邑，采用传世史籍的通行纪年。',
     '5': '秦襄公护送周室，获列诸侯；说明册命与实际支援的关系。',
     '39': '晋文侯辅周的记载，显示王室对诸侯力量的依赖。',
-    'rwxy.tsinghua.edu.cn': '《清华大学藏战国竹简（贰）》（2011）《系年》第二章，关于西周覆亡、周王继承与东迁过程的不同线索。此链接为整理成果介绍，具体竹简释文见整理本。',
+    'rwxy.tsinghua.edu.cn': '《清华大学藏战国竹简（贰）》（2011）《系年》第二章，关于西周覆亡、周王继承与东迁过程的不同线索。该资料为整理成果介绍，具体竹简释文见整理本。',
   },
   'sp-huangchi': {
     '31': '吴王夫差十四年，北上黄池，越军入吴并俘太子友；史记记晋居先，最终死因未交代。',
@@ -22,6 +22,15 @@ const notes: Record<string, Record<string, string>> = {
     '89': '《张耳陈馀列传》从赵方记巨鹿被围、援军与解围过程。',
     '91': '《黥布列传》记录英布随项羽参与解围及后续战事。',
   },
+};
+const sourceInstitutions: Record<string, string> = {
+  'www.nopss.gov.cn': '全国哲学社会科学工作办公室 · 研究资料',
+  'www.chnmuseum.cn': '中国国家博物馆 · 馆藏与研究资料',
+  'www.rwxy.tsinghua.edu.cn': '清华大学人文学院 · 整理成果',
+  'chu.yangtzeu.edu.cn': '长江大学 · 楚文化研究资料',
+  'www.saac.gov.cn': '国家档案局 · 档案资料',
+  'www.jsjc.gov.cn': '江苏省检察机关 · 历史资料',
+  'ygx.sxu.edu.cn': '山西大学 · 馆藏期刊资料',
 };
 const sourceTitles = new Map(HISTORY_SOURCES.map(s => [s.url, s.title]));
 const originals = new Map(CHAPTERS.map(chapter => [Number(chapter.number), chapter]));
@@ -39,9 +48,9 @@ export function articleCitations(event: Event) {
     const sourceNote = notes[event.id.slice(6)] ?? {};
     const hint = chapter ? sourceNote[String(volume)] : Object.entries(sourceNote).find(([key]) => decoded.includes(key))?.[1];
     const wiki = decoded.match(/\/wiki\/(.+)/)?.[1]?.replaceAll('_', ' ').replace('#', ' · ');
-    const label = chapter ? '《史记·' + chapter.title + '》卷' + volume : sourceTitles.get(url) ?? wiki ?? new URL(url).hostname;
+    const label = chapter ? '《史记·' + chapter.title + '》卷' + volume : sourceTitles.get(url) ?? wiki ?? sourceInstitutions[new URL(url).hostname] ?? '参考资料（出处记录于本地数据）';
     return { url, label, chapterId: chapter?.id, hint,
-      kind: chapter ? (contextual.has(event.id+':'+volume) ? '比较引用' : '直达原典') : '外部文献',
+      kind: chapter ? (contextual.has(event.id+':'+volume) ? '比较引用' : '直达原典') : '参考文献',
       linked: !!chapter && event.chapterIds.includes(chapter.id) };
   });
 }

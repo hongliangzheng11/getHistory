@@ -1,4 +1,3 @@
-import { Link } from 'expo-router';
 import React, { useMemo, useState } from 'react';
 import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { useApp } from '../context/AppContext';
@@ -161,16 +160,9 @@ export function HistoryTable({ volume, selection, savedRow, onSelect }: Props) {
         {table.note ? <Text style={[s.note, subtle]}>{table.note}</Text> : null}
         <Text style={[s.note, subtle]}>
           原表按行转排，略去空栏和脚注。来源为
-          <Link href={table.sourceUrl as `https://${string}`} style={{ color: colors.accent }}>
-            维基文库《史记》点校本
-          </Link>
+          维基文库《史记》点校本
           ，依{' '}
-          <Link
-            href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh"
-            style={{ color: colors.accent }}
-          >
-            CC BY-SA 4.0
-          </Link>{' '}
+          CC BY-SA 4.0{' '}
           共享。
         </Text>
       </View>

@@ -1,4 +1,4 @@
-import { Link, type Href } from 'expo-router';
+import { Link } from 'expo-router';
 import { useState } from 'react';
 import { Image, Text, View, Pressable, StyleSheet } from 'react-native';
 import { useColors, Pill } from './AppUI';
@@ -179,17 +179,9 @@ function Plate({ plate: p, related }: { plate: (typeof plates)[number]; related:
         </Text>
         <Text style={{ fontSize: 18, fontFamily: serif, color: c.ink, fontWeight: '700' }}>{p.title}</Text>
         <Text style={{ color: c.muted, lineHeight: 21, fontSize: 13 }}>{p.note}</Text>
-        {p.url ? (
-          <Link href={p.url as Href} style={[styles.link, { color: c.green }]}>
-            {p.credit} ↗
-          </Link>
-        ) : (
-          <Text style={{ color: c.muted, fontSize: 12 }}>{p.credit}</Text>
-        )}
-        {p.licenseUrl && (
-          <Link href={p.licenseUrl as Href} style={[styles.link, { color: c.green }]}>
-            {p.license} · 原图未改动
-          </Link>
+        <Text style={{ color: c.muted, fontSize: 12 }}>{p.credit}</Text>
+        {p.license && (
+          <Text style={{ color: c.muted, fontSize: 12 }}>{p.license}{p.licenseUrl ? ' · 原图未改动' : ''}</Text>
         )}
         {related && (
           <Link

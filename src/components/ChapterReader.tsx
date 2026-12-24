@@ -1,4 +1,4 @@
-import { Link, type Href } from 'expo-router';
+import { Link } from 'expo-router';
 import React, { useEffect, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View, type LayoutChangeEvent } from 'react-native';
 import { useApp } from '../context/AppContext';
@@ -346,15 +346,8 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
               <Text style={[note, { marginTop: 22 }]}>
                 古文采用《史记（维基文库点校本）》，按自然段重新排版。篇内小标题及校勘记由底本编者添加。选段释义由本应用整理。
               </Text>
-              <Link
-                style={{ color: c.green, lineHeight: 38 }}
-                href="https://creativecommons.org/licenses/by-sa/4.0/"
-              >
-                底本文字许可 · CC BY-SA 4.0 ↗
-              </Link>
-              <Link href={v.classicalSourceUrl as Href} style={{ color: c.green, lineHeight: 40 }}>
-                维基文库点校本与校勘记　↗
-              </Link>
+              <Text style={note}>底本文字许可 · CC BY-SA 4.0</Text>
+              <Text style={note}>底本及校勘来源 · 维基文库点校本</Text>
             </>
           )}
         </View>

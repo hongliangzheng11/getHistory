@@ -31,7 +31,7 @@ function SourceLink({ question }: { question: QuizQuestion }) {
         onPress={() => router.push({ pathname: '/detail/[id]', params: { id: event.id, ...(answerSection >= 0 ? { section: String(answerSection) } : {}) } })}
         style={s.source}
       >
-        <Text style={[s.sourceText, { color: colors.green }]}>回看事件 · {event.title}　↗</Text>
+        <Text style={[s.sourceText, { color: colors.green }]}>回看事件 · {event.title}　›</Text>
       </Pressable>
     );
   }
@@ -44,7 +44,7 @@ function SourceLink({ question }: { question: QuizQuestion }) {
       onPress={() => router.push({ pathname: '/detail/[id]', params })}
       style={s.source}
     >
-      <Text style={[s.sourceText, { color: colors.green }]}>查看《{chapter.title}》原文　↗</Text>
+      <Text style={[s.sourceText, { color: colors.green }]}>查看《{chapter.title}》原文　›</Text>
     </Pressable>
   );
 }

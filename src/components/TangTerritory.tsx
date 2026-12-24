@@ -1,5 +1,5 @@
 import { mapLabels, circuitGlossary } from '../data/suitang/mapLabels';
-import { Link, type Href } from 'expo-router';
+import { Link } from 'expo-router';
 import { useMemo, useRef, useState } from 'react';
 import {
   useWindowDimensions,
@@ -14,7 +14,7 @@ import {
 } from 'react-native';
 import { useColors } from './AppUI';
 import { serif } from './Ink';
-import { plates, plateUrl, plateLicense } from '../data/suitang/territories';
+import { plates } from '../data/suitang/territories';
 import { findLibraryItem, type Event } from '../data/shiji';
 
 const originals: Record<string, ImageSourcePropType> = {
@@ -419,16 +419,11 @@ function MapReader({ plate: p, onLocate }: { plate: (typeof plates)[number] } & 
       )}
       <Text style={[s.small, { color: c.muted }]}>
         现代历史地图 · {p.author}{' '}
-        制图。各图时代、比例与制图口径不同，边线为制图者复原。点击原图可核对图例与版本。
+        制图。各图时代、比例与制图口径不同，边线为制图者复原。可在本页放大图版查阅图例。
       </Text>
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' }}>
-        <Link style={[s.link, { color: c.green }]} href={plateUrl(p) as Href}>
-          维基共享资源原图 ↗
-        </Link>
-        <Link style={[s.link, { color: c.green }]} href={plateLicense(p) as Href}>
-          CC {p.license.replace('/', ' ').toUpperCase()} ↗
-        </Link>
-      </View>
+      <Text style={[s.small, { color: c.muted }]}>
+        图版来源 · 维基共享资源 · CC {p.license.replace('/', ' ').toUpperCase()}
+      </Text>
     </View>
   );
 }

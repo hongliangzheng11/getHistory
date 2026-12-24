@@ -13,7 +13,7 @@ import { OriginalFold } from './OriginalFold';
 import { springStages } from '../data/spring';
 import { ChapterGuide, SpringStories, SpringStates, Journeys } from './Spring';
 import { portraits } from '../data/spring/portraits';
-import { Link, type Href } from 'expo-router';
+import { Link } from 'expo-router';
 import { useMemo, useRef, useState, type ElementRef } from 'react';
 import { Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -519,14 +519,8 @@ export function TopicGuide({
                 <Text style={{ color: c.accent, fontSize: 12 }}>博物馆馆藏</Text>
                 <Text style={{ color: c.ink, fontWeight: '700', fontSize: 18 }}>{visual.artifact}</Text>
                 <Text style={{ color: c.ink, lineHeight: 26 }}>{visual.question}</Text>
-                <Link
-                  href={visual.url as Href}
-                  style={{ color: c.green, fontWeight: '600', lineHeight: 25, paddingVertical: 10 }}
-                >
-                  查看馆藏图版与说明　↗
-                </Link>
                 <Text style={{ color: c.muted, fontSize: 12, lineHeight: 20 }}>
-                  外部页面需要联网。上方流程图为学习示意，与文物原件及历史实拍分开标明。
+                  上方流程图为学习示意，与文物原件及历史实拍分开标明。馆藏名称和说明仅作离线参考。
                 </Text>
               </View>
             )}

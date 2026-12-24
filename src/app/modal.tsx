@@ -1,6 +1,6 @@
 import { selectionLabel } from '../data/readingGuides';
 import { UNITS } from '../data/units';
-import { Link, useRouter } from 'expo-router';
+import { useRouter } from 'expo-router';
 import Constants from 'expo-constants';
 import { CHAPTERS, PEOPLE, EVENTS } from '../data/shiji';
 import React from 'react';
@@ -36,7 +36,7 @@ export default function AboutScreen() {
         <Text style={[styles.label, { color: colors.green }]}>古文底本与许可</Text>
         <Text style={[styles.body, { color: colors.muted }]}>
           原文采用维基文库《史记（维基文库点校本）》电子文本，篇目页附校勘记。正文按自然段重排，十表按行显示。转录和标点遵循
-          CC BY-SA 4.0 许可。每篇可从阅读页打开对应底本核对。
+          CC BY-SA 4.0 许可。底本名称及整理说明可在阅读页离线查阅。
         </Text>
       </Card>
       <View style={styles.spacer} />
@@ -57,12 +57,7 @@ export default function AboutScreen() {
           的繁简字表，取首个等长映射并补充常用异体字。
         </Text>
       </Card>
-      <Link
-        href="https://github.com/BYVoid/OpenCC/tree/ver.1.1.9"
-        style={{ color: colors.green, lineHeight: 42 }}
-      >
-        OpenCC 字表来源 · Apache 2.0 ↗
-      </Link>
+      <Text style={[styles.body, { color: colors.muted }]}>OpenCC 字表来源 · Apache 2.0 许可</Text>
       <View style={styles.versionRow}>
         <Text style={[styles.body, { color: colors.muted }]}>版本 {Constants.expoConfig?.version ?? '0.10.0'} · 手机试读版</Text>
         <Text style={[styles.body, { color: colors.muted }]}>离线内容 · 本机保存</Text>

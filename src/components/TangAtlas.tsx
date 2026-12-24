@@ -1,4 +1,4 @@
-import { Link, type Href } from 'expo-router';
+import { Link } from 'expo-router';
 import { useState } from 'react';
 import { View, Text, Pressable, StyleSheet } from 'react-native';
 import Svg, { Path, Circle, Line, Polygon, Text as Label } from 'react-native-svg';
@@ -193,12 +193,7 @@ export function TangAtlas({ year, anchor }: { year?: string; anchor?: string }) 
       <Text style={{ fontSize: 12, lineHeight: 20, color: c.muted }}>
         点地名查看相关事件。注记为相关人物或事件线索。仅示局部城市和大致方向，虚线不表示实际道路或疆界。海岸与部分河流用现代地形定位，略去黄河多次改道的下游段。
       </Text>
-      <Link
-        href={'https://www.naturalearthdata.com/downloads/50m-physical-vectors/' as Href}
-        style={{ color: c.green, paddingVertical: 9 }}
-      >
-        地理底图 · Natural Earth 1:50m ↗
-      </Link>
+      <Text style={{ color: c.muted, fontSize: 12, lineHeight: 20 }}>地理底图 · Natural Earth 1:50m</Text>
     </View>
   );
 }

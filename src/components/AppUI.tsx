@@ -211,7 +211,7 @@ export function InlineLink({ label, onPress }: { label: string; onPress: () => v
       ]}
     >
       <Text style={[styles.inlineLinkText, { color: colors.ink }]}>{label}</Text>
-      <Text style={[styles.inlineArrow, { color: colors.accent }]}>↗</Text>
+      <Text style={[styles.inlineArrow, { color: colors.accent }]}>›</Text>
     </Pressable>
   );
 }
