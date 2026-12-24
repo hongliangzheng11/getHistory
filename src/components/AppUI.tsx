@@ -1,5 +1,5 @@
 import React, { ReactNode } from 'react';
-import { Link } from 'expo-router';
+import { AppLink as Link } from '../navigation';
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View, ViewStyle } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Icon, serif } from './Ink';

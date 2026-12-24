@@ -1,4 +1,4 @@
-import { Link } from 'expo-router';
+import { AppLink as Link } from '../navigation';
 import { Text, View } from 'react-native';
 import { type Event } from '../data/shiji';
 import { articleCitations } from '../data/articleCitations';

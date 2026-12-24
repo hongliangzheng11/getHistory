@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Link } from 'expo-router';
+import { AppLink as Link } from '../navigation';
 import { Pressable, Text, View } from 'react-native';
 import Svg, { Path, Line, Circle, Text as Label } from 'react-native-svg';
 import { type Unit } from '../data/units';

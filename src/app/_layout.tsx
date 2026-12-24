@@ -4,10 +4,12 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { StyleSheet, View } from 'react-native';
 import { AppProvider, useApp } from '../context/AppContext';
 import { darkColors, lightColors } from '../theme';
+import { useNavigationSupport } from '../navigation';
 
 export { ErrorBoundary } from 'expo-router';
 
 function AppNavigator() {
+  useNavigationSupport();
   const { darkMode } = useApp();
   return (
     <View style={[styles.appShell, { backgroundColor: darkMode ? darkColors.background : lightColors.background }]}>

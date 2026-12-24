@@ -1,4 +1,4 @@
-import { Link } from 'expo-router';
+import { AppLink as Link } from '../navigation';
 import { useState } from 'react';
 import { View, Text, Pressable, StyleSheet } from 'react-native';
 import Svg, { Path, Text as Label } from 'react-native-svg';

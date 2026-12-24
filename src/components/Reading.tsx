@@ -1,5 +1,5 @@
 import { OriginalFold } from './OriginalFold';
-import { Link, useRouter } from 'expo-router';
+import { AppLink as Link, useAppRouter as useRouter } from '../navigation';
 import React from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { useApp } from '../context/AppContext';
@@ -16,7 +16,7 @@ export function Bar({ title, id }: { title: string; id?: string }) {
       <Pressable
         accessibilityRole="button"
         accessibilityLabel="返回"
-        onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}
+        onPress={() => router.back()}
         style={[s.back, { borderColor: c.line }]}
       >
         <Icon name="back" color={c.ink} />

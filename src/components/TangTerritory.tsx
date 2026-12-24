@@ -1,5 +1,5 @@
 import { mapLabels, circuitGlossary } from '../data/suitang/mapLabels';
-import { Link } from 'expo-router';
+import { AppLink as Link } from '../navigation';
 import { useMemo, useRef, useState } from 'react';
 import {
   useWindowDimensions,

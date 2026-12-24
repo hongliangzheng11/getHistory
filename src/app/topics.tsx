@@ -1,4 +1,4 @@
-import { Link } from 'expo-router';
+import { AppLink as Link } from '../navigation';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useColors } from '../components/AppUI';

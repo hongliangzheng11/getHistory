@@ -7,7 +7,7 @@ import { sections as tangStages } from '../../data/suitang/stages';
 import { springById } from '../../data/spring';
 import { historicalTime } from '../../data/eventYears';
 import { UNITS, unitHref } from '../../data/units';
-import { Link } from 'expo-router';
+import { AppLink as Link } from '../../navigation';
 import Svg, { Circle } from 'react-native-svg';
 import React, { useRef, useState } from 'react';
 import { orderedUnits, recommendTopic } from '../../data/topicOrder';

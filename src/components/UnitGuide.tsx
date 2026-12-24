@@ -1,5 +1,5 @@
 import { EvidenceDetails } from './EvidenceDetails';
-import { Link } from 'expo-router';
+import { AppLink as Link } from '../navigation';
 import React, { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';

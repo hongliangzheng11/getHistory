@@ -1,4 +1,4 @@
-import { Link } from 'expo-router';
+import { AppLink as Link } from '../navigation';
 import { useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import type { RegimeSnapshot } from '../data/divisionSnapshots';

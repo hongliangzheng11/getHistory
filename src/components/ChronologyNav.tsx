@@ -1,4 +1,4 @@
-import { Link } from 'expo-router';
+import { AppLink as Link } from '../navigation';
 import { Text,View,Pressable } from 'react-native';
 import { chronologyNeighbors } from '../data/chronology';
 import { SectionHeading,useColors } from './AppUI';

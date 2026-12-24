@@ -1,4 +1,4 @@
-import { Link } from 'expo-router';
+import { AppLink as Link } from '../navigation';
 import { useState } from 'react';
 import { Image, Text, View, Pressable, StyleSheet } from 'react-native';
 import { useColors, Pill } from './AppUI';

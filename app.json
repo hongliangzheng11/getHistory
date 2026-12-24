@@ -19,7 +19,7 @@
         "monochromeImage": "./assets/images/android-icon-foreground.png"
       },
       "package": "app.visualshiji.mobile",
-      "predictiveBackGestureEnabled": true,
+      "predictiveBackGestureEnabled": false,
       "versionCode": 15,
       "allowBackup": false,
       "blockedPermissions": [

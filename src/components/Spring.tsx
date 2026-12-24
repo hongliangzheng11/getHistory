@@ -2,7 +2,7 @@ import { OriginalFold } from './OriginalFold';
 import { Connections, Mark } from './Reading';
 import { springPersonChronology } from '../data/spring/personChronology';
 import type { EventTarget } from '../data/search';
-import { Link } from 'expo-router';
+import { AppLink as Link } from '../navigation';
 import { useState, type ReactNode } from 'react';
 import { Pressable, Text, TextInput, View } from 'react-native';
 import { useApp } from '../context/AppContext';

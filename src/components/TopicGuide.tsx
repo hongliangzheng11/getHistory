@@ -15,7 +15,7 @@ import { OriginalFold } from './OriginalFold';
 import { springStages } from '../data/spring';
 import { ChapterGuide, SpringStories, SpringStates, Journeys } from './Spring';
 import { portraits } from '../data/spring/portraits';
-import { Link } from 'expo-router';
+import { AppLink as Link } from '../navigation';
 import { useMemo, useRef, useState, type ElementRef } from 'react';
 import { Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';

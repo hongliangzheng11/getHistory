@@ -12,7 +12,7 @@ import { anshiMilestones } from '../data/tangReading';
 import { eventArticles } from '../data/eventArticles';
 import { TangTerritory } from './TangTerritory';
 import { TangCommands } from './TangCommands';
-import { Link } from 'expo-router';
+import { AppLink as Link } from '../navigation';
 import { useRef, useState } from 'react';
 import { Image, Pressable, ScrollView, Text, View, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';

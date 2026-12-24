@@ -26,18 +26,21 @@ function walkDir(dir) {
     files++;
     const s=fs.readFileSync(p,'utf8');
     const source=ts.createSourceFile(p,s,ts.ScriptTarget.Latest,true,entry.name.endsWith('.tsx')?ts.ScriptKind.TSX:ts.ScriptKind.TS);
+    // Only the shared navigation implementation may forward a runtime-validated href.
+    const shared = path.relative(root,p) === 'navigation.tsx';
+    const sharedHref = n => shared && n && ts.isIdentifier(n) && n.text === 'href';
     function visit(n) {
       if(ts.isJsxAttribute(n) && n.name.getText() === 'href') {
         routes++;
         const x=n.initializer && (ts.isJsxExpression(n.initializer)?n.initializer.expression:n.initializer);
-        assert.ok(safeRoute(x),p+': external or unreviewed href '+n.getText());
+        assert.ok(safeRoute(x) || sharedHref(x),p+': external or unreviewed href '+n.getText());
       }
       if (ts.isCallExpression(n)) {
         const target=n.expression.getText();
         assert.ok(!/(?:\.openURL|\.openBrowserAsync|\.openAuthSessionAsync|window\.open|\.openExternal)$/.test(target), p+': external opener '+target);
-        if (/^router\.(push|replace|navigate)$/.test(target)) {
+        if (/^router\.(push|replace|navigate|dismissTo)$/.test(target)) {
           routes++;
-          assert.ok(safeRoute(n.arguments[0]),p+': external or unreviewed router target '+n.getText());
+          assert.ok(safeRoute(n.arguments[0]) || sharedHref(n.arguments[0]),p+': external or unreviewed router target '+n.getText());
         }
       }
       if (ts.isJsxOpeningElement(n)||ts.isJsxSelfClosingElement(n)) {

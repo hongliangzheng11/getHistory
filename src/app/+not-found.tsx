@@ -1,4 +1,5 @@
-import { Link, Stack } from 'expo-router';
+import { Stack } from 'expo-router';
+import { AppLink as Link } from '../navigation';
 import { StyleSheet } from 'react-native';
 
 import { Text, View } from '@/components/Themed';

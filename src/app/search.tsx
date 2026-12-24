@@ -1,4 +1,4 @@
-import { Link, useRouter } from 'expo-router';
+import { AppLink as Link, useAppRouter as useRouter } from '../navigation';
 import React, { useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -60,7 +60,7 @@ export default function SearchScreen() {
           <Pressable
             accessibilityRole="button"
             accessibilityLabel="返回"
-            onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}
+            onPress={() => router.back()}
             style={({ pressed }) => [
               styles.back,
               { backgroundColor: colors.paper, borderColor: colors.line, opacity: pressed ? 0.7 : 1 },

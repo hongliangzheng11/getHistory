@@ -1,6 +1,6 @@
 import { selectionLabel } from '../data/readingGuides';
 import { UNITS } from '../data/units';
-import { useRouter } from 'expo-router';
+import { useAppRouter as useRouter } from '../navigation';
 import Constants from 'expo-constants';
 import { CHAPTERS, PEOPLE, EVENTS } from '../data/shiji';
 import React from 'react';
@@ -13,7 +13,7 @@ export default function AboutScreen() {
   return (
     <AppScreen>
       <Pressable
-        onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}
+        onPress={() => router.back()}
         style={[styles.close, { borderColor: colors.line, backgroundColor: colors.paper }]}
       >
         <Text style={{ color: colors.ink, fontSize: 13 }}>‹　返回</Text>

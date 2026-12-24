@@ -1,6 +1,7 @@
 import { sections } from '../data/suitang/stages';
 import { UNITS } from '../data/units';
-import { useLocalSearchParams, useRouter } from 'expo-router';
+import { useLocalSearchParams } from 'expo-router';
+import { useAppRouter as useRouter } from '../navigation';
 import React, { useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -127,7 +128,7 @@ export default function ReviewScreen() {
     : recommendedScope === 'period' ? '本事件暂无直接题，以下练习为同一历史时期的拓展，不计作本事件直接练习。'
     : params.relatedId && !unit ? '按关联人物或史事选题，可能涉及多个专题。' : undefined;
   const nextDue = Math.min(...questions.map((q) => app.quiz[q.id]?.due ?? Infinity));
-  const back = () => (router.canGoBack() ? router.back() : router.replace('/'));
+  const back = () => router.back();
 
   const choose = (option: number) => {
     if (locked.current || answered || finished) return;

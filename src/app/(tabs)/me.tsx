@@ -1,6 +1,6 @@
 import { ProgressSummary } from '../../components/LearningProgress';
 import { uniqueEventIds } from '../../context/progress';
-import { useRouter } from 'expo-router';
+import { useAppRouter as useRouter } from '../../navigation';
 import React, { useState } from 'react';
 import { Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import {

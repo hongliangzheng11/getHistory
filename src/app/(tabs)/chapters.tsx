@@ -1,6 +1,6 @@
 import { guides, themes, eras, selectionLabel } from '../../data/readingGuides';
 import { UNITS, unitHref } from '../../data/units';
-import { useRouter } from 'expo-router';
+import { useAppRouter as useRouter } from '../../navigation';
 import React, { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import {
