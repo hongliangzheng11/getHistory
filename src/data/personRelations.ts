@@ -1,9 +1,12 @@
 import { allTies, type Tie } from "./units";
 import { EVENTS, PEOPLE } from "./shiji";
+import { reviewedRelationEvidence, reviewedTies } from "./reviewedRelations";
+import { type EvidenceRecord } from "./evidence";
 
 // Explicit relationships are separate from participation in a shared event.
 export type VerifiedRelation = [...Tie, string, string];
 export const verifiedRelations: VerifiedRelation[] = [
+  ...reviewedTies,
   [
     "guanyu",
     "zhang-fei",
@@ -224,7 +227,17 @@ export function personRelationRows(subject: string, ties?: Tie[]) {
     const verified = evidence && ((evidence[0]===a && evidence[2]===fwd && evidence[3]===rev) || (evidence[0]===b && evidence[3]===fwd && evidence[2]===rev));
     const caveat = /传说|演义|相传|争议|推测|存疑|未详/.test(label);
     const ancientTradition = legendary.has(a) || legendary.has(b);
-    return [{ id: 'person-'+related, label, category: verified ? evidence[4] : relationCategory(label), source: verified ? evidence[5] : ancientTradition ? '上古传统叙事 · 不等同同时代史实' : caveat ? '原有导读 · 传说或存疑记载' : '原有导读 · 尚未逐条复核出处' }];
+    const checked = verified ? reviewedRelationEvidence[relationPair(a,b)] : undefined;
+    const status: EvidenceRecord['status'] = ancientTradition || /传说|相传/.test(label) ? '传说' : /演义/.test(label) ? '演义' : caveat ? '存疑' : '尚未逐条复核';
+    const detail: EvidenceRecord = checked ?? {
+      title: verified ? evidence[5] : '观史原有导读',
+      edition: '原资料记载；版本待核',
+      locator: '具体段落待核',
+      claim: label,
+      evidenceType: '编者导读',
+      status,
+    };
+    return [{ id: 'person-'+related, label, evidence: detail, category: verified ? evidence[4] : relationCategory(label), source: verified ? evidence[5] : ancientTradition ? '上古传统叙事 · 不等同同时代史实' : caveat ? '原有导读 · 传说或存疑记载' : '原有导读 · 尚未逐条复核出处' }];
   });
   return rows;
 }

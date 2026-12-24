@@ -1,3 +1,5 @@
+import { ProgressSummary, EventProgress } from '../../components/LearningProgress';
+import { uniqueEventIds, eventMemberships, periodMembershipCount, sharedEventIds } from '../../context/progress';
 import { granularityPeriods, historicalGranularity, type HistoricalGranularity } from '../../data/historicalGranularity';
 import { GranularityFilter, GranularityTag } from '../../components/Granularity';
 import { periods } from '../../data/timelinePeriods';
@@ -60,7 +62,7 @@ function SpringTimeline({ events }: { events: Event[] }) {
               </Text>
               <Text style={{ fontWeight: '700', fontSize: 16, lineHeight: 24, color: c.ink }}>
                 {title}　{open === i ? '−' : '＋'}
-              </Text>
+              </Text><ProgressSummary ids={group.map(e=>e.id)}/>
             </Pressable>
             {open === i && group.map((e) => <TimelineEvent key={e.id} event={e} />)}
           </View>
@@ -97,7 +99,7 @@ function OtherStudyTimeline({ events, periodId }: { events: Event[]; periodId: s
         onPress={()=>setOpen(open===i?null:i)} style={{padding:14,gap:6,borderRadius:12,backgroundColor:c.greenSoft}}>
         <Text style={{color:c.green,fontSize:13}}>{group.events.length} 篇</Text>
         <Text style={{fontWeight:'700',fontSize:16,lineHeight:24,color:c.ink}}>{group.title} {open===i?'−':'＋'}</Text>
-        <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>{group.note}</Text>
+        <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>{group.note}</Text><ProgressSummary ids={group.events.map(e=>e.id)}/>
       </Pressable>
       {open===i&&group.events.map(event=><TimelineEvent key={event.id} event={event}/>)}
     </View>)}
@@ -116,13 +118,14 @@ function TimelineEvent({ event }: { event: Event }) {
         <Pressable style={{ flex: 1, paddingVertical: 15, gap: 5 }}>
           <Text style={{ color: c.accent, fontSize: 13, fontWeight: '600' }}>{event.date}</Text>
           {(status || historicalGranularity(event.id)) && <View style={{flexDirection:'row',flexWrap:'wrap',gap:6,alignItems:'center'}}>
-            <GranularityTag id={event.id}/>
+            <GranularityTag id={event.id}/><EventProgress id={event.id} showReading={!status}/>
             {status && <Text style={{ color: c.green, fontSize: 12 }}>{status}</Text>}
           </View>}
           <Text style={[s.eventTitle, { color: c.ink }]}>{event.title}　›</Text>
           {event.id === 'event-zhou-start' && <Text style={{color:c.green}}>与商末牧野之战为同一事件 · 周初视角</Text>}
           {event.id === 'event-shang-start' && <Text style={{color:c.green}}>与夏末商汤代夏为同一事件 · 商初视角</Text>}
           <Text style={[s.small, { color: c.muted }]}>{event.summary}</Text>
+          {(eventMemberships.get(event.id)?.length ?? 0)>1 && <Text style={{color:c.muted,fontSize:12}}>跨期关联 · {periods.filter(p=>eventMemberships.get(event.id)?.includes(p.id)).map(p=>p.name).join(' / ')}（同一篇）</Text>}
         </Pressable>
       </Link>
       <View style={{ paddingTop: 6 }}>
@@ -157,11 +160,11 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
             <Text style={[s.periodTitle, { color: c.ink }]}>{period.name}</Text>
             <Text style={{ fontSize: 13, color: accent }}>{period.range.split('（')[0]}</Text>
           </View>
-          <Text style={{ fontSize: 12, color: c.muted }}>{countRead ? `已读 ${countRead}/${period.events.length} · 共 ` : ''}{period.events.length} {categorized ? '篇' : '件'}</Text>
+          <Text style={{ fontSize: 12, color: c.muted }}>{countRead ? `已读 ${countRead}/${period.events.length} · 共 ` : ''}{period.events.length} 篇</Text>
           <Icon name={expanded ? 'up' : 'down'} size={17} color={accent} />
         </Pressable>
         {expanded && (
-          <View style={{ paddingBottom: 10 }}>
+          <View style={{ paddingBottom: 10 }}><Text style={{color:c.muted,fontSize:12,paddingTop:8}}>当前筛选 {visibleEvents.length} 篇 · 含 {visibleEvents.filter(e=>(eventMemberships.get(e.id)?.length ?? 0)>1).length} 篇跨期关联 · 学习进度</Text><ProgressSummary ids={visibleEvents.map(e=>e.id)} />
             {UNITS.filter((u) => u.eras.includes(period.id)).map((u) => (
               <Link key={u.id} href={unitHref(u.id)} asChild>
                 <Pressable
@@ -281,12 +284,12 @@ export default function TimelineScreen() {
           <Text style={s.kicker}>{recommendation.reason} · {recommendation.unit.range}</Text>
           <Text style={s.topic}>{recommendation.unit.title}</Text>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 9 }}>
-            <Text style={{ fontSize: 13, color: '#F0DFB6', flex: 1 }}>{recommendation.unit.question}</Text>
+            <Text style={{ fontSize: 13, color: '#F0DFB6', flex: 1 }}>{recommendation.stage ? "下一阅读阶段："+recommendation.stage.title : recommendation.unit.question}</Text>
             <Icon name="arrow" size={16} color="#F0DFB6" />
           </View>
         </Pressable>
       </Link>
-      <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 9, marginBottom: 4 }}>
+      {recommendation.eventId && <Link href={{pathname:"/detail/[id]",params:{id:recommendation.eventId}}} style={{color:c.green,lineHeight:32}}>继续未读：{nameOf(findLibraryItem(recommendation.eventId)!)} ›</Link>}<View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 9, marginBottom: 4 }}>
         <Link
           style={{ color: c.accent, lineHeight: 45, flexShrink: 0, fontWeight: '700', paddingRight: 12 }}
           href="/topics"
@@ -338,6 +341,8 @@ export default function TimelineScreen() {
           <Pill key={item} label={item} active={filter === item} onPress={() => { setFilter(item); setExpandedId(null); pending.current = null; }} />
         ))}
       </ScrollView>
+      <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>全库唯一 {uniqueEventIds.length} 篇 · {periods.length} 个时期合计 {periodMembershipCount} 篇次 · {sharedEventIds.length} 篇跨期关联（不重复计入全库）</Text><ProgressSummary ids={uniqueEventIds} explain />
+      {filter!=='全部' && <View><Text style={{color:c.muted,fontSize:12}}>当前时期筛选 · 唯一篇数（跨期去重）</Text><ProgressSummary ids={rows.flatMap(p=>p.events.map(e=>e.id))}/></View>}
       {rows.map((period, i) => (
         <React.Fragment key={period.id}>
           {period.later && !rows[i - 1]?.later && (

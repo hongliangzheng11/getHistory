@@ -1,3 +1,4 @@
+import { ProgressSummary, EventProgress } from './LearningProgress';
 import { GranularityTag, GranularitySummary } from './Granularity';
 import { orderedUnits } from '../data/topicOrder';
 import { TopicNavigation, TopicToolbar } from './TopicNavigation';
@@ -88,7 +89,7 @@ export function TopicGuide({
     : standardPanels;
   const [limit, setLimit] = useState(24);
   const [tab, setTab] = useState(panels.some((p) => p[0] === view) ? view! : 'path');
-  const [open, setOpen] = useState<number | null>(0);
+  const [open, setOpen] = useState<number | null>(()=>{ const i=unit.stages.findIndex(stage=>stage.keys.some(key=>!readItems.includes('event-'+key))); return i<0?null:i; });
   const [filter, setFilter] = useState(''),
     [subject, setSubject] = useState(royal ?? unit.leaders[0]);
   const [relations, setRelations] = useState('全部');
@@ -112,7 +113,6 @@ export function TopicGuide({
       );
   }, [unit]);
   const deep = unit.eventIds.filter((id) => topicStudies[id.slice(6)]);
-  const count = unit.eventIds.filter((id) => readItems.includes(id) || (!spring && recentItems.includes(id))).length;
   const quiz = QUIZ_QUESTIONS.filter((q) => quizUnit(q) === unit.id);
   const list = people.filter(
     (p) =>
@@ -143,8 +143,7 @@ export function TopicGuide({
     <SafeAreaView style={{ flex: 1, backgroundColor: c.background }}>
       <Bar title={unit.title} />
       <ScrollView ref={scroll} keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingBottom: 60 }}>
-        <TopicToolbar topic={unit.id} count={count} total={unit.eventIds.length} quizCount={quiz.length}
-          progressLabel={spring ? '已读' : '已看'} />
+        <TopicToolbar topic={unit.id} ids={unit.eventIds} quizCount={quiz.length} />
         <TopicNavigation panels={panels.map(([id,label]) => [id,label] as const)} active={tab} onSelect={switchTab} />
         <View style={{ padding: 16, gap: 12 }}>
         {tab === 'states' && <SpringStates anchor={anchor} />}
@@ -244,6 +243,7 @@ export function TopicGuide({
                     {String(i + 1).padStart(2, '0')}　{stage.title}　{open === i ? '−' : '＋'}
                   </Text>
                   <Text style={{ color: c.muted, lineHeight: 22, fontSize: 13 }}>{stage.note}</Text>
+                  <ProgressSummary ids={stage.keys.map(key=>'event-'+key)} />
                 </Pressable>
                 {open === i && spring && <ChapterGuide stage={springStages[i]} expanded />}
                 {open === i &&
@@ -263,7 +263,7 @@ export function TopicGuide({
                           <Text style={{ fontSize: 12, color: c.green }}>
                             {e.date}{status && ' · ' + status}
                           </Text>
-                          <GranularityTag id={e.id}/>
+                          <GranularityTag id={e.id}/><EventProgress id={e.id} showReading={false}/>
                           <Text style={{ fontWeight: '600', fontSize: 16, color: c.ink, lineHeight: 24 }}>
                             {e.title}　›
                           </Text>

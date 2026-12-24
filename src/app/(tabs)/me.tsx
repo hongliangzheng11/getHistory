@@ -1,3 +1,5 @@
+import { ProgressSummary } from '../../components/LearningProgress';
+import { uniqueEventIds } from '../../context/progress';
 import { useRouter } from 'expo-router';
 import React, { useState } from 'react';
 import { Platform, Pressable, StyleSheet, Switch, Text, View } from 'react-native';
@@ -258,7 +260,7 @@ export default function MeScreen() {
           《史记》已读 {readVolumes} / {CHAPTERS.length} 篇 · 手动标记后计入
         </Text>
       </Card>
-      <ReviewCard />
+      <Card><Text style={{color:colors.ink,fontWeight:"700",fontSize:15}}>历史事件学习进度（全库去重）</Text><ProgressSummary ids={uniqueEventIds} explain /></Card><ReviewCard />
       <SectionHeading title="阅读记录" note={list.length + ' 条'} />
       <View style={[s.tabs, { backgroundColor: colors.paperAlt }]}>
         {FILTERS.map((label) => (

@@ -1,0 +1,49 @@
+/* Real mobile-web smoke with synthetic, isolated state; no remote requests. */
+const assert=require('node:assert/strict');
+const fs=require('node:fs'),ts=require('typescript');
+require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:1,esModuleInterop:true}}).outputText,f);
+const {chromium}=require(process.env.GUANSHI_PLAYWRIGHT_MODULE||'playwright-core');
+const {DEFAULT_STATE,localDay,recordAnswer}=require('../src/context/learning.ts');
+const {QUIZ_QUESTIONS}=require('../src/data/quiz.ts');
+const {orderedUnits}=require('../src/data/topicOrder.ts');
+const {progressIndex}=require('../src/context/progress.ts');
+const base=process.env.GUANSHI_WEB_URL||'http://localhost:8091';
+const key='visual-shiji.learning-state.v2';
+const unit=orderedUnits.find(u=>u.id==='spring'), today=localDay();
+const eventId=unit.eventIds.find(id=>QUIZ_QUESTIONS.some(q=>q.relatedId===id&&(q.sourceEventIds?.length??0)<=1));
+const questions=QUIZ_QUESTIONS.filter(q=>q.relatedId===eventId&&(q.sourceEventIds?.length??0)<=1);
+let fixture={...DEFAULT_STATE,recentItems:[eventId]};
+const label=state=>{const p=progressIndex(state,today).counts(unit.eventIds);return '已读 '+p.read+'/'+p.total+' · 最近浏览 '+p.browsed+' · 已掌握 '+p.mastered+'/'+p.testable+' · 待复习 '+p.due;};
+(async()=>{
+ const browser=await chromium.launch({executablePath:process.env.GUANSHI_CHROME_PATH,headless:true});
+ try{
+ const ctx=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+ const remote=[],errors=[];
+ await ctx.route('**/*',route=>{const url=route.request().url(); if(url.startsWith(base+'/')||url===base||url.startsWith('data:')||url.startsWith('blob:')) return route.continue();remote.push(url);return route.abort();});
+ await ctx.addInitScript(({key,fixture})=>{if(localStorage.getItem(key)===null)localStorage.setItem(key,JSON.stringify(fixture));},{key,fixture});
+ const page=await ctx.newPage();page.on('pageerror',e=>errors.push(e.message));page.setDefaultTimeout(30000);
+ const go=async path=>{await page.goto(base+path,{timeout:90000});};
+ const see=async value=>page.getByText(value,{exact:typeof value==='string'}).first().waitFor({state:'visible',timeout:90000});
+ await go('/');await see('全库唯一 470 篇 · 19 个时期合计 474 篇次 · 4 篇跨期关联（不重复计入全库）');await see(/下一阅读阶段/);
+ await page.getByRole('button',{name:/五代.*展开/}).first().click();await see(/跨期关联 · .*隋唐.*五代.*同一篇/);await see(/当前筛选 11 篇 · 含 1 篇跨期关联/);
+ await page.getByRole('button',{name:/重大节点/}).first().click();await see(/当前筛选 [0-9]+ 篇 · 含 [0-9]+ 篇跨期关联/);
+ await go('/topics');await see(label(fixture));
+ await go('/unit?topic=spring');await see(label(fixture));
+ await go('/me');await see('历史事件学习进度（全库去重）');await see(/已读 0\/470 · 最近浏览 1 · 已掌握 0\//);
+ // Activate real reading button on personal reading page.
+ await page.getByRole('button',{name:/标为已读/}).first().click();
+ await page.waitForFunction(({key,eventId})=>JSON.parse(localStorage.getItem(key)).readItems.includes(eventId),{key,eventId});
+ fixture={...fixture,readItems:[eventId]};
+ await go('/unit?topic=spring');await see(label(fixture));
+ await go('/topics');await see(label(fixture));
+ // Simulated persisted direct quiz outcomes, computed by actual production recordAnswer.
+ for(const q of questions){fixture=recordAnswer(fixture,q.id,true,today-4);fixture=recordAnswer(fixture,q.id,true,today-3);}
+ assert.equal(progressIndex(fixture,today).status(eventId).mastered,true);assert.equal(progressIndex(fixture,today).status(eventId).due,true);
+ await page.evaluate(({key,fixture})=>localStorage.setItem(key,JSON.stringify(fixture)),{key,fixture});
+ await go('/topics');await see(label(fixture));
+ await go('/unit?topic=spring');await see(label(fixture));
+ await go('/me');await see(/已读 1\/470 · 最近浏览 1 · 已掌握 1\/.*待复习 1/);
+ assert.equal(remote.length,0,JSON.stringify(remote));assert.equal(errors.length,0,JSON.stringify(errors));
+ console.log('P2 mobile web passed: visible unique vs membership counts; actual mark-read action and identical catalog/topic/me progress; reviewed direct mastery and due independently from reading; no remote requests or page errors.');
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});

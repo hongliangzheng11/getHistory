@@ -1,0 +1,47 @@
+const assert=require('node:assert/strict');
+const fs=require('node:fs'),ts=require('typescript');
+require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:1,esModuleInterop:true}}).outputText,f);
+const {DEFAULT_STATE, recordAnswer}=require('../src/context/learning.ts');
+const {progressIndex,uniqueEventIds,eventMemberships,periodMembershipCount,sharedEventIds}=require('../src/context/progress.ts');
+const {periods}=require('../src/data/timelinePeriods.ts');
+const {granularityCounts}=require('../src/data/historicalGranularity.ts');
+const {recommendTopic,orderedUnits}=require('../src/data/topicOrder.ts');
+const {QUIZ_QUESTIONS}=require('../src/data/quiz.ts');
+assert.equal(uniqueEventIds.length,470);
+assert.equal(periodMembershipCount,474);
+assert.equal(sharedEventIds.length,4);
+assert.equal(periods.length,19);
+for(const p of periods) {
+ const ids=p.events.map(e=>e.id), counts=granularityCounts(ids);
+ assert.equal(Object.values(counts).reduce((a,b)=>a+b,0),ids.length);
+ for(const id of ids)assert(eventMemberships.get(id).includes(p.id));
+}
+const groups=new Map();
+for(const q of QUIZ_QUESTIONS)if(q.relatedId.startsWith('event-')&&(q.sourceEventIds?.length??0)<=1)groups.set(q.relatedId,[...(groups.get(q.relatedId)??[]),q.id]);
+const [id,questions]=[...groups].find(([,qs])=>qs.length>=2);
+const today=20000;
+let state={...DEFAULT_STATE,recentItems:[id]};
+let status=()=>progressIndex(state,today).status(id);
+assert.deepEqual(status(),{browsed:true,read:false,testable:true,mastered:false,due:false});
+state={...state,readItems:[id]};
+assert.equal(status().read,true);assert.equal(status().mastered,false);
+for(const q of questions){state=recordAnswer(state,q,true,today-1);state=recordAnswer(state,q,true,today);}
+assert.equal(status().mastered,true);assert.equal(status().due,false);
+assert.equal(progressIndex(state,today+3).status(id).due,true);
+state=recordAnswer(state,questions[0],false,today);
+assert.equal(status().mastered,false);assert.equal(status().read,true);
+state={...state,recentItems:[]};
+assert.equal(status().browsed,false);assert.equal(status().read,true);
+assert.equal(progressIndex(state,today).counts([id,id]).total,1);
+const noQuestion=uniqueEventIds.find(id=>!groups.has(id));assert(noQuestion);
+assert.equal(progressIndex({...DEFAULT_STATE,readItems:[noQuestion]},today).status(noQuestion).mastered,false);
+const first=orderedUnits[0];
+let rec=recommendTopic({recentItems:[],readItems:[]});
+assert.equal(rec.unit.id,first.id);assert.equal(rec.stage,first.stages[0]);
+rec=recommendTopic({recentItems:[first.eventIds[0]],readItems:first.stages[0].keys.map(k=>'event-'+k)});
+assert.equal(rec.unit.id,first.id);assert.notEqual(rec.stage,first.stages[0]);assert(rec.eventId);
+rec=recommendTopic({recentItems:[first.eventIds[0]],readItems:first.eventIds});
+assert.equal(rec.unit.id,orderedUnits[1].id);
+rec=recommendTopic({recentItems:[],readItems:orderedUnits.flatMap(u=>u.eventIds)});
+assert.equal(rec.eventId,undefined);
+console.log('P2 progress: 470 unique / 474 memberships / 4 shared; all 19 granularity counts; independent browse/read/mastery/due, no direct question, mistakes, clear history, duplicate IDs, stage and next topic recommendation passed.');

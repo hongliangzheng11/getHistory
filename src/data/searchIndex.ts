@@ -72,6 +72,13 @@ export function chapterLookup(term: string) {
 }
 
 let library: ReturnType<typeof openLibrary> | undefined;
+let reportedPath: "sqlite" | "js-fallback" | undefined;
+function reportPath(path: "sqlite" | "js-fallback") {
+  if(reportedPath===path)return;
+  reportedPath=path;
+  // A fixed local diagnostic; no search terms or learning records.
+  console.info("[GuanshiSearch] "+path);
+}
 
 export async function candidateChapters(query: string): Promise<string[] | null> {
   const term = normalizeSearch(query);
@@ -80,8 +87,10 @@ export async function candidateChapters(query: string): Promise<string[] | null>
     const db = await (library ??= openLibrary().catch(error => { library = undefined; throw error; }));
     const { sql, params } = chapterLookup(term);
     const rows = await db.getAllAsync<{ id: string }>(sql, params);
+    reportPath("sqlite");
     return rows.map((row) => row.id);
   } catch {
+    reportPath("js-fallback");
     // A missing optional module, an old bundle or a failed asset download
     // must not suppress matches from the JS fallback.
     return null;

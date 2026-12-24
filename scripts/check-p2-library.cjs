@@ -1,0 +1,32 @@
+const assert=require('node:assert/strict'),{DatabaseSync}=require('node:sqlite');
+const db=new DatabaseSync('assets/library.db',{readOnly:true});
+assert.equal(db.prepare('PRAGMA integrity_check').get().integrity_check,'ok');
+assert.deepEqual(db.prepare('PRAGMA foreign_key_check').all(),[]);
+const n=(table)=>db.prepare('SELECT count(*) AS n FROM '+table).get().n;
+assert.equal(n('events'),470);assert.equal(n('event_articles'),470);assert.equal(n('people'),1207);
+assert.equal(n('event_metadata'),470);assert.equal(n('event_evidence'),2014);assert.equal(n('person_relation_evidence'),813);assert.equal(n('event_periods'),474);
+assert.equal(db.prepare('SELECT count(*) AS n FROM event_metadata m WHERE NOT EXISTS (SELECT 1 FROM event_periods p WHERE m.event_id=p.event_id AND m.primary_period_id=p.period_id)').get().n,0);
+assert.equal(db.prepare('SELECT count(*) AS n FROM event_metadata WHERE date_label<>(SELECT date FROM events WHERE id=event_id)').get().n,0);
+assert.equal(db.prepare('SELECT count(*) AS n FROM event_metadata WHERE confidence IN (\'traditional\',\'undetermined\') AND start_year IS NOT NULL').get().n,0);
+assert.equal(db.prepare('SELECT sum(json_array_length(section_refs_json)) AS n FROM event_metadata').get().n,2807);
+const baseline=process.env.GUANSHI_BASELINE_DB;
+if(baseline){
+ const old=new DatabaseSync(baseline,{readOnly:true});
+ for(const table of ['events','people','chapters']){
+   const ids=d=>d.prepare('SELECT id FROM '+table+' ORDER BY id').all().map(x=>x.id);
+   assert.deepEqual(ids(db),ids(old),'ID migration '+table);
+ }
+ const next=db.prepare('SELECT sections_json FROM event_articles WHERE event_id=?');
+ let sections=0;
+ for(const row of old.prepare('SELECT event_id,sections_json FROM event_articles').all()){
+  const oldSections=JSON.parse(row.sections_json),current=JSON.parse(next.get(row.event_id).sections_json);
+  for(let i=0;i<oldSections.length;i++){
+    assert.equal(current[i].title,oldSections[i].title,row.event_id+'/'+i);
+    assert.deepEqual(current[i].paragraphs.slice(0,oldSections[i].paragraphs.length),oldSections[i].paragraphs,row.event_id+'/'+i);
+    sections++;
+  }
+ }
+ old.close();console.log('Baseline migration: all event/person/chapter IDs and '+sections+' existing section headings/paragraph prefixes preserved');
+}
+console.log('SQLite contract: 470 metadata rows, 474 memberships, '+n('event_topic_stages')+' stage associations, integrity/FK/date/reading slot checks passed.');
+db.close();

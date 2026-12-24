@@ -1,3 +1,4 @@
+import { EvidenceDetails } from './EvidenceDetails';
 import { Link } from 'expo-router';
 import React, { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
@@ -64,7 +65,7 @@ export function RelationshipTree({ subject, ties }: { subject: string; ties?: Ti
                     <Text style={{ color, fontSize: 12, fontWeight: '700' }}>{row.category}</Text>
                     <Text style={{ color: c.accent, fontWeight: '700', fontSize: 15 }}>{nameOf(person)} ›</Text>
                     <Text style={{ color: c.ink, fontSize: 13, lineHeight: 20 }}>{row.label}</Text>
-                    <Text style={{ color: c.muted, fontSize: 11, lineHeight: 17 }}>{row.source}</Text>
+                    <EvidenceDetails evidence={row.evidence} compact />
                   </View>
                 </Pressable>
               </Link>

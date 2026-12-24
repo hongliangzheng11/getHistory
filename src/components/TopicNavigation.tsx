@@ -1,6 +1,7 @@
 import { Link } from 'expo-router';
 import { Pressable, Text, View } from 'react-native';
 import { useColors } from './AppUI';
+import { ProgressSummary } from './LearningProgress';
 
 export function TopicNavigation({ panels, active, onSelect }: {
   panels: readonly (readonly [string, string])[]; active: string; onSelect: (id: string) => void;
@@ -26,15 +27,13 @@ export function TopicNavigation({ panels, active, onSelect }: {
     </View>
   );
 }
-export function TopicToolbar({ topic, count, total, quizCount, progressLabel = '已看' }: {
-  topic: string; count: number; total: number; quizCount: number; progressLabel?: string;
-}) {
+export function TopicToolbar({ topic, ids, quizCount }: { topic: string; ids: readonly string[]; quizCount: number }) {
   const c = useColors();
   return (
     <View style={{ paddingHorizontal: 16, paddingVertical: 5, flexDirection: 'row',
       justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap' }}>
       <Link href="/topics" dismissTo style={{ color: c.accent, fontWeight: '600', lineHeight: 40 }}>全部专题　›</Link>
-      <Text style={{ fontSize: 12, color: c.muted }}>{progressLabel} {count}/{total}</Text>
+      <View style={{width:"100%"}}><ProgressSummary ids={ids} explain /></View>
       <Link href={{ pathname: '/review', params: { topic } }} style={{ color: c.green, lineHeight: 40, fontSize: 12 }}>练习 · {quizCount}题　›</Link>
     </View>
   );

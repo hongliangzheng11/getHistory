@@ -7,8 +7,8 @@ import { findTableRow } from './tables';
 import { candidateChapters } from './searchIndex';
 import { topicStudies } from './topics/studies';
 import { topicTerms } from './topics/terms';
-import { eventArticles } from './eventArticles';
-import { historicalTime } from './eventYears';
+
+import { eventContractById } from './eventContract';
 import { visibleReadingNote } from './readingVisibility';
 
 export type EventTarget = { section?: string; paragraph?: string; node?: string; excerpt?: string; q?: string };
@@ -23,7 +23,7 @@ const terms = Object.values(topicTerms).flat();
 const metadata = LIBRARY.map((item) => {
   const main = nameOf(item);
   const articleId = item.type === 'event' ? item.id.slice(6) : '';
-  const article = eventArticles[articleId];
+  const article = item.type === 'event' ? eventContractById.get(item.id)?.article : undefined;
   // Index the visible article separately so a result can open the actual matching paragraph.
   const articleText: { text: string; target: EventTarget }[] = [];
   const excerpt = springById.get(item.id)?.excerpt;
@@ -74,13 +74,13 @@ const metadata = LIBRARY.map((item) => {
   const details = [...(article ? [] : [item.summary]), ...aliases, ...fields, ...extras].filter((x): x is string => !!x);
   return {
     item,
-    time: item.type === 'event' ? historicalTime(item) : undefined,
+    time: item.type === 'event' ? eventContractById.get(item.id)?.time : undefined,
     title: normalizeSearch(main),
     aliases: aliases.filter((a): a is string => !!a).map(normalizeSearch),
     articleText: articleText.map(row => ({ ...row, normalized: normalizeSearch(row.text) })),
     details,
     normalized: details.map(normalizeSearch),
-    related: linked.map(findLibraryItem).flatMap((x) => (x ? [nameOf(x)] : [])),
+    related: linked.map(findLibraryItem).flatMap((x) => (x ? [{ label:nameOf(x), normalized:normalizeSearch(nameOf(x)) }] : [])),
   };
 });
 
@@ -107,7 +107,7 @@ function lookupYear(year: number): Hit[] {
     }
   }
   return hits.sort((a, b) => {
-    if (a.item.type === 'event' && b.item.type === 'event') return (historicalTime(a.item).sortKey ?? 0) - (historicalTime(b.item).sortKey ?? 0) || a.rank - b.rank;
+    if (a.item.type === 'event' && b.item.type === 'event') return (eventContractById.get(a.item.id)?.time.sortKey ?? 0) - (eventContractById.get(b.item.id)?.time.sortKey ?? 0) || a.rank - b.rank;
     return a.rank - b.rank;
   });
 }
@@ -202,7 +202,7 @@ export async function lookup(query: string): Promise<Hit[]> {
       hit(excerpt(details[n], query), rank);
       continue;
     }
-    const reference = related.find((t) => normalizeSearch(t).includes(needle));
+    const reference = related.find((t) => t.normalized.includes(needle))?.label;
     if (reference) hit('关联 · ' + reference + '　' + item.summary, 5);
   }
   return hits.sort((a, b) => a.rank - b.rank);

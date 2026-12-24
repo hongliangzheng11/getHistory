@@ -4,13 +4,13 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useColors } from '../components/AppUI';
 import { serif } from '../components/Ink';
 import { Bar } from '../components/Reading';
-import { useApp } from '../context/AppContext';
+import { useProgress, progressLabel } from '../components/LearningProgress';
 import { UnitArt } from '../components/UnitArt';
 import { UNITS, unitHref } from '../data/units';
 import { orderedUnits } from '../data/topicOrder';
 export default function Catalog() {
   const c = useColors();
-  const { recentItems } = useApp();
+  const progress = useProgress();
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: c.background }}>
       <Bar title="全部专题" />
@@ -20,7 +20,7 @@ export default function Catalog() {
           从上古传说到 1949 年 · 共 {UNITS.length} 个专题
         </Text>
         {orderedUnits.map((unit, i) => {
-          const count = unit.eventIds.filter((id) => recentItems.includes(id)).length;
+          const state = progress.counts(unit.eventIds); const count = state.read;
           return (
             <Link key={unit.id} href={unitHref(unit.id)} asChild>
               <Pressable style={{ borderRadius: 15, overflow: 'hidden', backgroundColor: c.paper }}>
@@ -62,9 +62,7 @@ export default function Catalog() {
                   >
                     <Text style={{ color: c.accent, fontSize: 12 }}>{unit.range}</Text>
                     <Text style={{ color: count ? c.green : c.muted, fontSize: 12 }}>
-                      {count
-                        ? '已浏览 ' + count + '/' + unit.eventIds.length
-                        : unit.eventIds.length + ' 个事件'}
+                      {progressLabel(state)}
                     </Text>
                   </View>
                   <Text style={{ color: c.muted, fontSize: 14, lineHeight: 21 }}>{unit.question}</Text>

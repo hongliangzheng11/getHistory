@@ -37,11 +37,12 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "lint": "expo lint",
-    "verify": "npm test && tsc --noEmit && npm run lint && npm run library",
+    "verify": "npm test && tsc --noEmit && npm run lint && npm run library && node scripts/check-p2-library.cjs",
     "library": "node scripts/build-library.cjs",
     "test:web": "node scripts/check-web.cjs",
-    "test": "node scripts/check-learning.cjs && node scripts/check-topics.cjs && node scripts/check-event-articles.cjs && node scripts/check-review-data.cjs && node scripts/check-timeline-order.cjs && node scripts/check-person-relations.cjs && node scripts/check-offline-links.cjs && node scripts/check-western-zhou.cjs && node scripts/check-spring-granularity.cjs && node scripts/check-three-era-granularity.cjs && node scripts/check-all-era-content.cjs && node scripts/check-priority-p1-time.cjs && node scripts/check-p1-quiz.cjs && node scripts/check-learning-backup.cjs",
-    "test:review:web": "node scripts/check-review-web.cjs"
+    "test": "node scripts/check-learning.cjs && node scripts/check-topics.cjs && node scripts/check-event-articles.cjs && node scripts/check-review-data.cjs && node scripts/check-timeline-order.cjs && node scripts/check-person-relations.cjs && node scripts/check-offline-links.cjs && node scripts/check-western-zhou.cjs && node scripts/check-spring-granularity.cjs && node scripts/check-three-era-granularity.cjs && node scripts/check-all-era-content.cjs && node scripts/check-priority-p1-time.cjs && node scripts/check-p1-quiz.cjs && node scripts/check-learning-backup.cjs && node scripts/check-event-contract.cjs && node scripts/check-p2-progress.cjs && node scripts/check-p2-evidence.cjs",
+    "test:review:web": "node scripts/check-review-web.cjs",
+    "test:all:web": "node scripts/run-web-regressions.cjs"
   },
   "private": true
 }

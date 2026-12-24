@@ -1,6 +1,8 @@
 import { CHAPTERS, type Event } from './shiji';
 import { eventArticles } from './eventArticles';
 import { HISTORY_SOURCES } from './history';
+import { type EvidenceRecord } from './evidence';
+import { reviewedArticleEvidence } from './reviewedArticleEvidence';
 
 const notes: Record<string, Record<string, string>> = {
   'eastward-move': {
@@ -41,7 +43,9 @@ const contextual = new Set([
 
 export function articleCitations(event: Event) {
   const article = eventArticles[event.id.slice(6)];
-  return (article?.sources ?? []).map(url => {
+  const reviewed = reviewedArticleEvidence[event.id.slice(6)] ?? [];
+  const urls = [...new Set([...(article?.sources ?? []), ...reviewed.filter(x=>x.additional).map(x=>x.match)])];
+  return urls.map(url => {
     const decoded = decodeURI(url);
     const volume = Number(decoded.match(/\/史[記记]\/卷(\d{1,3})(?=$|[#?])/)?.[1]);
     const chapter = originals.get(volume);
@@ -49,7 +53,17 @@ export function articleCitations(event: Event) {
     const hint = chapter ? sourceNote[String(volume)] : Object.entries(sourceNote).find(([key]) => decoded.includes(key))?.[1];
     const wiki = decoded.match(/\/wiki\/(.+)/)?.[1]?.replaceAll('_', ' ').replace('#', ' · ');
     const label = chapter ? '《史记·' + chapter.title + '》卷' + volume : sourceTitles.get(url) ?? wiki ?? sourceInstitutions[new URL(url).hostname] ?? '参考资料（出处记录于本地数据）';
-    return { url, label, chapterId: chapter?.id, hint,
+    const precise = reviewed.find(entry => decoded.includes(entry.match));
+    const evidence: EvidenceRecord = precise?.evidence ?? {
+      title: label,
+      edition: chapter ? '观史内置电子文本；原印本未核定' : wiki ? '维基文库电子文本；具体印本待核定' : '原资料记录；版本或藏品编号待核定',
+      locator: chapter ? '卷' + volume + '；具体段落待核' : wiki ?? '具体段落或页码待核',
+      claim: hint ?? '原有参考资料；与本文具体结论的对应关系待复核。',
+      evidenceType: chapter || wiki ? '传世原典' : '待辨参考资料',
+      status: contextual.has(event.id+':'+volume) ? '存疑' : '尚未逐条复核',
+      chapterId: chapter?.id,
+    };
+    return { url, label, chapterId: chapter?.id, hint, evidence,
       kind: chapter ? (contextual.has(event.id+':'+volume) ? '比较引用' : '直达原典') : '参考文献',
       linked: !!chapter && event.chapterIds.includes(chapter.id) };
   });

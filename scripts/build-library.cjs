@@ -46,6 +46,9 @@ const { topicCourts } = require('../src/data/topics/courts.ts');
 const { mapLabels } = require('../src/data/suitang/mapLabels.ts');
 const { HISTORY_SOURCES } = require('../src/data/history.ts');
 const { eventArticles } = require('../src/data/eventArticles.ts');
+const { eventContracts, validateEventContract } = require('../src/data/eventContract.ts');
+const { articleCitations } = require('../src/data/articleCitations.ts');
+const { directRelations, personRelationRows } = require('../src/data/personRelations.ts');
 
 const all = new Map(LIBRARY.map((item) => [item.id, item]));
 assert.equal(all.size, LIBRARY.length, 'Duplicate library ID');
@@ -81,6 +84,11 @@ const schema = `
   CREATE TABLE chapters(volume INTEGER PRIMARY KEY CHECK(volume BETWEEN 1 AND 130), id TEXT NOT NULL UNIQUE, title TEXT, category TEXT, summary TEXT, url TEXT, signature TEXT NOT NULL);
   CREATE TABLE people(id TEXT PRIMARY KEY, name TEXT, role TEXT, era TEXT, aliases TEXT, summary TEXT, biography TEXT);
   CREATE TABLE events(id TEXT PRIMARY KEY, title TEXT, era TEXT, date TEXT, summary TEXT, background TEXT, course TEXT, outcome TEXT);
+  CREATE TABLE event_metadata(event_id TEXT PRIMARY KEY REFERENCES events, date_label TEXT NOT NULL, precision TEXT NOT NULL, confidence TEXT NOT NULL, start_year INTEGER, end_year INTEGER, sort_key REAL NOT NULL, primary_period_id TEXT NOT NULL, granularity TEXT NOT NULL CHECK(granularity IN ('major','event','reading','overview')), section_refs_json TEXT NOT NULL, source_refs_json TEXT NOT NULL, CHECK((start_year IS NULL)=(end_year IS NULL)), CHECK(start_year<=end_year));
+  CREATE TABLE event_periods(event_id TEXT REFERENCES event_metadata, period_id TEXT, PRIMARY KEY(event_id,period_id)) WITHOUT ROWID;
+  CREATE TABLE event_topic_stages(event_id TEXT REFERENCES event_metadata, topic_id TEXT, stage_index INTEGER, stage_title TEXT NOT NULL, PRIMARY KEY(event_id,topic_id,stage_index)) WITHOUT ROWID;
+  CREATE TABLE event_evidence(event_id TEXT REFERENCES events, source_url TEXT, evidence_json TEXT NOT NULL, PRIMARY KEY(event_id,source_url)) WITHOUT ROWID;
+  CREATE TABLE person_relation_evidence(person_a TEXT REFERENCES people, person_b TEXT REFERENCES people, forward_label TEXT NOT NULL, reverse_label TEXT NOT NULL, evidence_json TEXT NOT NULL, PRIMARY KEY(person_a,person_b), CHECK(person_a<person_b)) WITHOUT ROWID;
   CREATE TABLE event_studies(event_id TEXT PRIMARY KEY REFERENCES events, turning_point TEXT, long_term_impact TEXT, reading_question TEXT, answer_heading TEXT);
   CREATE TABLE event_articles(event_id TEXT PRIMARY KEY REFERENCES events, overview TEXT NOT NULL, sections_json TEXT NOT NULL, chronology_json TEXT NOT NULL, next_json TEXT NOT NULL, sources_json TEXT NOT NULL, outline_only INTEGER NOT NULL CHECK(outline_only IN (0,1)), timeline_note TEXT);
   CREATE TABLE event_milestones(event_id TEXT REFERENCES event_articles, seq INTEGER, target_event TEXT REFERENCES events, target_person TEXT REFERENCES people, PRIMARY KEY(event_id,seq), CHECK((target_event IS NULL) <> (target_person IS NULL))) WITHOUT ROWID;
@@ -140,6 +148,23 @@ function populate(db) {
       e.outcome,
     );
     for (const person of e.personIds) insert('event_people', e.id, person);
+  }
+  for (const row of eventContracts) {
+    assert.deepEqual(validateEventContract(row), [], 'Invalid event metadata: '+row.id);
+    insert('event_metadata',row.id,row.time.dateLabel,row.time.precision,row.time.confidence,row.time.range?.[0],row.time.range?.[1],row.time.sortKey,row.primaryPeriodId,row.level,JSON.stringify(row.sectionRefs),JSON.stringify(row.sourceRefs));
+    for(const period of row.periodIds) insert('event_periods',row.id,period);
+    for(const stage of row.topicStages) insert('event_topic_stages',row.id,stage.topicId,stage.stageIndex,stage.stageTitle);
+  }
+  for (const event of EVENTS) for(const row of articleCitations(event))
+    insert('event_evidence',event.id,row.url,JSON.stringify(row.evidence));
+  const relationRows=new Map();
+  for(const [a,b] of directRelations){
+    const [first,second]=['person-'+a,'person-'+b].sort();
+    for(const person of [first,second]) if(!relationRows.has(person))
+      relationRows.set(person,new Map(personRelationRows(person).map(row=>[row.id,row])));
+    const forward=relationRows.get(first).get(second),reverse=relationRows.get(second).get(first);
+    assert.ok(forward&&reverse,'Missing reciprocal relation '+first+'/'+second);
+    insert('person_relation_evidence',first,second,forward.label,reverse.label,JSON.stringify([forward.evidence,reverse.evidence]));
   }
   for (const [slug, study] of Object.entries(topicStudies))
     insert('event_studies', 'event-' + slug, study.turn, study.impact, study.question, study.focus);

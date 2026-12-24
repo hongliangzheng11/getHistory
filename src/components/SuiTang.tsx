@@ -1,3 +1,4 @@
+import { ProgressSummary, EventProgress } from './LearningProgress';
 import { GranularityTag, GranularitySummary } from './Granularity';
 import { TopicNavigation, TopicToolbar } from './TopicNavigation';
 import { lateTangSnapshots } from '../data/suitang/lateSnapshots';
@@ -49,7 +50,7 @@ const review = (chapter?: string) => ({
 const quiz = QUIZ_QUESTIONS.filter((q) => quizUnit(q) === 'tang');
 export function StageList({ compact = false, start }: { compact?: boolean; start?: string }) {
   const c = useColors(),
-    { recentItems, quiz: saved } = useApp();
+    { quiz: saved } = useApp();
   const [expanded, setExpanded] = useState(() =>
     sections.filter((s) => s.keys[0] === start).map((s) => s.keys[0]),
   );
@@ -66,7 +67,6 @@ export function StageList({ compact = false, start }: { compact?: boolean; start
         const slug = s.keys[0];
         if (single && slug !== start) return null;
         const open = expanded.includes(slug);
-        const viewed = s.ids.filter((id) => recentItems.includes(id)).length;
         const questions = quiz.filter((q) => s.ids.includes(q.relatedId));
         return (
           <View
@@ -98,9 +98,8 @@ export function StageList({ compact = false, start }: { compact?: boolean; start
                   {s.title}
                 </Text>
                 <Text style={{ color: c.muted, fontSize: 12 }}>
-                  {s.range} 年　·　{viewed ? '已看 ' + viewed + '/' : ''}
-                  {s.keys.length} 件
-                </Text>
+                  {s.range}年 · {s.keys.length} 篇
+                </Text><ProgressSummary ids={s.ids}/>
               </View>
               <Text style={{ fontSize: 21, color: c.green }}>{open ? '−' : '＋'}</Text>
             </Pressable>
@@ -121,9 +120,8 @@ export function StageList({ compact = false, start }: { compact?: boolean; start
                       >
                         <Text style={{ fontSize: 12, color: c.accent }}>
                           {e.date}
-                          {recentItems.includes(e.id) ? '　✓ 已浏览' : ''}
                         </Text>
-                        <GranularityTag id={e.id}/>
+                        <GranularityTag id={e.id}/><EventProgress id={e.id}/>
                         <Text style={{ fontWeight: '600', fontSize: 16, lineHeight: 23, color: c.ink }}>
                           {e.title}　›
                         </Text>
@@ -153,18 +151,18 @@ export function StageList({ compact = false, start }: { compact?: boolean; start
           </View>
         );
       })}
-      {!compact && !single && unit.eventIds.filter(id=>!sections.some(stage=>stage.ids.includes(id))).map(id=>{
+      {!compact && !single && unit.stages.map(stage=>({ ...stage, ids:stage.keys.map(key=>"event-"+key).filter(id=>!sections.some(section=>section.ids.includes(id))) })).filter(stage=>stage.ids.length).map(stage=><View key={stage.title} style={{gap:8}}><Text style={{color:c.ink,fontWeight:"700",fontSize:16}}>{stage.title}</Text><ProgressSummary ids={stage.ids}/>{stage.ids.map(id=>{
         const e=findLibraryItem(id);
         if(e?.type!=='event')return null;
         return <Link key={id} asChild href={toItem(id)}>
           <Pressable style={{padding:14,borderRadius:12,backgroundColor:c.paper,gap:6}}>
             <Text style={{color:c.muted,fontSize:12}}>深化研读 · {e.date}</Text>
-            <GranularityTag id={id}/>
+            <GranularityTag id={id}/><EventProgress id={id}/>
             <Text style={{color:c.ink,fontSize:16,fontWeight:'700'}}>{e.title}　›</Text>
             <Text style={{color:c.muted,lineHeight:21}}>{e.summary}</Text>
           </Pressable>
         </Link>;
-      })}
+      })}</View>)}
     </View>
   );
 }
@@ -510,7 +508,6 @@ export function SuiTangGuide({
   const scroller = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const last = recentReadingResume(app, id => unit.eventIds.includes(id));
   const focus = chapter;
-  const count = unit.eventIds.filter((id) => app.recentItems.includes(id)).length;
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: c.background }}>
       <Bar title={unit.title} />
@@ -519,7 +516,7 @@ export function SuiTangGuide({
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={{ paddingBottom: 64 }}
       >
-        <TopicToolbar topic={unit.id} count={count} total={unit.eventIds.length} quizCount={quiz.length} />
+        <TopicToolbar topic={unit.id} ids={unit.eventIds} quizCount={quiz.length} />
         <TopicNavigation panels={tabs.map((label, i) => [String(i), label] as const)}
           active={String(panel)} onSelect={id => {
             if (Number(id) !== panel) {
