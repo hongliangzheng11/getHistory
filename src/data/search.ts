@@ -9,8 +9,9 @@ import { topicStudies } from './topics/studies';
 import { topicTerms } from './topics/terms';
 import { eventArticles } from './eventArticles';
 import { eventYears } from './eventYears';
+import { visibleReadingNote } from './readingVisibility';
 
-export type EventTarget = { section?: string; paragraph?: string; node?: string; q?: string };
+export type EventTarget = { section?: string; paragraph?: string; node?: string; excerpt?: string; q?: string };
 export type Hit = {
   item: LibraryItem;
   preview: string;
@@ -25,6 +26,11 @@ const metadata = LIBRARY.map((item) => {
   const article = eventArticles[articleId];
   // Index the visible article separately so a result can open the actual matching paragraph.
   const articleText: { text: string; target: EventTarget }[] = [];
+  const excerpt = springById.get(item.id)?.excerpt;
+  if (excerpt) articleText.push(
+    { text: excerpt[0], target: { excerpt: 'original' } },
+    { text: excerpt[1], target: { excerpt: 'translation' } },
+  );
   if (article) {
     // Prefer a dedicated heading (e.g. 乌巢) over an earlier passing mention.
     article.sections.forEach(({ title }, i) => articleText.push({ text: title, target: { section: String(i) } }));
@@ -53,10 +59,9 @@ const metadata = LIBRARY.map((item) => {
   const fields =
     item.type === 'event'
       ? [item.era, item.date, item.dateConfidence, ...(!article ? [item.background, ...(item.course ?? []), item.outcome] : []),
-          ...(!article?.outlineOnly && articleId !== 'anshi-rebellion' && !springById.has(item.id) &&
-            !/对读|下方|史料线索|相关记载见|资料|参考/.test(item.readingNote ?? '') ? [item.readingNote] : [])]
+          visibleReadingNote(item)]
       : item.type === 'person'
-        ? [item.role, item.era, ...item.biography, item.readingNote]
+        ? [item.role, item.era, ...item.biography, visibleReadingNote(item)]
         : [item.number, item.category, '卷' + Number(item.number), example?.heading, example?.explanation];
   const extras =
     item.type === 'event'
@@ -100,7 +105,10 @@ function lookupYear(year: number): Hit[] {
       if (preview) hits.push({ item, preview, rank: 3, target: { table } });
     }
   }
-  return hits.sort((a, b) => a.rank - b.rank);
+  return hits.sort((a, b) => {
+    if (a.item.type === 'event' && b.item.type === 'event') return (eventYears(a.item.date)?.[0] ?? 0) - (eventYears(b.item.date)?.[0] ?? 0) || a.rank - b.rank;
+    return a.rank - b.rank;
+  });
 }
 
 export async function lookup(query: string): Promise<Hit[]> {
@@ -121,6 +129,11 @@ export async function lookup(query: string): Promise<Hit[]> {
             : 3;
     const hit = (preview: string, score: number, target: Hit['target'] = {}) =>
       hits.push({ item, preview, rank: score, target });
+    const exactExcerpt = articleText.find(row => row.target.excerpt && row.normalized === needle);
+    if (exactExcerpt) {
+      hit((exactExcerpt.target.excerpt === 'original' ? '《左传》原句 · ' : '《左传》释义 · ') + exactExcerpt.text, rank, { ...exactExcerpt.target, q: query });
+      continue;
+    }
     if (rank < 2) {
       hit(item.summary, rank);
       continue;
@@ -129,7 +142,7 @@ export async function lookup(query: string): Promise<Hit[]> {
       const match = articleText.find(row => row.normalized.includes(needle));
       if (match) {
         const { section, paragraph, node } = match.target;
-        const prefix = section !== undefined ? '第' + (Number(section) + 1) + '节 · ' : node !== undefined ? '脉络 · ' : '';
+        const prefix = match.target.excerpt === 'original' ? '《左传》原句 · ' : match.target.excerpt === 'translation' ? '《左传》释义 · ' : section !== undefined ? '第' + (Number(section) + 1) + '节 · ' : node !== undefined ? '脉络 · ' : '';
         hit(prefix + excerpt(match.text, query), section !== undefined && paragraph === undefined ? 2 : rank, {
           ...match.target, q: query,
         });

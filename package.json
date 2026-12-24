@@ -40,7 +40,8 @@
     "verify": "npm test && tsc --noEmit && npm run lint && npm run library",
     "library": "node scripts/build-library.cjs",
     "test:web": "node scripts/check-web.cjs",
-    "test": "node scripts/check-learning.cjs && node scripts/check-topics.cjs && node scripts/check-event-articles.cjs"
+    "test": "node scripts/check-learning.cjs && node scripts/check-topics.cjs && node scripts/check-event-articles.cjs && node scripts/check-review-data.cjs",
+    "test:review:web": "node scripts/check-review-web.cjs"
   },
   "private": true
 }

@@ -7,23 +7,17 @@ import { topicCoordinates, topicFrames } from '../data/topics/atlas';
 import { maritimeCoasts } from '../data/topics/maritimeGeography';
 import { coasts, rivers } from '../data/topics/geography';
 import { findLibraryItem } from '../data/shiji';
+import { atlasSelection } from '../data/topics/atlasSelection';
 import { useColors } from './AppUI';
 
 export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
   const c = useColors(),
     frames = topicFrames[unit.id];
-  const [date, choose] = useState(() =>
-    Math.max(
-      0,
-      frames.findIndex((f) => f.spots.some(([, e]) => e === anchor)),
-    ),
-  );
-  const [selected, select] = useState(() =>
-    Math.max(
-      0,
-      frames[date].spots.findIndex(([, e]) => e === anchor),
-    ),
-  );
+  const anchoredEvent = anchor ? findLibraryItem('event-' + anchor) : undefined;
+  const initial = atlasSelection(unit.id, frames, anchor, anchoredEvent?.type === 'event' ? anchoredEvent.date : undefined);
+  const [date, choose] = useState(initial.index);
+  const [selected, select] = useState(initial.pin);
+  const [showBackground, setShowBackground] = useState(false);
   const [zoom, setZoom] = useState(1);
   const frame = frames[date],
     coordinates = topicCoordinates[unit.id],
@@ -60,7 +54,7 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
     setZoom(1);
   }
   const geometry = useMemo(() => {
-    const points = regional ? frame.spots.map(([name]) => coordinates[name]) : Object.values(coordinates),
+    const points = frame.spots.map(([name]) => coordinates[name]),
       xs = points.map((p) => p[0]),
       ys = points.map((p) => p[1]);
     const center = [(Math.min(...xs) + Math.max(...xs)) / 2, (Math.min(...ys) + Math.max(...ys)) / 2];
@@ -91,7 +85,7 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
         .join('');
     const maritime = points.some(([longitude, latitude]) => longitude < 65 || latitude < 15);
     return { project, coast: path(maritime ? [...coasts, ...maritimeCoasts] : coasts), water: path(rivers) };
-  }, [coordinates, frame, regional]);
+  }, [coordinates, frame]);
   const focus = geometry.project(coordinates[place]),
     w = 340 / zoom,
     h = 280 / zoom;
@@ -132,9 +126,13 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
   }
   const item = findLibraryItem('event-' + slug),
     note = context ?? unit.places.find((p) => p[0] === place)?.[4] ?? '';
+  const primary = atlasSelection(unit.id, frames, slug, item?.type === 'event' ? item.date : undefined);
   return (
     <View style={{ gap: 12 }}>
       <Text style={{ color: c.ink, fontSize: 21, fontWeight: '700' }}>中文事件地名图</Text>
+      {!!anchor && (!initial.found || !initial.contemporary) && (
+        <Text style={{ color: c.accent, lineHeight: 22 }}>当前专题暂无对应年代主图；以下地图供背景参照。</Text>
+      )}
       {regional && (
         <View style={{ flexDirection: 'row', flexWrap: tang ? 'wrap' : 'nowrap', gap: 6 }}>
           {(tang ? ['开皇','大业','武德','贞观','高宗武周','复唐开元','天宝','安史之乱','军镇财赋','永贞元和','晚唐朝局','唐末易代'] : states ? ['早期变法', '列国外交', '秦统一'] : han ? ['汉初', '武帝与昭宣', '新朝与东汉'] : chu ? ['反秦灭秦','分封东进','相持决胜'] : division ? ['西晋', '东晋十六国', '南北朝'] : song ? ['五代十国', '北宋', '宋金与元'] : empire ? ['元与明初', '明代', '明清易代', '清前期'] : qing ? ['内外战争', '洋务与甲午', '清末变革'] : modern ? ['民初与北伐', '抗战时期', '战后政局'] : ['东汉末', '三国', '西晋']).map((label, i) => (
@@ -190,7 +188,7 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
             <Label x={18} y={26} fontSize={13} fill="#37544E">
               ↑ 北
             </Label>
-            {!regional && zoom === 1 &&
+            {showBackground && zoom === 1 &&
               Object.entries(coordinates)
                 .filter(([name]) => !frame.spots.some(([n]) => n === name))
                 .map(([name, point]) => {
@@ -198,9 +196,7 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
                   return (
                     <Svg key={name}>
                       <Circle cx={x} cy={y} r={2.4} fill="#898D7E" />
-                      <Label x={x + 5} y={y - 6} fontSize={10} fill="#85846D">
-                        {name}
-                      </Label>
+
                     </Svg>
                   );
                 })}
@@ -242,7 +238,9 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
               <Text
                 style={{
                   color: selected === i ? '#FFF8E8' : '#29453C',
-                  fontSize: 13,
+                  fontSize: 12,
+                  lineHeight: 16,
+                  textAlign: 'center',
                   fontWeight: '700',
                   backgroundColor: selected === i ? '#9B422E' : '#FFFAEF',
                   borderRadius: 6,
@@ -250,7 +248,7 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
                   overflow: 'hidden',
                 }}
               >
-                {p.name}
+                {p.name.replace(/(?:传统地望|地望|区域|一带)?参照$/, '')}
               </Text>
             </Pressable>
           ))}
@@ -285,6 +283,9 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
           </Pressable>
         </View>
       </View>
+      <Pressable accessibilityRole="button" accessibilityState={{ expanded: showBackground }} onPress={() => setShowBackground(v => !v)} style={{ minHeight: 44, justifyContent: 'center' }}>
+        <Text style={{ color: c.green }}>{showBackground ? '隐藏其他地理参照点' : '显示其他地理参照点'} · 灰点仅供方位对照</Text>
+      </Pressable>
       <Text style={{ color: c.muted, lineHeight: 22, fontSize: 13 }}>{frame.note}</Text>
       <View style={{ flexDirection: 'row', gap: 6, flexWrap: 'wrap' }}>
         {frame.spots.map(([n], i) => (
@@ -308,6 +309,7 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
       <View style={{ padding: 15, borderRadius: 12, backgroundColor: c.paper, gap: 8 }}>
         <Text style={{ color: c.accent, fontSize: 17, fontWeight: '700' }}>{place}</Text>
         <Text style={{ color: c.ink, lineHeight: 25 }}>{note}</Text>
+        {primary.index !== date && <Pressable accessibilityRole="button" onPress={() => { selectFrame(primary.index); select(primary.pin); }}><Text style={{ color: c.muted, lineHeight: 23 }}>背景参照 · 前往该事件主图 {frames[primary.index].date}　›</Text></Pressable>}
         {item?.type === 'event' && (
           <Link
             href={{ pathname: '/detail/[id]', params: { id: item.id } }}

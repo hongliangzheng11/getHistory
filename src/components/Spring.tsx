@@ -1,5 +1,7 @@
 import { OriginalFold } from './OriginalFold';
-import { Connections } from './Reading';
+import { Connections, Mark } from './Reading';
+import { springPersonChronology } from '../data/spring/personChronology';
+import type { EventTarget } from '../data/search';
 import { Link } from 'expo-router';
 import { useState, type ReactNode } from 'react';
 import { Pressable, Text, TextInput, View } from 'react-native';
@@ -19,12 +21,12 @@ function Paper({ children }: { children: ReactNode }) {
   const c = useColors();
   return <View style={{ padding: 16, gap: 9, backgroundColor: c.paper, borderRadius: 14 }}>{children}</View>;
 }
-function Detail({ id, children, table }: { id: string; children?: ReactNode; table?: string }) {
+function Detail({ id, children, table, node, section, paragraph }: { id: string; children?: ReactNode; table?: string; node?: string; section?: string; paragraph?: string }) {
   const c = useColors(),
     item = findLibraryItem(id);
   if (!item) return null;
   return (
-    <Link push href={{ pathname: '/detail/[id]', params: { id, ...(table ? { table } : {}) } }} asChild>
+    <Link push href={{ pathname: '/detail/[id]', params: { id, ...(table ? { table } : {}), ...(node !== undefined ? { node } : {}), ...(section !== undefined ? { section, paragraph } : {}) } }} asChild>
       <Pressable style={{ minHeight: 44, justifyContent: 'center', paddingVertical: 7 }}>
         <Text style={{ color: c.green, fontWeight: '600', fontSize: 15, lineHeight: 24 }}>
           {children ?? nameOf(item)}　›
@@ -384,30 +386,40 @@ function Chronicle({ entry }: { entry: (typeof byYear)[number] }) {
     </>
   );
 }
-export function SpringContext({ item }: { item: Event | Person }) {
+export function SpringExcerptMatch({ item, target }: { item: Event; target: EventTarget }) {
+  const c = useColors();
+  const entry = springById.get(item.id);
+  if (!entry?.excerpt || !target.excerpt) return null;
+  return <Paper>
+    <Text style={{ color: c.accent, fontWeight: '700' }}>{entry.reference} · 检索命中</Text>
+    <OriginalFold title="《左传》原句" initiallyOpen={target.excerpt === 'original'}>
+      <Prose><Mark text={entry.excerpt[0]} query={target.q} /></Prose>
+    </OriginalFold>
+    <Text style={{ color: c.green, fontWeight: '700' }}>白话释义</Text>
+    <Prose><Mark text={entry.excerpt[1]} query={target.q} /></Prose>
+  </Paper>;
+}
+
+export function SpringContext({ item, target }: { item: Event | Person; target?: EventTarget }) {
   const c = useColors(),
     { toggleRead, readItems } = useApp();
   if (item.type === 'person') {
-    const works = item.eventIds
-      .map((id) => springById.get(id))
-      .filter((e) => e !== undefined)
-      .filter((e) => e.cast.includes(item.name));
+    const works = springPersonChronology(item);
     if (!works.length) return null;
     return (
       <>
         <Journeys name={item.name} />
-        <SectionHeading title="事迹编年" note={works.length + ' 件'} />
+        <SectionHeading title={works.some(work => work.text) ? "事迹编年" : "相关事件"} note={works.length + ' 件'} />
         <Paper>
-          {works.map((e) => (
-            <View key={e.id}>
-              <Detail id={e.id}>
-                {e.date} · {e.title}
+          {works.map(({ entry, text, date, node, section, paragraph }) => (
+            <View key={entry.id}>
+              <Detail id={entry.id} node={node === undefined ? undefined : String(node)}
+                section={section === undefined ? undefined : String(section)}
+                paragraph={paragraph === undefined ? undefined : String(paragraph)}>
+                {entry.date} · {entry.title}
               </Detail>
-              <Prose>
-                {[e.background, ...e.steps, e.outcome].find((x) =>
-                  [item.name, ...(item.aliases ?? [])].some((n) => x.includes(n)),
-                ) ?? e.background}
-              </Prose>
+              {text ? <><Text style={{ color: c.muted, fontSize: 12 }}>{date}</Text><Prose>{text}</Prose></> :
+                <Text style={{ color: c.muted }}>相关史事 · 尚无可单独归于本人的行动记载。</Text>}
             </View>
           ))}
         </Paper>
@@ -428,14 +440,14 @@ export function SpringContext({ item }: { item: Event | Person }) {
         .map((s) => (
           <Story key={s.title} story={s} />
         ))}
-      {entry.excerpt && (
+      {entry.excerpt && !target?.excerpt && (
         <Paper>
           <Text style={{ color: c.green, fontWeight: '700' }}>白话释义</Text>
           <Prose>{entry.excerpt[1]}</Prose>
         </Paper>
       )}
       <OriginalFold title={entry.excerpt ? '古文与相关篇目' : '《史记》古文'}>
-        {entry.excerpt && (
+        {entry.excerpt && !target?.excerpt && (
           <Paper>
             <Text style={{ color: c.accent, fontWeight: '700' }}>{entry.reference}</Text>
             <Prose>{entry.excerpt[0]}</Prose>

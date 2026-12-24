@@ -1,4 +1,8 @@
 import { eventArticles } from './eventArticles';
+import { springOutlines } from './springOutlines';
+import { tableRowCount } from './tables';
+
+const oldSpringHeadings = ['背景与缘由', '过程与关键选择', '结果与后续影响', '怎样读这段史事', '人物线索'];
 
 // Headings from older article editions before expanded history coverage.
 // Older snapshots only recorded an index, so resolve these against that edition.
@@ -165,7 +169,7 @@ export function migrateEventHeadings(positions: Record<string, number>, headings
   let result = headings;
   for (const [id, index] of Object.entries(positions)) {
     if (!id.startsWith('event-') || headings[id]) continue;
-    const legacy = legacyHeadings[id];
+    const legacy = legacyHeadings[id] ?? (springOutlines[id.slice(6)] ? oldSpringHeadings : undefined);
     const title = legacy ? legacy[index] : eventHeading(id, index);
     if (title) result = { ...result, [id]: title };
   }
@@ -185,7 +189,11 @@ export function readingPositions(positions: Record<string, number>, headings: Re
   const resolved = { ...positions };
   const adjusted: string[] = [];
   for (const [id, index] of Object.entries(positions)) {
-    if (!id.startsWith('event-')) continue;
+    if (!id.startsWith('event-')) {
+      const rows = /^shiji-\d+$/.test(id) ? tableRowCount(Number(id.slice(6))) : 0;
+      if (rows && index >= rows) { delete resolved[id]; adjusted.push(id); }
+      continue;
+    }
     const sections = eventArticles[id.slice(6)]?.sections ?? [];
     const match = resolveEventPosition(sections, index, headings[id]);
     if (match !== undefined) resolved[id] = match;

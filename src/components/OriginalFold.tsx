@@ -3,9 +3,9 @@ import { Pressable, Text, View } from 'react-native';
 import { useColors } from './AppUI';
 
 // Keep the open state local to a single page. The reader's saved position is independent.
-export function OriginalFold({ children, title = '《史记》古文' }: { children: ReactNode; title?: string }) {
+export function OriginalFold({ children, title = '《史记》古文', initiallyOpen = false }: { children: ReactNode; title?: string; initiallyOpen?: boolean }) {
   const c = useColors();
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(initiallyOpen);
   return (
     <View style={{ marginVertical: 12, gap: open ? 10 : 0 }}>
       <Pressable

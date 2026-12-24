@@ -573,6 +573,10 @@ async function check() {
   assert.ok(ancientProgress.adjustedPositions.includes('event-wudi'));
   assert.equal(ancientProgress.positions['event-han-founded'],3);
   assert.deepEqual(readingPositions({'event-guandu':999},{}).adjustedPositions,['event-guandu']);
+  const oldSpring = migrateEventHeadings({'event-sp-wujin': 2, 'event-jinwen': 1}, {});
+  assert.equal(oldSpring['event-sp-wujin'], '结果与后续影响');
+  assert.equal(oldSpring['event-jinwen'], '过程与关键选择');
+  assert.deepEqual(readingPositions({'event-sp-wujin': 2, 'event-jinwen': 1}, oldSpring).adjustedPositions, ['event-sp-wujin', 'event-jinwen']);
   const q = QUIZ_QUESTIONS[0];
   const wrong = recordAnswer(migrated, q.id, false, 100);
   assert.equal(planReview(wrong, 100, 'mistakes')[0].id, q.id);

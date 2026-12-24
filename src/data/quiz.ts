@@ -1,6 +1,7 @@
 import { SUI_TANG_QUIZ } from './suitang/questions';
 import { findLibraryItem } from './shiji';
 import { UNIT_QUIZ } from './unitQuiz';
+import { SPRING_PILOT_QUIZ } from './spring/pilotQuiz';
 export type QuizQuestion = {
   unit?: string;
   id: string;
@@ -176,6 +177,7 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     explanation: '张良字子房，后来受封为留侯。把名、字和封号对应起来，就能看清同一个人在不同篇目里的行动。',
   },
 
+  ...SPRING_PILOT_QUIZ,
   ...[...UNIT_QUIZ, ...SUI_TANG_QUIZ].map((q) => {
     const event = findLibraryItem(q.relatedId);
     return { ...q, anchor: '', topics: event?.type === 'event' ? [event.id, ...event.personIds] : [] };

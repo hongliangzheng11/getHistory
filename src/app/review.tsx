@@ -7,10 +7,11 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Card, useColors } from '../components/AppUI';
 import { Icon, serif } from '../components/Ink';
 import { useApp, useLocalDay } from '../context/AppContext';
-import { dayLabel, localDay, planReview, ROUND_SIZE, type QuizMode } from '../context/learning';
+import { dayLabel, localDay, scopedReview, nextReviewRound, ROUND_SIZE, type QuizMode } from '../context/learning';
 import { StorageNotice } from '../context/StorageNotice';
 import { isRelatedQuestion, type QuizQuestion } from '../data/quiz';
 import { CHAPTERS, findLibraryItem } from '../data/shiji';
+import { eventArticles } from '../data/eventArticles';
 
 const TITLES = { recommended: '轻量回顾', mistakes: '错题再练', due: '到期复习' };
 const optionLetter = (i: number) => String.fromCharCode(65 + i);
@@ -22,10 +23,12 @@ function SourceLink({ question }: { question: QuizQuestion }) {
   if (!chapter) {
     const event = findLibraryItem(question.relatedId);
     if (event?.type !== 'event') return null;
+    const article = eventArticles[event.id.slice(6)];
+    const answerSection = question.anchor ? article?.sections.findIndex(s => s.title === question.anchor || s.paragraphs.some(p => p.includes(question.anchor))) ?? -1 : -1;
     return (
       <Pressable
         accessibilityRole="link"
-        onPress={() => router.push({ pathname: '/detail/[id]', params: { id: event.id } })}
+        onPress={() => router.push({ pathname: '/detail/[id]', params: { id: event.id, ...(answerSection >= 0 ? { section: String(answerSection) } : {}) } })}
         style={s.source}
       >
         <Text style={[s.sourceText, { color: colors.green }]}>回看事件 · {event.title}　↗</Text>
@@ -84,7 +87,7 @@ export default function ReviewScreen() {
   // 固定本轮题目，作答或跳回原文更新学习记录时，题目不会在用户眼前重新排序。
   const [mode, setMode] = useState<QuizMode>(initialMode);
   const [questions, setQuestions] = useState(() =>
-    planReview(app, today, initialMode, params.relatedId, unit?.id, section?.ids).slice(0, ROUND_SIZE),
+    scopedReview(app, today, initialMode, params.relatedId, unit?.id, section?.ids).questions.slice(0, ROUND_SIZE),
   );
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<number[]>([]);
@@ -103,8 +106,10 @@ export default function ReviewScreen() {
   const answered = selected !== undefined;
   const score = answers.filter((choice, i) => choice === questions[i].answer).length;
   const wrong = questions.filter((q, i) => answers[i] !== undefined && answers[i] !== q.answer);
-  const due = planReview(app, today, 'due', undefined, unit?.id, section?.ids);
-  const mistakes = planReview(app, today, 'mistakes', undefined, unit?.id, section?.ids);
+  const scope = (kind: QuizMode) => scopedReview(app, today, kind, params.relatedId, unit?.id, section?.ids);
+  const due = scope('due').questions;
+  const mistakes = scope('mistakes').questions;
+  const scopeLabel = scope('recommended').scope === 'stage' ? '本事件暂无直接题，以下练习来自同一阶段。' : params.relatedId && !unit ? '按关联人物或史事选题，可能涉及多个专题。' : undefined;
   const nextDue = Math.min(...questions.map((q) => app.quiz[q.id]?.due ?? Infinity));
   const back = () => (router.canGoBack() ? router.back() : router.replace('/'));
 
@@ -130,7 +135,7 @@ export default function ReviewScreen() {
   };
 
   const start = (kind: QuizMode, subset?: QuizQuestion[]) => {
-    const list = subset ?? planReview(app, localDay(), kind, params.relatedId, unit?.id, section?.ids);
+    const list = subset ?? scopedReview(app, localDay(), kind, params.relatedId, unit?.id, section?.ids).questions;
     setQuestions(list.slice(0, ROUND_SIZE));
     setMode(kind);
     setIndex(0);
@@ -143,8 +148,8 @@ export default function ReviewScreen() {
     : mode === 'mistakes' && mistakes.length > wrong.length
       ? 'mistakes'
       : 'recommended';
-  const nextLabel =
-    nextMode === 'due' ? '继续复习到期题' : nextMode === 'mistakes' ? '继续练习其他错题' : '再来一轮';
+  const nextGroup = nextReviewRound(scope(nextMode).questions, questions);
+  const nextLabel = nextGroup.repeated ? '再练本组' : nextMode === 'due' ? '继续复习到期题' : nextMode === 'mistakes' ? '继续练习其他错题' : '换一组';
   return (
     <SafeAreaView
       edges={['top', 'bottom', 'left', 'right']}
@@ -173,12 +178,14 @@ export default function ReviewScreen() {
         showsVerticalScrollIndicator
       >
         <StorageNotice />
+        {!!scopeLabel && <Text style={[s.caption, { color: colors.muted }]}>{scopeLabel}</Text>}
         {!questions.length ? (
           <View style={s.result}>
             <Text style={[s.title, { color: colors.ink }]}>
-              {mode === 'due' ? '今天没有到期题' : '暂无待练错题'}
+              {mode === 'due' ? '今天没有到期题' : mode === 'mistakes' ? '暂无待练错题' : '暂无相关练习'}
             </Text>
-            <Action label="开始推荐练习" onPress={() => start('recommended')} />
+            {mode !== 'recommended' && <Action label="开始推荐练习" onPress={() => start('recommended')} />}
+            <Action label="返回阅读" onPress={back} />
           </View>
         ) : finished ? (
           <View style={s.result}>
@@ -205,7 +212,7 @@ export default function ReviewScreen() {
                 onPress={() => start('mistakes', wrong)}
               />
             ) : null}
-            <Action label={nextLabel} onPress={() => start(nextMode)} secondary={wrong.length > 0} />
+            {!!nextGroup.questions.length && <Action label={nextLabel} onPress={() => start(nextMode, nextGroup.questions)} secondary={wrong.length > 0} />}
             <Action label="结束回顾" onPress={back} secondary />
             <Text style={[s.caption, { color: colors.muted }]}>
               答对后按 1、3、7、14、30

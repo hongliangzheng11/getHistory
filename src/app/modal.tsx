@@ -64,7 +64,7 @@ export default function AboutScreen() {
         OpenCC 字表来源 · Apache 2.0 ↗
       </Link>
       <View style={styles.versionRow}>
-        <Text style={[styles.body, { color: colors.muted }]}>版本 {Constants.expoConfig?.version ?? '0.9.0'} · 手机试读版</Text>
+        <Text style={[styles.body, { color: colors.muted }]}>版本 {Constants.expoConfig?.version ?? '0.10.0'} · 手机试读版</Text>
         <Text style={[styles.body, { color: colors.muted }]}>离线内容 · 本机保存</Text>
       </View>
     </AppScreen>

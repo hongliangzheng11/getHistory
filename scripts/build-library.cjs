@@ -36,6 +36,7 @@ const { midTangSnapshots } = require('../src/data/suitang/midSnapshots.ts');
 const { earlyTangSnapshots } = require('../src/data/suitang/earlySnapshots.ts');
 const { terms: tangTerms } = require('../src/data/suitang/terms.ts');
 const { storyLinks: tangStoryLinks } = require('../src/data/suitang/links.ts');
+const { springSnapshots } = require('../src/data/spring/snapshots.ts');
 const { chuSnapshots } = require('../src/data/chuSnapshots.ts');
 const { statesSnapshots, hanSnapshots } = require('../src/data/ancientSnapshots.ts');
 const { divisionSnapshots } = require('../src/data/divisionSnapshots.ts');
@@ -174,7 +175,7 @@ function populate(db) {
               chronology: require('../src/data/spring/index.ts').springEntries,
             }
           : {}),
-        ...(unit.id === 'chu' ? { snapshots: chuSnapshots } : unit.id === 'states' ? { snapshots: statesSnapshots } : unit.id === 'han' ? { snapshots: hanSnapshots } : unit.id === 'division' ? { snapshots: divisionSnapshots } : unit.id === 'song' ? { snapshots: songSnapshots } : unit.id === 'empire' ? { snapshots: empireSnapshots } : unit.id === 'qing' ? { snapshots: lateQingSnapshots } : unit.id === 'modern' ? { snapshots: republicSnapshots } : {}),
+        ...(unit.id === 'spring' ? { snapshots: springSnapshots } : unit.id === 'chu' ? { snapshots: chuSnapshots } : unit.id === 'states' ? { snapshots: statesSnapshots } : unit.id === 'han' ? { snapshots: hanSnapshots } : unit.id === 'division' ? { snapshots: divisionSnapshots } : unit.id === 'song' ? { snapshots: songSnapshots } : unit.id === 'empire' ? { snapshots: empireSnapshots } : unit.id === 'qing' ? { snapshots: lateQingSnapshots } : unit.id === 'modern' ? { snapshots: republicSnapshots } : {}),
         frames: topicFrames[unit.id],
         coordinates: topicCoordinates[unit.id],
         terms: topicTerms[unit.id],

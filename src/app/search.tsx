@@ -28,22 +28,28 @@ export default function SearchScreen() {
   const setQuery = (value: string) => { updateQuery(value); setLimit(40); };
   const setCategory = (value: Category) => { updateCategory(value); setLimit(40); };
   const normalized = normalizeSearch(query);
+  const [failedQuery, setFailedQuery] = useState<string | null>(null);
+  const [attempt, setAttempt] = useState(0);
+  const failed = failedQuery === query;
   const [response, setResponse] = useState<{ key: string; list: Hit[] }>({ key: '', list: [] });
-  const busy = !!normalized && response.key !== query;
-  const hits = busy || !normalized ? [] : response.list;
+  const busy = !!normalized && !failed && response.key !== query;
+  const hits = busy || failed || !normalized ? [] : response.list;
   useEffect(() => {
     let active = true;
     const timer = setTimeout(() => {
       if (normalized)
         void lookup(query).then((list) => {
-          if (active) setResponse({ key: query, list });
-        });
+          if (active) {
+            setFailedQuery(null);
+            setResponse({ key: query, list });
+          }
+        }).catch(() => { if (active) setFailedQuery(query); });
     }, 140);
     return () => {
       active = false;
       clearTimeout(timer);
     };
-  }, [query, normalized]);
+  }, [query, normalized, attempt]);
   const results = hits.filter(({ item }) => category === '全部' || typeOf(item) === category);
 
   return (
@@ -85,7 +91,9 @@ export default function SearchScreen() {
         ) : null}
         <View style={styles.resultMeta}>
           <Text style={[styles.hint, { color: colors.muted }]}>
-            {busy
+            {failed
+              ? '检索暂时失败'
+              : busy
               ? '检索中…'
               : normalized
                 ? `找到 ${results.length} 条相关内容`
@@ -165,7 +173,10 @@ export default function SearchScreen() {
           {results.length > limit && <Pressable accessibilityRole="button" onPress={() => setLimit(n => n + 40)} style={{ minHeight: 48, justifyContent: 'center', alignItems: 'center' }}>
             <Text style={{ color: colors.accent, fontWeight: '600' }}>加载更多 · 已显示 {limit} / {results.length}</Text>
           </Pressable>}
-          {!busy && normalized && results.length === 0 ? (
+          {failed && <Pressable accessibilityRole="button" onPress={() => { setFailedQuery(null); setAttempt((n) => n + 1); }} style={{ padding: 14 }}>
+            <Text style={{ color: colors.accent }}>重试检索</Text>
+          </Pressable>}
+          {!busy && !failed && normalized && results.length === 0 ? (
             <View style={[styles.empty, { backgroundColor: colors.paper, borderColor: colors.line }]}>
               <Text style={[styles.emptyGlyph, { color: colors.gold }]}>未见此条</Text>
               <Text style={[styles.emptyTitle, { color: colors.ink }]}>暂时没有匹配内容</Text>
@@ -174,6 +185,11 @@ export default function SearchScreen() {
               </Text>
             </View>
           ) : null}
+          {!busy && !failed && normalized && !results.length && hits.length > 0 && (
+            <Pressable accessibilityRole="button" onPress={() => setCategory(categoryLabels[0])} style={{ padding: 14 }}>
+              <Text style={{ color: colors.accent }}>查看全部 {hits.length} 条结果</Text>
+            </Pressable>
+          )}
           {!normalized ? (
             <View style={styles.suggestions}>
               <Text style={[styles.suggestionTitle, { color: colors.muted }]}>从这些线索开始</Text>

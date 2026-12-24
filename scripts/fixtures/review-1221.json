@@ -1,0 +1,486 @@
+{
+  "people": [
+    {
+      "name": "季文子",
+      "id": "person-sp-5b63-6587-5b50",
+      "event": null
+    },
+    {
+      "name": "孟献子",
+      "id": "person-sp-5b5f-732e-5b50",
+      "event": null
+    },
+    {
+      "name": "季桓子",
+      "id": "person-sp-5b63-6853-5b50",
+      "event": null
+    },
+    {
+      "name": "韩康子",
+      "id": "person-sp-97e9-5eb7-5b50",
+      "event": null
+    },
+    {
+      "name": "魏桓子",
+      "id": "person-sp-9b4f-6853-5b50",
+      "event": null
+    },
+    {
+      "name": "秦文公",
+      "id": "person-sp-79e6-6587-516c",
+      "event": "event-sp-qinwen"
+    },
+    {
+      "name": "晋昭侯",
+      "id": "person-sp-664b-662d-4faf",
+      "event": "event-sp-quwo"
+    },
+    {
+      "name": "周桓王",
+      "id": "person-sp-5468-6853-738b",
+      "event": "event-sp-xuge"
+    },
+    {
+      "name": "宋殇公",
+      "id": "person-sp-5b8b-6b87-516c",
+      "event": "event-sp-zhouyu"
+    },
+    {
+      "name": "燕庄公",
+      "id": "person-sp-71d5-5e84-516c",
+      "event": "event-sp-yanqi"
+    },
+    {
+      "name": "卫文公",
+      "id": "person-sp-536b-6587-516c",
+      "event": "event-sp-chq"
+    },
+    {
+      "name": "蔡穆侯",
+      "id": "person-sp-8521-7a46-4faf",
+      "event": "event-sp-shaoling"
+    },
+    {
+      "name": "竖刁",
+      "id": "person-sp-7ad6-5201",
+      "event": "event-sp-qiluan"
+    },
+    {
+      "name": "公子无诡",
+      "id": "person-sp-516c-5b50-65e0-8be1",
+      "event": "event-sp-qiluan"
+    },
+    {
+      "name": "曲沃武公",
+      "id": "person-sp-66f2-6c83-6b66-516c",
+      "event": "event-sp-quwudai"
+    },
+    {
+      "name": "虞公",
+      "id": "person-sp-865e-516c",
+      "event": "event-sp-yuGuo"
+    },
+    {
+      "name": "宋成公",
+      "id": "person-sp-5b8b-6210-516c",
+      "event": "event-sp-songwei"
+    },
+    {
+      "name": "庆郑",
+      "id": "person-sp-5e86-90d1",
+      "event": "event-sp-han"
+    },
+    {
+      "name": "郑穆公",
+      "id": "person-sp-90d1-7a46-516c",
+      "event": "event-sp-xian"
+    },
+    {
+      "name": "白乙丙",
+      "id": "person-sp-767d-4e59-4e19",
+      "event": "event-sp-xiao"
+    },
+    {
+      "name": "西乞术",
+      "id": "person-sp-897f-4e5e-672f",
+      "event": "event-sp-xiao"
+    },
+    {
+      "name": "令尹子文",
+      "id": "person-sp-4ee4-5c39-5b50-6587",
+      "event": "event-sp-ruo"
+    },
+    {
+      "name": "孙叔敖",
+      "id": "person-sp-5b59-53d4-6556",
+      "event": "event-sp-bi"
+    },
+    {
+      "name": "宋文公",
+      "id": "person-sp-5b8b-6587-516c",
+      "event": "event-sp-songchu"
+    },
+    {
+      "name": "齐顷公",
+      "id": "person-sp-9f50-9877-516c",
+      "event": "event-sp-an"
+    },
+    {
+      "name": "申公巫臣",
+      "id": "person-sp-7533-516c-5deb-81e3",
+      "event": "event-sp-wujin"
+    },
+    {
+      "name": "郤至",
+      "id": "person-sp-90e4-81f3",
+      "event": "event-sp-yanling"
+    },
+    {
+      "name": "郑简公",
+      "id": "person-sp-90d1-7b80-516c",
+      "event": "event-sp-xiaoYu"
+    },
+    {
+      "name": "鲁宣公",
+      "id": "person-sp-9c81-5ba3-516c",
+      "event": "event-sp-shui"
+    },
+    {
+      "name": "鲁襄公",
+      "id": "person-sp-9c81-8944-516c",
+      "event": "event-sp-sanhuan"
+    },
+    {
+      "name": "叔孙穆子",
+      "id": "person-sp-53d4-5b59-7a46-5b50",
+      "event": "event-sp-sanhuan"
+    },
+    {
+      "name": "鲁昭公",
+      "id": "person-sp-9c81-662d-516c",
+      "event": "event-sp-zhao"
+    },
+    {
+      "name": "黎鉏",
+      "id": "person-sp-9ece-924f",
+      "event": "event-sp-jiagu"
+    },
+    {
+      "name": "卫灵公",
+      "id": "person-sp-536b-7075-516c",
+      "event": "event-story-confucius"
+    },
+    {
+      "name": "南子",
+      "id": "person-sp-5357-5b50",
+      "event": "event-story-confucius"
+    },
+    {
+      "name": "余祭",
+      "id": "person-sp-4f59-796d",
+      "event": "event-sp-jizha"
+    },
+    {
+      "name": "蔡昭侯",
+      "id": "person-sp-8521-662d-4faf",
+      "event": "event-sp-boju"
+    },
+    {
+      "name": "范吉射",
+      "id": "person-sp-8303-5409-5c04",
+      "event": "event-sp-six"
+    },
+    {
+      "name": "中行寅",
+      "id": "person-sp-4e2d-884c-5bc5",
+      "event": "event-sp-six"
+    },
+    {
+      "name": "魏武侯",
+      "id": "person-sp-9b4f-6b66-4faf",
+      "event": "event-sp-jinf"
+    },
+    {
+      "name": "韩哀侯",
+      "id": "person-sp-97e9-54c0-4faf",
+      "event": "event-sp-jinf"
+    },
+    {
+      "name": "赵敬侯",
+      "id": "person-sp-8d75-656c-4faf",
+      "event": "event-sp-jinf"
+    },
+    {
+      "name": "齐懿仲",
+      "id": "person-sp-9f50-61ff-4ef2",
+      "event": "event-sp-wan"
+    },
+    {
+      "name": "鲍国",
+      "id": "person-sp-9c8d-56fd",
+      "event": "event-sp-luangao"
+    },
+    {
+      "name": "栾施",
+      "id": "person-sp-683e-65bd",
+      "event": "event-sp-luangao"
+    },
+    {
+      "name": "高强",
+      "id": "person-sp-9ad8-5f3a",
+      "event": "event-sp-luangao"
+    },
+    {
+      "name": "国夏",
+      "id": "person-sp-56fd-590f",
+      "event": "event-sp-yang"
+    },
+    {
+      "name": "高张",
+      "id": "person-sp-9ad8-5f20",
+      "event": "event-sp-yang"
+    },
+    {
+      "name": "齐平公",
+      "id": "person-sp-9f50-5e73-516c",
+      "event": "event-sp-jianqi"
+    }
+  ],
+  "citations": [
+    {
+      "event": "event-yu-and-shun",
+      "volume": 1
+    },
+    {
+      "event": "event-five-emperors",
+      "volume": 2
+    },
+    {
+      "event": "event-shang-end",
+      "volume": 3
+    },
+    {
+      "event": "event-zhou-gong",
+      "volume": 4
+    },
+    {
+      "event": "event-sp-fengqin",
+      "volume": 4
+    },
+    {
+      "event": "event-sp-jinwenhou",
+      "volume": 4
+    },
+    {
+      "event": "event-sp-ding",
+      "volume": 4
+    },
+    {
+      "event": "event-eastward-move",
+      "volume": 5
+    },
+    {
+      "event": "event-sp-chuqin",
+      "volume": 5
+    },
+    {
+      "event": "event-sp-return",
+      "volume": 5
+    },
+    {
+      "event": "event-sp-xian",
+      "volume": 5
+    },
+    {
+      "event": "event-sp-qinwen",
+      "volume": 28
+    },
+    {
+      "event": "event-sp-zhuan",
+      "volume": 31
+    },
+    {
+      "event": "event-sp-kuaiji",
+      "volume": 31
+    },
+    {
+      "event": "event-sp-liwu",
+      "volume": 31
+    },
+    {
+      "event": "event-sp-guan",
+      "volume": 32
+    },
+    {
+      "event": "event-sp-ke",
+      "volume": 32
+    },
+    {
+      "event": "event-sp-songqi",
+      "volume": 32
+    },
+    {
+      "event": "event-sp-luangao",
+      "volume": 32
+    },
+    {
+      "event": "event-sp-yang",
+      "volume": 32
+    },
+    {
+      "event": "event-zhou-start",
+      "volume": 33
+    },
+    {
+      "event": "event-western-end",
+      "volume": 33
+    },
+    {
+      "event": "event-sp-qilu",
+      "volume": 33
+    },
+    {
+      "event": "event-sp-sandu",
+      "volume": 33
+    },
+    {
+      "event": "event-sp-wan",
+      "volume": 36
+    },
+    {
+      "event": "event-sp-mibing",
+      "volume": 38
+    },
+    {
+      "event": "event-eastward-move",
+      "volume": 39
+    },
+    {
+      "event": "event-sp-han",
+      "volume": 39
+    },
+    {
+      "event": "event-sp-xiang",
+      "volume": 39
+    },
+    {
+      "event": "event-sp-zhu",
+      "volume": 39
+    },
+    {
+      "event": "event-sp-xiao",
+      "volume": 39
+    },
+    {
+      "event": "event-sp-xirong",
+      "volume": 39
+    },
+    {
+      "event": "event-sp-dun",
+      "volume": 39
+    },
+    {
+      "event": "event-sp-bi",
+      "volume": 39
+    },
+    {
+      "event": "event-sp-an",
+      "volume": 39
+    },
+    {
+      "event": "event-sp-zhaoGu",
+      "volume": 39
+    },
+    {
+      "event": "event-sp-xiaoYu",
+      "volume": 39
+    },
+    {
+      "event": "event-sp-six",
+      "volume": 39
+    },
+    {
+      "event": "event-sp-shaoling",
+      "volume": 40
+    },
+    {
+      "event": "event-jinwen",
+      "volume": 40
+    },
+    {
+      "event": "event-sp-chen",
+      "volume": 40
+    },
+    {
+      "event": "event-sp-first",
+      "volume": 40
+    },
+    {
+      "event": "event-sp-yanling",
+      "volume": 40
+    },
+    {
+      "event": "event-sp-wuXu",
+      "volume": 40
+    },
+    {
+      "event": "event-sp-boju",
+      "volume": 40
+    },
+    {
+      "event": "event-sp-zuili",
+      "volume": 41
+    },
+    {
+      "event": "event-sp-xiaobai",
+      "volume": 62
+    },
+    {
+      "event": "event-sp-ailing",
+      "volume": 66
+    },
+    {
+      "event": "event-story-confucius",
+      "volume": 67
+    }
+  ],
+  "sample": [
+    "关羽",
+    "刘备",
+    "安禄山",
+    "忽必烈",
+    "袁世凯",
+    "蒋介石",
+    "曹仁",
+    "魏征",
+    "隋恭帝",
+    "王世充",
+    "李元吉",
+    "房玄龄",
+    "杜如晦",
+    "长孙皇后",
+    "侯君集",
+    "麹文泰",
+    "裴炎",
+    "太平公主",
+    "张九龄",
+    "李林甫",
+    "史朝义",
+    "李光弼",
+    "浑瑊",
+    "唐宪宗",
+    "唐宣宗",
+    "唐僖宗",
+    "唐哀帝",
+    "徐敬业",
+    "骆宾王",
+    "裴耀卿",
+    "李倓",
+    "颜杲卿",
+    "颜真卿",
+    "回纥叶护",
+    "李嗣业",
+    "张巡",
+    "许远"
+  ]
+}

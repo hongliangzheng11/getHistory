@@ -29,6 +29,7 @@ import { TangGallery, cover } from './TangGallery';
 import { TangAtlas } from './TangAtlas';
 import { TangFamily } from './TangFamily';
 import { useApp } from '../context/AppContext';
+import { recentReadingResume } from '../data/readingResume';
 
 const unit = UNITS.find((u) => u.id === 'tang')!;
 const getEvent = (slug: string) => findLibraryItem('event-' + slug) as Event;
@@ -490,7 +491,7 @@ export function SuiTangGuide({
   );
   const [tree, toggle] = useState(view === 'family' || !!royal);
   const scroller = useRef<React.ComponentRef<typeof ScrollView>>(null);
-  const last = app.recentItems.find((id) => unit.eventIds.includes(id));
+  const last = recentReadingResume(app, id => unit.eventIds.includes(id));
   const focus = chapter;
   const count = unit.eventIds.filter((id) => app.recentItems.includes(id)).length;
   return (
@@ -624,10 +625,10 @@ export function SuiTangGuide({
               </Text>
               {last && (
                 <Link
-                  href={toItem(last)}
+                  href={{pathname: '/detail/[id]', params: last.params}}
                   style={{ color: c.green, fontWeight: '600', lineHeight: 22, paddingTop: 12 }}
                 >
-                  接着读 · {getEvent(last.slice(6)).title}　›
+                  {last.label} · {getEvent(last.id.slice(6)).title}　›
                 </Link>
               )}
               {!focus && (

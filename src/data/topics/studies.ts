@@ -1,4 +1,5 @@
 import { essays } from '../suitang/depth';
+import { springDetailEntries } from '../spring/detailArticles';
 import { tangDetailEntries } from '../suitang/details';
 import { ancientEntries } from '../ancientEntries';
 import { republicEntries } from '../republicEntries';
@@ -293,6 +294,7 @@ export const topicStudies: Record<string, Study> = Object.fromEntries(
     ...lateQingEntries.map(entry => [entry.id, entry.study]),
     ...republicEntries.map(entry => [entry.id, entry.study]),
     ...ancientEntries.map(entry => [entry.id, entry.study]),
+    ...springDetailEntries.map(entry => [entry.id, entry.study]),
     ...tangDetailEntries.map(entry => [entry.id, entry.study]),
   ],
 );

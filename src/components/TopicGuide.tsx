@@ -1,3 +1,4 @@
+import { springSnapshots } from '../data/spring/snapshots';
 import { chuSnapshots } from '../data/chuSnapshots';
 import { statesSnapshots, hanSnapshots } from '../data/ancientSnapshots';
 import { republicSnapshots } from '../data/republicSnapshots';
@@ -21,6 +22,7 @@ import { serif } from './Ink';
 import { UnitArt } from './UnitArt';
 import { RelationshipTree } from './UnitGuide';
 import { TopicAtlas } from './TopicAtlas';
+import { readingResume } from '../data/readingResume';
 import { UNITS } from '../data/units';
 import { findLibraryItem, type Person, type Event } from '../data/shiji';
 import { QUIZ_QUESTIONS, quizUnit } from '../data/quiz';
@@ -66,7 +68,7 @@ export function TopicGuide({
     { recentItems, readItems, positions, adjustedPositions, fontScale } = useApp();
   const spring = unit.id === 'spring';
   const division = unit.id === 'division';
-  const comparison = unit.id === 'chu' ? chuSnapshots : unit.id === 'states' ? statesSnapshots : unit.id === 'han' ? hanSnapshots : division ? divisionSnapshots : unit.id === 'song' ? songSnapshots : unit.id === 'empire' ? empireSnapshots : unit.id === 'qing' ? lateQingSnapshots : unit.id === 'modern' ? republicSnapshots : undefined;
+  const comparison = spring ? springSnapshots : unit.id === 'chu' ? chuSnapshots : unit.id === 'states' ? statesSnapshots : unit.id === 'han' ? hanSnapshots : division ? divisionSnapshots : unit.id === 'song' ? songSnapshots : unit.id === 'empire' ? empireSnapshots : unit.id === 'qing' ? lateQingSnapshots : unit.id === 'modern' ? republicSnapshots : undefined;
   const questionMode = unit.id === 'three' || !!comparison;
   const [questions, showQuestions] = useState(questionMode && view === 'questions');
   const panels = spring
@@ -255,7 +257,7 @@ export function TopicGuide({
                 分章循着人物和国家讲述，时间会有回溯。最后几章延伸到战国初年，逐年顺读请看时间线。
               </Text>
             )}
-            {comparison && !questions && <DivisionComparison snapshots={comparison} {...(unit.id === 'states' ? { title: '同年列国时局', description: '查看同一年各诸侯国的政治与军事变化', yearLabel: '列国年份' } : ['chu', 'han', 'qing', 'modern'].includes(unit.id) ? { title: '同年时局对照', description: '并看当时的战争、改革与政治局势', yearLabel: '时局年份' } : {})} />}
+            {comparison && !questions && <DivisionComparison snapshots={comparison} {...(spring ? { title: '同年时局对读', description: '分清同年异地、同事先后与约年', yearLabel: '同年对读' } : unit.id === 'states' ? { title: '同年列国时局', description: '查看同一年各诸侯国的政治与军事变化', yearLabel: '列国年份' } : ['chu', 'han', 'qing', 'modern'].includes(unit.id) ? { title: '同年时局对照', description: '并看当时的战争、改革与政治局势', yearLabel: '时局年份' } : {})} />}
             {questionMode ? (
               <View style={{ flexDirection: 'row', backgroundColor: c.paper, borderRadius: 12, padding: 4 }}>
                 {[false, true].map(byQuestion => (
@@ -298,13 +300,13 @@ export function TopicGuide({
                     const e = findLibraryItem('event-' + key) as Event;
                     const done = readItems.includes(e.id);
                     const saved = positions[e.id];
-                    const resume = !done && saved !== undefined && !!eventArticles[key]?.sections[saved];
-                    const status = done ? '已读完' : resume ? '继续第 ' + (saved + 1) + ' 节' :
+                    const resume = readingResume({recentItems, readItems, positions, adjustedPositions}, e.id);
+                    const status = done ? '已读完' : resume.valid ? '继续第 ' + (saved + 1) + ' 节' :
                       adjustedPositions.includes(e.id) ? '内容已调整' : recentItems.includes(e.id) ? '已浏览' : '';
                     return (
                       <Link key={key} href={{
                         pathname: '/detail/[id]',
-                        params: { id: e.id, ...(resume ? { section: String(saved) } : {}) },
+                        params: resume.params,
                       }} asChild>
                         <Pressable style={{ padding: 15, borderTopWidth: 1, borderColor: c.line, gap: 6 }}>
                           <Text style={{ fontSize: 12, color: c.green }}>
@@ -533,8 +535,8 @@ export function TopicGuide({
             ))}
           </>
         )}
-        {tab === 'map' && spring && <Journeys />}
         {tab === 'map' && <TopicAtlas unit={unit} anchor={anchor} />}
+        {tab === 'map' && spring && <Journeys />}
         {tab === 'gallery' && (
           <>
             <Text style={{ fontSize: 22, color: c.ink, fontFamily: serif, fontWeight: '700' }}>图录</Text>

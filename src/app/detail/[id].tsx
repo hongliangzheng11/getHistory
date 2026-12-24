@@ -4,8 +4,10 @@ import { midTangFrames } from '../../data/suitang/midAtlas';
 import { earlyTangFrames } from '../../data/suitang/earlyAtlas';
 import { OriginalFold } from '../../components/OriginalFold';
 import { EventArticle } from '../../components/EventArticle';
+import { ArticleSources } from '../../components/ArticleSources';
 import { eventArticles } from '../../data/eventArticles';
-import { LongBiography, SpringContext } from '../../components/Spring';
+import { LongBiography, SpringContext, SpringExcerptMatch } from '../../components/Spring';
+import { visibleReadingNote } from '../../data/readingVisibility';
 import { springById } from '../../data/spring';
 import { topicStudies } from '../../data/topics/studies';
 import { topicTerms } from '../../data/topics/terms';
@@ -54,7 +56,7 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
   const units = UNITS.filter(
     (u) => u.eventIds.includes(item.id) || person?.eventIds.some((e) => u.eventIds.includes(e)),
   );
-  const reviewTopic = person ? undefined : QUIZ_QUESTIONS.find((q) => q.relatedId === item.id || q.topics.includes(item.id))?.unit ?? 'chu';
+  const reviewTopic = person ? undefined : QUIZ_QUESTIONS.find((q) => q.relatedId === item.id || q.topics.includes(item.id))?.unit ?? units[0]?.id;
   return (
     <ScrollView ref={scroll} contentContainerStyle={s.content}>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 9, flexWrap: 'wrap' }}>
@@ -65,6 +67,7 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
         </Text>
       </View>
       <Text style={[s.title, { color: c.ink }]}>{nameOf(item)}</Text>
+      {event && target.excerpt && <SpringExcerptMatch item={event} target={target} />}
       {person && (person.courtesy || !!person.aliases?.length) && (
         <Text style={[s.note, { color: c.green, marginBottom: 10 }]}>
           {[...new Set([person.courtesy, ...(person.aliases ?? [])].filter(Boolean))].join('　·　')}
@@ -222,7 +225,8 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
           <RelationshipTree subject={person.id} />
         </>
       )}
-      <SpringContext item={item} />
+      {event && <ArticleSources event={event} />}
+      <SpringContext item={item} target={target} />
       {event &&
         Object.values(topicTerms)
           .flat()
@@ -238,7 +242,7 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
               </Text>
             </View>
           ))}
-      {!!item.readingNote && !eventArticles[key]?.outlineOnly && key !== 'anshi-rebellion' && !springById.has(item.id) && !/对读|下方|史料线索|相关记载见|资料|参考/.test(item.readingNote) && (
+      {!!visibleReadingNote(item) && (
         <Text style={[s.note, { color: c.muted, marginTop: 14 }]}>{item.readingNote}</Text>
       )}
       {!!event?.dateConfidence && (
@@ -277,13 +281,13 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
           ))}
         </>
       )}
-      {canReview && (
+      {(canReview || event) && (
         <Link
           asChild
           href={{ pathname: '/review', params: { relatedId: item.id, ...(reviewTopic ? { topic: reviewTopic } : {}) } }}
         >
           <Pressable style={StyleSheet.flatten([s.action, { backgroundColor: c.ink }])}>
-            <Text style={{ color: c.paper, fontWeight: '700' }}>复习相关内容　→</Text>
+            <Text style={{ color: c.paper, fontWeight: '700' }}>{canReview ? '复习相关内容' : '查看本阶段练习'}　→</Text>
           </Pressable>
         </Link>
       )}

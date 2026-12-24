@@ -23,7 +23,7 @@ type Mode = '原文' | '原文与释义' | '释义';
 
 export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target: ReaderTarget }) {
   const c = useColors();
-  const { fontScale, changeFontScale, readItems, toggleRead, positions, setPosition } = useApp();
+  const { fontScale, changeFontScale, readItems, toggleRead, positions, adjustedPositions, setPosition } = useApp();
   const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const offsets = useRef(new Map<string, number>());
   const blocks = v.classicalBlocks;
@@ -31,7 +31,7 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
   const rows = tableRowCount(volume);
   const example = tableExamples[volume];
   const [tableCursor, setTableCursor] = useState(() => tableSelection(volume, target.table ?? '',
-    target.table ? undefined : target.block === '0' ? 0 : positions[v.id]));
+    target.table ? undefined : positions[v.id]));
   const [era,theme,related] = guides[volume];
   const follow = CHAPTERS[related-1];
   const done = readItems.includes(v.id);
@@ -48,9 +48,11 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
   );
   const hasText = mode !== '释义';
   const saved = positions[v.id];
+  // Only a direct table search result selects a row on mount.
+  const [explicitTableRow] = useState(() => initial === 'table' ? tableCursor.row : undefined);
   useEffect(() => {
-    if (hasText && rows && tableCursor.row !== undefined) setPosition(v.id, tableCursor.row);
-  }, [hasText, rows, tableCursor.row, v.id, setPosition]);
+    if (explicitTableRow !== undefined) setPosition(v.id, explicitTableRow);
+  }, [explicitTableRow, v.id, setPosition]);
   const pending = useRef(initial || (hasText && saved && !rows && blocks[saved] ? 'b' + saved : ''));
   const current = useRef(-1);
 
@@ -238,6 +240,7 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
                   ))}
                 </View>
               )}
+              {adjustedPositions.includes(v.id) && <Text style={note}>原阅读位置已失效，请重新选择{rows ? '表行' : '段落'}。</Text>}
               {saved !== undefined && (
                 <Text style={note}>
                   上次读至{rows ? '原表' : '原文'}第 {saved + 1} {rows ? '行' : '节'}
@@ -261,7 +264,11 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
             <HistoryTable
               volume={volume}
               selection={tableCursor}
-              onSelect={setTableCursor}
+              savedRow={saved}
+              onSelect={(selection, commit) => {
+                setTableCursor(selection);
+                if (commit && selection.row !== undefined) setPosition(v.id, selection.row);
+              }}
             />
             <Text style={[note, { marginTop: 16 }]}>以下为表外文字，含底本所附评注。</Text>
           </View>

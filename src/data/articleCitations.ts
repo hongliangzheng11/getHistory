@@ -1,0 +1,47 @@
+import { CHAPTERS, type Event } from './shiji';
+import { eventArticles } from './eventArticles';
+import { HISTORY_SOURCES } from './history';
+
+const notes: Record<string, Record<string, string>> = {
+  'eastward-move': {
+    '4': '周平王被拥立并东迁洛邑，采用传世史籍的通行纪年。',
+    '5': '秦襄公护送周室，获列诸侯；说明册命与实际支援的关系。',
+    '39': '晋文侯辅周的记载，显示王室对诸侯力量的依赖。',
+    'rwxy.tsinghua.edu.cn': '《清华大学藏战国竹简（贰）》（2011）《系年》第二章，关于西周覆亡、周王继承与东迁过程的不同线索。此链接为整理成果介绍，具体竹简释文见整理本。',
+  },
+  'sp-huangchi': {
+    '31': '吴王夫差十四年，北上黄池，越军入吴并俘太子友；史记记晋居先，最终死因未交代。',
+    '春秋左氏傳': '鲁哀公十三年，六月吴军再败、太子友被俘；可与《吴太伯世家》核对。',
+    '國語': '《吴语》记盟会上吴晋争先，叙事角度与《吴太伯世家》不同，比较阅读。',
+  },
+  julu: {
+    '6': '秦二世时期秦军作战与秦廷政局，交代战争背景和后续变化。',
+    '7': '《项羽本纪》记项羽渡河救赵、破秦军、王离被俘及章邯后来议降，区分两阶段。',
+    '16': '《秦楚之际月表》用于校对秦二世三年十二月及后续纪月，公历换算保留约年。',
+    '73': '《白起王翦列传》王离一支的军事世系及巨鹿败亡。',
+    '89': '《张耳陈馀列传》从赵方记巨鹿被围、援军与解围过程。',
+    '91': '《黥布列传》记录英布随项羽参与解围及后续战事。',
+  },
+};
+const sourceTitles = new Map(HISTORY_SOURCES.map(s => [s.url, s.title]));
+const originals = new Map(CHAPTERS.map(chapter => [Number(chapter.number), chapter]));
+const contextual = new Set([
+  'event-five-emperors:2', 'event-yu-and-shun:1', 'event-zhou-start:33',
+  'event-western-end:33', 'event-sp-qinwen:28', 'event-story-confucius:67',
+]);
+
+export function articleCitations(event: Event) {
+  const article = eventArticles[event.id.slice(6)];
+  return (article?.sources ?? []).map(url => {
+    const decoded = decodeURI(url);
+    const volume = Number(decoded.match(/\/史[記记]\/卷(\d{1,3})(?=$|[#?])/)?.[1]);
+    const chapter = originals.get(volume);
+    const sourceNote = notes[event.id.slice(6)] ?? {};
+    const hint = chapter ? sourceNote[String(volume)] : Object.entries(sourceNote).find(([key]) => decoded.includes(key))?.[1];
+    const wiki = decoded.match(/\/wiki\/(.+)/)?.[1]?.replaceAll('_', ' ').replace('#', ' · ');
+    const label = chapter ? '《史记·' + chapter.title + '》卷' + volume : sourceTitles.get(url) ?? wiki ?? new URL(url).hostname;
+    return { url, label, chapterId: chapter?.id, hint,
+      kind: chapter ? (contextual.has(event.id+':'+volume) ? '比较引用' : '直达原典') : '外部文献',
+      linked: !!chapter && event.chapterIds.includes(chapter.id) };
+  });
+}

@@ -1,18 +1,18 @@
-# 观史 · 手机试读版 0.9.0
+# 观史 · 手机试读版 0.10.0（复审修复候选）
 
 ## 当前版本进度
 
-覆盖19个历史分期、12个专题，收录《史记》130卷、349个事件、1130位人物和243个精读问题。事件中248篇已完成独立分节解说，余101篇春秋事件待继续深化。
+覆盖19个历史分期、12个专题，收录《史记》130卷、349个事件、1130位人物和342个精读问题、190道复习题。349篇事件均有独立分节解说，其中春秋专题本地补编101篇，详情见[春秋补编校读记录](docs/spring-101-edition.md)。0.9.0 已发布包是历史快照，包含248篇独立正文及101篇旧提纲。本地0.10.0包含全部349篇独立正文。
 
-隋唐专题581—907年全部12阶段已完成，75篇独立事件正文、293位关联人物、251条人物关系、77期分期中文地名图、47组同年时局。下一阶段为春秋101篇旧提纲的逐篇深化。
+隋唐专题581—907年全部12阶段已完成，75篇独立事件正文、293位关联人物、251条人物关系、77期分期中文地名图、47组同年时局。春秋专题全部15章已在本地补编分支完成校读。
 
-当前版本包含应用源码、离线数据库 `assets/library.db`、数据来源记录和开发路线。`npm run verify` 与390×844手机宽度下的 `npm run test:web` 均已通过，SQLite完整性正常、无外键异常。验收详情见 [阅读验收记录](docs/reading-check.md)。
+当前版本包含应用源码、离线数据库 `assets/library.db`、数据来源记录和开发路线。`npm run verify` 与390×844手机宽度下的 `npm run test:web` 均已通过，SQLite完整性正常、无外键异常。验收详情见 [阅读验收记录](docs/reading-check.md) 与 [12月21日复审修复验收记录](docs/review-1221-fixes.md)。
 
 ## Android 离线安装版
 
-Android 应用包名为 app.visualshiji.mobile，版本 0.9.0（versionCode 9）。发布构建将 JavaScript、图片、历史正文和 assets/library.db 一起打入 APK。首次启动及离线阅读、收藏、古文搜索无需运行 Metro 或连接服务器。外部史料链接需要网络。
+Android 应用包名为 app.visualshiji.mobile，本地候选版本为0.10.0（versionCode 10），已发布0.9.0的versionCode为9。发布构建将 JavaScript、图片、历史正文和 assets/library.db 一起打入 APK。首次启动及离线阅读、收藏、古文搜索无需运行 Metro 或连接服务器。外部史料链接需要网络。
 
-由源码构建时先安装项目依赖、运行 npm run verify，再用 npx expo prebuild --platform android --no-install 生成原生工程，在 android 目录运行 gradlew :app:assembleRelease（Windows 使用 gradlew.bat）。Java、Android SDK、NDK、构建工具版本以生成工程和 React Native 版本目录为准。发包前须用项目专用发布密钥签名：可配置 Gradle 的 release 签名，或在构建后使用 Android SDK 的 apksigner 重新签名。未配置 release 签名的默认生成工程可能使用调试证书，不要直接分发。用 apksigner verify --print-certs 核对最终 APK 的证书指纹；如果发过旧版，也须与旧版证书比对。私钥与密码仅在本地安全保存。安装包可通过手机文件管理器打开安装。
+由源码构建时先安装项目依赖、运行 npm run verify，再用 npx expo prebuild --platform android --no-install 生成原生工程，在 android 目录运行 gradlew :app:assembleRelease（Windows 使用 gradlew.bat）。Java、Android SDK、NDK、构建工具版本以生成工程和 React Native 版本目录为准。发布配置使用项目专用 release 签名；构建脚本从本地环境读取密钥，校验旧版证书、版本号及 APK 内数据库。用 apksigner verify --print-certs 核对最终 APK 的证书指纹；如果发过旧版，也须与旧版证书比对。私钥与密码仅在本地安全保存。本地已生成 release/guanshi-0.10.0-android.apk（约125.3 MiB），附 SHA-256 校验文件。可通过手机文件管理器打开并覆盖安装，已在 Android 35 断网模拟器验证旧0.9.0学习记录保留及本地 SQLite 加载。完整构建命令为 powershell -File scripts/build-android-release.ps1，环境及完整校验详见复审修复验收记录。
 
 ## 读史
 
@@ -58,7 +58,7 @@ Android 应用包名为 app.visualshiji.mobile，版本 0.9.0（versionCode 9）
 - 新增：[八王之乱](http://localhost:8081/detail/event-eight-princes)、[汉赵与成汉](http://localhost:8081/detail/event-sixteen-beginnings)、[前秦统一北方](http://localhost:8081/detail/event-former-qin-unified)、[宋齐梁更替](http://localhost:8081/detail/event-southern-succession)、[六镇与东西魏](http://localhost:8081/detail/event-six-towns)、[侯景之乱](http://localhost:8081/detail/event-houjing)、[北周灭齐](http://localhost:8081/detail/event-north-qi-zhou)。
 - 深化：[永嘉之乱](http://localhost:8081/detail/event-yongjia)、[东晋建立](http://localhost:8081/detail/event-eastern-jin)、[淝水之战](http://localhost:8081/detail/event-fei-river)、[刘裕建宋](http://localhost:8081/detail/event-liu-song)、[北魏统一北方](http://localhost:8081/detail/event-north-unified)、[孝文帝迁洛](http://localhost:8081/detail/event-luoyang-move)、[杨坚建隋](http://localhost:8081/detail/event-sui-start)、[隋灭陈](http://localhost:8081/detail/event-sui-unification)。
 
-全库 349 个事件均有分节解说，支持全文检索。其中 248 篇为独立分节解说，其余 101 篇以三点提纲引入，并在背景、经过和结果上补编为五节。[安史之乱](http://localhost:8081/detail/event-anshi-rebellion)另设 755—763 年的 13 个节点，6 处可直接打开分事件。接续阅读按专题阶段和具体关联安排。出处保存在数据文件，前端不显示参考列表。运行 `npm run library` 会将全部 349 篇写入 `assets/library.db` 的 `event_articles` 表。春秋事件另有史料选段、典故与专题导读，隋唐事件另有名词和前因后续。
+全库 349 个事件均有分节解说，支持全文检索。当前349篇均有独立分节解说，旧提纲数为0。[安史之乱](http://localhost:8081/detail/event-anshi-rebellion)另设 755—763 年的 13 个节点，6 处可直接打开分事件。接续阅读按专题阶段和具体关联安排。正文出处可在默认折叠的“本文依据”查看，已收录《史记》卷支持离线跳转。运行 `npm run library` 会将全部 349 篇写入 `assets/library.db` 的 `event_articles` 表。春秋事件另有史料选段、典故与专题导读，隋唐事件另有名词和前因后续。
 
 中晚唐从永贞革新到迫迁洛阳、白马驿之祸的18篇均有六节独立解说，含事件起因、关键选择、后续影响、时间节点及相关人物，见 `src/data/suitang/yuanheDetails.ts`、`lateCourtDetails.ts`、`lateTangDetails.ts`，另与既有唐亡篇联读。可从[河朔再变](http://localhost:8081/detail/event-three-return)、[甘露之变](http://localhost:8081/detail/event-ganlu)、[黄巢入长安](http://localhost:8081/detail/event-huang-capital)和[唐亡](http://localhost:8081/detail/event-tang-end)连续阅读。
 
@@ -194,4 +194,4 @@ Android 应用包名为 app.visualshiji.mobile，版本 0.9.0（versionCode 9）
 - 新增59位人物、扩写41位既有传主、增44条人物关系，从王叔文、裴度、李愬到张议潮、王仙芝、黄巢、田令孜与朱温等，可由事件上的节点进入传记。
 - [中晚唐分期地名图](http://localhost:8081/unit?topic=tang&view=early-map&anchor=yongzhen)新增21期地名图、16组同年时局，覆盖元和削藩、唐蕃会盟、归义军、黄巢南下与入长安、凤翔与东迁洛阳等历史空间。
 - 新增唐蕃会盟碑、张议潮出行图局部及868年《金刚经》卷首、卷末题记四幅历史实物与壁画图，出处及许可见 [图录来源](assets/suitang/SOURCES.md)。
-- 全库剩余101篇旧提纲皆属春秋专题。离线资料随 assets/library.db 更新。
+- 0.9.0 发布时剩余101篇旧提纲皆属春秋专题，后续已在0.10.0补齐。离线资料随 assets/library.db 更新。

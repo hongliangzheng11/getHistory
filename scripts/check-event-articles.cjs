@@ -177,10 +177,33 @@ for (const profile of lateTangPeople) {
     assert.ok(Object.values(eventArticles[slug].milestones).includes(person.id), profile.id);
   }
 }
+
+const { springDetailEntries, springDetailIds } = require('../src/data/spring/detailArticles.ts');
+const springUnit = UNITS.find(unit => unit.id === 'spring');
+const springSlugOrder = springUnit.stages.flatMap(stage => stage.keys);
+const springIndexed = springDetailEntries.map(entry => entry.id);
+assert.equal(springIndexed.length, springDetailIds.size, 'Duplicate full Spring article');
+const originalSpringOutlines = new Set(Object.keys(require('../src/data/springOutlines.ts').springOutlines));
+assert.equal(originalSpringOutlines.size, 101);
+assert.deepEqual(springDetailIds, originalSpringOutlines, 'Spring article IDs do not exactly cover the 101 original outlines');
+assert.equal(springSlugOrder.length, 107);
+for (const key of springSlugOrder) {
+  assert.ok(eventArticles[key] && !eventArticles[key].outlineOnly, 'Unfinished Spring article: ' + key);
+}
+assert.deepEqual(springIndexed, springSlugOrder.filter(key => springDetailIds.has(key)));
+for (const id of springIndexed) {
+  const article = eventArticles[id];
+  assert.ok(!article.outlineOnly && article.sections.length === 6 && article.chronology.length >= 7, id);
+  assert.ok(article.sections.flatMap(section => section.paragraphs).join('').length >= 600, id);
+  assert.equal(article.sections.filter(section => section.title === topicStudies[id]?.focus).length, 1, id);
+  assert.ok(Object.keys(article.milestones).length, 'Missing Spring participant anchor: ' + id);
+  assert.ok(topicFrames.spring.some(frame => frame.spots.some(([, key]) => key === id)), 'Missing Spring map: ' + id);
+}
+
 const eventIds = new Set(EVENTS.map((item) => item.id));
 const stages = UNITS.flatMap(unit => unit.stages);
 const outlines = [
-  ...Object.keys(require('../src/data/springOutlines.ts').springOutlines),
+  ...Object.keys(require('../src/data/springOutlines.ts').springOutlines).filter(key => !springDetailIds.has(key)),
   ...Object.keys(require('../src/data/historyOutlines.ts').historyOutlines),
   ...Object.keys(require('../src/data/tangOutlines.ts').tangOutlines),
 ];

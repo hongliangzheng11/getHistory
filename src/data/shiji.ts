@@ -1,4 +1,5 @@
 import { bookPassages } from './bookPassages';
+import { chronologicalEvents } from './eventYears';
 import { tableExamples } from './tableExamples';
 import { zhaoPassages } from './zhaoPassages';
 import { extraPeople } from './tangReading';
@@ -1026,7 +1027,7 @@ const byDate = (a: string, b: string) => TIMELINE_IDS.indexOf(a) - TIMELINE_IDS.
 
 // Merge all declarations once. A passage is linked only to its explicit subjects.
 const citedBy = (volume: Chapter, id: string) => volume.passages.some((p) => p.itemIds.includes(id));
-export const EVENTS: Event[] = events
+export const EVENTS: Event[] = chronologicalEvents(events
   .map((event) => ({
     ...event,
     sourceIds: unique([
@@ -1043,7 +1044,8 @@ export const EVENTS: Event[] = events
       ...volumes.filter((v) => v.eventIds.includes(event.id) || citedBy(v, event.id)).map((v) => v.id),
     ]),
   }))
-  .sort((a, b) => byDate(a.id, b.id));
+  .sort((a, b) => byDate(a.id, b.id)));
+const eventOrder = new Map(EVENTS.map((e, index) => [e.id, index]));
 export const PEOPLE: Person[] = people.map((p) => {
   const code = p.id.slice(7);
   return {
@@ -1055,7 +1057,7 @@ export const PEOPLE: Person[] = people.map((p) => {
     eventIds: unique([
       ...p.eventIds,
       ...EVENTS.filter((e) => e.personIds.includes(p.id)).map((e) => e.id),
-    ]).sort(byDate),
+    ]).sort((a,b) => (eventOrder.get(a) ?? Infinity) - (eventOrder.get(b) ?? Infinity)),
     chapterIds: unique([
       ...p.chapterIds,
       ...volumes.filter((v) => v.peopleIds.includes(p.id) || citedBy(v, p.id)).map((v) => v.id),

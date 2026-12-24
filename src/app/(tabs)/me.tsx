@@ -1,6 +1,6 @@
 import { useRouter } from 'expo-router';
 import React, { useState } from 'react';
-import { Pressable, StyleSheet, Switch, Text, View } from 'react-native';
+import { Platform, Pressable, StyleSheet, Switch, Text, View } from 'react-native';
 import {
   AppScreen,
   Card,
@@ -63,7 +63,7 @@ function StudyList({
                 ' / ' +
                 item.classicalBlocks.length +
                 ' 段'
-            : '曾浏览';
+            : adjustedPositions.includes(item.id) ? '原位置已失效 · 重新选择' : '曾浏览';
         const label =
           item.type === 'person'
             ? '人物 · ' + item.role
@@ -319,7 +319,7 @@ export default function MeScreen() {
         </View>
       </Card>
       {!storageError ? (
-        <Text style={[s.localNote, { color: colors.muted }]}>记录仅保存在当前设备或浏览器中。</Text>
+        <Text style={[s.localNote, { color: colors.muted }]}>{Platform.OS === 'android' ? '学习记录保存在本机，应用已关闭 Android 云备份与系统设备迁移。卸载或清除应用数据会丢失记录。' : Platform.OS === 'web' ? '学习记录保存在当前浏览器中，同源标签页共享。' : '学习记录保存在本机，系统备份设置可能影响换机恢复。'}</Text>
       ) : null}
       <SectionHeading title="关于" />
       <Pressable accessibilityRole="button" onPress={() => router.push('/modal')}>

@@ -1,3 +1,4 @@
+import { springDetailIds } from './spring/detailArticles';
 import { springOutlines } from './springOutlines';
 import { tangOutlines } from './tangOutlines';
 import { historyOutlines } from './historyOutlines';
@@ -69,7 +70,7 @@ export const annotatedArticles: Record<string, EventArticle> = {};
 for (const event of EVENTS) {
   const key = event.id.slice(6);
   const note = notes[key];
-  if (!note || (!outlines[key] && key !== 'anshi-rebellion')) continue;
+  if (springDetailIds.has(key) || !note || (!outlines[key] && key !== 'anshi-rebellion')) continue;
   const deepening = lateTangDeepening[key];
   const outline = outlines[key];
   const artifact = key === 'diamond';

@@ -6,9 +6,9 @@ import { matchRange } from '../data/normalize';
 import { getTable, tableFieldText, tableMatches, tableSelection, type TableSelection } from '../data/tables';
 import { SectionHeading, useColors } from './AppUI';
 
-type Props = { volume: number; selection: TableSelection; onSelect: (selection: TableSelection) => void };
+type Props = { volume: number; selection: TableSelection; savedRow?: number; onSelect: (selection: TableSelection, commit: boolean) => void };
 
-export function HistoryTable({ volume, selection, onSelect }: Props) {
+export function HistoryTable({ volume, selection, savedRow, onSelect }: Props) {
   const colors = useColors();
   const { fontScale } = useApp();
   const table = getTable(volume);
@@ -20,12 +20,12 @@ export function HistoryTable({ volume, selection, onSelect }: Props) {
   const row = matches[position];
   const jumpValid = Number(jump) >= 1 && Number(jump) <= matches.length;
   const change = (value: string) => {
-    onSelect(tableSelection(volume, value));
+    onSelect(tableSelection(volume, value, sourceRow ?? savedRow), false);
     setJump(null);
   };
   const goto = (index: number) => {
     const source = table.rows.indexOf(matches[index]);
-    if (source >= 0) onSelect({ query, row: source });
+    if (source >= 0) onSelect({ query, row: source }, true);
     setJump(null);
   };
   const byYear = table.rows[0].fields[0][0] === '公元前';
@@ -65,7 +65,7 @@ export function HistoryTable({ volume, selection, onSelect }: Props) {
           />
           {query
             ? press('清除', () => {
-                onSelect(tableSelection(volume, '', sourceRow));
+                onSelect(tableSelection(volume, '', sourceRow ?? savedRow), sourceRow !== undefined);
                 setJump(null);
               })
             : null}

@@ -13,6 +13,7 @@ import {
 } from './learning';
 import Storage from './storage';
 import { eventHeading, migrateEventHeadings, readingPositions } from '../data/readingPositions';
+import { tableRowCount } from '../data/tables';
 
 type AppContextValue = LearningState & {
   adjustedPositions: string[];
@@ -33,10 +34,10 @@ const AppContext = createContext<AppContextValue | undefined>(undefined);
 
 type Update = (saved: LearningState) => LearningState;
 type Session = {
-  saved: LearningState;
+  committed: LearningState;
   status: 'loading' | 'loaded' | 'readFailed';
   pending: Update[];
-  dirty: boolean;
+  migrated: boolean;
 };
 
 async function loadState() {
@@ -62,16 +63,16 @@ function membership(key: 'favorites' | 'readItems', id: string, include: boolean
 
 export function AppProvider({ children }: React.PropsWithChildren) {
   const [session, setSession] = useState<Session>({
-    saved: DEFAULT_STATE,
+    committed: DEFAULT_STATE,
     status: 'loading',
     pending: [],
-    dirty: false,
+    migrated: false,
   });
   const [readAttempt, setReadAttempt] = useState(0);
-  const [writeAttempt, setWriteAttempt] = useState(0);
   const [writeFailed, setWriteFailed] = useState(false);
-  const writes = useRef(Promise.resolve());
-  const { saved, status, dirty } = session;
+  const writing = useRef(false);
+  const { committed, status, pending, migrated } = session;
+  const saved = useMemo(() => pending.reduce((state, update) => update(state), committed), [pending, committed]);
 
   useEffect(() => {
     let active = true;
@@ -79,10 +80,10 @@ export function AppProvider({ children }: React.PropsWithChildren) {
       .then(({ saved: previous, migrated }) => {
         if (!active) return;
         setSession(({ pending }) => ({
-          saved: pending.reduce((current, change) => change(current), previous),
+          committed: previous,
           status: 'loaded',
-          pending: [],
-          dirty: migrated || pending.length > 0,
+          pending,
+          migrated,
         }));
       })
       .catch(() => {
@@ -93,41 +94,54 @@ export function AppProvider({ children }: React.PropsWithChildren) {
     };
   }, [readAttempt]);
 
+  // Persist each queued user operation against the newest stored snapshot.
+  // One in-flight batch is acknowledged only after its write succeeds.
   useEffect(() => {
-    if (status !== 'loaded' || !dirty) return;
-    // SQLite 异步写入串行化。短时间连续跳段时，尚未开始的旧快照让位给最新一次。
-    let active = true;
-    writes.current = writes.current
-      .then(async () => {
-        if (!active) return;
-        await Storage.setItem(STORAGE_KEY, JSON.stringify(saved));
-        if (active) setWriteFailed(false);
-      })
-      .catch(() => {
-        if (active) setWriteFailed(true);
-      });
-    return () => {
-      active = false;
-    };
-  }, [status, dirty, saved, writeAttempt]);
+    if (status !== 'loaded' || writing.current || writeFailed || (!migrated && !pending.length)) return;
+    writing.current = true;
+    const batch = pending;
+    Storage.updateItem(STORAGE_KEY, (raw) => {
+      const base = raw === null ? committed : parseState(raw);
+      const positionHeadings = migrateEventHeadings(base.positions, base.positionHeadings);
+      const current = positionHeadings === base.positionHeadings ? base : { ...base, positionHeadings };
+      return JSON.stringify(batch.reduce((state, update) => update(state), current));
+    }).then(async (raw) => {
+      let next = parseState(raw);
+      // Another tab can write immediately after our lock is released.
+      try {
+        const latest = await Storage.getItem(STORAGE_KEY);
+        if (latest !== null) next = parseState(latest);
+      } catch {
+        // The write itself succeeded. Never replay that acknowledged batch.
+      }
+      writing.current = false;
+      setSession(s => ({ ...s, committed: next, pending: s.pending.slice(batch.length), migrated: false }));
+      setWriteFailed(false);
+    }).catch(() => {
+      writing.current = false;
+      setWriteFailed(true);
+    });
+  }, [status, committed, pending, migrated, writeFailed]);
+
+  useEffect(() => Storage.subscribe(STORAGE_KEY, () => {
+    if (writing.current) return;
+    void loadState().then(({ saved: latest }) => {
+      if (!writing.current) setSession(s => s.status === 'loaded' ? { ...s, committed: latest } : s);
+    }).catch(() => {});
+  }), []);
 
   const retryStorage = useCallback(() => {
     if (status === 'readFailed') setReadAttempt((n) => n + 1);
-    else if (writeFailed) setWriteAttempt((n) => n + 1);
+    else if (writeFailed) setWriteFailed(false);
   }, [status, writeFailed]);
 
-  // 读取失败时仅在内存保存修改。恢复后重放具体操作，避免旧收藏被重复切换。
+  // Keep concrete add/remove, visit, clear and answer operations until they
+  // are committed. Optimistic local state is derived from that same queue.
   const change = useCallback((prepare: (current: LearningState) => Update) => {
-    setSession((s) => {
-      const update = prepare(s.saved);
-      const next = update(s.saved);
-      if (next === s.saved) return s;
-      return {
-        ...s,
-        saved: next,
-        dirty: true,
-        pending: s.status === 'loaded' ? s.pending : [...s.pending, update],
-      };
+    setSession(s => {
+      const current = s.pending.reduce((state, update) => update(state), s.committed);
+      const update = prepare(current);
+      return update(current) === current ? s : { ...s, pending: [...s.pending, update] };
     });
   }, []);
 
@@ -154,6 +168,8 @@ export function AppProvider({ children }: React.PropsWithChildren) {
   const setPosition = useCallback(
     (id: string, block: number) => {
       if (!Number.isSafeInteger(block) || block < 0) return;
+      const rows = /^shiji-\d+$/.test(id) ? tableRowCount(Number(id.slice(6))) : 0;
+      if (rows && block >= rows) return;
       const heading = eventHeading(id, block);
       if (id.startsWith('event-') && !heading) return;
       change(() => s => s.positions[id] === block && (!heading || s.positionHeadings[id] === heading) ? s : {
@@ -165,11 +181,7 @@ export function AppProvider({ children }: React.PropsWithChildren) {
   );
   const setDarkMode = useCallback((darkMode: boolean) => change(() => (s) => ({ ...s, darkMode })), [change]);
   const changeFontScale = useCallback(
-    (delta: number) =>
-      change((s) => {
-        const fontScale = limitScale(s.fontScale + delta);
-        return (current) => ({ ...current, fontScale });
-      }),
+    (delta: number) => change(() => current => ({ ...current, fontScale: limitScale(current.fontScale + delta) })),
     [change],
   );
   const answerQuestion = useCallback<AppContextValue['answerQuestion']>(

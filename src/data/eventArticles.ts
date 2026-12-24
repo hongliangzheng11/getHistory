@@ -1,3 +1,4 @@
+import { springDetailEntries } from './spring/detailArticles';
 import { tangDetailEntries } from './suitang/details';
 import { ancientEntries } from './ancientEntries';
 import { earlyArticles } from './earlyArticles';
@@ -31,5 +32,6 @@ export const eventArticles: Record<string, EventArticle> = {
   ...modernArticles,
   ...republicArticles,
   ...Object.fromEntries(ancientEntries.map(entry => [entry.id, entry.article])),
+  ...Object.fromEntries(springDetailEntries.map(entry => [entry.id, entry.article])),
   ...Object.fromEntries(tangDetailEntries.map(entry => [entry.id, entry.article])),
 };

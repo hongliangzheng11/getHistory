@@ -20,7 +20,7 @@ import { CHAPTERS, CHAPTER_CATEGORIES } from '../../data/shiji';
 export default function ChaptersScreen() {
   const router = useRouter();
   const colors = useColors();
-  const { readItems, positions } = useApp();
+  const { readItems, positions, adjustedPositions } = useApp();
   const [category, setCategory] = useState<string>('全部');
   const [mode, setMode] = useState('原书目录');
   const byEra = mode === '按时代';
@@ -125,7 +125,7 @@ export default function ChaptersScreen() {
                     ? '已读完'
                     : progress !== undefined
                       ? '已读至第 ' + (progress + 1) + (rowCount ? ' 行' : ' 节')
-                      : coverage}
+                      : adjustedPositions.includes(chapter.id) ? '原位置已失效 · 重新选择' : coverage}
                 </Text>
                 <Text style={[styles.arrow, { color: colors.accent }]}>
                   {read ? '重新阅读' : started ? '继续阅读' : rowCount ? '学读此表' : '开始阅读'}　↗

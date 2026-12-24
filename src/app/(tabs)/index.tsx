@@ -10,6 +10,7 @@ import { useApp } from '../../context/AppContext';
 import { ERAS_WITH_STORIES } from '../../data/encounters';
 import { EVENTS, findLibraryItem, nameOf, type Event } from '../../data/shiji';
 import { chronologicalEvents } from '../../data/eventYears';
+import { recentReadingResume } from '../../data/readingResume';
 import { LATER_HISTORY_ERAS, WARRING_STATES } from '../../data/timeline';
 
 const filters = [
@@ -98,11 +99,16 @@ function SpringTimeline({ events }: { events: Event[] }) {
 }
 function TimelineEvent({ event }: { event: Event }) {
   const c = useColors();
+  const { readItems, positions, adjustedPositions } = useApp();
+  const read = readItems.includes(event.id);
+  const section = read ? undefined : positions[event.id];
+  const status = read ? '已读' : section !== undefined ? '读到第 ' + (section + 1) + ' 节' : adjustedPositions.includes(event.id) ? '可继续 · 目录已更新' : null;
   return (
     <View style={[s.entry, { borderColor: c.line }]}>
-      <Link asChild href={{ pathname: '/detail/[id]', params: { id: event.id } }}>
+      <Link asChild href={{ pathname: '/detail/[id]', params: { id: event.id, ...(section !== undefined ? { section: String(section) } : {}) } }}>
         <Pressable style={{ flex: 1, paddingVertical: 15, gap: 5 }}>
           <Text style={{ color: c.accent, fontSize: 13, fontWeight: '600' }}>{event.date}</Text>
+          {status && <Text style={{ color: c.green, fontSize: 12 }}>{status}</Text>}
           <Text style={[s.eventTitle, { color: c.ink }]}>{event.title}　›</Text>
           {event.id === 'event-zhou-start' && <Text style={{color:c.green}}>与商末牧野之战为同一事件 · 周初视角</Text>}
           {event.id === 'event-shang-start' && <Text style={{color:c.green}}>与夏末商汤代夏为同一事件 · 商初视角</Text>}
@@ -120,6 +126,8 @@ function PeriodRow({ period }: { period: (typeof periods)[number] }) {
   const [expanded, setExpanded] = useState(false);
   const c = useColors();
   const accent = period.later ? c.green : c.accent;
+  const { readItems } = useApp();
+  const countRead = period.events.filter(({ id }) => readItems.includes(id)).length;
   return (
     <View style={s.row}>
       <View style={[s.rail, { borderColor: c.line }]}>
@@ -137,7 +145,7 @@ function PeriodRow({ period }: { period: (typeof periods)[number] }) {
             <Text style={[s.periodTitle, { color: c.ink }]}>{period.name}</Text>
             <Text style={{ fontSize: 13, color: accent }}>{period.range.split('（')[0]}</Text>
           </View>
-          <Text style={{ fontSize: 12, color: c.muted }}>{period.events.length} 件</Text>
+          <Text style={{ fontSize: 12, color: c.muted }}>{countRead ? `已读 ${countRead}/${period.events.length} · 共 ` : ''}{period.events.length} 件</Text>
           <Icon name={expanded ? 'up' : 'down'} size={17} color={accent} />
         </Pressable>
         {expanded && (
@@ -223,11 +231,8 @@ export default function TimelineScreen() {
   const c = useColors();
   const [filter, setFilter] = useState('全部');
   const { recentItems, readItems, positions, adjustedPositions } = useApp();
-  const last = recentItems
-    .map(findLibraryItem)
-    .find((x) => x && !readItems.includes(x.id) &&
-      (x.type === 'chapter' || (x.type === 'event' && (positions[x.id] !== undefined || adjustedPositions.includes(x.id)))));
-  const section = last?.type === 'event' ? positions[last.id] : undefined;
+  const resume = recentReadingResume({ recentItems, readItems, positions, adjustedPositions }, id => id.startsWith('event-') || !!findLibraryItem(id) && findLibraryItem(id)?.type === 'chapter');
+  const last = resume && findLibraryItem(resume.id);
   const rows = periods.filter(
     (p) => filter === '全部' || p.filter === filter || (filter === '汉以后' && p.later),
   );
@@ -283,11 +288,11 @@ export default function TimelineScreen() {
             ))}
         </ScrollView>
       </View>
-      {last && (
-        <Link asChild href={{ pathname: '/detail/[id]', params: { id: last.id, ...(section !== undefined ? { section: String(section) } : {}) } }}>
+      {last && resume && (
+        <Link asChild href={{ pathname: '/detail/[id]', params: resume.params }}>
           <Pressable style={StyleSheet.flatten([s.resume, { borderColor: c.line }])}>
             <Icon name="chapters" color={c.green} size={18} />
-            <Text style={{ color: c.muted, fontSize: 13 }}>{section === undefined ? adjustedPositions.includes(last.id) ? '内容已调整' : '继续阅读' : '继续第 ' + (section + 1) + ' 节'}</Text>
+            <Text style={{ color: c.muted, fontSize: 13 }}>{resume.valid && last.type === 'event' ? '继续第 ' + (positions[last.id] + 1) + ' 节' : resume.adjusted ? '内容已调整' : resume.label}</Text>
             <Text numberOfLines={1} style={{ flex: 1, color: c.ink, fontWeight: '600' }}>
               {nameOf(last)}
             </Text>

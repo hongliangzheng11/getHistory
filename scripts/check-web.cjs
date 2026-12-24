@@ -34,6 +34,7 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     const page = await context.newPage();
     page.setDefaultTimeout(15000);
     const errors = [];
+    const counts = { guides: 0, maps: 0, snapshots: 0 };
     page.on('pageerror', error => errors.push(error.message));
     const go = async route => {
       await page.goto(base + '/' + route, { timeout: 90000 });
@@ -195,6 +196,7 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
       await page.getByText(entry.study.question, { exact: false }).first().click();
       await see(entry.study.focus);
       assert.ok(page.url().includes('event-' + entry.id), entry.id);
+        counts.guides++;
       if (entry.id === 'southwest-university') await capture('modern-university-reading');
       await back();
       await see(/重点事件精读 16/);
@@ -205,6 +207,7 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
       await button('地图分期 ' + (year < 1931 ? '民初与北伐' : year < 1945 ? '抗战时期' : '战后政局')).click();
       await button(frame.date + ' ' + frame.title).click();
       await see(frame.note);
+      counts.maps++;
       for (const [name,,note] of frame.spots) {
         await button('地图地点 ' + name).click();
         await see(note);
@@ -247,6 +250,7 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
         await page.getByText(entry.study.question, { exact: false }).first().click();
         await see(entry.study.focus);
         assert.ok(page.url().includes('event-' + entry.id), entry.id);
+        counts.guides++;
         assert.equal(await page.locator('body').evaluate(el => el.scrollWidth > innerWidth + 2), false);
         await back();
         await see(/重点事件精读/);
@@ -256,6 +260,7 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
         await button('地图分期 ' + phases[index < boundaries[0] ? 0 : index < boundaries[1] ? 1 : 2]).click();
         await button(frame.date + ' ' + frame.title).click();
         await see(frame.note);
+      counts.maps++;
         for (const [name,,note] of frame.spots) {
           await button('地图地点 ' + name).click();
           await see(note);
@@ -289,6 +294,7 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
         await page.getByText(study.question, { exact: false }).first().click();
         await see(study.focus);
         assert.ok(page.url().includes('event-' + slug), slug);
+        counts.guides++;
         assert.equal(await page.locator('body').evaluate(el => el.scrollWidth > innerWidth + 2), false);
         await back();
         await see(/查看全部阶段/);
@@ -299,21 +305,25 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     for (const snapshot of earlyTangSnapshots) {
       await button('时局年份 ' + snapshot.year).click();
       await see(snapshot.note);
+      counts.snapshots++;
     }
     await button('高宗至天宝同年时局').click();
     for (const snapshot of midTangSnapshots) {
       await button('时局年份 ' + snapshot.year).click();
       await see(snapshot.note);
+      counts.snapshots++;
     }
     await button('安史至中唐同年时局').click();
     for (const snapshot of warTangSnapshots) {
       await button('时局年份 ' + snapshot.year).click();
       await see(snapshot.note);
+      counts.snapshots++;
     }
     await button('元和至唐末同年时局').click();
     for (const snapshot of lateTangSnapshots) {
       await button('时局年份 ' + snapshot.year).click();
       await see(snapshot.note);
+      counts.snapshots++;
     }
     await go('unit?topic=tang&view=early-map');
     for (const frame of [...earlyTangFrames, ...midTangFrames, ...warTangFrames, ...lateTangFrames]) {
@@ -321,6 +331,7 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
       await button('地图分期 ' + (year < 604 ? '开皇' : year < 618 ? '大业' : year < 627 ? '武德' : year < 649 ? '贞观' : year < 705 ? '高宗武周' : year < 742 ? '复唐开元' : year < 755 ? '天宝' : year < 763 ? '安史之乱' : year < 805 ? '军镇财赋' : year < 820 ? '永贞元和' : year < 859 ? '晚唐朝局' : '唐末易代')).click();
       await button(frame.date + ' ' + frame.title).click();
       await see(frame.note);
+      counts.maps++;
       for (const [name,,note] of frame.spots) {
         await button('地图地点 ' + name).click();
         await see(note);
@@ -389,7 +400,38 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     await fill('禄东赞');
     await see('禄东赞');
     assert.deepEqual(errors, []);
-    console.log('Web regression passed: core repairs, modern and ancient 147 guide entries, 143 maps, 47 Tang snapshots, biography return paths.');
+
+    // Check timeline resume links with restored state, and the category escape hatch.
+    // The local web host stays available; do not allow external requests in this scenario.
+    await context.route("**/*", route => new URL(route.request().url()).origin === new URL(base).origin ? route.continue() : route.abort());
+    const eventId = 'event-eastward-move';
+    const article = require('../src/data/eventArticles.ts').eventArticles['eastward-move'];
+    await go('');
+    await page.evaluate(({ key, blank, eventId, heading }) => {
+      localStorage.setItem(key, JSON.stringify({
+        ...blank, favorites: [eventId], positions: { [eventId]: 1 },
+        positionHeadings: { [eventId]: heading }, readItems: ['event-qihuan'],
+      }));
+    }, { key, blank, eventId, heading: article.sections[1].title });
+    await go('');
+    await page.getByRole('button', { name: /春秋.*展开/ }).first().click();
+    await see('读到第 2 节');
+    await see(/已读 1\//);
+    const timelineLink = page.locator('a[href*="/detail/event-eastward-move"]').first();
+    assert.match(await timelineLink.getAttribute('href'), /section=1/);
+    await timelineLink.click();
+    await see(article.sections[1].title);
+    await go('search');
+    await fill('1912年');
+    await see('南京临时政府、清帝退位与共和制度建立');
+    await tap('人物');
+    await tap(/查看全部 \d+ 条结果/);
+    const restored = await page.evaluate(k => JSON.parse(localStorage.getItem(k)), key);
+    assert.ok(restored.favorites.includes(eventId));
+    assert.ok(restored.readItems.includes("event-qihuan"));
+    await see('南京临时政府、清帝退位与共和制度建立');
+    assert.deepEqual(errors, []);
+    console.log('Web regression passed:', counts, 'biography return paths, timeline resume and filtered search.');
     await context.close();
   } finally {
     await browser.close();
