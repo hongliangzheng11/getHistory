@@ -80,7 +80,7 @@ export default function SearchScreen() {
           onChangeText={setQuery}
           autoFocus
           onClear={() => setQuery('')}
-          placeholder="搜人名、古文、年份或释义"
+          placeholder="搜历史线索"
         />
         {normalized ? (
           <View style={styles.filterRow}>
@@ -185,7 +185,7 @@ export default function SearchScreen() {
               </Text>
             </View>
           ) : null}
-          {!busy && !failed && normalized && !results.length && hits.length > 0 && (
+          {!busy && !failed && !!normalized && !results.length && hits.length > 0 && (
             <Pressable accessibilityRole="button" onPress={() => setCategory(categoryLabels[0])} style={{ padding: 14 }}>
               <Text style={{ color: colors.accent }}>查看全部 {hits.length} 条结果</Text>
             </Pressable>
@@ -230,8 +230,8 @@ const styles = StyleSheet.create({
   },
   topRow: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 18 },
   back: {
-    width: 43,
-    height: 43,
+    width: 44,
+    height: 44,
     borderRadius: 15,
     borderWidth: 1,
     alignItems: 'center',
@@ -249,7 +249,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   countBadgeText: { fontSize: 17, fontWeight: '800' },
-  filterRow: { flexDirection: 'row', marginTop: 15 },
+  filterRow: { flexDirection: 'row', flexWrap: 'wrap', marginTop: 15 },
   resultMeta: {
     flexDirection: 'row',
     alignItems: 'baseline',

@@ -196,7 +196,7 @@ const s = StyleSheet.create({
   tree: { gap: 10, borderWidth: 1, borderRadius: 14, padding: 13, overflow: 'hidden' },
   parent: { borderRadius: 9, padding: 12, alignSelf: 'center', alignItems: 'center', justifyContent: 'center', minHeight: 44, maxWidth: '100%' },
   branch: { flexDirection: 'row', alignItems: 'center', gap: 8, borderWidth: 1, borderRadius: 9, padding: 10, minHeight: 49 },
-  filter: { borderWidth: 1, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 6, minHeight: 36, justifyContent: 'center' },
+  filter: { borderWidth: 1, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 6, minHeight: 44, minWidth: 44, justifyContent: 'center' },
   map: { height: 236, borderRadius: 16, overflow: 'hidden' },
   pin: {
     position: 'absolute',

@@ -589,7 +589,7 @@ export function SuiTangGuide({
               {last && (
                 <Link
                   href={{pathname: '/detail/[id]', params: last.params}}
-                  style={{ color: c.green, fontWeight: '600', lineHeight: 22, paddingTop: 12 }}
+                  style={{ color: c.green, fontWeight: '600', lineHeight: 24, paddingVertical: 10, minHeight: 44 }}
                 >
                   {last.label} · {getEvent(last.id.slice(6)).title}　›
                 </Link>

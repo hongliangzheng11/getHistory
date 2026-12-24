@@ -15,7 +15,7 @@ const base=process.env.GUANSHI_WEB_URL||'http://localhost:8092';
  await ready('/');await page.getByRole('button',{name:'隋唐 展开',exact:true}).click();
  await page.locator('a[href*="/detail/event-ae-zhaozhou"]').first().waitFor();
  for(const [year,id] of [['1023','event-me-song-jiaozi'],['452','event-me-yungang'],['1773','event-ae-siku']]){
-   await ready('/search');await page.getByPlaceholder('搜人名、古文、年份或释义').fill(year);
+   await ready('/search');await page.getByRole('textbox',{name:'搜索人物、事件或篇目'}).fill(year);
    await page.locator('a[href*="/detail/'+id+'"]').first().waitFor();
    await page.getByText('约略纪年范围',{exact:false}).first().waitFor();
  }

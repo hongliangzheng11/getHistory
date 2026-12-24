@@ -2,7 +2,7 @@ import { ProgressSummary } from '../../components/LearningProgress';
 import { uniqueEventIds } from '../../context/progress';
 import { useRouter } from 'expo-router';
 import React, { useState } from 'react';
-import { Platform, Pressable, StyleSheet, Switch, Text, View } from 'react-native';
+import { Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import {
   AppScreen,
   Card,
@@ -312,13 +312,7 @@ export default function MeScreen() {
         </View>
         <View style={[s.setting, { borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line }]}>
           <Text style={[s.name, s.flex, { color: colors.ink }]}>夜间阅读</Text>
-          <Switch
-            accessibilityLabel="夜间阅读"
-            value={darkMode}
-            onValueChange={setDarkMode}
-            trackColor={{ false: colors.line, true: colors.green }}
-            thumbColor={colors.paper}
-          />
+          <Pressable accessibilityRole="switch" accessibilityLabel="夜间阅读" accessibilityState={{checked:darkMode}} onPress={()=>setDarkMode(!darkMode)} style={{minHeight:44,minWidth:48,justifyContent:"center",alignItems:"center"}}><View style={{width:42,height:24,borderRadius:12,borderWidth:1,borderColor:darkMode?colors.green:colors.muted,backgroundColor:darkMode?colors.green:colors.paperAlt,justifyContent:"center",alignItems:darkMode?"flex-end":"flex-start",paddingHorizontal:2}}><View style={{width:18,height:18,borderRadius:9,backgroundColor:darkMode?colors.paper:colors.muted}}/></View></Pressable>
         </View>
       </Card>
       <LearningBackupCard />

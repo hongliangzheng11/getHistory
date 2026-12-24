@@ -69,10 +69,10 @@ export function SearchAction() {
       <Pressable
         accessibilityRole="button"
         accessibilityLabel="搜索人物、事件、篇目"
-        style={({ pressed }) => [
+        style={StyleSheet.flatten([
           styles.searchButton,
-          { backgroundColor: colors.paper, borderColor: colors.line, opacity: pressed ? 0.7 : 1 },
-        ]}
+          { backgroundColor: colors.paper, borderColor: colors.line },
+        ])}
       >
         <Icon name="search" color={colors.ink} />
       </Pressable>
@@ -281,6 +281,8 @@ const styles = StyleSheet.create({
   sectionHeading: {
     flexDirection: 'row',
     alignItems: 'baseline',
+    flexWrap: 'wrap',
+    gap:8,
     justifyContent: 'space-between',
     marginTop: 28,
     marginBottom: 14,
@@ -302,7 +304,7 @@ const styles = StyleSheet.create({
   },
   searchGlyph: { fontSize: 29, lineHeight: 34, marginTop: -4 },
   pill: {
-    minHeight: 40,
+    minHeight: 44,
     justifyContent: 'center',
     borderWidth: 1,
     paddingHorizontal: 15,
@@ -314,7 +316,7 @@ const styles = StyleSheet.create({
   pillText: { fontSize: 13, fontWeight: '600' },
   tag: { alignSelf: 'flex-start', borderRadius: 6, paddingHorizontal: 8, paddingVertical: 4 },
   tagText: { fontSize: 12, fontWeight: '600' },
-  favoriteButton: { width: 42, height: 42, alignItems: 'center', justifyContent: 'center', borderRadius: 14 },
+  favoriteButton: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center', borderRadius: 14 },
   illustration: {
     minHeight: 186,
     borderRadius: 18,
@@ -355,7 +357,7 @@ const styles = StyleSheet.create({
   illustrationCaption: { fontSize: 11, marginTop: 7 },
   card: { borderWidth: 1, borderRadius: 18, padding: 16 },
   inlineLink: {
-    minHeight: 43,
+    minHeight: 44,
     borderRadius: 12,
     paddingHorizontal: 12,
     flexDirection: 'row',
@@ -376,7 +378,7 @@ const styles = StyleSheet.create({
   searchInput: {
     flex: 1,
     minWidth: 0,
-    height: 42,
+    minHeight: 44,
     borderWidth: 0,
     borderColor: 'transparent',
     borderRadius: 0,
@@ -387,6 +389,6 @@ const styles = StyleSheet.create({
     paddingHorizontal: 0,
     paddingVertical: 10,
   },
-  clearButton: { width: 28, height: 34, alignItems: 'center', justifyContent: 'center' },
+  clearButton: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
   clearGlyph: { fontSize: 22, lineHeight: 28 },
 });

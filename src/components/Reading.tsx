@@ -21,7 +21,7 @@ export function Bar({ title, id }: { title: string; id?: string }) {
       >
         <Icon name="back" color={c.ink} />
       </Pressable>
-      <Text style={[s.label, { color: c.ink }]} numberOfLines={1}>
+      <Text style={[s.label, { color: c.ink }]} numberOfLines={2}>
         {title}
       </Text>
       {id ? <FavoriteButton id={id} /> : <View style={s.back} />}
@@ -137,13 +137,13 @@ const s = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     paddingHorizontal: 10,
-    minHeight: 55,
+    minHeight: 55, paddingVertical: 4,
     borderBottomWidth: StyleSheet.hairlineWidth,
   },
-  back: { width: 43, height: 44, alignItems: 'center', justifyContent: 'center' },
-  label: { flex: 1, textAlign: 'center', fontSize: 16, fontWeight: '600', letterSpacing: 1 },
+  back: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
+  label: { flex: 1, minWidth: 0, textAlign: 'center', fontSize: 16, fontWeight: '600', letterSpacing: 1 },
   heading: { fontSize: 18, fontWeight: '700', fontFamily: serif },
   note: { fontSize: 13, lineHeight: 22 },
   quote: { borderWidth: 1, padding: 17, borderRadius: 14, gap: 10, marginBottom: 14 },
-  link: { paddingHorizontal: 12, paddingVertical: 10, borderRadius: 10, borderWidth: 1, maxWidth: '100%' },
+  link: { minHeight: 44, justifyContent: 'center', paddingHorizontal: 12, paddingVertical: 10, borderRadius: 10, borderWidth: 1, maxWidth: '100%' },
 });

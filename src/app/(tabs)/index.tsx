@@ -280,7 +280,10 @@ export default function TimelineScreen() {
       </View>
       <Link href={unitHref(recommendation.unit.id)} asChild>
         <Pressable style={s.banner} accessibilityLabel={'进入' + recommendation.unit.title + '专题'}>
-          <Landscape />
+          <View pointerEvents="none" style={StyleSheet.absoluteFill}>
+            <Landscape />
+            <View style={[StyleSheet.absoluteFill,{backgroundColor:'rgba(17,35,30,0.58)'}]} />
+          </View>
           <Text style={s.kicker}>{recommendation.reason} · {recommendation.unit.range}</Text>
           <Text style={s.topic}>{recommendation.unit.title}</Text>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 9 }}>
@@ -289,9 +292,13 @@ export default function TimelineScreen() {
           </View>
         </Pressable>
       </Link>
-      {recommendation.eventId && <Link href={{pathname:"/detail/[id]",params:{id:recommendation.eventId}}} style={{color:c.green,lineHeight:32}}>继续未读：{nameOf(findLibraryItem(recommendation.eventId)!)} ›</Link>}<View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 9, marginBottom: 4 }}>
+      {!recentItems.length && !readItems.length && <View style={{marginTop:10,padding:12,borderRadius:12,backgroundColor:c.paper,borderColor:c.line,borderWidth:1,gap:5}}>
+        <Text style={{fontWeight:'700',color:c.ink}}>第一次使用？从一段历史开始</Text>
+        <Text style={{color:c.muted,lineHeight:22}}>沿时间线选事件，读完标记已读；答题复习巩固记忆。在“我的”保存学习记录备份，离线也可持续学习。</Text>
+      </View>}
+      {recommendation.eventId && <Link href={{pathname:"/detail/[id]",params:{id:recommendation.eventId}}} style={{color:c.green,minHeight:44,paddingVertical:10,lineHeight:23}}>继续未读：{nameOf(findLibraryItem(recommendation.eventId)!)} ›</Link>}<View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 9, marginBottom: 4 }}>
         <Link
-          style={{ color: c.accent, lineHeight: 45, flexShrink: 0, fontWeight: '700', paddingRight: 12 }}
+          style={{ color: c.accent, minHeight: 44, paddingVertical: 10, flexShrink: 0, fontWeight: '700', paddingRight: 12 }}
           href="/topics"
         >
           全部专题 {UNITS.length} ›
@@ -319,10 +326,10 @@ export default function TimelineScreen() {
         <Link asChild href={{ pathname: '/detail/[id]', params: resume.params }}>
           <Pressable style={StyleSheet.flatten([s.resume, { borderColor: c.line }])}>
             <Icon name="chapters" color={c.green} size={18} />
-            <Text style={{ color: c.muted, fontSize: 13 }}>{resume.valid && last.type === 'event' ? '继续第 ' + (positions[last.id] + 1) + ' 节' : resume.adjusted ? '内容已调整' : resume.label}</Text>
-            <Text numberOfLines={1} style={{ flex: 1, color: c.ink, fontWeight: '600' }}>
-              {nameOf(last)}
-            </Text>
+            <View style={{flex:1,minWidth:0,gap:3}}>
+              <Text style={{ color: c.muted, fontSize: 13 }}>{resume.valid && last.type === 'event' ? '继续第 ' + (positions[last.id] + 1) + ' 节' : resume.adjusted ? '内容已调整' : resume.label}</Text>
+              <Text style={{ color: c.ink, fontWeight: '600' }}>{nameOf(last)}</Text>
+            </View>
             <Icon name="arrow" color={c.accent} size={16} />
           </Pressable>
         </Link>
@@ -377,12 +384,14 @@ const s = StyleSheet.create({
   kicker: { fontSize: 11, color: '#F6E1B6', letterSpacing: 0.6 },
   labelLine: {
     flexDirection: 'row',
-    alignItems: 'center',
+    alignItems: 'baseline',
+    flexWrap: 'wrap',
+    gap: 8,
     justifyContent: 'space-between',
     marginTop: 22,
     marginBottom: 13,
   },
-  resume: { flexDirection: 'row', alignItems: 'center', gap: 9, minHeight: 46, borderBottomWidth: 1 },
+  resume: { flexDirection: 'row', alignItems: 'center', gap: 9, minHeight: 46, paddingVertical:8, borderBottomWidth: 1 },
   row: { flexDirection: 'row', alignItems: 'stretch' },
   rail: { borderLeftWidth: 1, marginLeft: 6, width: 18 },
   dot: { width: 11, height: 11, borderRadius: 6, borderWidth: 2, marginLeft: -6, marginTop: 31 },

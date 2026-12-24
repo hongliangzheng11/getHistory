@@ -32,9 +32,9 @@ export function TopicToolbar({ topic, ids, quizCount }: { topic: string; ids: re
   return (
     <View style={{ paddingHorizontal: 16, paddingVertical: 5, flexDirection: 'row',
       justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap' }}>
-      <Link href="/topics" dismissTo style={{ color: c.accent, fontWeight: '600', lineHeight: 40 }}>全部专题　›</Link>
+      <Link href="/topics" dismissTo style={{ color: c.accent, fontWeight: '600', lineHeight: 24, paddingVertical: 10, minHeight: 44 }}>全部专题　›</Link>
       <View style={{width:"100%"}}><ProgressSummary ids={ids} explain /></View>
-      <Link href={{ pathname: '/review', params: { topic } }} style={{ color: c.green, lineHeight: 40, fontSize: 12 }}>练习 · {quizCount}题　›</Link>
+      <Link href={{ pathname: '/review', params: { topic } }} style={{ color: c.green, lineHeight: 24, paddingVertical: 10, minHeight: 44, fontSize: 12 }}>练习 · {quizCount}题　›</Link>
     </View>
   );
 }
