@@ -6,6 +6,7 @@ import { UNITS } from './units';
 import { historicalTime, type HistoricalTime } from './eventYears';
 import { historicalGranularity, type HistoricalGranularity } from './historicalGranularity';
 import { eventArticles } from './eventArticles';
+import { articleSourceUrls } from './articleCitations';
 
 export type TopicStageRef = { topicId: string; stageIndex: number; stageTitle: string };
 export type EventContract = {
@@ -47,7 +48,7 @@ export const eventContracts: readonly EventContract[] = EVENTS.map(event => {
     id:event.id,event,time:historicalTime(event),level,primaryPeriodId,periodIds,
     topicStages:topicStages.get(event.id) ?? [],personIds:event.personIds,chapterIds:event.chapterIds,
     sourceIds:event.sourceIds ?? [],article,
-    sourceRefs:article.sources.map((label,index)=>({id:event.id+"/source/"+index,label})),
+    sourceRefs:articleSourceUrls(event).map((label,index)=>({id:event.id+"/source/"+index,label})),
     relatedEventIds:[...new Set(article.next.map(([,target])=>target))],
     // Slot identifiers are the existing reading-position index. Never renumber or
     // insert before existing sections: append only; migration needed for a reorder.
@@ -67,6 +68,8 @@ export function validateEventContract(row:EventContract): string[] {
   if(row.time.range && (!Number.isInteger(row.time.range[0])||!Number.isInteger(row.time.range[1])||row.time.range[0]===0||row.time.range[1]===0||row.time.range[0]>row.time.range[1])) errors.push('invalid year range');
   if(row.time.range && ['traditional','undetermined'].includes(row.time.confidence)) errors.push('uncertain date represented as factual range');
   if(row.sectionRefs.length!==row.article.sections.length||row.sectionRefs.some((s,i)=>s.id!==row.id+'/section/'+i||s.index!==i||s.title!==row.article.sections[i]?.title)) errors.push('section identity mismatch');
+  const sourceUrls=articleSourceUrls(row.event);
+  if(row.sourceRefs.length!==sourceUrls.length || row.sourceRefs.some((ref,i)=>ref.id!==row.id+'/source/'+i||ref.label!==sourceUrls[i])) errors.push('source identity mismatch');
   if(new Set(row.topicStages.map(s=>s.topicId+'/'+s.stageIndex)).size!==row.topicStages.length) errors.push('duplicate topic stage');
   return errors;
 }

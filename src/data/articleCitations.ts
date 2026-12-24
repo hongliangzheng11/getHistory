@@ -41,11 +41,15 @@ const contextual = new Set([
   'event-western-end:33', 'event-sp-qinwen:28', 'event-story-confucius:67',
 ]);
 
-export function articleCitations(event: Event) {
+// Canonical citation identities: preserve all existing source order, append reviewed additions.
+export function articleSourceUrls(event: Event) {
   const article = eventArticles[event.id.slice(6)];
   const reviewed = reviewedArticleEvidence[event.id.slice(6)] ?? [];
-  const urls = [...new Set([...(article?.sources ?? []), ...reviewed.filter(x=>x.additional).map(x=>x.match)])];
-  return urls.map(url => {
+  return [...new Set([...(article?.sources ?? []), ...reviewed.filter(x=>x.additional).map(x=>x.match)])];
+}
+export function articleCitations(event: Event) {
+  const reviewed = reviewedArticleEvidence[event.id.slice(6)] ?? [];
+  return articleSourceUrls(event).map(url => {
     const decoded = decodeURI(url);
     const volume = Number(decoded.match(/\/史[記记]\/卷(\d{1,3})(?=$|[#?])/)?.[1]);
     const chapter = originals.get(volume);

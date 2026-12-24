@@ -9,6 +9,12 @@ assert.equal(db.prepare('SELECT count(*) AS n FROM event_metadata m WHERE NOT EX
 assert.equal(db.prepare('SELECT count(*) AS n FROM event_metadata WHERE date_label<>(SELECT date FROM events WHERE id=event_id)').get().n,0);
 assert.equal(db.prepare('SELECT count(*) AS n FROM event_metadata WHERE confidence IN (\'traditional\',\'undetermined\') AND start_year IS NOT NULL').get().n,0);
 assert.equal(db.prepare('SELECT sum(json_array_length(section_refs_json)) AS n FROM event_metadata').get().n,2807);
+assert.equal(db.prepare("SELECT sum(json_array_length(source_refs_json)) AS n FROM event_metadata").get().n,2014);
+assert.equal(db.prepare("SELECT json_array_length(source_refs_json) AS n FROM event_metadata WHERE event_id='event-ae-siku'").get().n,3);
+const contractSources="SELECT m.event_id, json_extract(j.value,'$.label') AS source_url FROM event_metadata m,json_each(m.source_refs_json) j";
+const evidenceSources="SELECT event_id,source_url FROM event_evidence";
+assert.deepEqual(db.prepare(contractSources+' EXCEPT '+evidenceSources).all(),[]);
+assert.deepEqual(db.prepare(evidenceSources+' EXCEPT '+contractSources).all(),[]);
 const baseline=process.env.GUANSHI_BASELINE_DB;
 if(baseline){
  const old=new DatabaseSync(baseline,{readOnly:true});
