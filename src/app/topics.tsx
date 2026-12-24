@@ -7,6 +7,7 @@ import { Bar } from '../components/Reading';
 import { useApp } from '../context/AppContext';
 import { UnitArt } from '../components/UnitArt';
 import { UNITS, unitHref } from '../data/units';
+import { orderedUnits } from '../data/topicOrder';
 export default function Catalog() {
   const c = useColors();
   const { recentItems } = useApp();
@@ -18,7 +19,7 @@ export default function Catalog() {
         <Text style={{ fontSize: 13, color: c.muted, lineHeight: 20, marginBottom: 4 }}>
           从上古传说到 1949 年 · 共 {UNITS.length} 个专题
         </Text>
-        {UNITS.map((unit, i) => {
+        {orderedUnits.map((unit, i) => {
           const count = unit.eventIds.filter((id) => recentItems.includes(id)).length;
           return (
             <Link key={unit.id} href={unitHref(unit.id)} asChild>

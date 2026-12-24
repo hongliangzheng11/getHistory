@@ -10,11 +10,12 @@ export function useColors(): AppColors {
   return useApp().darkMode ? darkColors : lightColors;
 }
 
-export function AppScreen({ children }: { children: ReactNode }) {
+export function AppScreen({ children, scrollRef }: { children: ReactNode; scrollRef?: React.Ref<React.ComponentRef<typeof ScrollView>> }) {
   const colors = useColors();
   return (
     <SafeAreaView edges={['top']} style={[styles.safe, { backgroundColor: colors.background }]}>
       <ScrollView
+        ref={scrollRef}
         style={styles.pageScroll}
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={[styles.pageContent, { backgroundColor: colors.background }]}

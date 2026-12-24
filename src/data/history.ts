@@ -1,3 +1,4 @@
+import { supplementalSources } from './supplementalEvents';
 import { tangDetailsById } from './suitang/details';
 import { midTangPeople } from './suitang/midPeople';
 import { warPeople } from './suitang/warPeople';
@@ -41,6 +42,7 @@ export type HistorySource = { id: string; title: string; publisher: string; url:
 
 /** External sources are references for fact-checking. App copy is written independently. */
 export const HISTORY_SOURCES: HistorySource[] = [
+  ...supplementalSources,
   ...UNIT_SOURCES,
   ...TOPIC_SOURCES,
   ...SUITANG_SOURCES,

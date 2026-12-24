@@ -202,7 +202,7 @@ const syllabus: Unit[] = [
       {title:'汉初郡国与权力承继',note:'从刘邦称帝到吕后临朝，观察功臣、皇室及诸侯。',keys:['han-founded','lu-hou']},
       {title:'文景时期与削藩',note:'中央与诸侯王国的权力矛盾如何走向战争？',keys:['wen-jing','seven-states']},
       {title:'武帝时期的国家动员',note:'边疆交通、汉匈战争、推恩及历法制度，理解资源动员与治理。',keys:['wudi','western-envoy','han-xiongnu','han-fief','taichu-calendar-event']},
-      {title:'昭宣时期的调整',note:'辅政与废立、盐铁政策及西域都护的设置。',keys:['han-huo-regency','han-salt-iron','han-protectorate']},
+      {title:'昭宣时期的调整',note:'辅政与废立、盐铁政策及西域都护的设置。',keys:['han-huo-regency','han-salt-iron','han-protectorate','zhaojun-heqin']},
       {title:'新朝覆亡与东汉重建',note:'观察改制、区域战争、重新统一，以及东汉西域经营。',keys:['xin-dynasty','eastern-han','ban-chao','paper']},
       {title:'内廷权力与东汉危机',note:'太后临朝、外戚宦官与党锢之祸如何影响东汉末年的政治。',keys:['eastern-han-court','partisan-ban']},
     ],
@@ -423,7 +423,7 @@ const syllabus: Unit[] = [
       {
         title: '南朝建康与北魏统一',
         note: '从刘裕建宋到北魏灭北凉、宋齐梁更替，再看北魏孝文帝迁洛及军镇处境。',
-        keys: ['north-unified', 'liu-song', 'southern-succession', 'luoyang-move'],
+        keys: ['north-unified', 'liu-song', 'southern-succession', 'northern-wei-land', 'luoyang-move'],
       },
       {
         title: '东西魏与侯景之乱',
@@ -538,7 +538,7 @@ const syllabus: Unit[] = [
     stages: [
       { title: '五代更替与契丹兴起', note: '追踪后梁、后唐、后晋、后汉、后周的兴亡，以及燕云归属的变化。', keys: ['tang-end', 'later-tang', 'later-jin-liao', 'later-zhou'] },
       { title: '北宋建立与宋辽对峙', note: '陈桥、南方诸国归宋、灭北汉、对辽战争和澶渊议和。', keys: ['song-founding', 'song-unification', 'chanyuan'] },
-      { title: '西夏建立与北宋变法', note: '宋辽夏并立，比较庆历吏治改革与熙宁财政、军政新法。', keys: ['xixia', 'qingli', 'xining'] },
+      { title: '西夏建立与北宋变法', note: '宋辽夏并立，比较庆历吏治改革与熙宁财政、军政新法。', keys: ['xixia', 'song-movable-type', 'qingli', 'xining'] },
       { title: '辽亡、靖康与南渡', note: '了解女真建金、海上之盟、两次东京围城与赵构重建朝廷。', keys: ['jin-liao', 'jingkang', 'southern-song'] },
       { title: '南宋与金的战争和议和', note: '读郾城、岳飞案、绍兴和议、采石战事与隆兴和议。', keys: ['yuefei', 'shaoxing', 'caishi'] },
       { title: '蒙古兴起与宋朝终局', note: '从西夏、金亡，经过大元定号、襄樊失守、临安降元直到崖山。', keys: ['mongol-xia-jin', 'yuan-founding', 'xiangfan', 'yashan'] },
@@ -705,7 +705,7 @@ const syllabus: Unit[] = [
     stages: [
       {title:'共和初年与思想变革',note:'议会实践、护国战争与新文化的展开。',keys:['republic-start','republic-parliament','new-culture','may-fourth']},
       {title:'组织、合作与北伐',note:'早期组织成立、合作建军、北伐推进及政治分裂。',keys:['ccp-founded','first-cooperation','northern-campaign']},
-      {title:'东北危机与共同抗日',note:'九一八事变、西安事变与1937年全面抗战。',keys:['mukden','xian-incident','war-resistance']},
+      {title:'东北危机与共同抗日',note:'九一八事变、西安事变与1937年全面抗战。',keys:['mukden','republic-fabi','xian-incident','war-resistance']},
       {title:'战场与战时社会',note:'淞沪与南京战事、教育内迁、1945年投降受降。',keys:['shanghai-nanjing','southwest-university','victory']},
       {title:'战后协商与政权更替',note:'重庆谈判、内战与三大战役、新政协及中华人民共和国成立。',keys:['chongqing-talks','civil-war','prc-founding']},
     ],

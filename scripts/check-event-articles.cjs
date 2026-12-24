@@ -23,7 +23,7 @@ const { topicStudies } = require('../src/data/topics/studies.ts');
 const { topicFrames } = require('../src/data/topics/atlas.ts');
 for (const [id, entries] of [['states', statesEntries], ['han', hanEntries], ['chu', chuEntries]]) {
   const unit = UNITS.find(unit => unit.id === id);
-  assert.deepEqual(unit.eventIds, entries.map(entry => 'event-' + entry.id));
+  assert.deepEqual(unit.eventIds.filter(id => id !== 'event-zhaojun-heqin'), entries.map(entry => 'event-' + entry.id));
   const mapped = new Set(topicFrames[id].flatMap(frame => frame.spots.map(spot => spot[1])));
   for (const entry of entries) {
     const article = eventArticles[entry.id];
@@ -420,7 +420,7 @@ assert.equal(findLibraryItem('person-sunwu').name, '孙武');
 const { republicEntries } = require('../src/data/republicEntries.ts');
 const { republicPeople } = require('../src/data/republicPeople.ts');
 const modernUnit = UNITS.find(u => u.id === 'modern');
-assert.equal(modernUnit.eventIds.length, 16);
+assert.equal(modernUnit.eventIds.length, 17);
 for (const entry of republicEntries) {
   const article = eventArticles[entry.id];
   assert.ok(modernUnit.eventIds.includes('event-' + entry.id), entry.id);
@@ -477,3 +477,15 @@ for (const [slug, note] of Object.entries(lateTangDeepening)) {
   assert.ok(length >= 500, `Late Tang article needs more depth: ${slug}`);
 }
 console.log('Verified event articles:', Object.keys(eventArticles).length);
+
+const {supplementalEvents,supplementalSources,supplementalPeople}=require('../src/data/supplementalEvents.ts');
+assert.equal(supplementalEvents.length,4);
+for(const e of supplementalEvents) {
+ const article=eventArticles[e.id.slice(6)];
+ assert.ok(article.sections.length===6 && article.chronology.length>=6,e.id);
+ assert.ok(e.sourceIds.every(id=>supplementalSources.some(s=>s.id===id && article.sources.includes(s.url))),e.id);
+ assert.ok(UNITS.some(u=>u.eventIds.includes(e.id)),e.id);
+ assert.ok(e.personIds.every(id=>findLibraryItem(id)?.eventIds.includes(e.id)),e.id);
+}
+assert.equal(supplementalPeople.length,2);
+console.log('Verified supplementary historical events:',supplementalEvents.length);

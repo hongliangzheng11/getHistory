@@ -2,7 +2,7 @@
   "expo": {
     "name": "观史",
     "slug": "visual-shiji",
-    "version": "0.10.0",
+    "version": "0.11.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "visualshiji",
@@ -20,7 +20,7 @@
       },
       "package": "app.visualshiji.mobile",
       "predictiveBackGestureEnabled": true,
-      "versionCode": 10,
+      "versionCode": 11,
       "allowBackup": false,
       "blockedPermissions": [
         "android.permission.SYSTEM_ALERT_WINDOW",

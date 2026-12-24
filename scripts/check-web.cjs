@@ -119,8 +119,8 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
 
     // Old Chu-Han quiz ownership and guide deep link.
     await go('unit?topic=chu');
-    await see(/复习 · 15题/);
-    await tap(/复习 · 15题/);
+    await see(/练习 · 15题/);
+    await tap(/练习 · 15题/);
     await see('1 / 3');
     await go('unit?topic=chu');
     await tap(/重点事件精读/);
@@ -184,13 +184,13 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     };
     const back = async () => page.getByRole('button', { name: '返回', exact: true }).last().click();
     await go('unit?topic=modern');
-    await see(/5个阶段 · 16个事件 · 46位关联人物/);
+    await see(/5个阶段 · 17个事件 · 47位关联人物/);
     await capture('modern-home');
     await tap(/同年时局对照/);
     await button('时局年份 1937年').click();
     await see(/高校南迁/);
     await capture('modern-parallel-1937');
-    await tap(/重点事件精读 16/);
+    await tap(/重点事件精读 17/);
     const entries = [lateQingEntries.find(e => e.id === 'republic-start'), ...republicEntries];
     for (const entry of entries) {
       await page.getByText(entry.study.question, { exact: false }).first().click();
@@ -199,7 +199,7 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
         counts.guides++;
       if (entry.id === 'southwest-university') await capture('modern-university-reading');
       await back();
-      await see(/重点事件精读 16/);
+      await see(/重点事件精读 17/);
     }
     await go('unit?topic=modern&view=map');
     for (const frame of republicFrames) {
@@ -239,7 +239,7 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     for (const [topic, entries, frames, summary, phases, boundaries] of [
       ['chu', chuEntries, chuFrames, '6个阶段 · 16个事件 · 59位关联人物', ['反秦灭秦','分封东进','相持决胜'], [5,9]],
       ['states', statesEntries, statesFrames, '6个阶段 · 22个事件 · 76位关联人物', ['早期变法','列国外交','秦统一'], [6,12]],
-      ['han', hanEntries, hanFrames, '6个阶段 · 18个事件 · 56位关联人物', ['汉初','武帝与昭宣','新朝与东汉'], [4,12]],
+      ['han', hanEntries, hanFrames, '6个阶段 · 19个事件 · 56位关联人物', ['汉初','武帝与昭宣','新朝与东汉'], [4,12]],
     ]) {
       await go('unit?topic=' + topic);
       // The topic UI may include leaders whose profile links cross stages.

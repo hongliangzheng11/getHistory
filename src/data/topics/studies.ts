@@ -1,3 +1,4 @@
+import { supplementalEntries } from '../supplementalEvents';
 import { essays } from '../suitang/depth';
 import { springDetailEntries } from '../spring/detailArticles';
 import { tangDetailEntries } from '../suitang/details';
@@ -296,5 +297,6 @@ export const topicStudies: Record<string, Study> = Object.fromEntries(
     ...ancientEntries.map(entry => [entry.id, entry.study]),
     ...springDetailEntries.map(entry => [entry.id, entry.study]),
     ...tangDetailEntries.map(entry => [entry.id, entry.study]),
+    ...supplementalEntries.map(entry => [entry.id, entry.study]),
   ],
 );

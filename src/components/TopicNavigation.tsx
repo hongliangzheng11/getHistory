@@ -1,0 +1,41 @@
+import { Link } from 'expo-router';
+import { Pressable, Text, View } from 'react-native';
+import { useColors } from './AppUI';
+
+export function TopicNavigation({ panels, active, onSelect }: {
+  panels: readonly (readonly [string, string])[]; active: string; onSelect: (id: string) => void;
+}) {
+  const c = useColors();
+  return (
+    <View accessibilityRole="tablist" testID="topic-navigation" style={{
+      flexDirection: 'row', flexWrap: 'wrap', paddingHorizontal: 12,
+      borderBottomWidth: 1, borderColor: c.line,
+    }}>
+      {panels.map(([id, label]) => (
+        <Pressable key={id} accessibilityRole="tab" accessibilityState={{ selected: active === id }}
+          onPress={() => onSelect(id)} style={{
+            width: panels.length > 6 ? '25%' : '16.66%',
+            minHeight: 44, flexShrink: 0, justifyContent: 'center', alignItems: 'center',
+            paddingHorizontal: 2, borderBottomWidth: 3,
+            borderColor: active === id ? c.accent : 'transparent',
+          }}>
+          <Text style={{ fontWeight: '700', fontSize: 14, textAlign: 'center',
+            color: active === id ? c.accent : c.green }}>{label}</Text>
+        </Pressable>
+      ))}
+    </View>
+  );
+}
+export function TopicToolbar({ topic, count, total, quizCount, progressLabel = '已看' }: {
+  topic: string; count: number; total: number; quizCount: number; progressLabel?: string;
+}) {
+  const c = useColors();
+  return (
+    <View style={{ paddingHorizontal: 16, paddingVertical: 5, flexDirection: 'row',
+      justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap' }}>
+      <Link href="/topics" dismissTo style={{ color: c.accent, fontWeight: '600', lineHeight: 40 }}>全部专题　›</Link>
+      <Text style={{ fontSize: 12, color: c.muted }}>{progressLabel} {count}/{total}</Text>
+      <Link href={{ pathname: '/review', params: { topic } }} style={{ color: c.green, lineHeight: 40, fontSize: 12 }}>练习 · {quizCount}题　›</Link>
+    </View>
+  );
+}

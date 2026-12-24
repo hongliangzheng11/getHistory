@@ -1,17 +1,18 @@
+import { periods } from '../../data/timelinePeriods';
+import { sections as tangStages } from '../../data/suitang/stages';
 import { springById } from '../../data/spring';
 import { StageList } from '../../components/SuiTang';
 import { UNITS, unitHref } from '../../data/units';
 import { Link } from 'expo-router';
-import React, { useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import React, { useRef, useState } from 'react';
+import { orderedUnits, recommendTopic } from '../../data/topicOrder';
+import { Pressable, ScrollView, StyleSheet, Text, View, type LayoutChangeEvent } from 'react-native';
 import { AppScreen, FavoriteButton, Pill, SearchAction, Tag, useColors } from '../../components/AppUI';
 import { Icon, Landscape, serif } from '../../components/Ink';
 import { useApp } from '../../context/AppContext';
-import { ERAS_WITH_STORIES } from '../../data/encounters';
-import { EVENTS, findLibraryItem, nameOf, type Event } from '../../data/shiji';
-import { chronologicalEvents } from '../../data/eventYears';
+import { findLibraryItem, nameOf, type Event } from '../../data/shiji';
 import { recentReadingResume } from '../../data/readingResume';
-import { LATER_HISTORY_ERAS, WARRING_STATES } from '../../data/timeline';
+import { WARRING_STATES } from '../../data/timeline';
 
 const filters = [
   '全部',
@@ -25,38 +26,6 @@ const filters = [
   '近现代',
   '汉以后',
 ];
-const laterGroups: Record<string, string> = {
-  'han-after-shiji': '秦汉',
-  'three-kingdoms': '三国两晋',
-  'jin-sixteen': '三国两晋',
-  'north-south': '南北朝',
-  'sui-tang': '隋唐五代',
-  'five-dynasties': '隋唐五代',
-  'song-liao-xia-jin': '宋辽夏金',
-  'yuan-ming-qing': '元明清',
-  'late-qing': '近现代',
-  republic: '近现代',
-};
-const periods = [
-  ...ERAS_WITH_STORIES.map((era) => ({
-    ...era,
-    filter: era.group === '秦汉' ? '秦汉' : '先秦',
-    later: false,
-    events: era.milestones
-      .map((m) => findLibraryItem(m.eventId ?? 'event-' + m.id))
-      .filter((x): x is Event => x?.type === 'event'),
-  })),
-  ...LATER_HISTORY_ERAS.map((era) => ({
-    ...era,
-    filter: laterGroups[era.id],
-    later: true,
-    events: chronologicalEvents(EVENTS.filter((e) => e.laterEraId === era.id ||
-      (era.id === 'five-dynasties' && e.id === 'event-tang-end') ||
-      (era.id === 'late-qing' && e.id === 'event-republic-start') ||
-      (era.id === 'song-liao-xia-jin' && ['event-yuan-founding', 'event-yashan'].includes(e.id)))),
-  })),
-];
-
 const springPeriods: [number, number, string][] = [
   [770, 695, '王室东迁与郑国崛起'],
   [694, 644, '齐桓公与诸侯会盟'],
@@ -94,6 +63,7 @@ function SpringTimeline({ events }: { events: Event[] }) {
           </View>
         );
       })}
+      {events.filter(e => { const y = springById.get(e.id)?.year; return !y || !springPeriods.some(([from, to]) => y <= from && y >= to); }).map(e => <TimelineEvent key={e.id} event={e} />)}
     </>
   );
 }
@@ -122,14 +92,13 @@ function TimelineEvent({ event }: { event: Event }) {
   );
 }
 
-function PeriodRow({ period }: { period: (typeof periods)[number] }) {
-  const [expanded, setExpanded] = useState(false);
+function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof periods)[number]; expanded: boolean; onToggle: () => void; onLayout: (event: LayoutChangeEvent) => void }) {
   const c = useColors();
   const accent = period.later ? c.green : c.accent;
   const { readItems } = useApp();
   const countRead = period.events.filter(({ id }) => readItems.includes(id)).length;
   return (
-    <View style={s.row}>
+    <View style={s.row} onLayout={onLayout}>
       <View style={[s.rail, { borderColor: c.line }]}>
         <View style={[s.dot, { borderColor: accent, backgroundColor: expanded ? accent : c.background }]} />
       </View>
@@ -139,7 +108,7 @@ function PeriodRow({ period }: { period: (typeof periods)[number] }) {
           accessibilityLabel={period.name + (expanded ? ' 收起' : ' 展开')}
           accessibilityState={{ expanded }}
           style={s.head}
-          onPress={() => setExpanded(!expanded)}
+          onPress={onToggle}
         >
           <View style={{ flex: 1, gap: 4 }}>
             <Text style={[s.periodTitle, { color: c.ink }]}>{period.name}</Text>
@@ -192,7 +161,10 @@ function PeriodRow({ period }: { period: (typeof periods)[number] }) {
             {period.id === 'spring-autumn' ? (
               <SpringTimeline events={period.events} />
             ) : period.id === 'sui-tang' ? (
-              <StageList compact />
+              <>
+                <StageList compact />
+                {period.events.filter(e => !tangStages.some(stage => stage.ids.includes(e.id))).map(e => <TimelineEvent key={e.id} event={e} />)}
+              </>
             ) : (
               period.events.map((event) => (
                 <React.Fragment key={event.id}>
@@ -215,7 +187,7 @@ function PeriodRow({ period }: { period: (typeof periods)[number] }) {
             )}
             <Pressable
               accessibilityRole="button"
-              onPress={() => setExpanded(false)}
+              onPress={onToggle}
               style={{ padding: 12, alignItems: 'center' }}
             >
               <Text style={{ color: accent }}>收起本期 ↑</Text>
@@ -231,13 +203,30 @@ export default function TimelineScreen() {
   const c = useColors();
   const [filter, setFilter] = useState('全部');
   const { recentItems, readItems, positions, adjustedPositions } = useApp();
+  const [expandedId, setExpandedId] = useState<string | null>(null);
+  const scrollRef = useRef<React.ComponentRef<typeof ScrollView>>(null);
+  const offsets = useRef<Record<string, number>>({});
+  const pending = useRef<string | null>(null);
+  const recommendation = recommendTopic({ recentItems, readItems });
+  const handleLayout = (id: string, e: LayoutChangeEvent) => {
+    offsets.current[id] = e.nativeEvent.layout.y;
+    if (pending.current === id) {
+      pending.current = null;
+      scrollRef.current?.scrollTo({ y: Math.max(0, offsets.current[id] - 12), animated: false });
+    }
+  };
+  const toggle = (id: string) => {
+    if (expandedId === id) { pending.current = id; setExpandedId(null); return; }
+    pending.current = id;
+    setExpandedId(id);
+  };
   const resume = recentReadingResume({ recentItems, readItems, positions, adjustedPositions }, id => id.startsWith('event-') || !!findLibraryItem(id) && findLibraryItem(id)?.type === 'chapter');
   const last = resume && findLibraryItem(resume.id);
   const rows = periods.filter(
     (p) => filter === '全部' || p.filter === filter || (filter === '汉以后' && p.later),
   );
   return (
-    <AppScreen>
+    <AppScreen scrollRef={scrollRef}>
       <View style={s.brand}>
         <View style={[s.seal, { backgroundColor: c.accent }]}>
           <Text style={{ fontFamily: serif, color: c.paper, fontSize: 21, fontWeight: '700' }}>史</Text>
@@ -245,13 +234,13 @@ export default function TimelineScreen() {
         <Text style={[s.title, { color: c.ink }]}>观史</Text>
         <SearchAction />
       </View>
-      <Link href="/unit" asChild>
-        <Pressable style={s.banner} accessibilityLabel="进入秦末与楚汉专题">
+      <Link href={unitHref(recommendation.unit.id)} asChild>
+        <Pressable style={s.banner} accessibilityLabel={'进入' + recommendation.unit.title + '专题'}>
           <Landscape />
-          <Text style={s.kicker}>专题研读　／　前209—前202</Text>
-          <Text style={s.topic}>秦末与楚汉</Text>
+          <Text style={s.kicker}>{recommendation.reason} · {recommendation.unit.range}</Text>
+          <Text style={s.topic}>{recommendation.unit.title}</Text>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 9 }}>
-            <Text style={{ fontSize: 13, color: '#F0DFB6' }}>从大泽乡到垓下</Text>
+            <Text style={{ fontSize: 13, color: '#F0DFB6', flex: 1 }}>{recommendation.unit.question}</Text>
             <Icon name="arrow" size={16} color="#F0DFB6" />
           </View>
         </Pressable>
@@ -264,13 +253,7 @@ export default function TimelineScreen() {
           全部专题 {UNITS.length} ›
         </Link>
         <ScrollView style={{ flex: 1, minWidth: 0 }} horizontal showsHorizontalScrollIndicator={false}>
-          {UNITS.filter((u) => u.id !== 'chu')
-            .sort(
-              (a, b) =>
-                Number(b.id === 'spring') - Number(a.id === 'spring') ||
-                Number(b.id === 'tang') - Number(a.id === 'tang') ||
-                Number(b.id === 'three') - Number(a.id === 'three'),
-            )
+          {orderedUnits
             .map((u) => (
               <Link key={u.id} asChild href={unitHref(u.id)}>
                 <Pressable
@@ -311,7 +294,7 @@ export default function TimelineScreen() {
         contentContainerStyle={{ paddingBottom: 10 }}
       >
         {filters.map((item) => (
-          <Pill key={item} label={item} active={filter === item} onPress={() => setFilter(item)} />
+          <Pill key={item} label={item} active={filter === item} onPress={() => { setFilter(item); setExpandedId(null); pending.current = null; }} />
         ))}
       </ScrollView>
       {rows.map((period, i) => (
@@ -321,7 +304,7 @@ export default function TimelineScreen() {
               延伸阅读　·　《史记》记事下限之后
             </Text>
           )}
-          <PeriodRow period={period} />
+          <PeriodRow period={period} expanded={expandedId === period.id} onToggle={() => toggle(period.id)} onLayout={e => handleLayout(period.id, e)} />
         </React.Fragment>
       ))}
       <Text style={[s.small, { color: c.muted, marginTop: 12 }]}>

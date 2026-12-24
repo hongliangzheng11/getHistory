@@ -1,3 +1,4 @@
+import { supplementalEvents, supplementalPeople } from './supplementalEvents';
 import { bookPassages } from './bookPassages';
 import { chronologicalEvents } from './eventYears';
 import { tableExamples } from './tableExamples';
@@ -1007,9 +1008,9 @@ const periods = [
   ['秦末—汉初', 'hanxin xiaohe luhou liubang xiangyu zhangliang fanzeng xiangbo'],
   ['西汉', 'wendi jingdi wudi zhangqian simaqian'],
 ];
-const people = withDeepenedPeople(withSpringPeople(
+const people = [...supplementalPeople, ...withDeepenedPeople(withSpringPeople(
   withSuiTangPeople([...SHIJI_PEOPLE, ...EXTRA_PEOPLE, ...HISTORY_PEOPLE, ...PERIOD_PEOPLE]),
-));
+))];
 const laterEvents = withDeepenedEvents(withSuiTang(withLaterEvents(HISTORY_EVENTS)));
 const events = withAncientEarlyEvents(withSpringEvents([
   ...SHIJI_EVENTS,
@@ -1017,11 +1018,13 @@ const events = withAncientEarlyEvents(withSpringEvents([
   ...EPISODES,
   ...INSERTIONS.filter((x) => !x.event.laterEraId).map((x) => x.event),
   ...laterEvents,
+  ...supplementalEvents,
 ]));
 const unique = (ids: string[]) => [...new Set(ids)];
 export const TIMELINE_IDS = [
   ...ERAS_WITH_STORIES.flatMap((era) => era.milestones.map((m) => m.eventId ?? 'event-' + m.id)),
   ...laterEvents.map((event) => event.id),
+  ...supplementalEvents.map((event) => event.id),
 ];
 const byDate = (a: string, b: string) => TIMELINE_IDS.indexOf(a) - TIMELINE_IDS.indexOf(b);
 

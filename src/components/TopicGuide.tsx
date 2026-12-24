@@ -1,3 +1,5 @@
+import { orderedUnits } from '../data/topicOrder';
+import { TopicNavigation, TopicToolbar } from './TopicNavigation';
 import { springSnapshots } from '../data/spring/snapshots';
 import { chuSnapshots } from '../data/chuSnapshots';
 import { statesSnapshots, hanSnapshots } from '../data/ancientSnapshots';
@@ -139,64 +141,11 @@ export function TopicGuide({
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: c.background }}>
       <Bar title={unit.title} />
-      <View
-        style={{
-          paddingHorizontal: 16,
-          paddingVertical: 5,
-          flexDirection: 'row',
-          justifyContent: 'space-between',
-          alignItems: 'center',
-        }}
-      >
-        <Link href="/topics" style={{ color: c.accent, fontWeight: '600', lineHeight: 40 }}>
-          全部专题　›
-        </Link>
-        <Text style={{ fontSize: 12, color: c.muted }}>
-          {spring ? '读完' : '已看'} {count}/{unit.eventIds.length}
-        </Text>
-        <Link
-          href={{ pathname: '/review', params: { topic: unit.id } }}
-          style={{ color: c.green, lineHeight: 40, fontSize: 12 }}
-        >
-          复习 · {quiz.length}题　›
-        </Link>
-      </View>
-      <View
-        accessibilityRole="tablist"
-        style={{
-          flexDirection: 'row',
-          flexWrap: 'wrap',
-          paddingHorizontal: 12,
-          borderBottomWidth: 1,
-          borderColor: c.line,
-        }}
-      >
-        {panels.map(([id, label]) => (
-          <Pressable
-            key={id}
-            accessibilityRole="tab"
-            accessibilityState={{ selected: tab === id }}
-            onPress={() => switchTab(id)}
-            style={{
-              ...(spring ? { width: '25%' as const } : { flex: 1 }),
-              minHeight: 44,
-              justifyContent: 'center',
-              alignItems: 'center',
-              borderBottomWidth: tab === id ? 3 : 0,
-              borderColor: c.accent,
-            }}
-          >
-            <Text style={{ fontWeight: '700', fontSize: 14, color: tab === id ? c.accent : c.green }}>
-              {label}
-            </Text>
-          </Pressable>
-        ))}
-      </View>
-      <ScrollView
-        ref={scroll}
-        contentContainerStyle={{ padding: 16, gap: 12, paddingBottom: 60 }}
-        keyboardShouldPersistTaps="handled"
-      >
+      <ScrollView ref={scroll} keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingBottom: 60 }}>
+        <TopicToolbar topic={unit.id} count={count} total={unit.eventIds.length} quizCount={quiz.length}
+          progressLabel={spring ? '已读' : '已看'} />
+        <TopicNavigation panels={panels.map(([id,label]) => [id,label] as const)} active={tab} onSelect={switchTab} />
+        <View style={{ padding: 16, gap: 12 }}>
         {tab === 'states' && <SpringStates anchor={anchor} />}
         {tab === 'stories' && <SpringStories />}
         {tab === 'path' && (
@@ -535,6 +484,7 @@ export function TopicGuide({
             ))}
           </>
         )}
+        {tab === 'map' && <Text style={{ color: c.muted, lineHeight: 22 }}>按时期、地点或事件阅读。地点为历史地理示意，并非精确疆界；点击地点可回到事件正文。</Text>}
         {tab === 'map' && <TopicAtlas unit={unit} anchor={anchor} />}
         {tab === 'map' && spring && <Journeys />}
         {tab === 'gallery' && (
@@ -595,14 +545,15 @@ export function TopicGuide({
             <Text style={{ color: c.background, fontWeight: '700' }}>复习本专题　→</Text>
           </Pressable>
         </Link>
-        {UNITS[UNITS.indexOf(unit) + 1] && (
+        {orderedUnits[orderedUnits.indexOf(unit) + 1] && (
           <Link
-            href={{ pathname: '/unit', params: { topic: UNITS[UNITS.indexOf(unit) + 1].id } }}
+            href={{ pathname: '/unit', params: { topic: orderedUnits[orderedUnits.indexOf(unit) + 1].id } }}
             style={{ color: c.green, paddingVertical: 13, textAlign: 'center' }}
           >
-            下一个专题 · {UNITS[UNITS.indexOf(unit) + 1].title}　›
+            下一个专题 · {orderedUnits[orderedUnits.indexOf(unit) + 1].title}　›
           </Link>
         )}
+        </View>
       </ScrollView>
     </SafeAreaView>
   );

@@ -8,78 +8,91 @@ import { serif } from './Ink';
 
 import { allTies, type Tie, type Unit } from '../data/units';
 
-export function RelationshipTree({ subject, ties = allTies }: { subject: string; ties?: Tie[] }) {
+import { personRelationRows, sharedEvents } from "../data/personRelations";
+
+export function RelationshipTree({ subject, ties }: { subject: string; ties?: Tie[] }) {
   const c = useColors();
   const root = findLibraryItem(subject);
-  const key = subject.replace(/^person-/, '');
-  const isGuide = ties !== allTies;
-  const branches = ties.flatMap(([a, b, from, to]) => (a === key ? [[b, from]] : b === key ? [[a, to]] : []));
-  if (!root || !branches.length) return null;
+  const isGuide = !!ties && ties !== allTies;
+  const branches = personRelationRows(subject, isGuide ? ties : undefined);
+  const relatedEvents = isGuide ? [] : sharedEvents(subject);
+  const [selected, select] = useState<string>('全部');
+  const [expanded, expand] = useState(false);
+  const [contextOpen, setContextOpen] = useState(false);
+  if (!root) return null;
+  const groups = Array.from(new Set(branches.map(row => row.category)));
+  const filtered = branches.filter(row => selected === '全部' || row.category === selected);
+  const visible = expanded ? filtered : filtered.slice(0, 6);
+  const tones = [c.green, c.accent, c.gold, c.ink];
+  const toggle = (name: string) => { select(name); expand(false); };
   return (
-    <View>
-      <SectionHeading title="人物关系" note="点姓名看生平" />
+    <View testID="relationship-module" style={{ marginBottom: 12 }}>
+      <SectionHeading title="人物关系" note={branches.length ? branches.length + ' 位直接关联' : '暂无直接关系资料'} />
       <View style={[s.tree, { backgroundColor: c.paper, borderColor: c.line }]}>
         {isGuide ? (
           <Link asChild href={{ pathname: '/detail/[id]', params: { id: subject } }}>
-            <Pressable
-              style={StyleSheet.flatten([
-                s.parent,
-                { backgroundColor: c.greenSoft, minHeight: 44, justifyContent: 'center' },
-              ])}
-            >
-              <Text
-                style={{
-                  color: c.green,
-                  fontWeight: '700',
-                  fontFamily: serif,
-                  fontSize: nameOf(root).length > 4 ? 14 : 17,
-                }}
-              >
-                {nameOf(root)}
-              </Text>
+            <Pressable style={StyleSheet.flatten([s.parent, { backgroundColor: c.greenSoft }])}>
+              <Text style={{ color: c.green, fontFamily: serif, fontWeight: '700', fontSize: 18 }}>{nameOf(root)} ›</Text>
             </Pressable>
           </Link>
         ) : (
           <View style={[s.parent, { backgroundColor: c.greenSoft }]}>
-            <Text style={{ color: c.green, fontWeight: '700', fontFamily: serif, fontSize: 18 }}>
-              {nameOf(root)}
-            </Text>
+            <Text style={{ color: c.green, fontFamily: serif, fontWeight: '700', fontSize: 18 }}>{nameOf(root)}</Text>
           </View>
         )}
-        <View style={{ flex: 1 }}>
-          {branches.map(([id, relation], i) => {
-            const person = findLibraryItem('person-' + id);
+        {!branches.length && <Text style={{ color: c.muted, lineHeight: 20 }}>暂无可确认的直接关系，不将同一时期或同一事件视为私人关系。</Text>}
+        {branches.length > 5 && (
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>
+            {['全部', ...groups].map(name => (
+              <Pressable key={name} accessibilityRole="button" accessibilityState={{ selected: selected === name }} onPress={() => toggle(name)}
+                style={[s.filter, { backgroundColor: selected === name ? c.greenSoft : c.paperAlt, borderColor: selected === name ? c.green : c.line }]}>
+                <Text style={{ color: selected === name ? c.green : c.muted, fontSize: 12 }}>{name}</Text>
+              </Pressable>
+            ))}
+          </View>
+        )}
+        <View style={{ gap: 8, alignSelf: 'stretch' }}>
+          {visible.map(row => {
+            const person = findLibraryItem(row.id);
+            const color = tones[Math.max(0, groups.indexOf(row.category)) % tones.length];
+            if (!person) return null;
             return (
-              person && (
-                <Link href={{ pathname: '/detail/[id]', params: { id: person.id } }} key={id} asChild>
-                  <Pressable style={s.branch}>
-                    <View style={{ width: 15, alignSelf: 'stretch' }}>
-                      <View
-                        style={{
-                          height: '50%',
-                          borderLeftWidth: i ? 1 : 0,
-                          borderBottomWidth: 1,
-                          borderColor: c.line,
-                        }}
-                      />
-                      <View
-                        style={{
-                          height: '50%',
-                          borderLeftWidth: i < branches.length - 1 ? 1 : 0,
-                          borderColor: c.line,
-                        }}
-                      />
-                    </View>
-                    <Text style={[s.relation, { color: c.muted }]}>{relation}</Text>
-                    <Text style={{ color: c.accent, fontWeight: '600', maxWidth: 84 }}>
-                      {nameOf(person)} ›
-                    </Text>
-                  </Pressable>
-                </Link>
-              )
+              <Link href={{ pathname: '/detail/[id]', params: { id: row.id } }} key={row.id} asChild>
+                <Pressable testID="relationship-node" style={StyleSheet.flatten([s.branch, { borderColor: c.line }])}>
+                  <View style={{ width: 12, height: 2, backgroundColor: color, borderRadius: 1 }} />
+                  <View style={{ flex: 1, minWidth: 0, gap: 4 }}>
+                    <Text style={{ color, fontSize: 12, fontWeight: '700' }}>{row.category}</Text>
+                    <Text style={{ color: c.accent, fontWeight: '700', fontSize: 15 }}>{nameOf(person)} ›</Text>
+                    <Text style={{ color: c.ink, fontSize: 13, lineHeight: 20 }}>{row.label}</Text>
+                    <Text style={{ color: c.muted, fontSize: 11, lineHeight: 17 }}>{row.source}</Text>
+                  </View>
+                </Pressable>
+              </Link>
             );
           })}
         </View>
+        {filtered.length > 6 && <Pressable accessibilityRole="button" onPress={() => expand(!expanded)} style={{ padding: 8, minHeight: 44, alignItems: 'center' }}>
+          <Text style={{ color: c.green, fontWeight: '700' }}>{expanded ? '收起关系' : '查看更多关系（' + (filtered.length - 6) + '）'}</Text>
+        </Pressable>}
+        {!!relatedEvents.length && <View style={{ borderTopWidth: 1, borderColor: c.line, paddingTop: 10, gap: 8 }}>
+          <Pressable accessibilityRole="button" accessibilityState={{ expanded: contextOpen }} onPress={() => setContextOpen(!contextOpen)} style={{ minHeight: 44, justifyContent: 'center' }}>
+            <Text style={{ color: c.green, fontWeight: '700' }}>{contextOpen ? '收起' : '查看'}同一事件人物线索（{relatedEvents.length}）</Text>
+            <Text style={{ color: c.muted, fontSize: 11 }}>同见于一条事件不等于认识、结盟或有直接关系。</Text>
+          </Pressable>
+          {contextOpen && relatedEvents.map(event => (
+            <View key={event.eventId} style={{ gap: 5 }}>
+              <Link href={{ pathname: '/detail/[id]', params: { id: event.eventId } }} style={{ color: c.green, fontWeight: '700' }}>{event.title} ›</Link>
+              <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>
+                {event.people.map(id => {
+                  const item = findLibraryItem(id);
+                  return item && <Link key={id} href={{ pathname: '/detail/[id]', params: { id } }} asChild>
+                    <Pressable style={StyleSheet.flatten([s.filter, { borderColor: c.line, backgroundColor: c.paperAlt }])}><Text style={{ color: c.accent }}>{nameOf(item)} ›</Text></Pressable>
+                  </Link>;
+                })}
+              </View>
+            </View>
+          ))}
+        </View>}
       </View>
     </View>
   );
@@ -179,10 +192,10 @@ export function PlaceMap({ unit }: { unit: Unit }) {
   );
 }
 const s = StyleSheet.create({
-  tree: { flexDirection: 'row', alignItems: 'center', borderWidth: 1, borderRadius: 14, padding: 13 },
-  parent: { borderRadius: 9, padding: 9, maxWidth: 91 },
-  branch: { flexDirection: 'row', alignItems: 'center', minHeight: 49 },
-  relation: { fontSize: 12, padding: 6, lineHeight: 18, flex: 1 },
+  tree: { gap: 10, borderWidth: 1, borderRadius: 14, padding: 13, overflow: 'hidden' },
+  parent: { borderRadius: 9, padding: 12, alignSelf: 'center', alignItems: 'center', justifyContent: 'center', minHeight: 44, maxWidth: '100%' },
+  branch: { flexDirection: 'row', alignItems: 'center', gap: 8, borderWidth: 1, borderRadius: 9, padding: 10, minHeight: 49 },
+  filter: { borderWidth: 1, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 6, minHeight: 36, justifyContent: 'center' },
   map: { height: 236, borderRadius: 16, overflow: 'hidden' },
   pin: {
     position: 'absolute',

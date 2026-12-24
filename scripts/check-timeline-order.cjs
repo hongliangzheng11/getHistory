@@ -1,0 +1,15 @@
+const assert = require('node:assert/strict');
+const fs=require('node:fs'),ts=require('typescript');
+require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:1,esModuleInterop:true}}).outputText,f);
+const {periods}=require('../src/data/timelinePeriods.ts');
+const {EVENTS}=require('../src/data/shiji.ts');
+const {orderedUnits,recommendTopic,unitStart}=require('../src/data/topicOrder.ts');
+const all=new Set(periods.flatMap(p=>p.events.map(e=>e.id)));
+assert.deepEqual([...all].sort(),EVENTS.map(e=>e.id).sort());
+for(const p of periods) assert.equal(new Set(p.events.map(e=>e.id)).size,p.events.length,p.id);
+assert.equal(recommendTopic({recentItems:[],readItems:[]}).unit.id,'origins');
+assert.equal(recommendTopic({recentItems:['event-sp-wujin'],readItems:[]}).unit.id,'spring');
+assert.equal(recommendTopic({recentItems:[],readItems:orderedUnits[0].eventIds}).unit.id,'spring');
+for(let j=1;j<orderedUnits.length;j++)assert.ok(unitStart(orderedUnits[j-1].range)<=unitStart(orderedUnits[j].range));
+console.log(JSON.stringify(periods.map(p=>[p.id,p.events.length])));
+console.log('Timeline and topic rules verified:',all.size,orderedUnits.length);

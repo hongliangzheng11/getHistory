@@ -1,3 +1,4 @@
+import { TopicNavigation, TopicToolbar } from './TopicNavigation';
 import { lateTangSnapshots } from '../data/suitang/lateSnapshots';
 import { warTangSnapshots } from '../data/suitang/warSnapshots';
 import { midTangSnapshots } from '../data/suitang/midSnapshots';
@@ -478,6 +479,7 @@ export function SuiTangGuide({
               : 0,
     );
   const panelOffset = useRef(0);
+  const mapsOffset = useRef(0);
   const [layer, setLayer] = useState(
     view === 'early-map'
       ? 'early'
@@ -499,11 +501,23 @@ export function SuiTangGuide({
       <Bar title={unit.title} />
       <ScrollView
         ref={scroller}
-        stickyHeaderIndices={[1]}
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={{ paddingBottom: 64 }}
       >
-        <View style={{ paddingHorizontal: 16, paddingTop: panel === 0 ? 14 : 0 }}>
+        <TopicToolbar topic={unit.id} count={count} total={unit.eventIds.length} quizCount={quiz.length} />
+        <TopicNavigation panels={tabs.map((label, i) => [String(i), label] as const)}
+          active={String(panel)} onSelect={id => {
+            if (Number(id) !== panel) {
+              set(Number(id));
+              scroller.current?.scrollTo({ y: 0, animated: false });
+            }
+          }} />
+        <View
+          onLayout={(e) => {
+            panelOffset.current = e.nativeEvent.layout.y;
+          }}
+          style={{ padding: 16 }}
+        >
           {panel === 0 && (
             <View
               style={{
@@ -555,69 +569,6 @@ export function SuiTangGuide({
               </Text>
             </View>
           )}
-          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-            <Link
-              dismissTo
-              href="/topics"
-              style={{ fontWeight: '600', fontSize: 13, color: c.accent, lineHeight: 46 }}
-            >
-              全部专题　›
-            </Link>
-            <Text style={{ color: c.muted, fontSize: 12 }}>
-              已看 {count}/{unit.eventIds.length}
-            </Text>
-            <Link href={review()} style={{ fontWeight: '600', color: c.green, fontSize: 13, lineHeight: 46 }}>
-              复习 · {quiz.length}题　›
-            </Link>
-          </View>
-        </View>
-        <View
-          style={{
-            flexDirection: 'row',
-            backgroundColor: c.background,
-            borderBottomWidth: 1,
-            borderBottomColor: c.line,
-            paddingHorizontal: 12,
-          }}
-        >
-          {tabs.map((t, i) => (
-            <Pressable
-              accessibilityRole="tab"
-              accessibilityState={{ selected: i === panel }}
-              key={t}
-              onPress={() => {
-                if (panel !== i) {
-                  set(i);
-                  scroller.current?.scrollTo({ y: 0, animated: false });
-                }
-              }}
-              style={{
-                alignItems: 'center',
-                justifyContent: 'center',
-                flex: 1,
-                height: 47,
-                borderBottomColor: i === panel ? c.accent : 'transparent',
-                borderBottomWidth: 3,
-              }}
-            >
-              <Text
-                style={{
-                  color: i === panel ? c.accent : c.muted,
-                  fontSize: 16,
-                  fontWeight: i === panel ? '700' : '500',
-                }}
-              >
-                {t}
-              </Text>
-            </Pressable>
-          ))}
-        </View>
-        <View
-          onLayout={(e) => {
-            panelOffset.current = e.nativeEvent.layout.y;
-          }}
-          style={{ padding: 16 }}
-        >
           {panel === 0 && (
             <>
               <Text style={[s.body, { color: c.ink }]}>
@@ -721,6 +672,7 @@ export function SuiTangGuide({
           {panel === 5 && <TangGallery />}
           {panel === 4 && (
             <>
+              <Text style={{ color: c.muted, lineHeight: 22, marginBottom: 10 }}>选择疆域、藩镇或事件地点，结合年代与史料研读；事件图是地理示意，不是精确疆界。</Text>
               <View style={{ flexDirection: 'row', gap: 5, marginBottom: 14 }}>
                 {[
                   ['territory', '疆域图'],
@@ -748,12 +700,13 @@ export function SuiTangGuide({
                   </Pressable>
                 ))}
               </View>
+              <View onLayout={e => { mapsOffset.current = e.nativeEvent.layout.y; }}>
               {layer === 'territory' && (
                 <TangTerritory
                   year={view === 'territory' ? year : undefined}
                   onLocate={(y) =>
                     scroller.current?.scrollTo({
-                      y: panelOffset.current + 16 + 58 + y - 47 - 8,
+                      y: Math.max(0, panelOffset.current + mapsOffset.current + y - 8),
                       animated: false,
                     })
                   }
@@ -762,7 +715,7 @@ export function SuiTangGuide({
               {layer === 'commands' && (
                 <TangCommands
                   onCompare={() =>
-                    scroller.current?.scrollTo({ y: panelOffset.current - 47, animated: false })
+                    scroller.current?.scrollTo({ y: Math.max(0, panelOffset.current - 8), animated: false })
                   }
                   year={view === 'commands' ? year : undefined}
                 />
@@ -777,6 +730,7 @@ export function SuiTangGuide({
                   ))}
                 </>
               )}
+              </View>
             </>
           )}
         </View>
