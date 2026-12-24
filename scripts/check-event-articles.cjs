@@ -16,6 +16,9 @@ const { eventYears } = require('../src/data/eventYears.ts');
 const { anshiMilestones } = require('../src/data/tangReading.ts');
 const { eventArticles } = require('../src/data/eventArticles.ts');
 const { lateTangDeepening } = require('../src/data/lateTangDeepening.ts');
+const {allEraDrafts,periodUnit}=require('../src/data/eraExpansion.ts');
+const expandedIds=new Set(allEraDrafts.map(d=>'event-'+d.id));
+const additionsFor=topic=>allEraDrafts.filter(d=>periodUnit[d.period]===topic).length;
 const { statesEntries, hanEntries, chuEntries } = require('../src/data/ancientEntries.ts');
 const { chuPeople } = require('../src/data/chuPeople.ts');
 const { ancientPeople } = require('../src/data/ancientPeople.ts');
@@ -25,9 +28,9 @@ for (const [id, entries] of [['states', statesEntries], ['han', hanEntries], ['c
   const unit = UNITS.find(unit => unit.id === id);
   const legacyIds=entries.map(entry=>'event-'+entry.id);
   if(id==='states') {
-    const ids=unit.eventIds.filter(key=>!key.startsWith('event-ws-'));
+    const ids=unit.eventIds.filter(key=>!key.startsWith('event-ws-')&&!expandedIds.has(key));
     assert.deepEqual([...ids].sort(),[...legacyIds].sort());
-  } else assert.deepEqual(unit.eventIds.filter(id => id !== 'event-zhaojun-heqin'), legacyIds);
+  } else assert.deepEqual(unit.eventIds.filter(id => id !== 'event-zhaojun-heqin'&&!expandedIds.has(id)), legacyIds);
   const mapped = new Set(topicFrames[id].flatMap(frame => frame.spots.map(spot => spot[1])));
   for (const entry of entries) {
     const article = eventArticles[entry.id];
@@ -148,11 +151,11 @@ const { lateTangPeople } = require('../src/data/suitang/latePeople.ts');
 const { lateTangFrames, lateTangCoordinates } = require('../src/data/suitang/lateAtlas.ts');
 const { lateTangSnapshots } = require('../src/data/suitang/lateSnapshots.ts');
 const tangUnit = UNITS.find(unit => unit.id === 'tang');
-const finalTang = tangUnit.stages.slice(9).flatMap(stage => stage.keys);
+const finalTang = tangUnit.stages.slice(9,12).flatMap(stage => stage.keys);
 assert.equal(finalTang.length, 19);
 assert.deepEqual(finalTangEntries.map(entry => entry.id), finalTang.slice(0, -1));
-assert.equal(tangUnit.eventIds.length, 75);
-for (const key of tangUnit.stages.flatMap(stage => stage.keys)) {
+assert.equal(tangUnit.eventIds.length, 75+additionsFor("tang"));
+for (const key of tangUnit.stages.flatMap(stage => stage.keys).filter(key=>!expandedIds.has('event-'+key))) {
   const article = eventArticles[key];
   assert.ok(article && !article.outlineOnly, 'Incomplete Tang event ' + key);
   assert.ok(article.sections.some(section => section.title === topicStudies[key]?.focus), key);
@@ -396,7 +399,7 @@ assert.equal(findLibraryItem('person-yang-hao').name, '秦王杨浩');
 const { lateQingEntries } = require('../src/data/lateQingEntries.ts');
 const { lateQingPeople } = require('../src/data/lateQingPeople.ts');
 const qing = UNITS.find(unit => unit.id === 'qing');
-assert.equal(qing.eventIds.length, 16);
+assert.equal(qing.eventIds.length, 16+additionsFor("qing"));
 for (const entry of lateQingEntries) {
   const event = findLibraryItem('event-' + entry.id);
   const article = eventArticles[entry.id];
@@ -424,7 +427,7 @@ assert.equal(findLibraryItem('person-sunwu').name, '孙武');
 const { republicEntries } = require('../src/data/republicEntries.ts');
 const { republicPeople } = require('../src/data/republicPeople.ts');
 const modernUnit = UNITS.find(u => u.id === 'modern');
-assert.equal(modernUnit.eventIds.length, 17);
+assert.equal(modernUnit.eventIds.length, 17+additionsFor("modern"));
 for (const entry of republicEntries) {
   const article = eventArticles[entry.id];
   assert.ok(modernUnit.eventIds.includes('event-' + entry.id), entry.id);

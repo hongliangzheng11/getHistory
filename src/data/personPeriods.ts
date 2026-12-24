@@ -1,3 +1,4 @@
+import { allEraDrafts, allEraPeople } from './eraExpansion';
 import type { Person } from './shiji';
 
 // 按时间线的分期排列。逐项匹配完整时代名，避免把“前秦”误判为“秦”。
@@ -36,8 +37,11 @@ const additionalPeople: Partial<Record<PersonPeriod, string[]>> = {
   ],
 };
 
+const newPeopleIds=new Set(allEraPeople.map(person=>person.id));
+const expansionPeriod: Record<string,PersonPeriod>={"legend":"先秦","xia":"先秦","shang":"先秦","western-zhou":"先秦","spring-autumn":"先秦","warring-states":"先秦","qin":"秦汉","chu-han":"秦汉","western-han":"秦汉","han-after-shiji":"秦汉","three-kingdoms":"三国两晋","jin-sixteen":"三国两晋","north-south":"南北朝","sui-tang":"隋唐五代","five-dynasties":"隋唐五代","song-liao-xia-jin":"宋辽夏金","yuan-ming-qing":"元明清","late-qing":"近现代","republic":"近现代"};
+const relatedPeriod=(personId:string,period:PersonPeriod)=>newPeopleIds.has(personId)&&allEraDrafts.some(d=>expansionPeriod[d.period]===period&&d.people.includes(personId.slice(7)));
 export function personPeriods(person: Pick<Person, 'id' | 'era'>): readonly PersonPeriod[] {
   return PERSON_PERIODS.filter(
-    (period) => erasByPeriod[period].includes(person.era ?? '') || additionalPeople[period]?.includes(person.id),
+    (period) => erasByPeriod[period].includes(person.era ?? '') || additionalPeople[period]?.includes(person.id) || relatedPeriod(person.id,period),
   );
 }

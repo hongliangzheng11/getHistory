@@ -26,13 +26,13 @@ export function GranularityFilter({ ids, active, onChange }: {
 export function GranularitySummary({ ids, topic }: { ids: readonly string[]; topic: string }) {
   const c=useColors();
   const reviewed = [...new Set(ids.filter(id=>historicalGranularity(id)))];
-  if(!['origins','spring','states'].includes(topic) || !reviewed.length) return null;
+  if(!reviewed.length) return null;
   const counts=granularityCounts(reviewed);
   return <View style={{padding:12,gap:5,borderRadius:12,backgroundColor:c.paperAlt}}>
     <Text style={{color:c.ink,fontWeight:'700',fontSize:13}}>研读层级 · {reviewed.length} 篇</Text>
     <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>{levelOrder.filter(l=>counts[l]).map(l=>granularityMeta[l].label+' '+counts[l]).join(' · ')}</Text>
     {topic==='spring' && <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>专题含春秋101篇及进入战国的6篇；时间线按时期分开统计，不重复增加全库事件。</Text>}
     {topic==='states' && <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>专题另保留秦朝衔接内容；综合总览与人物延伸不重复计作独立事件。</Text>}
-    {topic==='origins' && <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>上方统计仅为本轮完成分层的西周篇目；上古、夏、商原内容保留。</Text>}
+    {topic==='origins' && <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>上古、夏、商、西周均纳入同一层级；传世叙事、考古证据和争议纪年分别说明。</Text>}
   </View>;
 }

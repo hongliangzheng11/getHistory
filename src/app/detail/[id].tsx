@@ -1,3 +1,4 @@
+import { allEraMapFrames } from '../../data/eraExpansionMaps';
 import { lateTangFrames } from '../../data/suitang/lateAtlas';
 import { warTangFrames } from '../../data/suitang/warAtlas';
 import { midTangFrames } from '../../data/suitang/midAtlas';
@@ -126,13 +127,13 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
       {event &&
         units
           .filter(
-            (u) => u.id !== 'tang' && topicFrames[u.id]?.some((f) => f.spots.some(([, e]) => e === key)),
+            (u) => (u.id !== 'tang' || allEraMapFrames.some(m=>m.topic==='tang'&&m.frame.spots.some(([,slug])=>slug===key))) && topicFrames[u.id]?.some((f) => f.spots.some(([, e]) => e === key)),
           )
           .map((u) => (
             <Link
               key={'map-' + u.id}
               push
-              href={{ pathname: '/unit', params: { topic: u.id, view: 'map', anchor: key } }}
+              href={{ pathname: '/unit', params: { topic: u.id, view: u.id==='tang'?'early-map':'map', anchor: key } }}
               style={{ color: c.green, fontWeight: '600', paddingVertical: 14 }}
             >
               在{u.title}地名图中查看　›

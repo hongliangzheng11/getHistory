@@ -1,3 +1,4 @@
+import { allEraMapFrames } from '../eraExpansionMaps';
 import { lateTangCoordinates, lateTangFrames } from '../suitang/lateAtlas';
 import { warTangFrames } from '../suitang/warAtlas';
 import { midTangFrames } from '../suitang/midAtlas';
@@ -751,3 +752,12 @@ export const topicFrames: Record<string, TopicFrame[]> = {
   qing: lateQingFrames,
   modern: republicFrames,
 };
+
+// Add only evidence-linked approximate locations; previous maps and coordinates retained.
+for(const addition of allEraMapFrames){
+  const {topic,frame,place,coordinate}=addition;
+  const existing=topicCoordinates[topic][place];
+  const label=existing&&existing.some((x,i)=>Math.abs(x-coordinate[i])>0.005)?place+'（本轮资料）':place;
+  if(!topicCoordinates[topic][label])topicCoordinates[topic]={...topicCoordinates[topic],[label]:coordinate};
+  topicFrames[topic]=[...topicFrames[topic],{...frame,spots:frame.spots.map(([name,event,note])=>[name===place?label:name,event,note])}];
+}

@@ -40,7 +40,7 @@
     "verify": "npm test && tsc --noEmit && npm run lint && npm run library",
     "library": "node scripts/build-library.cjs",
     "test:web": "node scripts/check-web.cjs",
-    "test": "node scripts/check-learning.cjs && node scripts/check-topics.cjs && node scripts/check-event-articles.cjs && node scripts/check-review-data.cjs && node scripts/check-timeline-order.cjs && node scripts/check-person-relations.cjs && node scripts/check-offline-links.cjs && node scripts/check-western-zhou.cjs && node scripts/check-spring-granularity.cjs && node scripts/check-three-era-granularity.cjs",
+    "test": "node scripts/check-learning.cjs && node scripts/check-topics.cjs && node scripts/check-event-articles.cjs && node scripts/check-review-data.cjs && node scripts/check-timeline-order.cjs && node scripts/check-person-relations.cjs && node scripts/check-offline-links.cjs && node scripts/check-western-zhou.cjs && node scripts/check-spring-granularity.cjs && node scripts/check-three-era-granularity.cjs && node scripts/check-all-era-content.cjs",
     "test:review:web": "node scripts/check-review-web.cjs"
   },
   "private": true

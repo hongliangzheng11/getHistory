@@ -333,14 +333,16 @@ async function check() {
   const { storyLinks } = require('../src/data/suitang/links.ts');
   const { reigns } = require('../src/data/suitang/cast.ts');
   const tang = UNITS.find((u) => u.id === 'tang');
+  const {allEraDrafts}=require('../src/data/eraExpansion.ts');
+  const expandedIds=new Set(allEraDrafts.map(d=>'event-'+d.id));
   const ids = sections.flatMap((s) => s.ids);
   const cast = new Set(ids.flatMap((id) => findLibraryItem(id).personIds));
   const deck = QUIZ_QUESTIONS.filter((q) => q.unit === 'tang');
   assert.deepEqual(
     ids,
-    EVENTS.filter((e) => e.laterEraId === 'sui-tang').map((e) => e.id),
+    EVENTS.filter((e) => e.laterEraId === 'sui-tang'&&!expandedIds.has(e.id)).map((e) => e.id),
   );
-  assert.deepEqual(ids, tang.eventIds);
+  assert.deepEqual(ids, tang.eventIds.filter(id=>!expandedIds.has(id)));
   assert.equal(sources.size, HISTORY_SOURCES.length);
   assert.ok(
     ids.length >= 75 && sections.length >= 12 && cast.size >= 137 && terms.length >= 20 && deck.length >= 100,

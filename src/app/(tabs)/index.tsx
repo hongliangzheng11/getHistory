@@ -194,15 +194,15 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
             {categorized && <GranularityFilter ids={period.events.map(e=>e.id)} active={level} onChange={setLevel}/>}
             {period.id === 'spring-autumn' ? (
               <SpringTimeline key={level} events={visibleEvents} />
-            ) : categorized ? (
+            ) : (period.id==='western-zhou'||period.id==='warring-states') ? (
               <OtherStudyTimeline key={level} events={visibleEvents} periodId={period.id}/>
-            ) : period.id === 'sui-tang' ? (
+            ) : period.id === 'sui-tang' && level==='all' ? (
               <>
                 <StageList compact />
                 {period.events.filter(e => !tangStages.some(stage => stage.ids.includes(e.id))).map(e => <TimelineEvent key={e.id} event={e} />)}
               </>
             ) : (
-              period.events.map((event) => (
+              visibleEvents.map((event) => (
                 <React.Fragment key={event.id}>
                   {period.id === 'han-after-shiji' && event.date.startsWith('184') && (
                     <Tag tone="green">东汉末年 · 群雄并起</Tag>

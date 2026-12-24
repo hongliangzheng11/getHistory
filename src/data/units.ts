@@ -1,3 +1,4 @@
+import { allEraDrafts, periodUnit, allEraPeriodLabels } from './eraExpansion';
 import { warringStatesGroups } from './warringStatesDeepening';
 import { westernZhouStages } from './westernZhouDeepening';
 import { republicTies } from './republicTies';
@@ -710,10 +711,21 @@ const syllabus: Unit[] = [
     ties: republicTies,
   },
 ];
-export const UNITS = syllabus.map((unit) => ({
-  ...unit,
-  eventIds: unit.stages.flatMap((s) => s.keys.map((k) => 'event-' + k)),
-}));
+export const UNITS = syllabus.map(unit=>{
+  const additions=allEraDrafts.filter(d=>periodUnit[d.period]===unit.id);
+  const stages=unit.stages.map(stage=>({...stage,keys:[...stage.keys]}));
+  const remaining=additions.filter(d=>{
+    // Keep the verified chronological Warring States phase sequence.
+    if(d.id==='era-ws-zeng-bells'){const early=stages[0]; early.keys.splice(early.keys.indexOf('three-jins'),0,d.id);return false;}
+    if(d.id==='era-ws-gold-pass'){const middle=stages[1];middle.keys.splice(middle.keys.indexOf('qin-bashu'),0,d.id);return false;}
+    return true;
+  });
+  for(const period of new Set(remaining.map(d=>d.period))){
+    const batch=remaining.filter(d=>d.period===period);
+    stages.push({title:'深化研读 · '+ (allEraPeriodLabels[period]??batch[0].era),note:'按同一事件颗粒度标准补全独立史实、制度与文化，并保留原有专题章节。完整编年可从时间线进入。',keys:batch.map(d=>d.id)});
+  }
+  return {...unit,stages,eventIds:[...new Set(stages.flatMap(s=>s.keys.map(k=>'event-'+k)))]};
+});
 export const unitHref = (topic: string) => ({ pathname: '/unit' as const, params: { topic } });
 // A person can occur in successive units. Show a shared relationship once on their biography.
 export const allTies = Array.from(

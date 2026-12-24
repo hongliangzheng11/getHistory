@@ -7,6 +7,7 @@ import { topicCoordinates, topicFrames } from '../data/topics/atlas';
 import { maritimeCoasts } from '../data/topics/maritimeGeography';
 import { coasts, rivers } from '../data/topics/geography';
 import { findLibraryItem } from '../data/shiji';
+import { expansionMapPhase } from '../data/eraExpansionMaps';
 import { statesFrames } from '../data/ancientAtlas';
 import { statesExpansionFrames } from '../data/zhouStatesAtlas';
 import { atlasSelection } from '../data/topics/atlasSelection';
@@ -36,6 +37,8 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
   const tang = unit.id === 'tang';
   const regional = tang || states || han || chu || unit.id === 'three' || division || song || empire || qing || modern;
   const phaseOf = (year: string) => {
+    const addition=expansionMapPhase(unit.id,year);
+    if(addition!==undefined)return addition;
     if (states || han || chu) {
       if(states){
         const extra=statesExpansionFrames.find(item=>item.frame.date===year);

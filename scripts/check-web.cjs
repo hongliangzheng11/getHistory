@@ -15,6 +15,9 @@ const { midTangSnapshots } = require('../src/data/suitang/midSnapshots.ts');
 const { earlyTangFrames } = require('../src/data/suitang/earlyAtlas.ts');
 const { earlyTangSnapshots } = require('../src/data/suitang/earlySnapshots.ts');
 const { chuFrames } = require('../src/data/chuAtlas.ts');
+const {UNITS}=require('../src/data/units.ts');
+const unitOf=id=>UNITS.find(u=>u.id===id);
+const summaryFor=id=>unitOf(id).stages.length+'个阶段 · '+unitOf(id).eventIds.length+'个事件';
 const { statesEntries, hanEntries, chuEntries } = require('../src/data/ancientEntries.ts');
 const { statesFrames, hanFrames } = require('../src/data/ancientAtlas.ts');
 const { PEOPLE } = require('../src/data/shiji.ts');
@@ -185,13 +188,13 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     };
     const back = async () => page.getByRole('button', { name: '返回', exact: true }).last().click();
     await go('unit?topic=modern');
-    await see(/5个阶段 · 17个事件 · 47位关联人物/);
+    await see(new RegExp(summaryFor('modern')));
     await capture('modern-home');
     await tap(/同年时局对照/);
     await button('时局年份 1937年').click();
     await see(/高校南迁/);
     await capture('modern-parallel-1937');
-    await tap(/重点事件精读 17/);
+    await tap(new RegExp('重点事件精读 '+unitOf('modern').eventIds.filter(id=>topicStudies[id.slice(6)]).length));
     const entries = [lateQingEntries.find(e => e.id === 'republic-start'), ...republicEntries];
     for (const entry of entries) {
       await page.getByText(entry.study.question, { exact: false }).first().click();
@@ -200,7 +203,7 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
         counts.guides++;
       if (entry.id === 'southwest-university') await capture('modern-university-reading');
       await back();
-      await see(/重点事件精读 17/);
+      await see(new RegExp('重点事件精读 '+unitOf('modern').eventIds.filter(id=>topicStudies[id.slice(6)]).length));
     }
     await go('unit?topic=modern&view=map');
     for (const frame of republicFrames) {
@@ -244,7 +247,7 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     ]) {
       await go('unit?topic=' + topic);
       // The topic UI may include leaders whose profile links cross stages.
-      await see(new RegExp(summary.slice(0,summary.indexOf(' · ', summary.indexOf(' · ')+3))));
+      await see(new RegExp(summaryFor(topic)));
       await capture(topic + '-home');
       await tap(/重点事件精读/);
       for (const entry of entries) {

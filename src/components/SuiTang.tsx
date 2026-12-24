@@ -1,3 +1,4 @@
+import { GranularityTag, GranularitySummary } from './Granularity';
 import { TopicNavigation, TopicToolbar } from './TopicNavigation';
 import { lateTangSnapshots } from '../data/suitang/lateSnapshots';
 import { warTangSnapshots } from '../data/suitang/warSnapshots';
@@ -55,6 +56,7 @@ export function StageList({ compact = false, start }: { compact?: boolean; start
   const [single, limit] = useState(expanded.length > 0);
   return (
     <View style={{ gap: 10 }}>
+      {!compact && <GranularitySummary ids={unit.eventIds} topic='tang'/>}
       {single && (
         <Pressable accessibilityRole="button" onPress={() => limit(false)} style={{ paddingVertical: 12 }}>
           <Text style={{ color: c.green }}>‹ 查看全部阶段</Text>
@@ -121,6 +123,7 @@ export function StageList({ compact = false, start }: { compact?: boolean; start
                           {e.date}
                           {recentItems.includes(e.id) ? '　✓ 已浏览' : ''}
                         </Text>
+                        <GranularityTag id={e.id}/>
                         <Text style={{ fontWeight: '600', fontSize: 16, lineHeight: 23, color: c.ink }}>
                           {e.title}　›
                         </Text>
@@ -149,6 +152,18 @@ export function StageList({ compact = false, start }: { compact?: boolean; start
             )}
           </View>
         );
+      })}
+      {!compact && !single && unit.eventIds.filter(id=>!sections.some(stage=>stage.ids.includes(id))).map(id=>{
+        const e=findLibraryItem(id);
+        if(e?.type!=='event')return null;
+        return <Link key={id} asChild href={toItem(id)}>
+          <Pressable style={{padding:14,borderRadius:12,backgroundColor:c.paper,gap:6}}>
+            <Text style={{color:c.muted,fontSize:12}}>深化研读 · {e.date}</Text>
+            <GranularityTag id={id}/>
+            <Text style={{color:c.ink,fontSize:16,fontWeight:'700'}}>{e.title}　›</Text>
+            <Text style={{color:c.muted,lineHeight:21}}>{e.summary}</Text>
+          </Pressable>
+        </Link>;
       })}
     </View>
   );

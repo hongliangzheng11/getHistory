@@ -1,3 +1,4 @@
+import { allEraSources } from './eraExpansion';
 import { warringStatesEntries, warringStatesPeople } from './warringStatesDeepening';
 import { westernZhouSources } from './westernZhouDeepening';
 import { supplementalSources } from './supplementalEvents';
@@ -44,6 +45,7 @@ export type HistorySource = { id: string; title: string; publisher: string; url:
 
 /** External sources are references for fact-checking. App copy is written independently. */
 export const HISTORY_SOURCES: HistorySource[] = [
+  ...allEraSources,
   ...westernZhouSources,
   ...supplementalSources,
   ...UNIT_SOURCES,

@@ -1,3 +1,4 @@
+import { allEraStudies } from '../eraExpansion';
 import { warringStatesStudies } from '../warringStatesDeepening';
 import { westernZhouStudies } from '../westernZhouDeepening';
 import { supplementalEntries } from '../supplementalEvents';
@@ -302,5 +303,6 @@ export const topicStudies: Record<string, Study> = Object.fromEntries(
     ...supplementalEntries.map(entry => [entry.id, entry.study]),
     ...Object.entries(westernZhouStudies),
     ...Object.entries(warringStatesStudies),
+    ...Object.entries(allEraStudies),
   ],
 );

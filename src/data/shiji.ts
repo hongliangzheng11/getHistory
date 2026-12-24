@@ -1,3 +1,4 @@
+import { allEraEvents, allEraPeople } from './eraExpansion';
 import { warringStatesEntries } from './warringStatesDeepening';
 import { westernZhouEvents, westernZhouPeople } from './westernZhouDeepening';
 import { supplementalEvents, supplementalPeople } from './supplementalEvents';
@@ -48,7 +49,15 @@ export type Person = {
     | '宗教人物'
     | '施印者'
     | '商人'
-    | '官员';
+    | '官员'
+    | '学者'
+    | '医学家'
+    | '科学家'
+    | '工匠'
+    | '教育家'
+    | '封君'
+    | '实业家'
+    | '艺术家';
   initial: string;
   color: string;
   summary: string;
@@ -1014,7 +1023,7 @@ const originalPeople = [...supplementalPeople, ...withDeepenedPeople(withSpringP
   withSuiTangPeople([...SHIJI_PEOPLE, ...EXTRA_PEOPLE, ...HISTORY_PEOPLE, ...PERIOD_PEOPLE]),
 ))];
 const personIndex=new Map(originalPeople.map(person=>[person.id,person]));
-for(const person of westernZhouPeople){
+for(const person of [...westernZhouPeople,...allEraPeople]){
   const old=personIndex.get(person.id);
   personIndex.set(person.id,old?{
     ...person,...old,
@@ -1032,6 +1041,7 @@ const originalEvents = withAncientEarlyEvents(withSpringEvents([
   ...INSERTIONS.filter((x) => !x.event.laterEraId).map((x) => x.event),
   ...laterEvents,
   ...supplementalEvents,
+  ...allEraEvents,
 ]));
 const eventIndex=new Map(originalEvents.map(event=>[event.id,event]));
 for(const event of westernZhouEvents){
@@ -1051,6 +1061,7 @@ export const TIMELINE_IDS = unique([
   ...supplementalEvents.map((event) => event.id),
   ...westernZhouEvents.map(event=>event.id),
   ...warringStatesEntries.map(entry=>'event-'+entry.id),
+  ...allEraEvents.map(event=>event.id),
 ]);
 const byDate = (a: string, b: string) => TIMELINE_IDS.indexOf(a) - TIMELINE_IDS.indexOf(b);
 
