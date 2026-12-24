@@ -1,7 +1,7 @@
 import { ProgressSummary, EventProgress } from '../../components/LearningProgress';
 import { uniqueEventIds, eventMemberships, periodMembershipCount, sharedEventIds } from '../../context/progress';
 import { granularityPeriods, historicalGranularity, type HistoricalGranularity } from '../../data/historicalGranularity';
-import { GranularityFilter, GranularityTag } from '../../components/Granularity';
+import { GranularityExplanation, GranularityFilter, GranularityTag } from '../../components/Granularity';
 import { periods } from '../../data/timelinePeriods';
 import { sections as tangStages } from '../../data/suitang/stages';
 import { springById } from '../../data/spring';
@@ -41,6 +41,7 @@ const springPeriods: [number, number, string][] = [
 ];
 function SpringTimeline({ events }: { events: Event[] }) {
   const c = useColors(),
+    { fontScale } = useApp(),
     [open, setOpen] = useState<number | null>(() => springPeriods.findIndex(([from,to]) => events.some(e=>{const y=springById.get(e.id)?.year;return y!==undefined && y<=from && y>=to;})));
   return (
     <>
@@ -51,19 +52,22 @@ function SpringTimeline({ events }: { events: Event[] }) {
         });
         if (!group.length) return null;
         return (
-          <View key={from} style={{ gap: 9 }}>
+          <View key={from} style={s.stageGroup}>
             <Pressable
               accessibilityRole="button"
+              testID="timeline-stage"
               accessibilityState={{ expanded: open === i }}
               onPress={() => setOpen(i === open ? null : i)}
-              style={{ padding: 14, gap: 6, borderRadius: 12, backgroundColor: c.greenSoft }}
+              style={[s.stageHeader, { backgroundColor: c.paperAlt, borderColor: open === i ? c.accent + '55' : c.line }]}
             >
-              <Text style={{ color: c.green, fontSize: 13 }}>
-                前{from}—前{to}年　·　{group.length} 件
-              </Text>
-              <Text style={{ fontWeight: '700', fontSize: 16, lineHeight: 24, color: c.ink }}>
-                {title}　{open === i ? '−' : '＋'}
-              </Text><ProgressSummary ids={group.map(e=>e.id)}/>
+              <View style={s.stageTitleLine}>
+                <View style={{ flex: 1, minWidth: 0, gap: 4 }}>
+                  <Text style={{ color: c.accent, fontSize: 12 * fontScale, lineHeight: 18 * fontScale }}>前{from}—前{to}年　·　{group.length} 件</Text>
+                  <Text style={{ fontWeight: '700', fontSize: 16 * fontScale, lineHeight: 23 * fontScale, color: c.ink }}>{title}</Text>
+                </View>
+                <Icon name={open === i ? 'up' : 'down'} size={17} color={c.accent} />
+              </View>
+              <ProgressSummary ids={group.map(e=>e.id)}/>
             </Pressable>
             {open === i && group.map((e) => <TimelineEvent key={e.id} event={e} />)}
           </View>
@@ -75,6 +79,7 @@ function SpringTimeline({ events }: { events: Event[] }) {
 }
 function OtherStudyTimeline({ events, periodId }: { events: Event[]; periodId: string }) {
   const c = useColors();
+  const { fontScale } = useApp();
   const unit = UNITS.find(u => u.eras.includes(periodId));
   const storyStages = unit?.stages ?? [];
   // Main chronology groups by ordered time ranges; thematic stages remain unchanged.
@@ -95,12 +100,17 @@ function OtherStudyTimeline({ events, periodId }: { events: Event[]; periodId: s
   const remaining = events.filter(event=>!covered.has(event.id));
   const [open, setOpen] = useState<number | null>(0);
   return <>
-    {groups.map((group,i)=><View key={group.title} style={{gap:9}}>
-      <Pressable accessibilityRole="button" accessibilityState={{expanded:open===i}}
-        onPress={()=>setOpen(open===i?null:i)} style={{padding:14,gap:6,borderRadius:12,backgroundColor:c.greenSoft}}>
-        <Text style={{color:c.green,fontSize:13}}>{group.events.length} 篇</Text>
-        <Text style={{fontWeight:'700',fontSize:16,lineHeight:24,color:c.ink}}>{group.title} {open===i?'−':'＋'}</Text>
-        <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>{group.note}</Text><ProgressSummary ids={group.events.map(e=>e.id)}/>
+    {groups.map((group,i)=><View key={group.title} style={s.stageGroup}>
+      <Pressable accessibilityRole="button" testID="timeline-stage" accessibilityState={{expanded:open===i}}
+        onPress={()=>setOpen(open===i?null:i)} style={[s.stageHeader,{backgroundColor:c.paperAlt,borderColor:open===i?c.accent+'55':c.line}]}>
+        <View style={s.stageTitleLine}>
+          <View style={{flex:1,minWidth:0,gap:4}}>
+            <Text style={{color:c.accent,fontSize:12*fontScale,lineHeight:18*fontScale}}>{group.events.length} 篇</Text>
+            <Text style={{fontWeight:'700',fontSize:16*fontScale,lineHeight:23*fontScale,color:c.ink}}>{group.title}</Text>
+          </View>
+          <Icon name={open===i?'up':'down'} size={17} color={c.accent}/>
+        </View>
+        <Text style={{color:c.muted,fontSize:12*fontScale,lineHeight:20*fontScale}}>{group.note}</Text><ProgressSummary ids={group.events.map(e=>e.id)}/>
       </Pressable>
       {open===i&&group.events.map(event=><TimelineEvent key={event.id} event={event}/>)}
     </View>)}
@@ -109,28 +119,31 @@ function OtherStudyTimeline({ events, periodId }: { events: Event[]; periodId: s
 }
 function TimelineEvent({ event }: { event: Event }) {
   const c = useColors();
-  const { readItems, positions, adjustedPositions } = useApp();
+  const { readItems, positions, adjustedPositions, fontScale } = useApp();
   const read = readItems.includes(event.id);
   const section = read ? undefined : positions[event.id];
   const status = read ? '已读' : section !== undefined ? '读到第 ' + (section + 1) + ' 节' : adjustedPositions.includes(event.id) ? '可继续 · 目录已更新' : null;
   return (
-    <View style={[s.entry, { borderColor: c.line }]}>
+    <View testID="timeline-event" style={[s.entry, { borderColor: c.line }]}>
       <Link asChild href={{ pathname: '/detail/[id]', params: { id: event.id, ...(section !== undefined ? { section: String(section) } : {}) } }}>
-        <Pressable style={{ flex: 1, paddingVertical: 15, gap: 5 }}>
-          <Text style={{ color: c.accent, fontSize: 13, fontWeight: '600' }}>{event.date}</Text>
+        <Pressable style={s.eventLink}>
+          <View style={s.eventMeta}>
+            <Text style={{ color: c.accent, fontSize: 14 * fontScale, lineHeight: 21 * fontScale, fontWeight: '700' }}>{event.date}</Text>
+            <GranularityTag id={event.id}/>
+          </View>
           {(status || historicalGranularity(event.id)) && <View style={{flexDirection:'row',flexWrap:'wrap',gap:6,alignItems:'center'}}>
-            <GranularityTag id={event.id}/><EventProgress id={event.id} showReading={!status}/>
-            {status && <Text style={{ color: c.green, fontSize: 12 }}>{status}</Text>}
+            <EventProgress id={event.id} showReading={!status}/>
+            {status && <Text style={{ color: c.green, fontSize: 12 * fontScale }}>{status}</Text>}
           </View>}
-          <Text style={[s.eventTitle, { color: c.ink }]}>{event.title}　›</Text>
-          {event.id === 'event-zhou-start' && <Text style={{color:c.green}}>与商末牧野之战为同一事件 · 周初视角</Text>}
-          {event.id === 'event-shang-start' && <Text style={{color:c.green}}>与夏末商汤代夏为同一事件 · 商初视角</Text>}
-          <Text style={[s.small, { color: c.muted }]}>{event.summary}</Text>
-          {(eventMemberships.get(event.id)?.length ?? 0)>1 && <Text style={{color:c.muted,fontSize:12}}>跨期关联 · {periods.filter(p=>eventMemberships.get(event.id)?.includes(p.id)).map(p=>p.name).join(' / ')}（同一篇）</Text>}
+          <Text style={[s.eventTitle, { color: c.ink, fontSize: 17 * fontScale, lineHeight: 25 * fontScale }]}>{event.title}　›</Text>
+          {event.id === 'event-zhou-start' && <Text style={{color:c.green,fontSize:12*fontScale,lineHeight:19*fontScale}}>与商末牧野之战为同一事件 · 周初视角</Text>}
+          {event.id === 'event-shang-start' && <Text style={{color:c.green,fontSize:12*fontScale,lineHeight:19*fontScale}}>与夏末商汤代夏为同一事件 · 商初视角</Text>}
+          <Text style={{color:c.ink,fontSize:14*fontScale,lineHeight:23*fontScale}}>{event.summary}</Text>
+          {(eventMemberships.get(event.id)?.length ?? 0)>1 && <Text style={{color:c.muted,fontSize:12*fontScale,lineHeight:19*fontScale}}>跨期关联 · {periods.filter(p=>eventMemberships.get(event.id)?.includes(p.id)).map(p=>p.name).join(' / ')}（同一篇）</Text>}
         </Pressable>
       </Link>
-      <View style={{ paddingTop: 6 }}>
-        <FavoriteButton id={event.id} size={18} />
+      <View style={s.eventBookmark}>
+        <FavoriteButton id={event.id} size={19} />
       </View>
     </View>
   );
@@ -139,7 +152,7 @@ function TimelineEvent({ event }: { event: Event }) {
 function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof periods)[number]; expanded: boolean; onToggle: () => void; onLayout: (event: LayoutChangeEvent) => void }) {
   const c = useColors();
   const accent = c.accent;
-  const { readItems } = useApp();
+  const { readItems, fontScale } = useApp();
   const countRead = period.events.filter(({ id }) => readItems.includes(id)).length;
   const readRatio = period.events.length ? countRead / period.events.length : 0;
   const startLabel = period.range.split("—")[0];
@@ -147,25 +160,25 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
   const [level, setLevel] = useState<HistoricalGranularity | 'all'>('all');
   const visibleEvents = categorized && level !== 'all' ? period.events.filter(e => historicalGranularity(e.id) === level) : period.events;
   return (
-    <View style={s.row} onLayout={onLayout}>
-      <View style={[s.rail, { borderColor: c.accent }]}>
-        <Text style={[s.railYear,{color:c.muted}]}>{startLabel}</Text>
-        <View style={[s.dot, { borderColor:c.background, backgroundColor:accent }]} />
+    <View testID={"timeline-period-"+period.id} style={s.row} onLayout={onLayout}>
+      <View style={[s.rail, { borderColor: c.accent }, expanded && s.railExpanded]}>
+        <Text style={[s.railYear,expanded && s.railYearExpanded,{color:c.muted}]}>{startLabel}</Text>
+        <View style={[s.dot, expanded && s.dotExpanded, { borderColor:c.background, backgroundColor:accent }]} />
       </View>
-      <View style={[s.period, { backgroundColor: c.paper, borderColor: expanded ? accent : c.line }]}>
+      <View style={[s.period, { backgroundColor: c.paper, borderColor: expanded ? accent + '66' : c.line }]}>
         <Pressable
           accessibilityRole="button"
           accessibilityLabel={period.name + (expanded ? ' 收起' : ' 展开')}
           accessibilityState={{ expanded }}
-          style={s.head}
+          style={[s.head, expanded && s.expandedHead]}
           onPress={onToggle}
         >
           <View style={{ flex: 1, minWidth:0, gap:3 }}>
-            <Text style={[s.periodTitle, { color: c.ink }]}>{period.name}</Text>
-            <Text style={{ fontSize: 12, color: accent, lineHeight:18 }}>{period.range.split('（')[0]}</Text>
+            <Text style={[s.periodTitle, { color: c.ink, fontSize: 20 * fontScale, lineHeight: 28 * fontScale }]}>{period.name}</Text>
+            <View style={s.dateLine}><Text style={{ fontSize: 12 * fontScale, color: accent, lineHeight:19 * fontScale, flexShrink:1 }}>{period.range.split('（')[0]}</Text>{expanded && <Text accessibilityLabel="时期说明在下方" style={{color:c.muted,fontSize:14,lineHeight:19}}>ⓘ</Text>}</View>
           </View>
           <View style={s.periodProgress}>
-            <Text style={{ fontSize:12,color:c.ink,textAlign:'right' }}>{countRead}/{period.events.length} 篇</Text>
+            <Text style={{ fontSize:12*fontScale,lineHeight:18*fontScale,color:c.ink,textAlign:'right' }}>{countRead}/{period.events.length} 篇</Text>
             <View style={[s.track,{backgroundColor:c.line}]}>
               <View style={[s.fill,{backgroundColor:c.accent,width:`${readRatio*100}%`}]}/>
             </View>
@@ -173,38 +186,18 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
           <Icon name={expanded ? 'up' : 'down'} size={17} color={accent} />
         </Pressable>
         {expanded && (
-          <View style={{ paddingBottom: 10 }}><Text style={{color:c.muted,fontSize:12,paddingTop:8}}>当前筛选 {visibleEvents.length} 篇 · 含 {visibleEvents.filter(e=>(eventMemberships.get(e.id)?.length ?? 0)>1).length} 篇跨期关联 · 学习进度</Text><ProgressSummary ids={visibleEvents.map(e=>e.id)} />
+          <View style={s.expandedBody}>
             {UNITS.filter((u) => u.eras.includes(period.id)).map((u) => (
               <Link key={u.id} href={unitHref(u.id)} asChild>
-                <Pressable
-                  style={{
-                    borderRadius: 10,
-                    backgroundColor: c.greenSoft,
-                    marginVertical: 4,
-                    padding: 13,
-                    gap: 6,
-                  }}
-                >
-                  <Text style={{ fontSize: 15, fontWeight: '700', color: c.green }}>专题 · {u.title}　→</Text>
-                  <Text style={{ fontSize: 13, color: c.muted, lineHeight: 20 }}>{u.question}</Text>
+                <Pressable style={StyleSheet.flatten([s.topicEntry, { backgroundColor: c.paperAlt }])}>
+                  <View style={{flex:1,minWidth:0,gap:4}}>
+                    <Text style={{ fontSize: 14 * fontScale, lineHeight: 21 * fontScale, fontWeight: '700', color: c.ink }}>专题 · {u.title}</Text>
+                    <Text style={{ fontSize: 13 * fontScale, color: c.muted, lineHeight: 20 * fontScale }}>{u.question}</Text>
+                  </View>
+                  <Icon name="arrow" size={17} color={c.muted}/>
                 </Pressable>
               </Link>
             ))}
-            <View style={[s.note, { backgroundColor: c.paperAlt }]}>
-              <Text style={[s.small, { color: c.ink }]}>{period.note}</Text>
-              {'confidence' in period && (
-                <Text style={[s.small, { color: accent }]}>{period.confidence}</Text>
-              )}
-              {'regimes' in period &&
-                period.regimes.map((r) => (
-                  <View key={r.name}>
-                    <Text style={[s.small, { color: c.green, fontWeight: '700' }]}>
-                      {r.name}　{r.range}
-                    </Text>
-                    {!!r.note && <Text style={[s.small, { color: c.muted }]}>{r.note}</Text>}
-                  </View>
-                ))}
-            </View>
             {period.id === 'three-kingdoms' && (
               <Link
                 style={StyleSheet.flatten([s.link, { color: c.accent }])}
@@ -232,16 +225,38 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
               <View style={s.note}>
                 <Text style={{ color: c.ink, fontWeight: '700' }}>战国七雄 · 秦并六国</Text>
                 {WARRING_STATES.map((w) => (
-                  <Text style={[s.small, { color: c.muted }]} key={w.name}>
+                  <Text style={[s.small, { color: c.muted, fontSize:13*fontScale,lineHeight:22*fontScale }]} key={w.name}>
                     {w.date}　{w.name}　{w.note}
                   </Text>
                 ))}
               </View>
             )}
+            {visibleEvents.length === 0 && <View style={[s.emptyFilter,{borderColor:c.line}]}><Text style={{color:c.muted,fontSize:14*fontScale,lineHeight:22*fontScale}}>当前筛选暂无条目，可切换其他分类。</Text></View>}
+            <View style={[s.periodDetails,{borderColor:c.line}]}>
+              <Text style={{fontFamily:serif,color:c.ink,fontSize:16*fontScale,lineHeight:23*fontScale,fontWeight:'700'}}>时期说明与学习进度</Text>
+              <Text style={{color:c.muted,fontSize:12*fontScale,lineHeight:20*fontScale}}>当前筛选 {visibleEvents.length} 篇 · 含 {visibleEvents.filter(e=>(eventMemberships.get(e.id)?.length ?? 0)>1).length} 篇跨期关联 · 学习进度</Text>
+              <ProgressSummary ids={visibleEvents.map(e=>e.id)} />
+              {categorized && <GranularityExplanation ids={period.events.map(e=>e.id)} />}
+              <View style={[s.note, { backgroundColor: c.paperAlt }]}>
+              <Text style={[s.small, { color: c.ink, fontSize:13*fontScale,lineHeight:22*fontScale }]}>{period.note}</Text>
+              {'confidence' in period && (
+                <Text style={[s.small, { color: accent, fontSize:13*fontScale,lineHeight:22*fontScale }]}>{period.confidence}</Text>
+              )}
+              {'regimes' in period &&
+                period.regimes.map((r) => (
+                  <View key={r.name}>
+                    <Text style={[s.small, { color: c.green, fontWeight: '700', fontSize:13*fontScale,lineHeight:22*fontScale }]}>
+                      {r.name}　{r.range}
+                    </Text>
+                    {!!r.note && <Text style={[s.small, { color: c.muted, fontSize:13*fontScale,lineHeight:22*fontScale }]}>{r.note}</Text>}
+                  </View>
+                ))}
+            </View>
+            </View>
             <Pressable
               accessibilityRole="button"
               onPress={onToggle}
-              style={{ padding: 12, alignItems: 'center' }}
+              style={[s.collapsePeriod,{borderColor:c.line}]}
             >
               <Text style={{ color: accent }}>收起本期 ↑</Text>
             </Pressable>
@@ -409,19 +424,35 @@ const s = StyleSheet.create({
   readGauge:{flexDirection:'row',alignItems:'center',justifyContent:'center',gap:3,flexShrink:0},
   eraFilter:{minHeight:44,justifyContent:'center',paddingHorizontal:12,borderRadius:24,marginVertical:1},
   studySummary:{borderWidth:StyleSheet.hairlineWidth,borderRadius:12,paddingHorizontal:12,paddingTop:10,paddingBottom:3,gap:5,marginTop:12},
-  row:{flexDirection:'row',alignItems:'stretch',gap:13},
-  rail:{borderRightWidth:1,width:49,position:'relative',paddingRight:6,paddingTop:18,justifyContent:'flex-start'},
-  railYear:{fontSize:10,lineHeight:14,textAlign:'right'},
+  row:{flexDirection:'row',alignItems:'stretch',gap:10},
+  rail:{borderRightWidth:1,width:39,position:'relative',paddingRight:5,paddingTop:19,justifyContent:'flex-start'},
+  railExpanded:{paddingTop:29},
+  railYear:{position:'absolute',right:6,top:19,width:51,fontSize:10,lineHeight:14,textAlign:'right'},
+  railYearExpanded:{top:29},
   dot:{width:10,height:10,borderRadius:5,borderWidth:1.5,position:'absolute',right:-5,top:23},
-  period:{flex:1,minWidth:0,paddingHorizontal:11,borderWidth:1,borderRadius:11,marginBottom:9},
-  head:{flexDirection:'row',alignItems:'center',gap:8,minHeight:57,paddingVertical:9},
+  dotExpanded:{top:33},
+  period:{flex:1,minWidth:0,paddingHorizontal:12,borderWidth:1,borderRadius:13,marginBottom:11},
+  head:{flexDirection:'row',alignItems:'center',gap:7,minHeight:63,paddingVertical:10},
+  expandedHead:{minHeight:78,paddingTop:14,paddingBottom:17},
+  dateLine:{flexDirection:'row',flexWrap:'wrap',alignItems:'center',gap:4},
   periodTitle:{fontFamily:serif,fontSize:17,lineHeight:23,fontWeight:'700',letterSpacing:0.2},
-  periodProgress:{minWidth:44,maxWidth:73,flexShrink:1,gap:5},
+  periodProgress:{minWidth:44,maxWidth:86,flexShrink:1,gap:5},
   track:{height:4,borderRadius:4,overflow:'hidden',width:'100%'},
   fill:{height:'100%',borderRadius:4},
-  eventTitle:{fontSize:16,fontWeight:'700',lineHeight:24},
+  expandedBody:{paddingBottom:7},
+  topicEntry:{minHeight:58,borderRadius:10,paddingHorizontal:12,paddingVertical:12,flexDirection:'row',alignItems:'center',gap:10,marginBottom:9},
+  stageGroup:{marginTop:10,gap:2},
+  stageHeader:{padding:12,gap:6,borderWidth:StyleSheet.hairlineWidth,borderRadius:10,minHeight:44},
+  stageTitleLine:{flexDirection:'row',alignItems:'center',gap:8},
+  eventTitle:{fontSize:17,fontWeight:'700',lineHeight:25},
   small:{fontSize:13,lineHeight:22},
-  note:{padding:12,borderRadius:10,gap:7,marginBottom:12},
-  entry:{borderTopWidth:1,flexDirection:'row',alignItems:'flex-start',marginRight:-6},
+  note:{padding:11,borderRadius:9,gap:7,marginBottom:7},
+  entry:{position:'relative',borderTopWidth:StyleSheet.hairlineWidth},
+  eventLink:{paddingVertical:15,gap:7,minHeight:44},
+  eventMeta:{flexDirection:'row',flexWrap:'wrap',alignItems:'center',minHeight:26,gap:7,marginRight:43},
+  eventBookmark:{position:'absolute',right:-4,top:7},
+  periodDetails:{borderTopWidth:StyleSheet.hairlineWidth,paddingTop:15,marginTop:5,gap:8},
+  emptyFilter:{minHeight:70,borderTopWidth:StyleSheet.hairlineWidth,justifyContent:'center'},
+  collapsePeriod:{minHeight:44,padding:12,alignItems:'center',borderTopWidth:StyleSheet.hairlineWidth},
   link:{fontSize:13,lineHeight:21,paddingVertical:10,fontWeight:'600'},
 });
