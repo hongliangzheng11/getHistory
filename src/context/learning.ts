@@ -7,6 +7,9 @@ export const STORAGE_KEY = 'visual-shiji.learning-state.v2';
 export const LEGACY_KEY = 'visual-shiji.learning-state.v1';
 export const ROUND_SIZE = 3;
 const INTERVALS = [1, 3, 7, 14, 30];
+// Defensive limits for corrupted or imported local records. A billion answers is far beyond normal lifetime use.
+export const MAX_QUIZ_ATTEMPTS = 1_000_000_000;
+export const MAX_CALENDAR_DAY = 2_932_896; // 9999-12-31 UTC
 
 type Result = {
   attempts: number;
@@ -141,6 +144,7 @@ export function dayLabel(day: number, today: number) {
   if (day === today) return '今天';
   if (day === today + 1) return '明天';
   if (day === today - 1) return '昨天';
+  if (!Number.isSafeInteger(day) || day < 0 || day > MAX_CALENDAR_DAY) return "日期异常";
   const d = new Date(day * 86400000);
   return d.getUTCMonth() + 1 + '月' + d.getUTCDate() + '日';
 }
@@ -162,8 +166,8 @@ export function recordAnswer(
       : Math.min((previous?.stage ?? 0) + 1, INTERVALS.length);
   const due = correct && early ? previous.due : day + (INTERVALS[stage - 1] ?? 1);
   const result: Result = {
-    attempts: (previous?.attempts ?? 0) + 1,
-    correct: (previous?.correct ?? 0) + Number(correct),
+    attempts: Math.min(MAX_QUIZ_ATTEMPTS, (previous?.attempts ?? 0) + 1),
+    correct: Math.min(MAX_QUIZ_ATTEMPTS, (previous?.correct ?? 0) + Number(correct)),
     lastCorrect: correct,
     stage,
     day,

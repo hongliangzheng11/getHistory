@@ -34,6 +34,12 @@ const {lookup}=require('../src/data/search.ts');
   assert.ok(index('song-liao-xia-jin','event-me-song-jiaozi')<index('song-liao-xia-jin','event-yashan'));
   assert.equal(chronologicalPath.length,470);
   assert.equal(new Set(chronologicalPath.map(x=>x.event.id)).size,470);
+  const pathIndex=id=>chronologicalPath.findIndex(x=>x.event.id===id);
+  assert.ok(pathIndex('event-me-liao-administration')<pathIndex('event-song-founding'),'Liao before Song');
+  for(let i=1;i<chronologicalPath.length;i++){
+    const a=chronologicalPath[i-1].event,b=chronologicalPath[i].event;
+    assert.ok(historicalTime(a).sortKey<=historicalTime(b).sortKey,a.id+' > '+b.id);
+  }
   for(const [i,x] of chronologicalPath.entries()){
     const n=chronologyNeighbors(x.event.id);assert.ok(n);
     if(n.previous){assert.equal(historicalGranularity(n.previous.id),'major');assert.ok(chronologicalPath.findIndex(c=>c.event.id===n.previous.id)<i);}

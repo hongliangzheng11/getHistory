@@ -3,7 +3,7 @@ import { periods } from './timelinePeriods';
 import { eventContractById } from './eventContract';
 
 export const chronologicalPath = periods.flatMap(period =>
-  period.events.filter(event => eventContractById.get(event.id)?.primaryPeriodId === period.id).map(event => ({event, periodId:period.id, periodName:period.name})));
+  period.events.filter(event => eventContractById.get(event.id)?.primaryPeriodId === period.id).map(event => ({event, periodId:period.id, periodName:period.name}))).sort((a,b)=>(eventContractById.get(a.event.id)?.time.sortKey??0)-(eventContractById.get(b.event.id)?.time.sortKey??0));
 const indexes = new Map(chronologicalPath.map((entry,index)=>[entry.event.id,index]));
 export function chronologyNeighbors(id:string) {
   const index=indexes.get(id);

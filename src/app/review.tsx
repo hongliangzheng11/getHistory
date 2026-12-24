@@ -33,21 +33,21 @@ function SourceLink({ question }: { question: QuizQuestion }) {
           onPress={() => router.push({ pathname: '/detail/[id]', params: { id: event.id, ...(answerSection >= 0 ? { section: String(answerSection) } : {}) } })}
           style={s.source}
         >
-          <Text style={[s.sourceText, { color: colors.green }]}>回看事件 · {event.title}　›</Text>
+          <Text style={[s.sourceText, { color: colors.green }]}>回看事件{answerSection>=0?" · 定位小节":"全文"} · {event.title}　›</Text>
         </Pressable>
         {question.sourceEventIds?.filter(id => id !== event.id).map(id => {
           const source = findLibraryItem(id);
           return source?.type === 'event' ? (
             <Pressable key={id} accessibilityRole="link" style={s.source}
               onPress={() => router.push({ pathname: '/detail/[id]', params: { id } })}>
-              <Text style={[s.sourceText, { color: colors.green }]}>回看事件 · {source.title}　›</Text>
+              <Text style={[s.sourceText, { color: colors.green }]}>回看事件全文 · {source.title}　›</Text>
             </Pressable>
           ) : null;
         })}
       </>
     );
   }
-  const block = chapter.classicalBlocks.findIndex((part) => part.text.includes(question.anchor));
+  const block = question.anchor ? chapter.classicalBlocks.findIndex((part) => part.text.includes(question.anchor)) : -1;
   const params =
     block === -1 ? { id: chapter.id } : { id: chapter.id, block: String(block), q: question.anchor };
   return (
@@ -56,7 +56,7 @@ function SourceLink({ question }: { question: QuizQuestion }) {
       onPress={() => router.push({ pathname: '/detail/[id]', params })}
       style={s.source}
     >
-      <Text style={[s.sourceText, { color: colors.green }]}>查看《{chapter.title}》原文　›</Text>
+      <Text style={[s.sourceText, { color: colors.green }]}>查看《{chapter.title}》{block>=0?"定位原文":"全文"}　›</Text>
     </Pressable>
   );
 }

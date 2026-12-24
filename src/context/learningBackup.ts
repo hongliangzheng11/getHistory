@@ -1,4 +1,4 @@
-import { parseState, type LearningState } from './learning';
+import { parseState, MAX_QUIZ_ATTEMPTS, MAX_CALENDAR_DAY, type LearningState } from './learning';
 
 export const BACKUP_FORMAT = 'guanshi-learning-backup';
 export const BACKUP_VERSION = 1;
@@ -15,6 +15,8 @@ const own = (obj: object, key: string) => Object.prototype.hasOwnProperty.call(o
 const validId = (id: unknown): id is string => typeof id === 'string' && id.length > 0 && id.length <= 200 && id === id.trim() && !unsafeKeys.has(id) && !own(Object.prototype,id) && !/[\u0000-\u001f\u007f]/.test(id);
 const isRecord = (v: unknown): v is RecordValue => !!v && typeof v === 'object' && !Array.isArray(v);
 const count = (v: unknown): v is number => typeof v === 'number' && Number.isSafeInteger(v) && v >= 0;
+const calendarDay = (v: unknown): v is number => count(v) && v <= MAX_CALENDAR_DAY;
+const quizCount = (v: unknown): v is number => count(v) && v <= MAX_QUIZ_ATTEMPTS;
 const exact = (v: RecordValue, keys: string[]) => Object.keys(v).length === keys.length && keys.every(k => own(v, k));
 const validMap = (v: unknown, check: (value: unknown) => boolean) => isRecord(v) && Object.keys(v).length <= 20000 && Object.entries(v).every(([k,x]) => validId(k) && check(x));
 function invalid(): never { throw new Error('备份格式无效或版本不受支持，原记录未修改。'); }
@@ -30,12 +32,12 @@ function validateState(value: unknown): LearningState {
   if (!validMap(value.quiz, q => {
     if (!isRecord(q) || !exact(q,quizKeys)) return false;
     const { attempts,correct,lastCorrect,stage,day,due } = q;
-    return count(attempts) && attempts > 0 && count(correct) && correct <= attempts && typeof lastCorrect === 'boolean' &&
+    return quizCount(attempts) && attempts > 0 && quizCount(correct) && correct <= attempts && typeof lastCorrect === 'boolean' &&
       (!lastCorrect || correct > 0) && count(stage) && stage <= 5 && (lastCorrect ? stage > 0 : stage === 0) &&
-      count(day) && count(due) && due > day;
+      calendarDay(day) && calendarDay(due) && due > day;
   })) invalid();
   const round = value.lastRound;
-  if (round !== null && (!isRecord(round) || !exact(round,roundKeys) || !count(round.day) || !count(round.score) || !count(round.total) || round.total === 0 || round.score > round.total)) invalid();
+  if (round !== null && (!isRecord(round) || !exact(round,roundKeys) || !calendarDay(round.day) || !quizCount(round.score) || !quizCount(round.total) || round.total === 0 || round.score > round.total)) invalid();
   // The same persisted learning-state parser used by the rest of the app.
   return parseState(JSON.stringify(value));
 }
@@ -103,7 +105,9 @@ export function restoreState(current: LearningState, imported: LearningBackup, m
   const source = parseLearningBackup(JSON.stringify(imported)).state;
   const next = mode === 'replace' ? source : mergeLearningState(current,source);
   // Validate merged result too before any persistence.
-  return validateState(next);
+  const validated = validateState(next);
+  serializeLearningBackup(validated);
+  return validated;
 }
 
 export function backupFilename(now = new Date()) {

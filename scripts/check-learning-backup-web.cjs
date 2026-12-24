@@ -47,6 +47,10 @@ const envelope={format:'guanshi-learning-backup',version:1,exportedAt:'2026-11-0
     await see(/备份格式无效/);
     assert.equal(await raw(),before);
     assert.equal(await page.evaluate(k=>localStorage.getItem(k),undoKey),null);
+    // Extreme attempt/due values must be rejected before preview.
+    await choose({...envelope,state:{...imported,quiz:{ziying:{...imported.quiz.ziying,attempts:Number.MAX_SAFE_INTEGER,due:Number.MAX_SAFE_INTEGER}}}});
+    await see(/备份格式无效/);assert.equal(await raw(),before);
+    assert.equal(await page.evaluate(k=>localStorage.getItem(k),undoKey),null);
     // Valid preview and explicit cancel.
     await choose(envelope);
     await see('导入预览 · 尚未修改记录');
@@ -79,6 +83,18 @@ const envelope={format:'guanshi-learning-backup',version:1,exportedAt:'2026-11-0
     await see(/学习记录已替换并成功保存/);
     assert.deepEqual(await state(),merged);
     await load();assert.deepEqual(await state(),merged);
+    // Two valid files can exceed the 2MiB ceiling together. Reject before any write.
+    const largeA={...blank,favorites:Array.from({length:7000},(_,i)=>'old-'+i+'-'+ '甲'.repeat(60))};
+    const largeB={...blank,favorites:Array.from({length:7000},(_,i)=>'new-'+i+'-'+ '乙'.repeat(60))};
+    await page.evaluate(({key,largeA})=>localStorage.setItem(key,JSON.stringify(largeA)),{key,largeA});await load();
+    const largeBefore=await raw(),priorRollback=await page.evaluate(k=>localStorage.getItem(k),undoKey);
+    await choose({...envelope,state:largeB});
+    await see('导入预览 · 尚未修改记录');await see(/超过 2 MiB 上限/);
+    assert.ok(await button('确认合并学习记录').isDisabled());
+    assert.equal(await raw(),largeBefore);
+    assert.equal(await page.evaluate(k=>localStorage.getItem(k),undoKey),priorRollback);
+    await button('取消导入').click();await see(/已取消导入/);
+    await page.evaluate(({key,merged})=>localStorage.setItem(key,JSON.stringify(merged)),{key,merged});await load();
     // Simulate failed durable write in a synthetic browser session: no changes.
     await page.evaluate(k=>{const original=Storage.prototype.setItem;Storage.prototype.setItem=function(id,value){if(id===k)throw new Error('synthetic quota');return original.call(this,id,value);};},key);
     await choose(envelope);

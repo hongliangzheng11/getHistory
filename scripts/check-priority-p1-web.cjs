@@ -23,6 +23,11 @@ const base=process.env.GUANSHI_WEB_URL||'http://localhost:8092';
  await onward.waitFor();assert.match(await onward.getAttribute('href'),/event-eastward-move/);
  await onward.click();await page.waitForURL(/event-eastward-move/);
  await page.getByRole('link',{name:/上一重大节点/}).waitFor();
+ // Concurrent polities have their own period membership but not a reversed global path.
+ await ready('/detail/event-me-wuyue');
+ const liao=page.getByRole('link',{name:/下一重大节点/});await liao.waitFor();
+ assert.match(await liao.getAttribute('href'),/event-me-liao-administration/);
+ await liao.click();await page.waitForURL(/event-me-liao-administration/);
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
  // No external HTTP/S navigation. Metro development websocket is not an app external request.
  assert.equal(external,0);await context.close();
