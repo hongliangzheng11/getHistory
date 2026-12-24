@@ -1,0 +1,16 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const ts = require('typescript');
+require.extensions['.ts'] = (m,f) => m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:1,esModuleInterop:true}}).outputText,f);
+const { springEntries } = require('../src/data/spring/index.ts');
+const { springGranularityById, springGranularityMeta, getSpringGranularity } = require('../src/data/spring/granularity.ts');
+assert.equal(new Set(springEntries.map(e=>e.id)).size,107);
+assert.deepEqual(Object.keys(springGranularityById).sort(),springEntries.map(e=>e.id).sort());
+const count=entries=>entries.reduce((n,e)=>{const level=getSpringGranularity(e.id);assert.ok(Object.hasOwn(springGranularityMeta,level),e.id);n[level]++;return n;},{major:0,event:0,reading:0});
+assert.deepEqual(count(springEntries),{major:33,event:56,reading:18});
+assert.deepEqual(count(springEntries.filter(e=>e.year>=476)),{major:28,event:56,reading:17});
+assert.deepEqual(count(springEntries.filter(e=>e.year<476)),{major:5,event:0,reading:1});
+assert.deepEqual(springEntries.filter(e=>e.year<476).map(e=>e.id).sort(),['event-wu-yue','event-sp-fanli','event-sp-jinyang','event-three-jins','event-sp-jinf','event-sp-tian'].sort());
+assert.equal(getSpringGranularity('nonexistent'),undefined);
+assert.equal(getSpringGranularity('toString'),undefined);
+console.log('Spring granularity verified: timeline 101 (28/56/17); transitions 6 (5/0/1); topic 107 (33/56/18).');

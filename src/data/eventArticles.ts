@@ -1,3 +1,5 @@
+import { warringStatesArticles } from './warringStatesDeepening';
+import { westernZhouArticles } from './westernZhouDeepening';
 import { supplementalEntries } from './supplementalEvents';
 import { springDetailEntries } from './spring/detailArticles';
 import { tangDetailEntries } from './suitang/details';
@@ -36,4 +38,12 @@ export const eventArticles: Record<string, EventArticle> = {
   ...Object.fromEntries(springDetailEntries.map(entry => [entry.id, entry.article])),
   ...Object.fromEntries(tangDetailEntries.map(entry => [entry.id, entry.article])),
   ...Object.fromEntries(supplementalEntries.map(entry => [entry.id, entry.article])),
+  ...westernZhouArticles,
+  ...warringStatesArticles,
 };
+
+// The legacy overview IDs stay intact; split nodes are optional onward reading.
+for(const [parent,children] of Object.entries({'qi-wei-wars':[['桂陵之战','event-ws-guiling'],['马陵之战','event-ws-maling']], 'yan-qi-war':[['五国伐齐','event-ws-yan-qi-invasion'],['田单复齐','event-ws-tian-dan-restores']]})){
+  const a=eventArticles[parent];
+  eventArticles[parent]={...a,next:[...a.next,...children as [string,string][]]};
+}

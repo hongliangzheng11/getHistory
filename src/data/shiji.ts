@@ -1,3 +1,5 @@
+import { warringStatesEntries } from './warringStatesDeepening';
+import { westernZhouEvents, westernZhouPeople } from './westernZhouDeepening';
 import { supplementalEvents, supplementalPeople } from './supplementalEvents';
 import { bookPassages } from './bookPassages';
 import { chronologicalEvents } from './eventYears';
@@ -1008,11 +1010,22 @@ const periods = [
   ['秦末—汉初', 'hanxin xiaohe luhou liubang xiangyu zhangliang fanzeng xiangbo'],
   ['西汉', 'wendi jingdi wudi zhangqian simaqian'],
 ];
-const people = [...supplementalPeople, ...withDeepenedPeople(withSpringPeople(
+const originalPeople = [...supplementalPeople, ...withDeepenedPeople(withSpringPeople(
   withSuiTangPeople([...SHIJI_PEOPLE, ...EXTRA_PEOPLE, ...HISTORY_PEOPLE, ...PERIOD_PEOPLE]),
 ))];
+const personIndex=new Map(originalPeople.map(person=>[person.id,person]));
+for(const person of westernZhouPeople){
+  const old=personIndex.get(person.id);
+  personIndex.set(person.id,old?{
+    ...person,...old,
+    eventIds:[...new Set([...old.eventIds,...person.eventIds])],
+    chapterIds:[...new Set([...old.chapterIds,...person.chapterIds])],
+    sourceIds:[...new Set([...(old.sourceIds??[]),...(person.sourceIds??[])])],
+  }:person);
+}
+const people=[...personIndex.values()];
 const laterEvents = withDeepenedEvents(withSuiTang(withLaterEvents(HISTORY_EVENTS)));
-const events = withAncientEarlyEvents(withSpringEvents([
+const originalEvents = withAncientEarlyEvents(withSpringEvents([
   ...SHIJI_EVENTS,
   ...TIMELINE_EVENTS,
   ...EPISODES,
@@ -1020,12 +1033,25 @@ const events = withAncientEarlyEvents(withSpringEvents([
   ...laterEvents,
   ...supplementalEvents,
 ]));
+const eventIndex=new Map(originalEvents.map(event=>[event.id,event]));
+for(const event of westernZhouEvents){
+  const old=eventIndex.get(event.id);
+  eventIndex.set(event.id,old?{
+    ...old,...event,marker:old.marker,
+    personIds:[...new Set([...old.personIds,...event.personIds])],
+    chapterIds:[...new Set([...old.chapterIds,...event.chapterIds])],
+    sourceIds:[...new Set([...(old.sourceIds??[]),...(event.sourceIds??[])])],
+  }:event);
+}
+const events=[...eventIndex.values()];
 const unique = (ids: string[]) => [...new Set(ids)];
-export const TIMELINE_IDS = [
+export const TIMELINE_IDS = unique([
   ...ERAS_WITH_STORIES.flatMap((era) => era.milestones.map((m) => m.eventId ?? 'event-' + m.id)),
   ...laterEvents.map((event) => event.id),
   ...supplementalEvents.map((event) => event.id),
-];
+  ...westernZhouEvents.map(event=>event.id),
+  ...warringStatesEntries.map(entry=>'event-'+entry.id),
+]);
 const byDate = (a: string, b: string) => TIMELINE_IDS.indexOf(a) - TIMELINE_IDS.indexOf(b);
 
 // Merge all declarations once. A passage is linked only to its explicit subjects.

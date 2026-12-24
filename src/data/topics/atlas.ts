@@ -4,6 +4,7 @@ import { midTangFrames } from '../suitang/midAtlas';
 import { earlyTangFrames } from '../suitang/earlyAtlas';
 import { chuCoordinates, chuFrames } from '../chuAtlas';
 import { statesCoordinates, statesFrames, hanCoordinates, hanFrames } from '../ancientAtlas';
+import { zhouExpansionCoordinates, zhouExpansionFrames, statesExpansionCoordinates, statesExpansionFrames } from '../zhouStatesAtlas';
 import { republicCoordinates, republicFrames } from '../republicAtlas';
 import { lateQingCoordinates, lateQingFrames } from '../lateQingAtlas';
 import { empireCoordinates, empireFrames } from '../empireAtlas';
@@ -12,6 +13,7 @@ import { empireCoordinates, empireFrames } from '../empireAtlas';
 export const topicCoordinates: Record<string, Record<string, [number, number]>> = {
   tang: lateTangCoordinates,
   origins: {
+    ...zhouExpansionCoordinates,
     殷: [114.35, 36.1],
     牧野: [113.9, 35.3],
     鲁: [116.99, 35.59],
@@ -120,7 +122,7 @@ export const topicCoordinates: Record<string, Record<string, [number, number]>> 
     曲阜: [116.99, 35.59],
     会稽: [120.58, 30],
   },
-  states: statesCoordinates,
+  states: { ...statesCoordinates, ...statesExpansionCoordinates },
   chu: chuCoordinates,
   han: hanCoordinates,
   three: {
@@ -242,6 +244,7 @@ export const topicFrames: Record<string, TopicFrame[]> = {
         ['鲁', 'zhou-gong'],
       ],
     },
+    ...zhouExpansionFrames,
     {
       date: '前771年',
       title: '西周王室危机',
@@ -488,7 +491,7 @@ export const topicFrames: Record<string, TopicFrame[]> = {
       ],
     },
   ],
-  states: statesFrames,
+  states: statesFrames.flatMap((frame,i)=>[frame,...statesExpansionFrames.filter(item=>item.after===i).map(item=>item.frame)]),
   chu: chuFrames,
   han: hanFrames,
   three: [

@@ -1,3 +1,5 @@
+import { warringStatesEntries, warringStatesPeople } from './warringStatesDeepening';
+import { westernZhouSources } from './westernZhouDeepening';
 import { supplementalSources } from './supplementalEvents';
 import { tangDetailsById } from './suitang/details';
 import { midTangPeople } from './suitang/midPeople';
@@ -42,6 +44,7 @@ export type HistorySource = { id: string; title: string; publisher: string; url:
 
 /** External sources are references for fact-checking. App copy is written independently. */
 export const HISTORY_SOURCES: HistorySource[] = [
+  ...westernZhouSources,
   ...supplementalSources,
   ...UNIT_SOURCES,
   ...TOPIC_SOURCES,
@@ -1787,7 +1790,7 @@ export function withDeepenedEvents(base: Event[]): Event[] {
 
 export function withDeepenedPeople(base: Person[]): Person[] {
   const people = new Map(base.map(item => [item.id, item]));
-  for (const profile of [...ancientPeople, ...chuPeople, ...earlySuiTangPeople, ...midTangPeople, ...warPeople, ...lateTangPeople, ...songPeople, ...empirePeople, ...lateQingPeople, ...republicPeople]) {
+  for (const profile of [...ancientPeople, ...warringStatesPeople, ...chuPeople, ...earlySuiTangPeople, ...midTangPeople, ...warPeople, ...lateTangPeople, ...songPeople, ...empirePeople, ...lateQingPeople, ...republicPeople]) {
     const record = person(profile.id, profile.name, profile.role, profile.era ?? '北宋', profile.summary,
       profile.biography, profile.events, profile.aliases, profile.courtesy);
     const old = people.get(record.id);
@@ -1806,14 +1809,14 @@ export function withDeepenedPeople(base: Person[]): Person[] {
 
 export function withAncientEarlyEvents(base: Event[]): Event[] {
   const events = new Map(base.map(item => [item.id, item]));
-  for (const entry of ancientEntries.filter(item => item.period !== 'han-after-shiji')) {
+  for (const entry of [...ancientEntries, ...warringStatesEntries].filter(item => item.period !== 'han-after-shiji')) {
     const old = events.get('event-' + entry.id);
     const record = event(entry.id, entry.period, entry.date, entry.era, entry.title, entry.summary,
       entry.background, entry.course, entry.outcome, entry.people, entry.article.sources.map(sourceId), entry.confidence);
     events.set(record.id, {
       ...old,
       ...record,
-      laterEraId: undefined,
+      laterEraId: entry.id.startsWith('ws-') ? 'warring-states' : undefined,
       marker: old?.marker ?? record.marker,
       dateConfidence: entry.confidence ?? old?.dateConfidence,
       readingNote: entry.study.question,

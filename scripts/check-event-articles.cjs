@@ -23,7 +23,11 @@ const { topicStudies } = require('../src/data/topics/studies.ts');
 const { topicFrames } = require('../src/data/topics/atlas.ts');
 for (const [id, entries] of [['states', statesEntries], ['han', hanEntries], ['chu', chuEntries]]) {
   const unit = UNITS.find(unit => unit.id === id);
-  assert.deepEqual(unit.eventIds.filter(id => id !== 'event-zhaojun-heqin'), entries.map(entry => 'event-' + entry.id));
+  const legacyIds=entries.map(entry=>'event-'+entry.id);
+  if(id==='states') {
+    const ids=unit.eventIds.filter(key=>!key.startsWith('event-ws-'));
+    assert.deepEqual([...ids].sort(),[...legacyIds].sort());
+  } else assert.deepEqual(unit.eventIds.filter(id => id !== 'event-zhaojun-heqin'), legacyIds);
   const mapped = new Set(topicFrames[id].flatMap(frame => frame.spots.map(spot => spot[1])));
   for (const entry of entries) {
     const article = eventArticles[entry.id];
@@ -489,3 +493,14 @@ for(const e of supplementalEvents) {
 }
 assert.equal(supplementalPeople.length,2);
 console.log('Verified supplementary historical events:',supplementalEvents.length);
+
+const {warringStatesEntries}=require('../src/data/warringStatesDeepening.ts');
+assert.equal(warringStatesEntries.length,23);
+for(const entry of warringStatesEntries){
+  const a=eventArticles[entry.id];
+  assert.ok(a.sections.length===6 && a.chronology.length>=7,entry.id);
+  assert.ok(a.sections.flatMap(section=>section.paragraphs).join('').length>=590,entry.id);
+  assert.ok(a.sources.length&&topicStudies[entry.id]&&a.sections.some(s=>s.title===topicStudies[entry.id].focus),entry.id);
+  assert.ok(UNITS.find(u=>u.id==='states').eventIds.includes('event-'+entry.id),entry.id);
+}
+console.log('Verified deepened Warring States event articles:',warringStatesEntries.length);

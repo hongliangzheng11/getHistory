@@ -1,3 +1,5 @@
+import { warringStatesGroups } from './warringStatesDeepening';
+import { westernZhouStages } from './westernZhouDeepening';
 import { republicTies } from './republicTies';
 import { lateQingTies } from './lateQingTies';
 import { springStages, springTies, springChapters } from './spring';
@@ -44,13 +46,9 @@ const syllabus: Unit[] = [
       {
         title: '迁都与易代',
         note: '盘庚迁殷和周武王克商相隔数百年。牧野之战与周初建国是同一转折的两面。',
-        keys: ['pan-geng', 'shang-end', 'zhou-start'],
+        keys: ['pan-geng', 'shang-end'],
       },
-      {
-        title: '封国与王室',
-        note: '周公辅政时的封国怎样维系王室？到西周末年，王都还能留在关中吗？',
-        keys: ['zhou-gong', 'western-end'],
-      },
+      ...westernZhouStages,
     ],
     places: [
       ['殷', 65, 20, 'pan-geng', '今河南安阳一带。迁殷的传世记载和殷墟考古材料需要分别理解。'],
@@ -103,14 +101,7 @@ const syllabus: Unit[] = [
     chapters: ['shiji-015', 'shiji-068', 'shiji-081', 'shiji-086', 'shiji-006'],
     art: 'gate',
     tone: '#725247',
-    stages: [
-      {title:'春秋秩序的解体',note:'吴越消长、晋国卿族争斗与韩赵魏列侯，区分事实控制与名分承认。',keys:['wu-yue','sp-fanli','sp-jinyang','wei-reforms','three-jins','sp-tian','sp-jinf']},
-      {title:'变法和军事竞争',note:'从商鞅改革到齐魏战事，观察国家动员与各国军力变化。',keys:['shang-yang','qi-wei-wars']},
-      {title:'合纵连横与西南扩张',note:'阅读游说、秦取巴蜀、楚国外交与孟尝君门客故事，注意纪年分歧。',keys:['story-suqin','qin-bashu','story-zhangyi','story-mengchang']},
-      {title:'燕齐战争与赵楚外交',note:'观察五国伐齐和齐地恢复、中后期楚赵所处局势。',keys:['yan-qi-war','story-quyuan','story-linxiangru']},
-      {title:'长平与邯郸危局',note:'上党归赵、长平战败后，楚魏如何通过外交和军事力量援赵？',keys:['changping','story-pingyuan','story-xinling']},
-      {title:'从秦王到皇帝',note:'燕国刺秦失败、秦完成兼并，帝国治理及皇权继承面临新问题。',keys:['jingke','qin-unification','qin-death']},
-    ],
+    stages: warringStatesGroups,
     places: [
       ['咸阳', 13, 65, 'qin-unification', '秦国都城，在今陕西关中。统一后政令从此传向各郡县。'],
       ['长平', 43, 46, 'changping', '今山西高平一带，秦赵相持之地。'],

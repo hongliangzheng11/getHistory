@@ -7,6 +7,8 @@ import { topicCoordinates, topicFrames } from '../data/topics/atlas';
 import { maritimeCoasts } from '../data/topics/maritimeGeography';
 import { coasts, rivers } from '../data/topics/geography';
 import { findLibraryItem } from '../data/shiji';
+import { statesFrames } from '../data/ancientAtlas';
+import { statesExpansionFrames } from '../data/zhouStatesAtlas';
 import { atlasSelection } from '../data/topics/atlasSelection';
 import { useColors } from './AppUI';
 
@@ -35,9 +37,15 @@ export function TopicAtlas({ unit, anchor }: { unit: Unit; anchor?: string }) {
   const regional = tang || states || han || chu || unit.id === 'three' || division || song || empire || qing || modern;
   const phaseOf = (year: string) => {
     if (states || han || chu) {
+      if(states){
+        const extra=statesExpansionFrames.find(item=>item.frame.date===year);
+        if(extra) return extra.phase;
+        const oldIndex=statesFrames.findIndex(frame=>frame.date===year);
+        return oldIndex<6?0:oldIndex<12?1:2;
+      }
       const index = frames.findIndex(frame => frame.date === year);
       if (chu) return index < 5 ? 0 : index < 9 ? 1 : 2;
-      return states ? (index < 6 ? 0 : index < 12 ? 1 : 2) : (index < 4 ? 0 : index < 12 ? 1 : 2);
+      return index < 4 ? 0 : index < 12 ? 1 : 2;
     }
     const start = Number.parseInt(year, 10);
     if (tang) return start < 604 ? 0 : start < 618 ? 1 : start < 627 ? 2 : start < 649 ? 3 : start < 705 ? 4 : start < 742 ? 5 : start < 755 ? 6 : start < 763 ? 7 : start < 805 ? 8 : start < 820 ? 9 : start < 859 ? 10 : 11;

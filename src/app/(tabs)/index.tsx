@@ -1,3 +1,5 @@
+import { granularityPeriods, historicalGranularity, type HistoricalGranularity } from '../../data/historicalGranularity';
+import { GranularityFilter, GranularityTag } from '../../components/Granularity';
 import { periods } from '../../data/timelinePeriods';
 import { sections as tangStages } from '../../data/suitang/stages';
 import { springById } from '../../data/spring';
@@ -36,7 +38,7 @@ const springPeriods: [number, number, string][] = [
 ];
 function SpringTimeline({ events }: { events: Event[] }) {
   const c = useColors(),
-    [open, setOpen] = useState<number | null>(0);
+    [open, setOpen] = useState<number | null>(() => springPeriods.findIndex(([from,to]) => events.some(e=>{const y=springById.get(e.id)?.year;return y!==undefined && y<=from && y>=to;})));
   return (
     <>
       {springPeriods.map(([from, to, title], i) => {
@@ -44,6 +46,7 @@ function SpringTimeline({ events }: { events: Event[] }) {
           const y = springById.get(e.id)?.year;
           return y && y <= from && y >= to;
         });
+        if (!group.length) return null;
         return (
           <View key={from} style={{ gap: 9 }}>
             <Pressable
@@ -67,6 +70,30 @@ function SpringTimeline({ events }: { events: Event[] }) {
     </>
   );
 }
+function OtherStudyTimeline({ events, periodId }: { events: Event[]; periodId: string }) {
+  const c = useColors();
+  const unit = UNITS.find(u => u.eras.includes(periodId));
+  const ids = new Set(events.map(e => e.id));
+  const groups = (unit?.stages ?? []).map(stage => ({
+    title: stage.title, note: stage.note,
+    events: stage.keys.flatMap(key => events.filter(e=>e.id==='event-'+key)),
+  })).filter(group => group.events.length);
+  const covered = new Set(groups.flatMap(group => group.events.map(e => e.id)));
+  const remaining = events.filter(e => ids.has(e.id) && !covered.has(e.id));
+  const [open, setOpen] = useState<number | null>(0);
+  return <>
+    {groups.map((group,i)=><View key={group.title} style={{gap:9}}>
+      <Pressable accessibilityRole="button" accessibilityState={{expanded:open===i}}
+        onPress={()=>setOpen(open===i?null:i)} style={{padding:14,gap:6,borderRadius:12,backgroundColor:c.greenSoft}}>
+        <Text style={{color:c.green,fontSize:13}}>{group.events.length} 篇</Text>
+        <Text style={{fontWeight:'700',fontSize:16,lineHeight:24,color:c.ink}}>{group.title} {open===i?'−':'＋'}</Text>
+        <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>{group.note}</Text>
+      </Pressable>
+      {open===i&&group.events.map(event=><TimelineEvent key={event.id} event={event}/>)}
+    </View>)}
+    {remaining.map(event=><TimelineEvent key={event.id} event={event}/>)}
+  </>;
+}
 function TimelineEvent({ event }: { event: Event }) {
   const c = useColors();
   const { readItems, positions, adjustedPositions } = useApp();
@@ -78,7 +105,10 @@ function TimelineEvent({ event }: { event: Event }) {
       <Link asChild href={{ pathname: '/detail/[id]', params: { id: event.id, ...(section !== undefined ? { section: String(section) } : {}) } }}>
         <Pressable style={{ flex: 1, paddingVertical: 15, gap: 5 }}>
           <Text style={{ color: c.accent, fontSize: 13, fontWeight: '600' }}>{event.date}</Text>
-          {status && <Text style={{ color: c.green, fontSize: 12 }}>{status}</Text>}
+          {(status || historicalGranularity(event.id)) && <View style={{flexDirection:'row',flexWrap:'wrap',gap:6,alignItems:'center'}}>
+            <GranularityTag id={event.id}/>
+            {status && <Text style={{ color: c.green, fontSize: 12 }}>{status}</Text>}
+          </View>}
           <Text style={[s.eventTitle, { color: c.ink }]}>{event.title}　›</Text>
           {event.id === 'event-zhou-start' && <Text style={{color:c.green}}>与商末牧野之战为同一事件 · 周初视角</Text>}
           {event.id === 'event-shang-start' && <Text style={{color:c.green}}>与夏末商汤代夏为同一事件 · 商初视角</Text>}
@@ -97,6 +127,9 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
   const accent = period.later ? c.green : c.accent;
   const { readItems } = useApp();
   const countRead = period.events.filter(({ id }) => readItems.includes(id)).length;
+  const categorized = granularityPeriods.some(id => id === period.id);
+  const [level, setLevel] = useState<HistoricalGranularity | 'all'>('all');
+  const visibleEvents = categorized && level !== 'all' ? period.events.filter(e => historicalGranularity(e.id) === level) : period.events;
   return (
     <View style={s.row} onLayout={onLayout}>
       <View style={[s.rail, { borderColor: c.line }]}>
@@ -114,7 +147,7 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
             <Text style={[s.periodTitle, { color: c.ink }]}>{period.name}</Text>
             <Text style={{ fontSize: 13, color: accent }}>{period.range.split('（')[0]}</Text>
           </View>
-          <Text style={{ fontSize: 12, color: c.muted }}>{countRead ? `已读 ${countRead}/${period.events.length} · 共 ` : ''}{period.events.length} 件</Text>
+          <Text style={{ fontSize: 12, color: c.muted }}>{countRead ? `已读 ${countRead}/${period.events.length} · 共 ` : ''}{period.events.length} {categorized ? '篇' : '件'}</Text>
           <Icon name={expanded ? 'up' : 'down'} size={17} color={accent} />
         </Pressable>
         {expanded && (
@@ -158,8 +191,11 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
                 前史 · 东汉建安十三年，赤壁之战　→
               </Link>
             )}
+            {categorized && <GranularityFilter ids={period.events.map(e=>e.id)} active={level} onChange={setLevel}/>}
             {period.id === 'spring-autumn' ? (
-              <SpringTimeline events={period.events} />
+              <SpringTimeline key={level} events={visibleEvents} />
+            ) : categorized ? (
+              <OtherStudyTimeline key={level} events={visibleEvents} periodId={period.id}/>
             ) : period.id === 'sui-tang' ? (
               <>
                 <StageList compact />

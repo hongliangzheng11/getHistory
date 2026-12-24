@@ -1,3 +1,4 @@
+import { GranularityTag, GranularitySummary } from './Granularity';
 import { orderedUnits } from '../data/topicOrder';
 import { TopicNavigation, TopicToolbar } from './TopicNavigation';
 import { springSnapshots } from '../data/spring/snapshots';
@@ -150,6 +151,7 @@ export function TopicGuide({
         {tab === 'stories' && <SpringStories />}
         {tab === 'path' && (
           <>
+            <GranularitySummary ids={unit.eventIds} topic={unit.id}/>
             <View
               style={{
                 minHeight: 180,
@@ -261,6 +263,7 @@ export function TopicGuide({
                           <Text style={{ fontSize: 12, color: c.green }}>
                             {e.date}{status && ' · ' + status}
                           </Text>
+                          <GranularityTag id={e.id}/>
                           <Text style={{ fontWeight: '600', fontSize: 16, color: c.ink, lineHeight: 24 }}>
                             {e.title}　›
                           </Text>

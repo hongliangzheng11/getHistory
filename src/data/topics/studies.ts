@@ -1,3 +1,5 @@
+import { warringStatesStudies } from '../warringStatesDeepening';
+import { westernZhouStudies } from '../westernZhouDeepening';
 import { supplementalEntries } from '../supplementalEvents';
 import { essays } from '../suitang/depth';
 import { springDetailEntries } from '../spring/detailArticles';
@@ -298,5 +300,7 @@ export const topicStudies: Record<string, Study> = Object.fromEntries(
     ...springDetailEntries.map(entry => [entry.id, entry.study]),
     ...tangDetailEntries.map(entry => [entry.id, entry.study]),
     ...supplementalEntries.map(entry => [entry.id, entry.study]),
+    ...Object.entries(westernZhouStudies),
+    ...Object.entries(warringStatesStudies),
   ],
 );

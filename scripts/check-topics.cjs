@@ -34,7 +34,7 @@ let frames = 0,
 for (const u of UNITS.filter((u) => u.id !== 'tang')) {
   const owned = new Set(u.eventIds.map((id) => id.slice(6)));
   if (u.id === 'spring') assert.ok(topicFrames.spring.length >= 3, 'Spring overview maps must remain available');
-  else assert.equal(topicFrames[u.id].length, u.id === 'chu' ? 15 : u.id === 'states' ? 16 : u.id === 'han' ? 18 : u.id === 'three' ? 13 : u.id === 'division' ? 11 : u.id === 'song' ? 17 : u.id === 'empire' ? 22 : u.id === 'qing' ? 20 : u.id === 'modern' ? 17 : 3, u.id + ' has incomplete map periods');
+  else assert.equal(topicFrames[u.id].length, u.id === 'chu' ? 15 : u.id === 'states' ? 24 : u.id === 'han' ? 18 : u.id === 'three' ? 13 : u.id === 'division' ? 11 : u.id === 'song' ? 17 : u.id === 'empire' ? 22 : u.id === 'qing' ? 20 : u.id === 'modern' ? 17 : 6, u.id + ' has incomplete map periods');
   assert.ok(topicTerms[u.id].length >= 3);
   assert.ok(u.eventIds.filter((id) => topicStudies[id.slice(6)]).length >= 3, u.id + ' lacks event studies');
   for (const f of topicFrames[u.id]) {

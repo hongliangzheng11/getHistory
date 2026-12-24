@@ -72,6 +72,7 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     await go('');
     await button('战国 展开').click();
     await see('魏文侯改革、用人与魏国崛起　›');
+    await tap(/中期：强国竞争与新外交秩序/);
     await tap('齐魏交锋：桂陵与马陵之战　›');
     await see('按过程阅读');
     await go('');
@@ -238,7 +239,7 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     // Open the depth questions and map from each normal ancient-history topic.
     for (const [topic, entries, frames, summary, phases, boundaries] of [
       ['chu', chuEntries, chuFrames, '6个阶段 · 16个事件 · 59位关联人物', ['反秦灭秦','分封东进','相持决胜'], [5,9]],
-      ['states', statesEntries, statesFrames, '6个阶段 · 22个事件 · 76位关联人物', ['早期变法','列国外交','秦统一'], [6,12]],
+      ['states', statesEntries, statesFrames, '3个阶段 · 45个事件 · 90位关联人物', ['早期变法','列国外交','秦统一'], [6,12]],
       ['han', hanEntries, hanFrames, '6个阶段 · 19个事件 · 56位关联人物', ['汉初','武帝与昭宣','新朝与东汉'], [4,12]],
     ]) {
       await go('unit?topic=' + topic);
