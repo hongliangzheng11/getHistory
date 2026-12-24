@@ -153,20 +153,20 @@ function ReviewCard() {
       ? '下次复习 · ' + dayLabel(next, today)
       : '每轮 ' + total + ' 题';
   return (
-    <View style={[s.review, { backgroundColor: colors.greenSoft }]}>
+    <View style={[s.review, { backgroundColor: colors.paper, borderColor: colors.line }]}>
       <Pressable
         accessibilityRole="button"
         onPress={() => router.push({ pathname: '/review', params: { mode: due ? 'due' : 'recommended' } })}
         style={({ pressed }) => [s.reviewTop, { opacity: pressed ? 0.75 : 1 }]}
       >
         <View style={s.flex}>
-          <Text style={[s.kicker, { color: colors.green }]}>综合复习 · {timing}</Text>
+          <Text style={[s.kicker, { color: colors.accent }]}>综合复习 · {timing}</Text>
           <Text style={[s.reviewTitle, { color: colors.ink }]}>
             {due ? '复习到期的 ' + total + ' 题' : '合上书，想一想'}
           </Text>
-          <Text style={[s.caption, { color: colors.green }]}>{summary}</Text>
+          <Text style={[s.caption, { color: colors.muted }]}>{summary}</Text>
         </View>
-        <View style={[s.round, { backgroundColor: colors.green }]}>
+        <View style={[s.round, { backgroundColor: colors.ink }]}>
           <Text style={[s.start, { color: colors.paper }]}>开始</Text>
         </View>
       </Pressable>
@@ -174,7 +174,7 @@ function ReviewCard() {
         <Pressable
           accessibilityRole="button"
           onPress={() => router.push({ pathname: '/review', params: { mode: 'mistakes' } })}
-          style={[s.reviewFoot, { borderTopColor: colors.green }]}
+          style={[s.reviewFoot, { borderTopColor: colors.line }]}
         >
           <Text style={[s.actionText, { color: colors.ink }]}>错题再练 · {mistakes} 题</Text>
           <Icon name="arrow" color={colors.green} size={18} />
@@ -252,7 +252,7 @@ export default function MeScreen() {
           <View
             style={[
               s.fill,
-              { backgroundColor: colors.green, width: `${(100 * readVolumes) / CHAPTERS.length}%` },
+              { backgroundColor: colors.accent, width: `${(100 * readVolumes) / CHAPTERS.length}%` },
             ]}
           />
         </View>
@@ -336,13 +336,13 @@ export default function MeScreen() {
 const s = StyleSheet.create({
   row: { flexDirection: 'row' },
   flex: { flex: 1, gap: 4 },
-  statsCard: { paddingHorizontal: 14, paddingVertical: 16 },
+  statsCard: { paddingHorizontal: 14, paddingVertical: 16, borderRadius: 13 },
   stat: { flex: 1, alignItems: 'center', gap: 3 },
-  count: { fontSize: 25, fontWeight: '700', fontVariant: ['tabular-nums'] },
+  count: { fontFamily: serif, fontSize: 29, fontWeight: '700', fontVariant: ['tabular-nums'] },
   caption: { fontSize: 12, lineHeight: 19 },
   track: { marginTop: 14, marginBottom: 8, height: 4, borderRadius: 3, overflow: 'hidden' },
   fill: { height: 4, borderRadius: 3 },
-  review: { borderRadius: 19, marginTop: 14, paddingHorizontal: 17 },
+  review: { borderRadius: 13, borderWidth: 1, marginTop: 14, paddingHorizontal: 17 },
   reviewTop: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 17 },
   reviewTitle: { fontFamily: serif, fontSize: 19, fontWeight: '700', lineHeight: 28 },
   kicker: { fontSize: 12, lineHeight: 19, fontWeight: '600' },
@@ -361,12 +361,12 @@ const s = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'space-between',
   },
-  tabs: { flexDirection: 'row', padding: 3, borderRadius: 15, marginBottom: 10 },
-  tab: { flex: 1, minHeight: 44, justifyContent: 'center', alignItems: 'center', borderRadius: 12 },
+  tabs: { flexDirection: 'row', padding: 3, borderRadius: 25, marginBottom: 10 },
+  tab: { flex: 1, minHeight: 44, justifyContent: 'center', alignItems: 'center', borderRadius: 22 },
   list: { paddingVertical: 2, paddingHorizontal: 14 },
   item: { flexDirection: 'row', gap: 10, alignItems: 'center' },
   itemLink: { flex: 1, gap: 3, paddingVertical: 13 },
-  name: { fontSize: 15, fontWeight: '600', lineHeight: 22 },
+  name: { fontFamily: serif, fontSize: 16, fontWeight: '700', lineHeight: 24 },
   action: { minHeight: 46, paddingHorizontal: 4, justifyContent: 'center' },
   actionText: { fontSize: 13, lineHeight: 20, fontWeight: '600', textAlign: 'center' },
   more: {

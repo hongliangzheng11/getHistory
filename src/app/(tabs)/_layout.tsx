@@ -1,5 +1,5 @@
 import { Tabs } from 'expo-router';
-import { StyleSheet, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useColors } from '../../components/AppUI';
 
@@ -16,14 +16,12 @@ export default function TabLayout() {
         tabBarInactiveTintColor: colors.muted,
         tabBarIconStyle: { height: 27, flexGrow: 0, flexShrink: 0 },
         tabBarLabelPosition: 'below-icon',
-        tabBarLabelStyle: {
-          fontSize: 11,
-          lineHeight: 17,
-          height: 18,
-          flexShrink: 0,
-          fontWeight: '600',
-          marginTop: 2,
-        },
+        tabBarLabel: ({ color, focused, children }) => (
+          <View style={styles.labelWrap}>
+            <Text style={[styles.label, { color, fontWeight: focused ? '700' : '500' }]}>{children}</Text>
+            <View style={[styles.indicator, { backgroundColor: focused ? colors.accent : 'transparent' }]} />
+          </View>
+        ),
         tabBarIcon: ({ color, focused }) => (
           <View style={[styles.iconWrap, { backgroundColor: focused ? colors.accentSoft : 'transparent' }]}>
             <Icon name={route.name} size={21} color={typeof color === 'string' ? color : colors.muted} />
@@ -31,20 +29,22 @@ export default function TabLayout() {
         ),
         tabBarStyle: {
           position: 'absolute',
-          left: 14,
-          right: 14,
+          left: 10,
+          right: 10,
           bottom: 8,
           backgroundColor: colors.paper,
-          borderTopWidth: 0,
-          borderRadius: 23,
-          height: 67 + Math.max(0, insets.bottom - 8),
+          borderWidth: 1,
+          borderTopWidth: 1,
+          borderColor: colors.line,
+          borderRadius: 18,
+          height: 72 + Math.max(0, insets.bottom - 8),
           paddingTop: 4,
           paddingBottom: Math.max(4, insets.bottom - 8),
-          shadowColor: '#24281f',
-          shadowOpacity: 0.15,
-          shadowRadius: 18,
+          shadowColor: '#3C3024',
+          shadowOpacity: 0.11,
+          shadowRadius: 12,
           shadowOffset: { width: 0, height: 7 },
-          elevation: 12,
+          elevation: 7,
         },
         tabBarItemStyle: { paddingTop: 1 },
       })}
@@ -58,5 +58,8 @@ export default function TabLayout() {
 }
 
 const styles = StyleSheet.create({
-  iconWrap: { width: 34, height: 27, borderRadius: 12, alignItems: 'center', justifyContent: 'center' },
+  iconWrap: { width: 40, height: 27, borderRadius: 13, alignItems: 'center', justifyContent: 'center' },
+  labelWrap: { alignItems: 'center', gap: 3, paddingTop: 2 },
+  label: { fontSize: 12, lineHeight: 17, flexShrink: 0 },
+  indicator: { width: 34, height: 3, borderRadius: 2 },
 });

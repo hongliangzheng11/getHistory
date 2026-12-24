@@ -12,6 +12,7 @@ import {
   Tag,
   useColors,
 } from '../../components/AppUI';
+import { serif } from '../../components/Ink';
 import { normalizeSearch } from '../../data/normalize';
 import { PERSON_PERIODS, personPeriods, type PersonPeriod } from '../../data/personPeriods';
 import { CATEGORIES, PEOPLE } from '../../data/shiji';
@@ -85,8 +86,8 @@ export default function PeopleScreen() {
                 onPress={() => router.push({ pathname: '/detail/[id]', params: { id: person.id } })}
                 style={({ pressed }) => [styles.personLink, { opacity: pressed ? 0.8 : 1 }]}
               >
-                <View style={[styles.avatar, { backgroundColor: person.color }]}>
-                  <Text style={styles.avatarGlyph}>{person.initial}</Text>
+                <View style={[styles.avatar, { backgroundColor: colors.accentSoft, borderColor: colors.line }]}>
+                  <Text style={[styles.avatarGlyph, { color: colors.accent }]}>{person.initial}</Text>
                 </View>
                 <View style={styles.personText}>
                   <View style={styles.nameLine}>
@@ -98,7 +99,7 @@ export default function PeopleScreen() {
                   <View style={styles.personTags}>
                     <Tag tone={person.role === '君主' ? 'accent' : 'green'}>{person.role}</Tag>
                     {person.era ? (
-                      <Text style={[styles.personEra, { color: colors.muted }]}>{person.era}</Text>
+                      <Text style={[styles.personEra, { color: colors.accent }]}>{person.era}</Text>
                     ) : null}
                   </View>
                   <Text style={[styles.personSummary, { color: colors.muted }]}>{person.summary}</Text>
@@ -129,8 +130,8 @@ export default function PeopleScreen() {
 
 const styles = StyleSheet.create({
   filters: { flexDirection: 'row', flexWrap: 'wrap', marginBottom: 12 },
-  list: { gap: 11 },
-  personCard: { padding: 14 },
+  list: { gap: 10 },
+  personCard: { padding: 13, borderRadius: 13 },
   personTop: { flexDirection: 'row', alignItems: 'flex-start', gap: 6 },
   personLink: { flex: 1, flexDirection: 'row', alignItems: 'flex-start', gap: 12 },
   avatar: {
@@ -141,7 +142,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     position: 'relative',
   },
-  avatarGlyph: { color: '#FBF7ED', fontSize: 24, fontWeight: '700' },
+  avatarGlyph: { fontFamily: serif, fontSize: 23, fontWeight: '700' },
   avatarSeal: {
     position: 'absolute',
     right: -3,
@@ -154,9 +155,9 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   avatarSealText: { color: '#9F4E3D', fontSize: 9, fontWeight: '700' },
-  personText: { flex: 1 },
-  nameLine: { flexDirection: 'row', alignItems: 'baseline', gap: 7, marginBottom: 7 },
-  personName: { fontSize: 18, fontWeight: '700' },
+  personText: { flex: 1, minWidth: 0 },
+  nameLine: { flexDirection: 'row', alignItems: 'baseline', flexWrap: 'wrap', gap: 6, marginBottom: 6 },
+  personName: { fontFamily: serif, fontSize: 19, fontWeight: '700', lineHeight: 27 },
   personTags: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 7 },
   personEra: { fontSize: 12, fontWeight: '600' },
   courtesy: { fontSize: 11 },
@@ -169,7 +170,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'space-between',
   },
-  imageNote: { fontSize: 12 },
+  imageNote: { fontSize: 12, flex: 1, lineHeight: 19 },
   arrow: { fontSize: 15, fontWeight: '700' },
   note: { borderRadius: 16, padding: 15 },
   noteTitle: { fontSize: 13, fontWeight: '700', marginBottom: 6 },

@@ -96,7 +96,7 @@ export function Pill({ label, active, onPress }: { label: string; active?: boole
         },
       ]}
     >
-      <Text style={[styles.pillText, { color: active ? colors.paper : colors.muted }]}>{label}</Text>
+      <Text style={[styles.pillText, { color: active ? colors.paper : colors.ink }]}>{label}</Text>
     </Pressable>
   );
 }
@@ -272,11 +272,11 @@ const styles = StyleSheet.create({
     paddingTop: 17,
     paddingBottom: 112,
   },
-  headingWrap: { marginBottom: 22 },
+  headingWrap: { marginBottom: 20 },
   headingLine: { flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between', gap: 12 },
   headingText: { flex: 1 },
-  eyebrow: { fontSize: 11, fontWeight: '700', letterSpacing: 1.5, marginBottom: 9 },
-  pageTitle: { fontFamily: serif, fontSize: 27, fontWeight: '700', letterSpacing: 0.2, lineHeight: 38 },
+  eyebrow: { fontSize: 12, fontWeight: '600', letterSpacing: 1.7, marginBottom: 7 },
+  pageTitle: { fontFamily: serif, fontSize: 28, fontWeight: '700', letterSpacing: 0.5, lineHeight: 40 },
   subtitle: { fontSize: 14, lineHeight: 22, marginTop: 9, maxWidth: 430 },
   sectionHeading: {
     flexDirection: 'row',
@@ -287,34 +287,34 @@ const styles = StyleSheet.create({
     marginTop: 28,
     marginBottom: 14,
   },
-  sectionTitle: { fontFamily: serif, fontSize: 19, fontWeight: '700', letterSpacing: 0.2 },
+  sectionTitle: { fontFamily: serif, fontSize: 20, fontWeight: '700', letterSpacing: 0.4 },
   sectionNote: { fontSize: 12 },
   searchButton: {
     width: 46,
     height: 46,
-    borderRadius: 16,
+    borderRadius: 12,
     borderWidth: 1,
     alignItems: 'center',
     justifyContent: 'center',
     shadowColor: '#302c24',
-    shadowOpacity: 0.06,
+    shadowOpacity: 0.03,
     shadowRadius: 9,
     shadowOffset: { width: 0, height: 3 },
-    elevation: 2,
+    elevation: 1,
   },
   searchGlyph: { fontSize: 29, lineHeight: 34, marginTop: -4 },
   pill: {
     minHeight: 44,
     justifyContent: 'center',
     borderWidth: 1,
-    paddingHorizontal: 15,
+    paddingHorizontal: 13,
     paddingVertical: 9,
     borderRadius: 99,
     marginRight: 8,
     marginBottom: 4,
   },
   pillText: { fontSize: 13, fontWeight: '600' },
-  tag: { alignSelf: 'flex-start', borderRadius: 6, paddingHorizontal: 8, paddingVertical: 4 },
+  tag: { alignSelf: 'flex-start', borderRadius: 5, paddingHorizontal: 8, paddingVertical: 4 },
   tagText: { fontSize: 12, fontWeight: '600' },
   favoriteButton: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center', borderRadius: 14 },
   illustration: {
@@ -355,7 +355,7 @@ const styles = StyleSheet.create({
   illustrationTitle: { fontSize: 20, fontWeight: '700', lineHeight: 27 },
   illustrationTitleCompact: { fontSize: 16, lineHeight: 22 },
   illustrationCaption: { fontSize: 11, marginTop: 7 },
-  card: { borderWidth: 1, borderRadius: 18, padding: 16 },
+  card: { borderWidth: 1, borderRadius: 13, padding: 16 },
   inlineLink: {
     minHeight: 44,
     borderRadius: 12,
@@ -369,7 +369,7 @@ const styles = StyleSheet.create({
   searchField: {
     minHeight: 49,
     borderWidth: 1,
-    borderRadius: 15,
+    borderRadius: 12,
     flexDirection: 'row',
     alignItems: 'center',
     paddingHorizontal: 13,

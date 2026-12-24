@@ -14,7 +14,7 @@ export default function Catalog() {
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: c.background }}>
       <Bar title="全部专题" />
-      <ScrollView contentContainerStyle={{ padding: 18, gap: 12, paddingBottom: 54 }}>
+      <ScrollView contentContainerStyle={{ width:'100%', maxWidth:480, alignSelf:'center', padding:18, gap:12, paddingBottom:54 }}>
         <Text style={{ fontSize: 22, fontWeight: '700', color: c.ink, fontFamily: serif }}>按时代选读</Text>
         <Text style={{ fontSize: 13, color: c.muted, lineHeight: 20, marginBottom: 4 }}>
           从上古传说到 1949 年 · 共 {UNITS.length} 个专题
@@ -23,8 +23,8 @@ export default function Catalog() {
           const state = progress.counts(unit.eventIds); const count = state.read;
           return (
             <Link key={unit.id} href={unitHref(unit.id)} asChild>
-              <Pressable style={{ borderRadius: 15, overflow: 'hidden', backgroundColor: c.paper }}>
-                <View style={{ aspectRatio: 3, backgroundColor: unit.tone, overflow: 'hidden' }}>
+              <Pressable style={{ borderRadius: 13, borderWidth:1, borderColor:c.line, overflow:'hidden', backgroundColor:c.paper }}>
+                <View style={{ aspectRatio: 3.15, backgroundColor: unit.tone, overflow: 'hidden' }}>
                   <UnitArt unit={unit} small />
                   <View
                     style={{
@@ -49,7 +49,7 @@ export default function Catalog() {
                     >
                       {unit.title}
                     </Text>
-                    <Text style={{ color: c.green, fontSize: 20 }}>›</Text>
+                    <Text style={{ color: c.accent, fontSize: 20 }}>›</Text>
                   </View>
                   <View
                     style={{
@@ -61,7 +61,7 @@ export default function Catalog() {
                     }}
                   >
                     <Text style={{ color: c.accent, fontSize: 12 }}>{unit.range}</Text>
-                    <Text style={{ color: count ? c.green : c.muted, fontSize: 12 }}>
+                    <Text style={{ color: count ? c.accent : c.muted, fontSize: 12 }}>
                       {progressLabel(state)}
                     </Text>
                   </View>
@@ -73,8 +73,8 @@ export default function Catalog() {
                 {count > 0 && (
                   <View
                     style={{
-                      height: 3,
-                      backgroundColor: c.green,
+                      height: 4,
+                      backgroundColor: c.accent,
                       width: ((100 * count) / unit.eventIds.length + '%') as `${number}%`,
                     }}
                   />

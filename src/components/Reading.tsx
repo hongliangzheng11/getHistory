@@ -12,19 +12,19 @@ export function Bar({ title, id }: { title: string; id?: string }) {
   const c = useColors(),
     router = useRouter();
   return (
-    <View style={[s.bar, { borderColor: c.line }]}>
+    <View style={[s.bar, { borderColor: c.line, backgroundColor: c.paper }]}>
       <Pressable
         accessibilityRole="button"
         accessibilityLabel="返回"
         onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}
-        style={s.back}
+        style={[s.back, { borderColor: c.line }]}
       >
         <Icon name="back" color={c.ink} />
       </Pressable>
       <Text style={[s.label, { color: c.ink }]} numberOfLines={2}>
         {title}
       </Text>
-      {id ? <FavoriteButton id={id} /> : <View style={s.back} />}
+      {id ? <FavoriteButton id={id} /> : <View style={s.backSpacer} />}
     </View>
   );
 }
@@ -137,13 +137,14 @@ const s = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     paddingHorizontal: 10,
-    minHeight: 55, paddingVertical: 4,
+    minHeight: 58, paddingVertical: 6,
     borderBottomWidth: StyleSheet.hairlineWidth,
   },
-  back: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
-  label: { flex: 1, minWidth: 0, textAlign: 'center', fontSize: 16, fontWeight: '600', letterSpacing: 1 },
+  back: { width: 44, height: 44, borderRadius: 12, borderWidth: 1, alignItems: 'center', justifyContent: 'center' },
+  backSpacer: { width: 44, height: 44 },
+  label: { flex: 1, minWidth: 0, textAlign: 'center', fontFamily: serif, fontSize: 18, fontWeight: '700', letterSpacing: 0.5 },
   heading: { fontSize: 18, fontWeight: '700', fontFamily: serif },
   note: { fontSize: 13, lineHeight: 22 },
-  quote: { borderWidth: 1, padding: 17, borderRadius: 14, gap: 10, marginBottom: 14 },
+  quote: { borderWidth: 1, padding: 17, borderRadius: 12, gap: 10, marginBottom: 14 },
   link: { minHeight: 44, justifyContent: 'center', paddingHorizontal: 12, paddingVertical: 10, borderRadius: 10, borderWidth: 1, maxWidth: '100%' },
 });

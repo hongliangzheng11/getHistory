@@ -13,6 +13,7 @@ import {
   Tag,
   useColors,
 } from '../../components/AppUI';
+import { serif } from '../../components/Ink';
 import { useApp } from '../../context/AppContext';
 import { tableRowCount } from '../../data/tables';
 import { CHAPTERS, CHAPTER_CATEGORIES } from '../../data/shiji';
@@ -42,11 +43,11 @@ export default function ChaptersScreen() {
     <AppScreen>
       <PageHeading eyebrow="《史记》130 卷 · 历代专题" title="读史" action={<SearchAction />} />
       <View style={styles.categories}>
-        {['原书目录','按时代','按主题'].map(label=><Pressable key={label} accessibilityRole="button" onPress={()=>{
+        {['原书目录','按时代','按主题'].map(label=><Pressable key={label} accessibilityRole="button" accessibilityState={{ selected: mode===label }} onPress={()=>{
           setMode(label);
           setCategory(label==='原书目录'?'全部':label==='按时代'?UNITS[0].title:themes[0]);
-        }} style={{flex:1,paddingVertical:14,borderBottomWidth:2,borderColor:mode===label?colors.accent:colors.line}}>
-          <Text style={{textAlign:'center',fontWeight:'700',color:mode===label?colors.accent:colors.muted}}>{label}</Text>
+        }} style={[styles.modeTab, {backgroundColor:mode===label?colors.ink:'transparent'}]}>
+          <Text style={{textAlign:'center',fontWeight:'700',color:mode===label?colors.paper:colors.ink}}>{label}</Text>
         </Pressable>)}
       </View>
       <View style={styles.categories}>
@@ -94,7 +95,7 @@ export default function ChaptersScreen() {
                   onPress={() => router.push({ pathname: '/detail/[id]', params: { id: chapter.id } })}
                   style={({ pressed }) => [styles.chapterLink, { opacity: pressed ? 0.8 : 1 }]}
                 >
-                  <View style={[styles.chapterNumberBox, { backgroundColor: colors.paperAlt }]}>
+                  <View style={[styles.chapterNumberBox, { backgroundColor: colors.accentSoft, borderColor: colors.line }]}>
                     <Text style={[styles.chapterNumber, { color: colors.accent }]}>{chapter.number}</Text>
                   </View>
                   <View style={styles.chapterMain}>
@@ -154,24 +155,27 @@ const styles = StyleSheet.create({
     minHeight: 44,
     justifyContent: 'center',
   },
-  categoryText: { fontSize: 11, fontWeight: '700' },
+  categoryText: { fontSize: 12, fontWeight: '600' },
+  modeTabs: { flexDirection: 'row', padding: 3, borderRadius: 25, marginBottom: 14 },
+  modeTab: { flex: 1, minHeight: 44, justifyContent: 'center', borderRadius: 22, paddingHorizontal: 5 },
   list: { gap: 11 },
-  chapterCard: { padding: 14 },
+  chapterCard: { padding: 13, borderRadius: 13 },
   chapterTop: { flexDirection: 'row', alignItems: 'flex-start', gap: 5 },
   chapterLink: { flex: 1, flexDirection: 'row', alignItems: 'flex-start', gap: 11 },
   chapterNumberBox: {
     width: 42,
     height: 48,
-    borderRadius: 12,
+    borderRadius: 9,
+    borderWidth: 1,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  chapterNumber: { fontSize: 17, fontWeight: '700' },
-  chapterMain: { flex: 1 },
-  chapterMeta: { flexDirection: 'row', alignItems: 'center', gap: 8 },
+  chapterNumber: { fontFamily: serif, fontSize: 18, fontWeight: '700', fontVariant: ['tabular-nums'] },
+  chapterMain: { flex: 1, minWidth: 0 },
+  chapterMeta: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 8 },
   readTime: { fontSize: 13 },
-  chapterTitle: { fontSize: 17, fontWeight: '700', marginTop: 8 },
-  chapterSummary: { fontSize: 12, lineHeight: 18, marginTop: 5 },
+  chapterTitle: { fontFamily: serif, fontSize: 19, fontWeight: '700', lineHeight: 27, marginTop: 6 },
+  chapterSummary: { fontSize: 13, lineHeight: 21, marginTop: 4 },
   chapterBottom: {
     marginTop: 13,
     minHeight: 44,

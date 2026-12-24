@@ -3,15 +3,16 @@ import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { StyleSheet, View } from 'react-native';
 import { AppProvider, useApp } from '../context/AppContext';
+import { darkColors, lightColors } from '../theme';
 
 export { ErrorBoundary } from 'expo-router';
 
 function AppNavigator() {
   const { darkMode } = useApp();
   return (
-    <View style={[styles.appShell, { backgroundColor: darkMode ? '#191C1B' : '#F3F0E8' }]}>
+    <View style={[styles.appShell, { backgroundColor: darkMode ? darkColors.background : lightColors.background }]}>
       <StatusBar style={darkMode ? 'light' : 'dark'} />
-      <Stack screenOptions={{ title: '观史', headerShown: false, contentStyle: { backgroundColor: darkMode ? '#191C1B' : '#F3F0E8' } }}>
+      <Stack screenOptions={{ title: '观史', headerShown: false, contentStyle: { backgroundColor: darkMode ? darkColors.background : lightColors.background } }}>
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="detail/[id]" options={{ animation: 'slide_from_right' }} />
         <Stack.Screen name="search" options={{ animation: 'slide_from_right' }} />

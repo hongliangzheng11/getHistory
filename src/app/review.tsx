@@ -181,7 +181,7 @@ export default function ReviewScreen() {
           <Icon name="back" color={colors.ink} />
         </Pressable>
         <Text style={[s.headerTitle, { color: colors.ink }]}>{TITLES[mode]}</Text>
-        <Text style={[s.counter, { color: colors.green }]}>
+        <Text style={[s.counter, { color: colors.accent }]}>
           {finished ? '回顾' : index + 1 + ' / ' + questions.length}
         </Text>
       </View>
@@ -205,8 +205,8 @@ export default function ReviewScreen() {
           </View>
         ) : finished ? (
           <View style={s.result}>
-            <View style={[s.summary, { backgroundColor: colors.greenSoft }]}>
-              <Text style={[s.eyebrow, { color: colors.green }]}>{title} · 本轮答对</Text>
+            <View style={[s.summary, { backgroundColor: colors.paper, borderColor: colors.line }]}>
+              <Text style={[s.eyebrow, { color: colors.accent }]}>{title} · 本轮答对</Text>
               <Text accessibilityRole="header" style={[s.score, { color: colors.ink }]}>
                 {score} / {questions.length}
               </Text>
@@ -337,7 +337,7 @@ const s = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  headerTitle: { flex: 1, fontSize: 17, fontWeight: '700', textAlign: 'center' },
+  headerTitle: { flex: 1, fontFamily: serif, fontSize: 19, fontWeight: '700', textAlign: 'center' },
   counter: {
     minWidth: 46,
     fontSize: 14,
@@ -347,7 +347,7 @@ const s = StyleSheet.create({
   },
   content: { flexGrow: 1, paddingHorizontal: 21, paddingTop: 8, paddingBottom: 22 },
   steps: { flexDirection: 'row', gap: 6, marginBottom: 24 },
-  step: { flex: 1, height: 4, borderRadius: 2 },
+  step: { flex: 1, height: 5, borderRadius: 3 },
   eyebrow: { fontSize: 12, fontWeight: '700', letterSpacing: 1, lineHeight: 20 },
   title: {
     fontFamily: serif,
@@ -395,8 +395,8 @@ const s = StyleSheet.create({
   },
   buttonText: { fontSize: 15, lineHeight: 23, fontWeight: '700', textAlign: 'center' },
   result: { gap: 12, paddingVertical: 8 },
-  summary: { alignItems: 'center', paddingVertical: 25, paddingHorizontal: 15, borderRadius: 20, gap: 8 },
-  score: { fontSize: 38, fontWeight: '700', fontVariant: ['tabular-nums'] },
+  summary: { alignItems: 'center', paddingVertical: 25, paddingHorizontal: 15, borderRadius: 13, borderWidth: 1, gap: 8 },
+  score: { fontFamily: serif, fontSize: 38, fontWeight: '700', fontVariant: ['tabular-nums'] },
   wrongCard: { paddingBottom: 5 },
   caption: { fontSize: 13, lineHeight: 22, paddingHorizontal: 4 },
 });

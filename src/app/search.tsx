@@ -6,6 +6,7 @@ import { Card, Pill, SearchField, Tag, useColors } from '../components/AppUI';
 import { type LibraryItem } from '../data/shiji';
 import { lookup, type Hit } from '../data/search';
 import { Mark } from '../components/Reading';
+import { serif } from '../components/Ink';
 import { normalizeSearch } from '../data/normalize';
 
 const categoryLabels = ['全部', '事件', '人物', '篇目'] as const;
@@ -71,8 +72,8 @@ export default function SearchScreen() {
             <Text style={[styles.kicker, { color: colors.accent }]}>全文检索</Text>
             <Text style={[styles.title, { color: colors.ink }]}>在历史中寻找</Text>
           </View>
-          <View style={styles.countBadge}>
-            <Text style={[styles.countBadgeText, { color: colors.gold }]}>史</Text>
+          <View style={[styles.countBadge, {backgroundColor: colors.accent}]}>
+            <Text style={[styles.countBadgeText, { color: colors.paper }]}>史</Text>
           </View>
         </View>
         <SearchField
@@ -237,9 +238,9 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  heading: { flex: 1 },
-  kicker: { fontSize: 9, fontWeight: '800', letterSpacing: 1.5 },
-  title: { fontSize: 20, fontWeight: '800', marginTop: 2 },
+  heading: { flex: 1, minWidth: 0 },
+  kicker: { fontSize: 12, fontWeight: '700', letterSpacing: 0.6, lineHeight: 18 },
+  title: { fontFamily: serif, fontSize: 22, fontWeight: '700', marginTop: 2, lineHeight: 31 },
   countBadge: {
     width: 35,
     height: 35,
@@ -248,7 +249,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  countBadgeText: { fontSize: 17, fontWeight: '800' },
+  countBadgeText: { fontFamily: serif, fontSize: 20, fontWeight: '700' },
   filterRow: { flexDirection: 'row', flexWrap: 'wrap', marginTop: 15 },
   resultMeta: {
     flexDirection: 'row',
@@ -257,24 +258,24 @@ const styles = StyleSheet.create({
     marginTop: 16,
     marginBottom: 9,
   },
-  hint: { fontSize: 11 },
+  hint: { fontSize: 12, lineHeight: 19, flexShrink: 1 },
   queryLabel: { fontSize: 11, fontWeight: '700' },
   resultScroll: { flex: 1, width: '100%' },
   resultList: { width: '100%', gap: 9, paddingBottom: 26 },
-  resultCard: { flexDirection: 'row', alignItems: 'center', padding: 13, gap: 11, borderRadius: 16 },
+  resultCard: { flexDirection: 'row', alignItems: 'center', padding: 13, gap: 11, borderRadius: 13 },
   resultMarker: { width: 37, height: 42, borderRadius: 12, alignItems: 'center', justifyContent: 'center' },
-  resultMarkerText: { fontSize: 16, fontWeight: '800' },
-  resultCopy: { flex: 1 },
+  resultMarkerText: { fontFamily: serif, fontSize: 18, fontWeight: '700' },
+  resultCopy: { flex: 1, minWidth: 0 },
   resultTag: { marginBottom: 5 },
-  resultTitle: { fontSize: 14, fontWeight: '800' },
-  resultDescription: { fontSize: 10, lineHeight: 16, marginTop: 4 },
+  resultTitle: { fontFamily: serif, fontSize: 17, fontWeight: '700', lineHeight: 24 },
+  resultDescription: { fontSize: 12, lineHeight: 19, marginTop: 4 },
   arrow: { fontSize: 16, fontWeight: '800' },
   empty: { borderWidth: 1, padding: 22, borderRadius: 17, alignItems: 'center', marginTop: 10 },
   emptyGlyph: { fontSize: 12, fontWeight: '800', letterSpacing: 2, marginBottom: 9 },
-  emptyTitle: { fontSize: 15, fontWeight: '800' },
+  emptyTitle: { fontFamily: serif, fontSize: 17, fontWeight: '700' },
   emptyText: { fontSize: 11, marginTop: 8, textAlign: 'center' },
   suggestions: { marginTop: 5 },
-  suggestionTitle: { fontSize: 10, fontWeight: '700', marginBottom: 9 },
+  suggestionTitle: { fontFamily: serif, fontSize: 16, fontWeight: '700', marginBottom: 10 },
   suggestionGrid: { gap: 8 },
   suggestion: {
     minHeight: 51,
@@ -285,7 +286,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     gap: 11,
   },
-  suggestionIndex: { fontSize: 9, fontWeight: '800' },
+  suggestionIndex: { fontSize: 12, fontWeight: '700' },
   suggestionText: { fontSize: 13, fontWeight: '700', flex: 1 },
   suggestionArrow: { fontSize: 13, fontWeight: '800' },
 });
