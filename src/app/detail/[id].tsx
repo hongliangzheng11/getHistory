@@ -30,7 +30,7 @@ import { ChapterReader, type ReaderTarget } from '../../components/ChapterReader
 import { serif } from '../../components/Ink';
 import { Bar, Connections, Translation } from '../../components/Reading';
 import { useApp } from '../../context/AppContext';
-import { QUIZ_QUESTIONS } from '../../data/quiz';
+import { reviewEntry } from '../../context/learning';
 import { findLibraryItem, nameOf, relatedPassages, type Event, type Person } from '../../data/shiji';
 import { RelationshipTree } from '../../components/UnitGuide';
 
@@ -53,11 +53,11 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
   const royal = person?.id.slice(7);
   const evidence = relatedPassages(item.id);
   const body = { fontSize: 16 * fontScale, lineHeight: 29 * fontScale, color: c.ink };
-  const canReview = QUIZ_QUESTIONS.some((q) => q.topics.includes(item.id) || q.relatedId === item.id);
+  const practice = reviewEntry(item.id);
   const units = UNITS.filter(
     (u) => u.eventIds.includes(item.id) || person?.eventIds.some((e) => u.eventIds.includes(e)),
   );
-  const reviewTopic = person ? undefined : QUIZ_QUESTIONS.find((q) => q.relatedId === item.id || q.topics.includes(item.id))?.unit ?? units[0]?.id;
+
   return (
     <ScrollView ref={scroll} contentContainerStyle={s.content}>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 9, flexWrap: 'wrap' }}>
@@ -282,16 +282,18 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
           ))}
         </>
       )}
-      {(canReview || event) && (
+      {practice.count > 0 ? (
         <Link
           asChild
-          href={{ pathname: '/review', params: { relatedId: item.id, ...(reviewTopic ? { topic: reviewTopic } : {}) } }}
+          href={{ pathname: '/review', params: { relatedId: item.id, ...(practice.topic ? { topic: practice.topic } : {}) } }}
         >
           <Pressable style={StyleSheet.flatten([s.action, { backgroundColor: c.ink }])}>
-            <Text style={{ color: c.paper, fontWeight: '700' }}>{canReview ? '复习相关内容' : '查看本阶段练习'}　→</Text>
+            <Text style={{ color: c.paper, fontWeight: '700' }}>{practice.scope === 'direct' ? '复习相关内容' : practice.scope === 'period' ? '查看本历史时期练习' : '查看本阶段练习'}　→</Text>
           </Pressable>
         </Link>
-      )}
+      ) : event ? (
+        <Text style={{ color: c.muted, marginTop: 12 }}>本事件暂未收录相关练习，可以继续阅读。</Text>
+      ) : null}
     </ScrollView>
   );
 }

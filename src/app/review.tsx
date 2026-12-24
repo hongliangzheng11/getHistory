@@ -15,6 +15,7 @@ import { eventArticles } from '../data/eventArticles';
 
 const TITLES = { recommended: '轻量回顾', mistakes: '错题再练', due: '到期复习' };
 const optionLetter = (i: number) => String.fromCharCode(65 + i);
+const QUESTION_KINDS = { fact: '历史知识题', cause: '因果关系题', person: '人物联系题', evidence: '史料辨析题', order: '时间排序题' };
 
 function SourceLink({ question }: { question: QuizQuestion }) {
   const router = useRouter();
@@ -26,13 +27,24 @@ function SourceLink({ question }: { question: QuizQuestion }) {
     const article = eventArticles[event.id.slice(6)];
     const answerSection = question.anchor ? article?.sections.findIndex(s => s.title === question.anchor || s.paragraphs.some(p => p.includes(question.anchor))) ?? -1 : -1;
     return (
-      <Pressable
-        accessibilityRole="link"
-        onPress={() => router.push({ pathname: '/detail/[id]', params: { id: event.id, ...(answerSection >= 0 ? { section: String(answerSection) } : {}) } })}
-        style={s.source}
-      >
-        <Text style={[s.sourceText, { color: colors.green }]}>回看事件 · {event.title}　›</Text>
-      </Pressable>
+      <>
+        <Pressable
+          accessibilityRole="link"
+          onPress={() => router.push({ pathname: '/detail/[id]', params: { id: event.id, ...(answerSection >= 0 ? { section: String(answerSection) } : {}) } })}
+          style={s.source}
+        >
+          <Text style={[s.sourceText, { color: colors.green }]}>回看事件 · {event.title}　›</Text>
+        </Pressable>
+        {question.sourceEventIds?.filter(id => id !== event.id).map(id => {
+          const source = findLibraryItem(id);
+          return source?.type === 'event' ? (
+            <Pressable key={id} accessibilityRole="link" style={s.source}
+              onPress={() => router.push({ pathname: '/detail/[id]', params: { id } })}>
+              <Text style={[s.sourceText, { color: colors.green }]}>回看事件 · {source.title}　›</Text>
+            </Pressable>
+          ) : null;
+        })}
+      </>
     );
   }
   const block = chapter.classicalBlocks.findIndex((part) => part.text.includes(question.anchor));
@@ -97,10 +109,11 @@ export default function ReviewScreen() {
   const relatedPerson = params.relatedId ? findLibraryItem(params.relatedId) : undefined;
   const personNames = relatedPerson?.type === 'person' ? [relatedPerson.name, ...(relatedPerson.aliases ?? [])] : [];
   const questionText = question ? [question.question, ...question.options, question.explanation].join(' ') : '';
+  const kindLabel = question?.kind ? QUESTION_KINDS[question.kind] : '单选题';
   const relevantLabel = params.relatedId && question
-    ? !isRelatedQuestion(question, params.relatedId) ? '拓展题'
-      : personNames.length && !personNames.some(name => questionText.includes(name)) ? '关联事件题' : '单选题'
-    : '单选题';
+    ? !isRelatedQuestion(question, params.relatedId) ? '拓展题 · ' + kindLabel
+      : personNames.length && !personNames.some(name => questionText.includes(name)) ? '关联事件题 · ' + kindLabel : kindLabel
+    : kindLabel;
   const finished = index >= questions.length;
   const selected = answers[index];
   const answered = selected !== undefined;
@@ -109,7 +122,10 @@ export default function ReviewScreen() {
   const scope = (kind: QuizMode) => scopedReview(app, today, kind, params.relatedId, unit?.id, section?.ids);
   const due = scope('due').questions;
   const mistakes = scope('mistakes').questions;
-  const scopeLabel = scope('recommended').scope === 'stage' ? '本事件暂无直接题，以下练习来自同一阶段。' : params.relatedId && !unit ? '按关联人物或史事选题，可能涉及多个专题。' : undefined;
+  const recommendedScope = scope('recommended').scope;
+  const scopeLabel = recommendedScope === 'stage' ? '本事件暂无直接题，以下练习来自同一阶段。'
+    : recommendedScope === 'period' ? '本事件暂无直接题，以下练习为同一历史时期的拓展，不计作本事件直接练习。'
+    : params.relatedId && !unit ? '按关联人物或史事选题，可能涉及多个专题。' : undefined;
   const nextDue = Math.min(...questions.map((q) => app.quiz[q.id]?.due ?? Infinity));
   const back = () => (router.canGoBack() ? router.back() : router.replace('/'));
 

@@ -12,6 +12,7 @@ import {
   type RoundResult,
 } from './learning';
 import Storage from './storage';
+import { RESTORE_POINT_KEY, parseLearningBackup, restoreState, serializeLearningBackup, type LearningBackup, type RestoreMode } from './learningBackup';
 import { eventHeading, migrateEventHeadings, readingPositions } from '../data/readingPositions';
 import { tableRowCount } from '../data/tables';
 
@@ -21,6 +22,10 @@ type AppContextValue = LearningState & {
   ready: boolean;
   storageError: 'read' | 'write' | null;
   retryStorage: () => void;
+  backupReady: boolean;
+  exportLearningBackup: () => Promise<string>;
+  getRestorePoint: () => Promise<LearningBackup | null>;
+  restoreLearningBackup: (backup: LearningBackup, mode: RestoreMode) => Promise<void>;
   toggleFavorite: (id: string) => void;
   markRead: (id: string) => void;
   toggleRead: (id: string) => void;
@@ -70,6 +75,7 @@ export function AppProvider({ children }: React.PropsWithChildren) {
   });
   const [readAttempt, setReadAttempt] = useState(0);
   const [writeFailed, setWriteFailed] = useState(false);
+  const [restoring, setRestoring] = useState(false);
   const writing = useRef(false);
   const { committed, status, pending, migrated } = session;
   const saved = useMemo(() => pending.reduce((state, update) => update(state), committed), [pending, committed]);
@@ -192,6 +198,50 @@ export function AppProvider({ children }: React.PropsWithChildren) {
     [change],
   );
 
+  const backupReady = status === 'loaded' && !writeFailed && !restoring && !migrated && pending.length === 0;
+  const assertBackupReady = useCallback(() => {
+    if (!backupReady || writing.current) throw new Error('请等待学习记录保存完成，或先重试存储。');
+  }, [backupReady]);
+  const exportLearningBackup = useCallback(async () => {
+    assertBackupReady();
+    const raw = await Storage.getItem(STORAGE_KEY);
+    return serializeLearningBackup(raw === null ? committed : parseState(raw));
+  }, [assertBackupReady, committed]);
+  const getRestorePoint = useCallback(async () => {
+    assertBackupReady();
+    const raw = await Storage.getItem(RESTORE_POINT_KEY);
+    return raw === null ? null : parseLearningBackup(raw);
+  }, [assertBackupReady]);
+  const restoreLearningBackup = useCallback(async (backup: LearningBackup, mode: RestoreMode) => {
+    assertBackupReady();
+    // Validate before touching storage; update against the latest snapshot inside
+    // the platform storage lock to preserve changes from other browser tabs.
+    const validated = parseLearningBackup(JSON.stringify(backup));
+    const base = (raw: string | null) => raw === null ? committed : parseState(raw);
+    writing.current = true;
+    setRestoring(true);
+    try {
+      const raw = await Storage.updateItem(STORAGE_KEY, current => {
+        return JSON.stringify(restoreState(base(current), validated, mode));
+      }, { key: RESTORE_POINT_KEY, snapshot: current => serializeLearningBackup(base(current)) });
+      let next = parseState(raw);
+      try {
+        const latest = await Storage.getItem(STORAGE_KEY);
+        if (latest !== null) next = parseState(latest);
+      } catch {
+        // Primary write already succeeded; never replay a confirmed replacement.
+      }
+      setSession(s => ({ ...s, committed: next, migrated: false }));
+      setWriteFailed(false);
+    } catch (error) {
+      setWriteFailed(true);
+      throw error;
+    } finally {
+      writing.current = false;
+      setRestoring(false);
+    }
+  }, [assertBackupReady, committed]);
+
   const value = useMemo<AppContextValue>(
     () => ({
       ...saved,
@@ -200,6 +250,10 @@ export function AppProvider({ children }: React.PropsWithChildren) {
       ready: status !== 'loading',
       storageError: status === 'readFailed' ? 'read' : writeFailed ? 'write' : null,
       retryStorage,
+      backupReady,
+      exportLearningBackup,
+      getRestorePoint,
+      restoreLearningBackup,
       toggleFavorite,
       markRead,
       toggleRead,
@@ -215,6 +269,10 @@ export function AppProvider({ children }: React.PropsWithChildren) {
       status,
       writeFailed,
       retryStorage,
+      backupReady,
+      exportLearningBackup,
+      getRestorePoint,
+      restoreLearningBackup,
       toggleFavorite,
       markRead,
       toggleRead,
@@ -227,7 +285,7 @@ export function AppProvider({ children }: React.PropsWithChildren) {
   );
 
   // 首次恢复完成后再挂载阅读器和复习页，避免深链接先把上次位置写成第一段。
-  if (!value.ready) {
+  if (status === 'loading') {
     return (
       <View style={{ flex: 1, justifyContent: 'center' }}>
         <ActivityIndicator accessibilityLabel="恢复本机学习记录" />

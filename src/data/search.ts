@@ -8,7 +8,7 @@ import { candidateChapters } from './searchIndex';
 import { topicStudies } from './topics/studies';
 import { topicTerms } from './topics/terms';
 import { eventArticles } from './eventArticles';
-import { eventYears } from './eventYears';
+import { historicalTime } from './eventYears';
 import { visibleReadingNote } from './readingVisibility';
 
 export type EventTarget = { section?: string; paragraph?: string; node?: string; excerpt?: string; q?: string };
@@ -74,7 +74,7 @@ const metadata = LIBRARY.map((item) => {
   const details = [...(article ? [] : [item.summary]), ...aliases, ...fields, ...extras].filter((x): x is string => !!x);
   return {
     item,
-    years: item.type === 'event' ? eventYears(item.date) : undefined,
+    time: item.type === 'event' ? historicalTime(item) : undefined,
     title: normalizeSearch(main),
     aliases: aliases.filter((a): a is string => !!a).map(normalizeSearch),
     articleText: articleText.map(row => ({ ...row, normalized: normalizeSearch(row.text) })),
@@ -95,10 +95,11 @@ function excerpt(text: string, query: string) {
 function lookupYear(year: number): Hit[] {
   if (!year) return [];
   const hits: Hit[] = [];
-  for (const { item, years } of metadata) {
+  for (const { item, time } of metadata) {
+    const years = time?.range;
     if (item.type === 'event' && years && year >= years[0] && year <= years[1]) {
-      const rank = years[0] === years[1] ? 0 : 1;
-      hits.push({ item, preview: item.date + '　' + item.summary, rank, target: {} });
+      const rank = years[0] === years[1] && time?.confidence === 'stated' ? 0 : 1;
+      hits.push({ item, preview: (time?.confidence === 'approximate' ? '约略纪年范围 · ' : '') + item.date + '　' + item.summary, rank, target: {} });
     } else if (year < 0 && item.type === 'chapter' && item.category === '表') {
       const table = '前' + -year + '年';
       const preview = findTableRow(Number(item.number), table);
@@ -106,7 +107,7 @@ function lookupYear(year: number): Hit[] {
     }
   }
   return hits.sort((a, b) => {
-    if (a.item.type === 'event' && b.item.type === 'event') return (eventYears(a.item.date)?.[0] ?? 0) - (eventYears(b.item.date)?.[0] ?? 0) || a.rank - b.rank;
+    if (a.item.type === 'event' && b.item.type === 'event') return (historicalTime(a.item).sortKey ?? 0) - (historicalTime(b.item).sortKey ?? 0) || a.rank - b.rank;
     return a.rank - b.rank;
   });
 }

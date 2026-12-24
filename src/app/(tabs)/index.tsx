@@ -3,7 +3,7 @@ import { GranularityFilter, GranularityTag } from '../../components/Granularity'
 import { periods } from '../../data/timelinePeriods';
 import { sections as tangStages } from '../../data/suitang/stages';
 import { springById } from '../../data/spring';
-import { StageList } from '../../components/SuiTang';
+import { historicalTime } from '../../data/eventYears';
 import { UNITS, unitHref } from '../../data/units';
 import { Link } from 'expo-router';
 import React, { useRef, useState } from 'react';
@@ -73,13 +73,23 @@ function SpringTimeline({ events }: { events: Event[] }) {
 function OtherStudyTimeline({ events, periodId }: { events: Event[]; periodId: string }) {
   const c = useColors();
   const unit = UNITS.find(u => u.eras.includes(periodId));
-  const ids = new Set(events.map(e => e.id));
-  const groups = (unit?.stages ?? []).map(stage => ({
-    title: stage.title, note: stage.note,
-    events: stage.keys.flatMap(key => events.filter(e=>e.id==='event-'+key)),
-  })).filter(group => group.events.length);
-  const covered = new Set(groups.flatMap(group => group.events.map(e => e.id)));
-  const remaining = events.filter(e => ids.has(e.id) && !covered.has(e.id));
+  const storyStages = unit?.stages ?? [];
+  // Main chronology groups by ordered time ranges; thematic stages remain unchanged.
+  // Boundaries are editorial grouping boundaries, not event dates.
+  const boundaries = periodId === 'warring-states' ? [-Infinity,-355,-287] :
+    periodId === 'sui-tang' ? [581,604,618,627,649,705,742,755,763,805,820,859] : undefined;
+  const stages = periodId === 'sui-tang' ? tangStages : storyStages;
+  const groupIndex = (event: Event) => {
+    if (!boundaries) return stages.findIndex(stage => stage.keys.includes(event.id.slice(6)));
+    const time = historicalTime(event).sortKey;
+    if (time === undefined) return stages.findIndex(stage => stage.keys.includes(event.id.slice(6)));
+    return Math.max(0,boundaries.filter(value=>value<=time).length - 1);
+  };
+  const groups = stages.map((stage,i)=>({
+    title:stage.title, note:stage.note, events:events.filter(event=>groupIndex(event)===i),
+  })).filter(group=>group.events.length);
+  const covered = new Set(groups.flatMap(group=>group.events.map(event=>event.id)));
+  const remaining = events.filter(event=>!covered.has(event.id));
   const [open, setOpen] = useState<number | null>(0);
   return <>
     {groups.map((group,i)=><View key={group.title} style={{gap:9}}>
@@ -194,13 +204,8 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
             {categorized && <GranularityFilter ids={period.events.map(e=>e.id)} active={level} onChange={setLevel}/>}
             {period.id === 'spring-autumn' ? (
               <SpringTimeline key={level} events={visibleEvents} />
-            ) : (period.id==='western-zhou'||period.id==='warring-states') ? (
+            ) : (period.id==='western-zhou'||period.id==='warring-states'||period.id==='sui-tang') ? (
               <OtherStudyTimeline key={level} events={visibleEvents} periodId={period.id}/>
-            ) : period.id === 'sui-tang' && level==='all' ? (
-              <>
-                <StageList compact />
-                {period.events.filter(e => !tangStages.some(stage => stage.ids.includes(e.id))).map(e => <TimelineEvent key={e.id} event={e} />)}
-              </>
             ) : (
               visibleEvents.map((event) => (
                 <React.Fragment key={event.id}>

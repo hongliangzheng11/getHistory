@@ -13,6 +13,7 @@ import { Icon, serif } from '../../components/Ink';
 import { useApp, useLocalDay } from '../../context/AppContext';
 import { dayLabel, planReview, ROUND_SIZE } from '../../context/learning';
 import { StorageNotice } from '../../context/StorageNotice';
+import { LearningBackupCard } from '../../components/LearningBackupCard';
 import { tableRowCount } from '../../data/tables';
 import { QUIZ_QUESTIONS } from '../../data/quiz';
 import { eventArticles } from '../../data/eventArticles';
@@ -318,6 +319,7 @@ export default function MeScreen() {
           />
         </View>
       </Card>
+      <LearningBackupCard />
       {!storageError ? (
         <Text style={[s.localNote, { color: colors.muted }]}>{Platform.OS === 'android' ? '学习记录保存在本机，应用已关闭 Android 云备份与系统设备迁移。卸载或清除应用数据会丢失记录。' : Platform.OS === 'web' ? '学习记录保存在当前浏览器中，同源标签页共享。' : '学习记录保存在本机，系统备份设置可能影响换机恢复。'}</Text>
       ) : null}

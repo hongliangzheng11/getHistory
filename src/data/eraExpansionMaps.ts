@@ -1,12 +1,12 @@
 import { allEraDrafts, periodUnit } from './eraExpansion';
-import { eventYears } from './eventYears';
+import { historicalTime } from './eventYears';
 import type { TopicFrame } from './topics/atlas';
 
 export const allEraMapFrames = allEraDrafts.flatMap(d=>{
   if(!d.mapPlace) return [];
   const {place,coordinate,note,sourceId}=d.mapPlace;
   if(!d.sources.some(s=>s.id===sourceId)) throw new Error('Unlinked map source '+d.id);
-  const topic=periodUnit[d.period], year=eventYears(d.date)?.[0];
+  const topic=periodUnit[d.period], year=historicalTime({id:'event-'+d.id,date:d.date}).sortKey;
   const date=d.date+' · '+d.title;
   const y=year??Number.POSITIVE_INFINITY;
   const phase=topic==='states'?(y<-350?0:y<-278?1:2)

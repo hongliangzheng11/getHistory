@@ -25,10 +25,13 @@ const Storage = {
     if (typeof window === 'undefined') return null;
     return window.localStorage.getItem(key);
   },
-  async updateItem(key: string, update: (raw: string | null) => string): Promise<string> {
+  async updateItem(key: string, update: (raw: string | null) => string, backup?: { key: string; snapshot: (raw: string | null) => string }): Promise<string> {
     if (typeof window === 'undefined') throw new Error('Local storage is unavailable');
     const write = () => {
-      const next = update(window.localStorage.getItem(key));
+      const raw = window.localStorage.getItem(key);
+      const next = update(raw);
+      // Under the same cross-tab lock, keep the old snapshot before writing the new one.
+      if (backup) window.localStorage.setItem(backup.key, backup.snapshot(raw));
       window.localStorage.setItem(key, next);
       return next;
     };

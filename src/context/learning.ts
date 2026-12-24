@@ -1,5 +1,7 @@
 import { QUIZ_QUESTIONS, quizUnit, isRelatedQuestion, type QuizQuestion } from '../data/quiz';
 import { UNITS } from '../data/units';
+import { periods } from '../data/timelinePeriods';
+import { findLibraryItem } from '../data/shiji';
 
 export const STORAGE_KEY = 'visual-shiji.learning-state.v2';
 export const LEGACY_KEY = 'visual-shiji.learning-state.v1';
@@ -171,6 +173,9 @@ export function recordAnswer(
 }
 
 export type QuizMode = 'recommended' | 'mistakes' | 'due';
+const quizInScope = (q: QuizQuestion, unit?: string, sectionIds?: readonly string[]) =>
+  (!unit || quizUnit(q) === unit) && (!sectionIds ||
+    (sectionIds.includes(q.relatedId) && (!q.sourceEventIds || q.sourceEventIds.every(id => sectionIds.includes(id)))));
 export function planReview(
   state: Pick<LearningState, 'quiz' | 'recentItems' | 'readItems' | 'favorites'>,
   today: number,
@@ -182,7 +187,7 @@ export function planReview(
   const { quiz } = state;
   const learned = [...new Set([...state.recentItems, ...state.readItems, ...state.favorites])];
   const ranked = QUIZ_QUESTIONS.filter(
-    (q) => (!unit || quizUnit(q) === unit) && (!sectionIds || sectionIds.includes(q.relatedId)),
+    (q) => quizInScope(q, unit, sectionIds),
   ).map((q) => {
     const r = quiz[q.id];
     const relevant = (id: string) => isRelatedQuestion(q, id);
@@ -215,21 +220,48 @@ export function planReview(
 }
 
 
-// Keep a focused reader in the requested learning scope. If the event has
-// no direct question, only its own stage can supply practice.
+// Keep the requested practice scope stable across recommended/due/mistakes.
+// If an article lacks direct questions, try its stage, then its historical
+// period. Never silently present unrelated questions as direct practice.
 export function scopedReview(
   state: Pick<LearningState, 'quiz' | 'recentItems' | 'readItems' | 'favorites'>,
   today: number, mode: QuizMode, relatedId?: string, unit?: string, sectionIds?: readonly string[],
 ) {
   const ranked = planReview(state, today, mode, relatedId, unit, sectionIds);
   if (!relatedId) return { questions: ranked, scope: 'general' as const };
-  const exists = QUIZ_QUESTIONS.some(q => (!unit || quizUnit(q) === unit) &&
-    (!sectionIds || sectionIds.includes(q.relatedId)) && isRelatedQuestion(q, relatedId));
-  if (exists) return { questions: ranked.filter(q => isRelatedQuestion(q, relatedId)), scope: 'direct' as const };
+  const eligible = QUIZ_QUESTIONS.filter(q => quizInScope(q, unit, sectionIds));
+  const direct = eligible.filter(q => isRelatedQuestion(q, relatedId));
+  if (direct.length) return { questions: ranked.filter(q => isRelatedQuestion(q, relatedId)), scope: 'direct' as const };
+  const event = findLibraryItem(relatedId);
+  if (event?.type !== 'event') return { questions: [], scope: 'none' as const };
+
   const topic = UNITS.find(u => u.id === unit) ?? UNITS.find(u => u.eventIds.includes(relatedId));
   const stage = topic?.stages.find(s => s.keys.includes(relatedId.slice(6)));
   const stageIds = stage?.keys.map(key => 'event-' + key) ?? [];
-  return { questions: ranked.filter(q => stageIds.some(id => isRelatedQuestion(q,id))), scope: 'stage' as const };
+  const fromStage = (q: QuizQuestion) => stageIds.some(id => isRelatedQuestion(q, id));
+  if (eligible.some(fromStage)) return { questions: ranked.filter(fromStage), scope: 'stage' as const };
+
+  const matches = periods.filter(p => p.events.some(e => e.id === relatedId));
+  const period = matches.find(p => p.id === event.laterEraId) ?? matches[0];
+  const periodIds = new Set(period?.events.map(e => e.id) ?? []);
+  const inPeriod = (q: QuizQuestion) => q.relatedId.startsWith('event-') && periodIds.has(q.relatedId) &&
+    (!q.sourceEventIds || q.sourceEventIds.every(id => periodIds.has(id)));
+  if (eligible.some(inPeriod)) return { questions: ranked.filter(inPeriod), scope: 'period' as const };
+  return { questions: [], scope: 'none' as const };
+}
+
+// The details page must use the same rule as the review screen. In particular
+// legacy chapter questions with no topic still remain directly reachable.
+export function reviewEntry(relatedId: string) {
+  const available = QUIZ_QUESTIONS.filter(q => isRelatedQuestion(q, relatedId));
+  if (available.length) return { count: available.length, scope: 'direct' as const, topic: undefined };
+  const units = UNITS.filter(u => u.eventIds.includes(relatedId));
+  for (const unit of units) {
+    const plan = scopedReview(DEFAULT_STATE, 0, 'recommended', relatedId, unit.id);
+    if (plan.questions.length) return { count: plan.questions.length, scope: plan.scope, topic: unit.id };
+  }
+  const plan = scopedReview(DEFAULT_STATE, 0, 'recommended', relatedId);
+  return { count: plan.questions.length, scope: plan.scope, topic: undefined };
 }
 
 export function nextReviewRound(ranked: QuizQuestion[], previous: QuizQuestion[]) {

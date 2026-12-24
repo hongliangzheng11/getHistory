@@ -16,6 +16,7 @@ const { earlyTangFrames } = require('../src/data/suitang/earlyAtlas.ts');
 const { earlyTangSnapshots } = require('../src/data/suitang/earlySnapshots.ts');
 const { chuFrames } = require('../src/data/chuAtlas.ts');
 const {UNITS}=require('../src/data/units.ts');
+const {QUIZ_QUESTIONS,quizUnit}=require('../src/data/quiz.ts');
 const unitOf=id=>UNITS.find(u=>u.id===id);
 const summaryFor=id=>unitOf(id).stages.length+'个阶段 · '+unitOf(id).eventIds.length+'个事件';
 const { statesEntries, hanEntries, chuEntries } = require('../src/data/ancientEntries.ts');
@@ -123,8 +124,9 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
 
     // Old Chu-Han quiz ownership and guide deep link.
     await go('unit?topic=chu');
-    await see(/练习 · 15题/);
-    await tap(/练习 · 15题/);
+    const chuQuizLabel = new RegExp('练习 · '+QUIZ_QUESTIONS.filter(q=>quizUnit(q)==='chu').length+'题');
+    await see(chuQuizLabel);
+    await tap(chuQuizLabel);
     await see('1 / 3');
     await go('unit?topic=chu');
     await tap(/重点事件精读/);

@@ -30,7 +30,7 @@ const { lookup } = require('../src/data/search.ts');
 const { personPeriods } = require('../src/data/personPeriods.ts');
 const { eventYears, chronologicalEvents } = require('../src/data/eventYears.ts');
 const { tableRowCount, tableMatches, tableSelection, getTable } = require('../src/data/tables.ts');
-const { QUIZ_QUESTIONS, quizUnit, isRelatedQuestion } = require('../src/data/quiz.ts');
+const { BASE_QUIZ_QUESTIONS, QUIZ_QUESTIONS, quizUnit, isRelatedQuestion } = require('../src/data/quiz.ts');
 const { parseState, recordAnswer, planReview } = require('../src/context/learning.ts');
 
 const { UNITS } = require('../src/data/units.ts');
@@ -337,7 +337,7 @@ async function check() {
   const expandedIds=new Set(allEraDrafts.map(d=>'event-'+d.id));
   const ids = sections.flatMap((s) => s.ids);
   const cast = new Set(ids.flatMap((id) => findLibraryItem(id).personIds));
-  const deck = QUIZ_QUESTIONS.filter((q) => q.unit === 'tang');
+  const deck = BASE_QUIZ_QUESTIONS.filter((q) => q.unit === 'tang');
   assert.deepEqual(
     ids,
     EVENTS.filter((e) => e.laterEraId === 'sui-tang'&&!expandedIds.has(e.id)).map((e) => e.id),
@@ -544,7 +544,10 @@ async function check() {
     QUIZ_QUESTIONS.length,
     'questions',
   );
-  assert.equal(QUIZ_QUESTIONS.filter(q => quizUnit(q) === 'chu').length, 15);
+  // The original 190-question deck is preserved, and the expanded deck is checked in check-p1-quiz.cjs.
+  assert.equal(BASE_QUIZ_QUESTIONS.length, 190);
+  assert.equal(require('node:crypto').createHash('sha256').update(JSON.stringify(BASE_QUIZ_QUESTIONS)).digest('hex'), 'ef147cbda3b9844b1091ce02129d09824bea0ed353282a3642f2f50ce5483a4d');
+  assert.equal(BASE_QUIZ_QUESTIONS.filter(q => quizUnit(q) === 'chu').length, 15);
   for (const u of UNITS) assert.equal(QUIZ_QUESTIONS.filter(q => quizUnit(q) === u.id).length, planReview(migrated, 100, 'recommended', undefined, u.id).length);
   for (const id of ['person-sun-yat-sen','person-kublai','person-yuan-shikai','person-li-yuanhong']) {
     const direct = QUIZ_QUESTIONS.filter(q => isRelatedQuestion(q,id));

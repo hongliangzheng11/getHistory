@@ -2,7 +2,13 @@ import { SUI_TANG_QUIZ } from './suitang/questions';
 import { findLibraryItem } from './shiji';
 import { UNIT_QUIZ } from './unitQuiz';
 import { SPRING_PILOT_QUIZ } from './spring/pilotQuiz';
+import { P1_QUESTIONS } from './p1Quiz';
+
+export type QuizKind = 'fact' | 'cause' | 'person' | 'evidence' | 'order';
+
 export type QuizQuestion = {
+  kind?: QuizKind;
+  sourceEventIds?: string[];
   unit?: string;
   id: string;
   question: string;
@@ -19,7 +25,7 @@ export const quizUnit = (question: QuizQuestion): string => question.unit ?? 'ch
 export const isRelatedQuestion = (question: QuizQuestion, id: string): boolean => question.relatedId === id || question.topics.includes(id);
 
 // 题目按史记篇目核对，id 供本机回顾记录使用，调整题序时保持不变。
-export const QUIZ_QUESTIONS: QuizQuestion[] = [
+export const BASE_QUIZ_QUESTIONS: QuizQuestion[] = [
   {
     id: 'dazexiang',
     anchor: '九百人屯大澤鄉',
@@ -183,3 +189,5 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     return { ...q, anchor: '', topics: event?.type === 'event' ? [event.id, ...event.personIds] : [] };
   }),
 ];
+
+export const QUIZ_QUESTIONS: QuizQuestion[] = [...BASE_QUIZ_QUESTIONS, ...P1_QUESTIONS];

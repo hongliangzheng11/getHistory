@@ -5,6 +5,7 @@ import { useApp } from '../context/AppContext';
 import { findLibraryItem } from '../data/shiji';
 import type { EventTarget } from '../data/search';
 import { Mark } from './Reading';
+import { ChronologyNav } from './ChronologyNav';
 import { eventArticles } from '../data/eventArticles';
 import { SectionHeading, useColors } from './AppUI';
 
@@ -149,7 +150,8 @@ export function EventArticle({ eventId, target, scrollTo }: Props) {
           })}
       </>
     )}
-    {onward.length > 0 && <SectionHeading title="接着读" />}
+    <ChronologyNav id={id}/>
+    {onward.length > 0 && <SectionHeading title="关联研读" note="不以时间先后排列" />}
     {onward.map(([title, id]) => <Link key={id} href={{ pathname: '/detail/[id]', params: { id } }} asChild><Pressable style={{ backgroundColor: c.greenSoft, padding: 15, minHeight: 48, borderRadius: 10 }}><Text style={{ color: c.green, fontWeight: '700' }}>{title}　›</Text></Pressable></Link>)}
   </View>;
 }
