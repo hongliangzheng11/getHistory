@@ -569,7 +569,12 @@
         "url": "https://www.nra.gov.cn/tlfc/tpsy/202204/t20220405_293018.shtml"
       }
     ],
-    "portrait": "seal"
+    "portrait": {
+      "kind": "photo",
+      "accession": "《京张路工撮影》上卷，WDL 12882 / LCCN 2021668851 (整册)",
+      "license": "Public Domain",
+      "sha256": "74393a135cdebb98cfc8dbf3163d0c3179779310c1755f34c1ddb9a0bb4798df"
+    }
   },
   {
     "id": "person-ae-zhang-yuanji",
@@ -982,7 +987,12 @@
         "url": "https://www.mod.gov.cn/2018gfbztlbmb/2018-04/21/content_4810077.htm"
       }
     ],
-    "portrait": "seal"
+    "portrait": {
+      "kind": "photo",
+      "accession": "PG eBook 14345, image21；1917年书版",
+      "license": "Public Domain",
+      "sha256": "1b6fb520fe09434baec03f77fa08457d3741b781cdfc8e829a9a41c08ae6cea2"
+    }
   },
   {
     "id": "person-cai-lun",
@@ -8510,7 +8520,12 @@
         "url": "https://zh.wikisource.org/wiki/清史稿/卷369"
       }
     ],
-    "portrait": "seal"
+    "portrait": {
+      "kind": "historical",
+      "accession": "《Doings in China》，Alexander Murray，London: Richard Bentley，1843卷首；British Library Flickr 11020615896",
+      "license": "Public Domain",
+      "sha256": "6085ab96680ff9ff2b6d424c04ce1af74e25dd69b3bfe834edfc3d2459c3e297"
+    }
   },
   {
     "id": "person-lisi",
@@ -13379,7 +13394,12 @@
         "locator": "卷47·原文块序 59"
       }
     ],
-    "portrait": "seal"
+    "portrait": {
+      "kind": "traditional",
+      "accession": "中畫00032900011",
+      "license": "CC BY 4.0",
+      "sha256": "ede5f35cbd1bdfeb33f001970148f32d38b91b95bc7fdb0fd118ef5df3574513"
+    }
   },
   {
     "id": "person-sp-534e-5143",
@@ -13948,7 +13968,12 @@
         "blockSeq": 43
       }
     ],
-    "portrait": "seal"
+    "portrait": {
+      "kind": "traditional",
+      "accession": "中畫00032900000，第010著录件端木賜（第5开）",
+      "license": "CC BY 4.0",
+      "sha256": "84a5d70d963ce247344d0d54e382b8c19ba565626f453a76e289fca8b1d9f851"
+    }
   },
   {
     "id": "person-sp-5b50-8def",
@@ -19090,7 +19115,12 @@
         "blockSeq": 4
       }
     ],
-    "portrait": "seal"
+    "portrait": {
+      "kind": "traditional",
+      "accession": "中畫00032900005",
+      "license": "CC BY 4.0",
+      "sha256": "50be663cbc7e8c6ce9f7c5c522dbe930be937c7255ad343be226d196d9ee2cec"
+    }
   },
   {
     "id": "person-ws-mo-di",
@@ -20209,7 +20239,12 @@
         "url": "https://museum.site.nthu.edu.tw/p/404-1153-150085.php"
       }
     ],
-    "portrait": "seal"
+    "portrait": {
+      "kind": "photo",
+      "accession": "SC 213698",
+      "license": "Public Domain",
+      "sha256": "6787728e831cf25108792087eba83ce55077ac77db58dbffa604cb9910cfb37e"
+    }
   },
   {
     "id": "person-xu-you",
@@ -21060,7 +21095,12 @@
         "url": "https://www.dpm.org.cn/court/lineage/226254.html"
       }
     ],
-    "portrait": "seal"
+    "portrait": {
+      "kind": "photo",
+      "accession": "LCCN 2019634332 / LC-DIG-stereo-1s19631",
+      "license": "Public Domain",
+      "sha256": "cec08b8b859592054d1a36f98001b8a8907789cc72d8d828bcb7954f121705eb"
+    }
   },
   {
     "id": "person-yi-xing",
