@@ -1,10 +1,11 @@
 import { AppLink as Link, useAppRouter as useRouter } from '../navigation';
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Card, Pill, SearchField, Tag, useColors } from '../components/AppUI';
 import { type LibraryItem } from '../data/shiji';
-import { lookup, type Hit } from '../data/search';
+import { lookup, usesChapterIndex, type Hit } from '../data/search';
+import { requestSearchIndexRetry, searchIndexStatus } from '../data/searchIndex';
 import { Mark } from '../components/Reading';
 import { serif } from '../components/Ink';
 import { normalizeSearch } from '../data/normalize';
@@ -28,25 +29,49 @@ export default function SearchScreen() {
   const [query, updateQuery] = useState('');
   const [category, updateCategory] = useState<Category>('全部');
   const [limit, setLimit] = useState(40);
-  const setQuery = (value: string) => { updateQuery(value); setLimit(40); };
+  const [retryingIndex, setRetryingIndex] = useState(false);
+  const retryInFlight = useRef(false);
+  const setQuery = (value: string) => {
+    retryInFlight.current = false;
+    setRetryingIndex(false);
+    updateQuery(value);
+    setLimit(40);
+  };
   const setCategory = (value: Category) => { updateCategory(value); setLimit(40); };
   const normalized = normalizeSearch(query);
   const [failedQuery, setFailedQuery] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
   const failed = failedQuery === query;
-  const [response, setResponse] = useState<{ key: string; list: Hit[] }>({ key: '', list: [] });
+  const [response, setResponse] = useState<{ key: string; list: Hit[]; fallback: boolean }>({ key: '', list: [], fallback: false });
   const busy = !!normalized && !failed && response.key !== query;
   const hits = busy || failed || !normalized ? [] : response.list;
+  const showIndexWarning = !failed && !busy && !!normalized && response.key === query && response.fallback;
+  const retryIndex = () => {
+    if (retryInFlight.current) return;
+    retryInFlight.current = true;
+    setRetryingIndex(true);
+    requestSearchIndexRetry();
+    setAttempt(n => n + 1);
+  };
   useEffect(() => {
     let active = true;
+    const isIndexRetry = retryInFlight.current;
     const timer = setTimeout(() => {
       if (normalized)
         void lookup(query).then((list) => {
           if (active) {
             setFailedQuery(null);
-            setResponse({ key: query, list });
+            setResponse({ key: query, list, fallback: usesChapterIndex(query) && searchIndexStatus() === 'fallback' });
+            retryInFlight.current = false;
+            setRetryingIndex(false);
           }
-        }).catch(() => { if (active) setFailedQuery(query); });
+        }).catch(() => {
+          if (active) {
+            if (!isIndexRetry) setFailedQuery(query);
+            retryInFlight.current = false;
+            setRetryingIndex(false);
+          }
+        });
     }, 140);
     return () => {
       active = false;
@@ -114,6 +139,19 @@ export default function SearchScreen() {
           keyboardShouldPersistTaps="handled"
           showsVerticalScrollIndicator={false}
         >
+          {showIndexWarning && (
+            <View style={[styles.indexWarning, { backgroundColor: colors.paper, borderColor: colors.line }]}>
+              <Text style={{ color: colors.muted, fontSize: 13 * fontScale, lineHeight: 20 * fontScale }}>
+                本地搜索索引暂不可用，已使用完整文本检索，结果仍可正常使用。
+              </Text>
+              <Pressable accessibilityRole="button" accessibilityState={{ disabled: retryingIndex }} disabled={retryingIndex}
+                onPress={retryIndex} style={styles.indexRetry}>
+                <Text style={{ color: colors.accent, fontWeight: '600' }}>
+                  {retryingIndex ? '正在重试索引…' : '重试索引'}
+                </Text>
+              </Pressable>
+            </View>
+          )}
           {!!results.length && <Card style={styles.resultGroup}>
           {results.slice(0, limit).map(({ item, target, preview }, index) => {
             const label = typeOf(item);
@@ -178,7 +216,7 @@ export default function SearchScreen() {
           {results.length > limit && <Pressable accessibilityRole="button" onPress={() => setLimit(n => n + 40)} style={{ minHeight: 48, justifyContent: 'center', alignItems: 'center' }}>
             <Text style={{ color: colors.accent, fontWeight: '600' }}>加载更多 · 已显示 {limit} / {results.length}</Text>
           </Pressable>}
-          {failed && <Pressable accessibilityRole="button" onPress={() => { setFailedQuery(null); setAttempt((n) => n + 1); }} style={{ padding: 14 }}>
+          {failed && <Pressable accessibilityRole="button" onPress={() => { if (usesChapterIndex(query)) requestSearchIndexRetry(); setFailedQuery(null); setAttempt((n) => n + 1); }} style={{ padding: 14 }}>
             <Text style={{ color: colors.accent }}>重试检索</Text>
           </Pressable>}
           {!busy && !failed && normalized && results.length === 0 ? (
@@ -267,6 +305,8 @@ const styles = StyleSheet.create({
   resultScroll: { flex: 1, width: '100%' },
   resultList: { width: '100%', gap: 9, paddingBottom: 26 },
   resultGroup: { padding: 0, gap: 0, overflow: 'hidden', borderRadius: 16 },
+  indexWarning: { borderWidth: 1, borderRadius: 14, paddingHorizontal: 12, paddingTop: 12 },
+  indexRetry: { minHeight: 44, alignSelf: 'flex-start', justifyContent: 'center', paddingHorizontal: 4 },
   resultCard: { flexDirection: 'row', alignItems: 'center', paddingVertical: 14, paddingHorizontal: 12, gap: 11 },
   resultMarker: { width: 37, height: 42, borderRadius: 12, alignItems: 'center', justifyContent: 'center' },
   resultMarkerText: { fontFamily: serif, fontSize: 18, fontWeight: '700' },

@@ -24,12 +24,12 @@ const label=state=>{const p=progressIndex(state,today).counts(unit.eventIds);ret
  const page=await ctx.newPage();page.on('pageerror',e=>errors.push(e.message));page.setDefaultTimeout(30000);
  const go=async path=>{await page.goto(base+path,{timeout:90000});};
  const see=async value=>page.getByText(value,{exact:typeof value==='string'}).first().waitFor({state:'visible',timeout:90000});
- await go('/');await see('全库唯一 470 篇 · 19 个时期合计 474 篇次 · 4 篇跨期关联（不重复计入全库）');await see(/下一阅读阶段/);
+ await go('/');await see('全库唯一篇目 470 篇 · 19 个时期合计 474 篇次 · 4 篇跨期关联（不重复计入全库）');await see(/下一阅读阶段/);await see('跨时期相同篇目只计一次；同一史事的不同视角可分别学习。');
  await page.getByRole('button',{name:/五代.*展开/}).first().click();await see(/跨期关联 · .*隋唐.*五代.*同一篇/);await see(/当前筛选 11 篇 · 含 1 篇跨期关联/);
  await page.getByRole('button',{name:/重大节点/}).first().click();await see(/当前筛选 [0-9]+ 篇 · 含 [0-9]+ 篇跨期关联/);
  await go('/topics');await see(label(fixture));
  await go('/unit?topic=spring');await see(label(fixture));
- await go('/me');await see('历史事件学习进度（全库去重）');await see(/已读 0\/470 · 最近浏览 1 · 已掌握 0\//);
+ await go('/me');await see('历史篇目学习进度（全库去重）');await see('跨时期相同篇目只计一次；同一史事的不同视角可分别学习。');await see(/已读 0\/470 · 最近浏览 1 · 已掌握 0\//);
  // Activate real reading button on personal reading page.
  await page.getByRole('button',{name:/标为已读/}).first().click();
  await page.waitForFunction(({key,eventId})=>JSON.parse(localStorage.getItem(key)).readItems.includes(eventId),{key,eventId});

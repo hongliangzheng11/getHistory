@@ -399,7 +399,8 @@ export default function TimelineScreen() {
       ))}
       <View style={[s.studySummary,{borderColor:c.line,backgroundColor:c.paper}]}>
         <Text style={{color:c.ink,fontFamily:serif,fontWeight:'700',fontSize:16}}>全库学习概览</Text>
-        <Text style={{color:c.muted,fontSize:11,lineHeight:16}}>全库唯一 {uniqueEventIds.length} 篇 · {periods.length} 个时期合计 {periodMembershipCount} 篇次 · {sharedEventIds.length} 篇跨期关联（不重复计入全库）</Text>
+        <Text style={{color:c.muted,fontSize:11,lineHeight:16}}>全库唯一篇目 {uniqueEventIds.length} 篇 · {periods.length} 个时期合计 {periodMembershipCount} 篇次 · {sharedEventIds.length} 篇跨期关联（不重复计入全库）</Text>
+        <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>跨时期相同篇目只计一次；同一史事的不同视角可分别学习。</Text>
         <ProgressSummary ids={uniqueEventIds} explain />
       </View>
       <Text style={[s.small, { color: c.muted, marginTop: 12 }]}>

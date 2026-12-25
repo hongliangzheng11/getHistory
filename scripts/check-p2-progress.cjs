@@ -10,6 +10,15 @@ const {QUIZ_QUESTIONS,masteryEventId}=require('../src/data/quiz.ts');
 assert.equal(uniqueEventIds.length,470);
 assert.equal(periodMembershipCount,474);
 assert.equal(sharedEventIds.length,4);
+for(const pair of [['event-shang-start','event-xia-end'],['event-zhou-start','event-shang-end']]){
+ assert(pair.every(id=>uniqueEventIds.includes(id)));
+ const one={...DEFAULT_STATE,readItems:[pair[0]]};
+ assert.equal(progressIndex(one,20000).counts(pair).total,2,'different perspectives remain independent articles');
+ assert.equal(progressIndex(one,20000).counts(pair).read,1);
+ assert.equal(progressIndex(one,20000).status(pair[1]).read,false);
+}
+for(const id of sharedEventIds)assert.equal(progressIndex(DEFAULT_STATE,20000).counts([id,id]).total,1,'same ID across periods counted once');
+
 assert.equal(periods.length,19);
 for(const p of periods) {
  const ids=p.events.map(e=>e.id), counts=granularityCounts(ids);

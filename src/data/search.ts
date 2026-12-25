@@ -112,10 +112,18 @@ function lookupYear(year: number): Hit[] {
   });
 }
 
+const yearQueryPattern = /^(?:公元|公历)?(前|-)?(\d{1,4})年?$/;
+
+// Year searches are exact structured lookups and never need a chapter index.
+export function usesChapterIndex(query: string) {
+  const needle = normalizeSearch(query);
+  return !!needle && !yearQueryPattern.test(needle);
+}
+
 export async function lookup(query: string): Promise<Hit[]> {
   const needle = normalizeSearch(query);
   if (!needle) return [];
-  const year = needle.match(/^(?:公元|公历)?(前|-)?(\d{1,4})年?$/);
+  const year = needle.match(yearQueryPattern);
   if (year) return lookupYear(Number(year[2]) * (year[1] ? -1 : 1));
   const candidates = await candidateChapters(query);
   const hits: Hit[] = [];

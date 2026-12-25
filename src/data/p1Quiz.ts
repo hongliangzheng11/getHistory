@@ -2,6 +2,7 @@ import type { QuizQuestion, QuizKind } from './quiz';
 import { findLibraryItem, type Event } from './shiji';
 import { UNITS } from './units';
 import { eventArticles } from './eventArticles';
+import { reviewedQuizDrafts } from './p3QuizReview';
 
 // These original questions are explicitly keyed to their offline article. They
 // exercise the major nodes that previously had no questions and all 0.14 additions.
@@ -225,9 +226,17 @@ function anchorFor(event: Event, correct: string): string {
     section.paragraphs.some(paragraph => paragraph.includes(correct)))?.title ?? '';
 }
 
+const reviewedBySlug = new Map(reviewedQuizDrafts.map(draft => [draft[0], draft]));
 export const P1_FACT_QUESTIONS: QuizQuestion[] = facts.map(([slug, kind, question, correct, wrong1, wrong2]) => {
   const event = requireEvent(slug);
   const id = 'p1-fact-' + slug;
+  const reviewed = reviewedBySlug.get(slug);
+  if (reviewed) {
+    const [,anchor,sourcePhrase,prompt,correct,distractor1,distractor2,explanation] = reviewed;
+    const section = eventArticles[slug]?.sections.find(section => section.title === anchor);
+    if (!section?.paragraphs.some(paragraph => paragraph.includes(sourcePhrase))) throw new Error('Reviewed quiz evidence missing: ' + id);
+    return { id,kind,unit:topicFor(event),relatedId:event.id,anchor,topics:[event.id,...event.personIds],question:prompt,...optionsFor(id,correct,distractor1,distractor2),explanation: '正确要点：' + correct + '。\n辨析：' + explanation };
+  }
   return {
     id, kind, unit: topicFor(event), relatedId: event.id,
     anchor: anchorFor(event, correct),

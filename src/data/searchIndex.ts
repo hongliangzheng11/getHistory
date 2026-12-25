@@ -48,7 +48,8 @@ async function openLibrary() {
     }
     return db;
   } catch (error) {
-    await db.closeAsync();
+    // Preserve the original verification failure if closing also fails.
+    try { await db.closeAsync(); } catch { /* already unusable */ }
     throw error;
   }
 }
@@ -71,28 +72,94 @@ export function chapterLookup(term: string) {
   return { sql, params: [...glyphs, glyphs.length, term] };
 }
 
-let library: ReturnType<typeof openLibrary> | undefined;
+type IndexStatus = 'idle' | 'opening' | 'sqlite' | 'fallback';
+type Library = Awaited<ReturnType<typeof openLibrary>>;
+type Attempt = { promise: Promise<Library> };
+
+// Session-local only: native assets are already bundled, so do not perform
+// another expensive open/signature verification on every keystroke after a
+// failed open. One shared attempt also covers concurrent searches.
+const INITIAL_RETRY_MS = 30_000;
+const MAX_RETRY_MS = 5 * 60_000;
+let library: Attempt | undefined;
+let status: IndexStatus = 'idle';
+let retryAfter = 0;
+let failures = 0;
 let reportedPath: "sqlite" | "js-fallback" | undefined;
+const now = () => typeof performance !== 'undefined' ? performance.now() : Date.now();
+
 function reportPath(path: "sqlite" | "js-fallback") {
-  if(reportedPath===path)return;
-  reportedPath=path;
+  if (reportedPath === path) return;
+  reportedPath = path;
   // A fixed local diagnostic; no search terms or learning records.
-  console.info("[GuanshiSearch] "+path);
+  console.info("[GuanshiSearch] " + path);
+}
+
+// Old/concurrent failures cannot invalidate a more recent successful retry.
+// Count one failure per handle (opening or querying), not per caller.
+function failAttempt(attempt: Attempt) {
+  if (library !== attempt) return false;
+  library = undefined;
+  status = 'fallback';
+  failures = Math.min(failures + 1, 5);
+  retryAfter = now() + Math.min(INITIAL_RETRY_MS * 2 ** (failures - 1), MAX_RETRY_MS);
+  reportPath("js-fallback");
+  return true;
+}
+
+function currentAttempt() {
+  if (library) return library;
+  if (now() < retryAfter) return undefined;
+  const attempt: Attempt = { promise: openLibrary() };
+  library = attempt;
+  status = 'opening';
+  attempt.promise = attempt.promise.catch(error => {
+    failAttempt(attempt);
+    throw error;
+  });
+  return attempt;
+}
+
+export function searchIndexStatus(): IndexStatus {
+  return status;
+}
+
+// Called only for an explicit retry (or a user-initiated failed search retry).
+// Do not start an extra concurrent handle. The next indexed query shares one
+// new attempt and a failure retains its growing bounded cooldown.
+export function requestSearchIndexRetry() {
+  if (status === 'fallback' && !library) retryAfter = 0;
 }
 
 export async function candidateChapters(query: string): Promise<string[] | null> {
   const term = normalizeSearch(query);
   if (!term) return null;
+  const attempt = currentAttempt();
+  if (!attempt) return null;
+  let db: Library;
   try {
-    const db = await (library ??= openLibrary().catch(error => { library = undefined; throw error; }));
+    db = await attempt.promise;
+  } catch {
+    return null;
+  }
+  try {
     const { sql, params } = chapterLookup(term);
     const rows = await db.getAllAsync<{ id: string }>(sql, params);
-    reportPath("sqlite");
+    if (library === attempt) {
+      status = 'sqlite';
+      failures = 0;
+      retryAfter = 0;
+      reportPath("sqlite");
+    }
     return rows.map((row) => row.id);
   } catch {
-    reportPath("js-fallback");
-    // A missing optional module, an old bundle or a failed asset download
-    // must not suppress matches from the JS fallback.
+    if (failAttempt(attempt)) {
+      // Release this failed read-only connection once. Other searches using the
+      // old handle may finish or fall back, but never change the new attempt.
+      void Promise.resolve().then(() => db.closeAsync()).catch(() => {});
+    }
+    // A missing optional module, an old bundle or a failed local SQLite query
+    // must not suppress matches from the complete JS fallback.
     return null;
   }
 }
