@@ -7,6 +7,7 @@ import { type LibraryItem } from '../data/shiji';
 import { lookup, usesChapterIndex, type Hit } from '../data/search';
 import { requestSearchIndexRetry, searchIndexStatus } from '../data/searchIndex';
 import { Mark } from '../components/Reading';
+import { PersonAvatar } from '../components/PersonPortrait';
 import { serif } from '../components/Ink';
 import { normalizeSearch } from '../data/normalize';
 import { useApp } from '../context/AppContext';
@@ -166,35 +167,19 @@ export default function SearchScreen() {
                   style={({ pressed }) => ({ opacity: pressed ? 0.78 : 1 })}
                 >
                   <View style={[styles.resultCard, { borderTopColor: colors.line, borderTopWidth: index ? StyleSheet.hairlineWidth : 0 }]}>
-                    <View
-                      style={[
-                        styles.resultMarker,
-                        {
-                          backgroundColor:
-                            label === '人物'
-                              ? colors.greenSoft
-                              : label === '事件'
-                                ? colors.accentSoft
-                                : colors.paperAlt,
-                        },
-                      ]}
-                    >
-                      <Text
-                        style={[
-                          styles.resultMarkerText,
-                          {
-                            color:
-                              label === '人物'
-                                ? colors.green
-                                : label === '事件'
-                                  ? colors.accent
-                                  : colors.gold,
-                          },
-                        ]}
-                      >
-                        {label === '人物' ? '人' : label === '事件' ? '事' : '篇'}
-                      </Text>
-                    </View>
+                    {item.type === 'person' ? (
+                      <PersonAvatar person={item} size="search" label />
+                    ) : (
+                      <View style={[styles.resultMarker, {
+                        backgroundColor: item.type === 'event' ? colors.accentSoft : colors.paperAlt,
+                      }]}>
+                        <Text style={[styles.resultMarkerText, {
+                          color: item.type === 'event' ? colors.accent : colors.gold,
+                        }]}>
+                          {item.type === 'event' ? '事' : '篇'}
+                        </Text>
+                      </View>
+                    )}
                     <View style={styles.resultCopy}>
                       <View style={styles.resultTag}>
                         <Tag tone={label === '事件' ? 'accent' : label === '人物' ? 'green' : 'default'}>

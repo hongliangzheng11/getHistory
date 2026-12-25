@@ -4,7 +4,7 @@ import { warTangFrames } from '../../data/suitang/warAtlas';
 import { midTangFrames } from '../../data/suitang/midAtlas';
 import { earlyTangFrames } from '../../data/suitang/earlyAtlas';
 import { OriginalFold } from '../../components/OriginalFold';
-import { PersonPortraitPanel } from '../../components/PersonPortrait';
+import { hasPersonPortrait, PersonAvatar, PersonPortraitPanel } from '../../components/PersonPortrait';
 import { PersonLifeTimeline, PersonReadSources } from '../../components/PersonReading';
 import { EventArticle } from '../../components/EventArticle';
 import { ArticleSources } from '../../components/ArticleSources';
@@ -62,8 +62,7 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
     (u) => u.eventIds.includes(item.id) || person?.eventIds.some((e) => u.eventIds.includes(e)),
   );
 
-  return (
-    <ScrollView ref={scroll} contentContainerStyle={s.content}>
+  const header = (<>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 9, flexWrap: 'wrap' }}>
         <Tag tone="accent">{person?.role ?? '事件'}</Tag>
         <Text style={[s.note, { color: c.accent, flexShrink: 1 }]}>
@@ -72,13 +71,22 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
         </Text>
       </View>
       <Text style={[s.title, { color: c.ink }]}>{nameOf(item)}</Text>
-      {event && target.excerpt && <SpringExcerptMatch item={event} target={target} />}
       {person && (person.courtesy || !!person.aliases?.length) && (
         <Text style={[s.note, { color: c.green, marginBottom: 10 }]}>
           {[...new Set([person.courtesy, ...(person.aliases ?? [])].filter(Boolean))].join('　·　')}
         </Text>
       )}
-      {person && <PersonPortraitPanel person={person} />}
+  </>);
+  return (
+    <ScrollView ref={scroll} contentContainerStyle={s.content}>
+      {person && !hasPersonPortrait(person.id) ? (
+        <View testID="person-compact-header" style={{flexDirection:'row',alignItems:'center',gap:12,marginBottom:10}}>
+          <PersonAvatar person={person} size="compactDetail" label />
+          <View style={{flex:1,minWidth:0}}>{header}</View>
+        </View>
+      ) : header}
+      {event && target.excerpt && <SpringExcerptMatch item={event} target={target} />}
+      {person && hasPersonPortrait(person.id) && <PersonPortraitPanel person={person} />}
       {!eventArticles[key] && !springById.has(item.id) && <Text style={[body, { color: c.muted }]}>{item.summary}</Text>}
       {territoryLinks[key] && (
         <Link

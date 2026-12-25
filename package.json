@@ -44,7 +44,8 @@
     "test:review:web": "node scripts/check-review-web.cjs",
     "test:all:web": "node scripts/run-web-regressions.cjs",
     "verify:all": "npm run verify && npm run test:all:web",
-    "test:scale": "node scripts/check-scale-performance.cjs"
+    "test:scale": "node scripts/check-scale-performance.cjs",
+    "test:scale:portraits": "node scripts/check-portrait-performance-browser.cjs"
   },
   "private": true
 }

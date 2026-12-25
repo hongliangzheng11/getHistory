@@ -1,9 +1,8 @@
 import { useAppRouter as useRouter } from '../../navigation';
-import React, { useMemo, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import React, { memo, useMemo, useState } from 'react';
+import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import {
-  AppScreen,
-  Card,
   FavoriteButton,
   PageHeading,
   Pill,
@@ -17,15 +16,13 @@ import { PersonAvatar } from '../../components/PersonPortrait';
 import { useApp } from '../../context/AppContext';
 import { normalizeSearch } from '../../data/normalize';
 import { PERSON_PERIODS, personPeriods, type PersonPeriod } from '../../data/personPeriods';
-import { CATEGORIES, PEOPLE } from '../../data/shiji';
+import { CATEGORIES, PEOPLE, type Person } from '../../data/shiji';
 
 const periods = ['所有时期', ...PERSON_PERIODS] as const;
 const periodIndex = new Map(PEOPLE.map((person) => [person.id, personPeriods(person)]));
 
 export default function PeopleScreen() {
-  const router = useRouter();
   const colors = useColors();
-  const { fontScale } = useApp();
   const [category, updateCategory] = useState<string>('全部');
   const [query, updateQuery] = useState('');
   const [period, updatePeriod] = useState<'所有时期' | PersonPeriod>('所有时期');
@@ -48,41 +45,83 @@ export default function PeopleScreen() {
       }),
     [category, needle, period, queryPeriod],
   );
+  // Keep the existing forty-at-a-time access rule, but do not keep every
+  // progressively revealed row mounted. FlatList windows only visible rows;
+  // identifiers/order/counts still come from the same filtered PEOPLE array.
+  const loaded = useMemo(() => people.slice(0, limit), [people, limit]);
   return (
-    <AppScreen>
-      <PageHeading eyebrow="人物志" title="历史人物" />
-      <SearchField
-        placeholder="姓名、别称、时代"
-        value={query}
-        onChangeText={setQuery}
-        onClear={() => setQuery('')}
+    <SafeAreaView edges={['top']} style={[styles.safe, { backgroundColor: colors.background }]}>
+      <FlatList
+        testID="people-virtual-list"
+        data={loaded}
+        keyExtractor={(person) => person.id}
+        style={styles.pageScroll}
+        contentContainerStyle={[styles.pageContent, { backgroundColor: colors.background }]}
+        keyboardShouldPersistTaps="handled"
+        initialNumToRender={12}
+        maxToRenderPerBatch={12}
+        updateCellsBatchingPeriod={24}
+        windowSize={5}
+        ListHeaderComponent={(
+          <View testID={'people-list-summary-'+loaded.length+'-of-'+people.length}>
+            <PageHeading eyebrow="人物志" title="历史人物" />
+            <SearchField
+              placeholder="姓名、别称、时代"
+              value={query}
+              onChangeText={setQuery}
+              onClear={() => setQuery('')}
+            />
+            <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, marginTop: 14 }}>
+              {periods.map((g) => (
+                <Pill key={g} label={g} active={period === g} onPress={() => setPeriod(g)} />
+              ))}
+            </ScrollView>
+            <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, marginTop: 6 }}>
+              {CATEGORIES.map((item) => (
+                <Pill key={item} label={item} active={category === item} onPress={() => setCategory(item)} />
+              ))}
+            </ScrollView>
+            <SectionHeading title="人物索引" note={people.length + ' 位'} />
+          </View>
+        )}
+        ListEmptyComponent={(
+          <View>
+            <Pressable
+              style={styles.note}
+              onPress={() => {
+                setQuery('');
+                setCategory('全部');
+                setPeriod('所有时期');
+              }}
+            >
+              <Text style={{ color: colors.accent }}>暂无匹配人物　·　清除筛选</Text>
+            </Pressable>
+          </View>
+        )}
+        renderItem={({ item: person, index }) => (
+          <PersonListRow person={person} first={index===0} last={index===loaded.length-1} />
+        )}
+        ListFooterComponent={(
+          <View>
+            {people.length > limit && <Pressable testID="people-load-more" accessibilityRole="button" onPress={() => setLimit(n => n + 40)} style={{ minHeight: 48, justifyContent: 'center', alignItems: 'center' }}>
+              <Text style={{ color: colors.accent, fontWeight: '600' }}>加载更多 · 已显示 {limit} / {people.length}</Text>
+            </Pressable>}
+          </View>
+        )}
       />
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, marginTop: 14 }}>
-        {periods.map((g) => (
-          <Pill key={g} label={g} active={period === g} onPress={() => setPeriod(g)} />
-        ))}
-      </ScrollView>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, marginTop: 6 }}>
-        {CATEGORIES.map((item) => (
-          <Pill key={item} label={item} active={category === item} onPress={() => setCategory(item)} />
-        ))}
-      </ScrollView>
-      <SectionHeading title="人物索引" note={people.length + ' 位'} />
-      {!people.length && (
-        <Pressable
-          style={styles.note}
-          onPress={() => {
-            setQuery('');
-            setCategory('全部');
-            setPeriod('所有时期');
-          }}
-        >
-          <Text style={{ color: colors.accent }}>暂无匹配人物　·　清除筛选</Text>
-        </Pressable>
-      )}
-      {!!people.length && <Card style={styles.list}>
-        {people.slice(0, limit).map((person, index) => (
-          <View key={person.id} style={[styles.personCard, { borderTopWidth: index ? StyleSheet.hairlineWidth : 0, borderColor: colors.line }]}>
+    </SafeAreaView>
+  );
+}
+
+// A window shift or forty-item append must not re-render every already mounted
+// row. Context still supplies live color/font/learning state, and FavoriteButton
+// retains its own live subscription. The last row alone updates its border.
+const PersonListRow = memo(function PersonListRow({person,first,last}:{person:Person;first:boolean;last:boolean}) {
+  const router=useRouter();
+  const colors=useColors();
+  const {fontScale}=useApp();
+  return (
+          <View testID={"people-row-"+person.id} style={[styles.personCard, { backgroundColor: colors.paper, borderColor: colors.line, borderTopWidth: first ? 1 : StyleSheet.hairlineWidth, borderBottomWidth: last ? 1 : 0, borderTopLeftRadius: first ? 16 : 0, borderTopRightRadius: first ? 16 : 0, borderBottomLeftRadius: last ? 16 : 0, borderBottomRightRadius: last ? 16 : 0 }]}>
             <View style={styles.personTop}>
               <Pressable
                 accessibilityRole="button"
@@ -120,19 +159,14 @@ export default function PeopleScreen() {
               <Text style={{ color: colors.accent }}>读生平　→</Text>
             </Pressable>
           </View>
-        ))}
-      </Card>}
-      {people.length > limit && <Pressable accessibilityRole="button" onPress={() => setLimit(n => n + 40)} style={{ minHeight: 48, justifyContent: 'center', alignItems: 'center' }}>
-        <Text style={{ color: colors.accent, fontWeight: '600' }}>加载更多 · 已显示 {limit} / {people.length}</Text>
-      </Pressable>}
-    </AppScreen>
   );
-}
-
+});
 const styles = StyleSheet.create({
   filters: { flexDirection: 'row', flexWrap: 'wrap', marginBottom: 12 },
-  list: { padding: 0, gap: 0, overflow: 'hidden', borderRadius: 16 },
-  personCard: { paddingHorizontal: 13, paddingTop: 14, paddingBottom: 4 },
+  safe: { flex: 1, width: '100%', alignItems: 'center' },
+  pageScroll: { flex: 1, width: '100%' },
+  pageContent: { width: '100%', maxWidth: 480, alignSelf: 'center', flexGrow: 1, paddingHorizontal: 18, paddingTop: 17, paddingBottom: 112 },
+  personCard: { paddingHorizontal: 13, paddingTop: 14, paddingBottom: 4, borderLeftWidth: 1, borderRightWidth: 1, overflow: 'hidden' },
   personTop: { flexDirection: 'row', alignItems: 'flex-start', gap: 6 },
   personLink: { flex: 1, flexDirection: 'row', alignItems: 'flex-start', gap: 12 },
   personText: { flex: 1, minWidth: 0 },

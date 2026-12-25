@@ -45,7 +45,7 @@ export function PersonReadSources({person}:{person:Person}) {
     <OriginalFold title="人物资料出处">
       {checked && <View testID="person-biography-evidence" style={[styles.source,{backgroundColor:c.paper}]}>
         <Text selectable style={titleStyle}>{checked.sourceTitle}</Text>
-        <Text selectable style={textStyle}>{checked.locator}</Text>
+        {checked.sourceKind!=='embedded-shiji' && <Text selectable style={textStyle}>{checked.locator}</Text>}
         <Text selectable style={{...textStyle,color:c.ink}}>{checked.claim}</Text>
         {checked.quote && <Text selectable style={textStyle}>原文：{checked.quote}</Text>}
         {checked.chapterId && chapterLink(checked.chapterId,checked.blockSeq===undefined?undefined:checked.blockSeq-1)}

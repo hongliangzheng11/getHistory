@@ -10,8 +10,15 @@ param(
 $ErrorActionPreference = 'Stop'
 $project = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 . (Join-Path $PSScriptRoot 'android-release-policy.ps1')
+. (Join-Path $PSScriptRoot 'android-build-provenance.ps1')
 Push-Location $project
 try {
+  # Read-only verification of existing APKs intentionally permits a dirty checkout.
+  if (!$VerifyApk) {
+    Assert-BuildNativeMode -TestCandidate:$TestCandidate -ReuseNative:$ReuseNative
+    $sourceCommit = Get-CleanSourceCommit $project
+    Write-Output "Source commit: $sourceCommit"
+  }
   $config = (Get-Content -LiteralPath 'app.json' -Raw | ConvertFrom-Json).expo
   Assert-AndroidReleaseConfig $config
   $version = $config.version
@@ -43,6 +50,7 @@ try {
     if ($LASTEXITCODE) { throw 'APK badging read failed' }
     $metadata = Read-ApkBadging $badging
     $metadata | Add-Member -NotePropertyName Certificate -NotePropertyValue $certificate
+    $metadata | Add-Member -NotePropertyName PublicKey -NotePropertyValue (Read-ApkPublicKey $signature)
     $metadata | Add-Member -NotePropertyName Path -NotePropertyValue $resolved
     return $metadata
   }
@@ -87,18 +95,26 @@ try {
       if (!$database -or !($archive.Entries | Where-Object FullName -Match 'index.android.bundle$')) { throw 'APK lacks embedded database or JavaScript bundle' }
       $zipAbis = @($archive.Entries | ForEach-Object { if ($_.FullName -match '^lib/([^/]+)/[^/]+\.so$') { $Matches[1] } } | Sort-Object -Unique)
       Assert-AndroidAbis $zipAbis $abis
-      Write-Output ('Verified embedded database: ' + $database.FullName + ' SHA256=' + $expectedHash)
+      Write-Host ('Verified embedded database: ' + $database.FullName + ' SHA256=' + $expectedHash)
     } finally { $archive.Dispose() }
-    Write-Output "Verified APK: $($metadata.Path)"
-    Write-Output "Certificate SHA256: $($metadata.Certificate)"
-    Write-Output "APK SHA256: $((Get-FileHash -LiteralPath $metadata.Path -Algorithm SHA256).Hash.ToLowerInvariant())"
-    Write-Output "ABI: $($metadata.Abis -join ','); predictive Back=false; automatic backup=false"
+    $apkHash = (Get-FileHash -LiteralPath $metadata.Path -Algorithm SHA256).Hash.ToLowerInvariant()
+    Write-Host "Verified APK: $($metadata.Path)"
+    Write-Host "Certificate SHA256: $($metadata.Certificate)"
+    Write-Host "Public key SHA256: $($metadata.PublicKey)"
+    Write-Host "APK SHA256: $apkHash"
+    Write-Host "ABI: $($metadata.Abis -join ','); predictive Back=false; automatic backup=false"
+    return [pscustomobject]@{
+      Metadata = $metadata
+      ApkSha256 = $apkHash
+      EmbeddedDbSha256 = $expectedHash.ToLowerInvariant()
+    }
   }
 
   # Verification-only never accesses signing password, rebuilds, or copies any APK.
-  if ($VerifyApk) { Confirm-Artifact $VerifyApk; return }
+  if ($VerifyApk) { [void](Confirm-Artifact $VerifyApk); return }
   if (!$TestCandidate -and !$PreviousApk) { throw 'Formal build requires -PreviousApk identifying the latest distributed signed APK; auto-discovery is for local verification only.' }
   & (Join-Path $PSScriptRoot 'check-android-release-policy.ps1')
+  & (Join-Path $PSScriptRoot 'check-build-provenance.ps1')
 
   if (!$TestCandidate) {
     $target = Join-Path $releaseDir "guanshi-$version-android.apk"
@@ -108,6 +124,7 @@ try {
     $stamp = (Get-Date).ToString('yyyyMMdd-HHmmssfff')
     $target = Join-Path $candidateDir "guanshi-$version-test-$($abis -join '_')-$stamp.apk"
   }
+  Assert-BuildOutputVacant $target
   function Confirm-GeneratedNative {
     $generated = Get-Content -LiteralPath (Join-Path $project 'android\app\build.gradle') -Raw
     $manifest = [xml](Get-Content -LiteralPath (Join-Path $project 'android\app\src\main\AndroidManifest.xml') -Raw)
@@ -118,6 +135,7 @@ try {
   if ($ReuseNative) { Confirm-GeneratedNative }
   & npm run verify
   if ($LASTEXITCODE) { throw 'Data verification failed' }
+  [void](Get-CleanSourceCommit $project $sourceCommit)
   if (!$ReuseNative) {
     $originalPackageJson = [IO.File]::ReadAllText((Join-Path $project 'package.json'))
     try {
@@ -128,6 +146,7 @@ try {
     }
     Confirm-GeneratedNative
   }
+  [void](Get-CleanSourceCommit $project $sourceCommit)
   $env:GUANSHI_RELEASE_KEYSTORE = Join-Path $RuntimeRoot 'release-signing\guanshi-release.p12'
   $env:GUANSHI_RELEASE_ALIAS = 'guanshi'
   $encryptedPassword = Join-Path $RuntimeRoot 'release-signing\guanshi-release.password.dpapi'
@@ -140,22 +159,12 @@ try {
     if ($LASTEXITCODE) { throw 'Android release build failed' }
   } finally { Pop-Location }
   $apk = Join-Path $project 'android\app\build\outputs\apk\release\app-release.apk'
-  Confirm-Artifact $apk
-  $out = Split-Path $target -Parent
-  New-Item -ItemType Directory -Force -Path $out | Out-Null
-  if (Test-Path -LiteralPath $target) { throw 'Output already exists; refusing overwrite' }
-  $staging = $target + '.partial'
-  try {
-    Copy-Item -LiteralPath $apk -Destination $staging
-    if ((Get-FileHash -LiteralPath $staging -Algorithm SHA256).Hash -ne (Get-FileHash -LiteralPath $apk -Algorithm SHA256).Hash) {
-      throw 'Staged APK copy hash mismatch'
-    }
-    Move-Item -LiteralPath $staging -Destination $target
-  } finally {
-    if (Test-Path -LiteralPath $staging) { Remove-Item -LiteralPath $staging }
-  }
-  $hash = (Get-FileHash -LiteralPath $target -Algorithm SHA256).Hash.ToLowerInvariant()
-  Set-Content -LiteralPath ($target + '.sha256') -Value "$hash  $(Split-Path $target -Leaf)"
+  [void](Get-CleanSourceCommit $project $sourceCommit)
+  $verified = Confirm-Artifact $apk
+  $info = New-AndroidBuildInfo $sourceCommit $verified.Metadata $verified.ApkSha256 $verified.EmbeddedDbSha256 -TestCandidate:$TestCandidate -ReuseNative:$ReuseNative
+  Publish-LocalBuildArtifact $apk $target $info -BeforePublish { [void](Get-CleanSourceCommit $project $sourceCommit) }
+  $hash = $info.apkSha256
+  Write-Output "Build provenance: $target.build-info.json"
   if ($TestCandidate) { Write-Output "Verified TEST candidate (not a formal release): $target" }
   else { Write-Output "Verified local formal release: $target" }
   Write-Output "APK SHA256: $hash"
