@@ -5,7 +5,7 @@ import { midTangFrames } from '../../data/suitang/midAtlas';
 import { earlyTangFrames } from '../../data/suitang/earlyAtlas';
 import { OriginalFold } from '../../components/OriginalFold';
 import { hasPersonPortrait, PersonAvatar, PersonPortraitPanel } from '../../components/PersonPortrait';
-import { PersonLifeTimeline, PersonReadSources } from '../../components/PersonReading';
+import { PersonDossierOverview, PersonLifeTimeline, PersonReadSources } from '../../components/PersonReading';
 import { EventArticle } from '../../components/EventArticle';
 import { ArticleSources } from '../../components/ArticleSources';
 import { eventArticles } from '../../data/eventArticles';
@@ -87,6 +87,7 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
       ) : header}
       {event && target.excerpt && <SpringExcerptMatch item={event} target={target} />}
       {person && hasPersonPortrait(person.id) && <PersonPortraitPanel person={person} />}
+      {person && <PersonDossierOverview person={person} />}
       {!eventArticles[key] && !springById.has(item.id) && <Text style={[body, { color: c.muted }]}>{item.summary}</Text>}
       {territoryLinks[key] && (
         <Link
