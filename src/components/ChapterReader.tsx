@@ -53,7 +53,7 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
   useEffect(() => {
     if (explicitTableRow !== undefined) setPosition(v.id, explicitTableRow);
   }, [explicitTableRow, v.id, setPosition]);
-  const pending = useRef(initial || (hasText && saved && !rows && blocks[saved] ? 'b' + saved : ''));
+  const pending = useRef(initial || (target.original === '1' && saved !== undefined ? rows ? 'table' : blocks[saved] ? 'b' + saved : '' : ''));
   const current = useRef(-1);
 
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -92,7 +92,7 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
       return;
     }
     const resume = current.current >= 0 ? current.current : saved;
-    go(rows ? 'table' : resume && blocks[resume] ? 'b' + resume : 'start', textMode);
+    go(rows ? 'table' : resume !== undefined && blocks[resume] ? 'b' + resume : 'start', textMode);
   }
   function remember(y: number) {
     if (!hasText || rows || pending.current) return;

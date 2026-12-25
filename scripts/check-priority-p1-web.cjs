@@ -7,6 +7,8 @@ const base=process.env.GUANSHI_WEB_URL||'http://localhost:8092';
  const page=await context.newPage();page.setDefaultTimeout(20000);
  const ready=async path=>{await page.goto(base+path,{timeout:90000});};
  const order=async (a,b)=>{await page.locator('a[href*="/detail/'+a+'"]').first().waitFor();await page.locator('a[href*="/detail/'+b+'"]').first().waitFor();const result=await page.locator('a[href*="/detail/"]').evaluateAll((items,[x,y])=>{const ids=items.map(i=>i.getAttribute('href'));return ids.findIndex(i=>i.includes(x))<ids.findIndex(i=>i.includes(y));},[a,b]);assert.ok(result,a+' order before '+b);};
+ await ready('/');await page.getByRole('button',{name:'\u79e6 \u00b7 \u5e1d\u56fd \u5c55\u5f00',exact:true}).click();
+ await order('event-julu','event-entry');
  await ready('/');await page.getByRole('button',{name:'商 展开',exact:true}).click();
  await order('event-ae-shang-wuding','event-shang-end');
  await ready('/');await page.getByRole('button',{name:'宋辽夏金 展开',exact:true}).click();

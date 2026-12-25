@@ -36,6 +36,27 @@ const {lookup}=require('../src/data/search.ts');
   assert.equal(new Set(chronologicalPath.map(x=>x.event.id)).size,470);
   const pathIndex=id=>chronologicalPath.findIndex(x=>x.event.id===id);
   assert.ok(pathIndex('event-me-liao-administration')<pathIndex('event-song-founding'),'Liao before Song');
+  // Independently verify the historical order against the bundled original month table,
+  // not merely monotonically sorted keys (which formerly accepted the inverted order).
+  const monthRows=require('../src/data/shiji-tables.json').find(table=>table.volume===16).rows;
+  const originalJulu=monthRows.findIndex(row=>row.fields.some(([name,text])=>name==='項'&&text.includes('大破秦軍鉅鹿下')));
+  const originalEntry=monthRows.findIndex(row=>row.fields.some(([name,text])=>name==='漢'&&text.includes('漢元年，秦王子嬰降')));
+  const originalHongmen=monthRows.findIndex(row=>row.fields.some(([name,text])=>name==='漢'&&text.includes('見之戲下，講解')));
+  assert.ok(originalJulu>=0&&originalJulu<originalEntry&&originalEntry<originalHongmen,'original Qin-Chu monthly chronology');
+  assert.ok(index('qin','event-julu')<index('qin','event-entry'),'Qin timeline: Julu before Liu Bang enters Guanzhong');
+  const transition=['event-julu','event-entry','event-hongmen'];
+  assert.deepEqual(chronologicalPath.filter(row=>transition.includes(row.event.id)).map(row=>row.event.id),transition);
+  assert.equal(chronologyNeighbors('event-julu').next?.id,'event-entry');
+  for(const [id,label] of [['event-entry','汉元年十月 · 秦汉历岁首'],['event-hongmen','汉元年十二月中']]){
+    const event=EVENTS.find(e=>e.id===id), t=historicalTime(event);
+    assert.equal(event.date,label,id+' display date retained'); assert.equal(t.dateLabel,label,id+' structured date label retained');
+    assert.equal(t.confidence,'undetermined'); assert.equal(t.range,undefined,id+' should not invent exact Gregorian years');
+  }
+  for(const [query,id] of [['巨鹿之战','event-julu'],['刘邦入关','event-entry'],['鸿门宴','event-hongmen']])
+    assert.equal((await lookup(query))[0]?.item.id,id,query+' remains searchable');
+  assert.ok((await lookup('前207')).some(hit=>hit.item.id==='event-julu'),'year search retains approximate Julu date');
+  for(const year of ['前207','前206'])
+    assert.ok(!(await lookup(year)).some(hit=>['event-entry','event-hongmen'].includes(hit.item.id)),'editorial order must not become a factual year');
   for(let i=1;i<chronologicalPath.length;i++){
     const a=chronologicalPath[i-1].event,b=chronologicalPath[i].event;
     assert.ok(historicalTime(a).sortKey<=historicalTime(b).sortKey,a.id+' > '+b.id);

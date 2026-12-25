@@ -98,7 +98,10 @@ export const editorialDates: Readonly<Record<string,EditorialDate>> = {
   'event-ws-xunzi':order(-270),
   'event-ws-dujiangyan':order(-250),
   // 秦汉历月份不直接换算公历，也不把1975年秦简出土作为秦代主节点。
-  'event-entry':order(-207.1),
+  // 《史记》卷16《秦楚之际月表》：秦二世三年十二月巨鹿解围，
+  // 次一岁首汉元年十月子婴降，十二月鸿门相见。以下小数只是相对排序，
+  // 不是公历小数年份或月份；不得据此生成确定公历范围。
+  'event-entry':order(-206.95),
   'event-ae-qin-law':order(-220),
   'event-hongmen':order(-206.9),
   'event-ae-han-history':order(92),

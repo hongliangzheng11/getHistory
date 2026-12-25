@@ -1,6 +1,7 @@
 import { eventArticles } from './eventArticles';
 import { springOutlines } from './springOutlines';
 import { tableRowCount } from './tables';
+import { CHAPTERS } from './shiji';
 
 const oldSpringHeadings = ['背景与缘由', '过程与关键选择', '结果与后续影响', '怎样读这段史事', '人物线索'];
 
@@ -190,8 +191,10 @@ export function readingPositions(positions: Record<string, number>, headings: Re
   const adjusted: string[] = [];
   for (const [id, index] of Object.entries(positions)) {
     if (!id.startsWith('event-')) {
-      const rows = /^shiji-\d+$/.test(id) ? tableRowCount(Number(id.slice(6))) : 0;
-      if (rows && index >= rows) { delete resolved[id]; adjusted.push(id); }
+      const chapter = CHAPTERS.find(item => item.id === id);
+      const rows = chapter ? tableRowCount(Number(chapter.number)) : 0;
+      const length = rows || chapter?.classicalBlocks.length || 0;
+      if (index < 0 || index >= length) { delete resolved[id]; adjusted.push(id); }
       continue;
     }
     const sections = eventArticles[id.slice(6)]?.sections ?? [];

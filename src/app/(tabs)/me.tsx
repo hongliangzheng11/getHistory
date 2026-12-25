@@ -19,6 +19,7 @@ import { LearningBackupCard } from '../../components/LearningBackupCard';
 import { tableRowCount } from '../../data/tables';
 import { QUIZ_QUESTIONS } from '../../data/quiz';
 import { eventArticles } from '../../data/eventArticles';
+import { readingResume } from '../../data/readingResume';
 import { CHAPTERS, findLibraryItem, type LibraryItem } from '../../data/shiji';
 
 function readingItem(id: string) {
@@ -33,14 +34,17 @@ function StudyList({
   items,
   empty,
   favorites = false,
+  resume = false,
 }: {
   items: LibraryItem[];
   empty: string;
   favorites?: boolean;
+  resume?: boolean;
 }) {
   const colors = useColors();
   const router = useRouter();
-  const { readItems, positions, adjustedPositions, toggleRead } = useApp();
+  const state = useApp();
+  const { readItems, positions, adjustedPositions, toggleRead } = state;
   const [limit, setLimit] = useState(PAGE_SIZE);
   if (!items.length)
     return (
@@ -84,7 +88,7 @@ function StudyList({
             <Pressable
               accessibilityRole="button"
               accessibilityLabel={title + '，' + label}
-              onPress={() => router.push({ pathname: '/detail/[id]', params: { id: item.id, ...(section && !done ? { section: String(block) } : {}) } })}
+              onPress={() => router.push({ pathname: '/detail/[id]', params: resume ? readingResume(state, item.id).params : { id: item.id, ...(section && !done ? { section: String(block) } : {}) } })}
               style={s.itemLink}
             >
               <Text style={[s.caption, { color: colors.muted }]}>{label}</Text>
@@ -284,7 +288,7 @@ export default function MeScreen() {
           <Pressable accessibilityRole="button" onPress={() => { clearRecent(); setConfirmClear(false); }} style={{ minHeight: 44, justifyContent: 'center' }}><Text style={{ color: colors.accent, fontWeight: '700' }}>确认清除</Text></Pressable>
         </View>
       </Card> : <Pressable accessibilityRole="button" onPress={() => setConfirmClear(true)} style={{ minHeight: 44, justifyContent: 'center', alignSelf: 'flex-end' }}><Text style={{ color: colors.accent }}>清除最近浏览</Text></Pressable>)}
-      <StudyList key={filter} items={list} empty={empty} />
+      <StudyList key={filter} items={list} empty={empty} resume={filter === FILTERS[1]} />
       <SectionHeading title="我的收藏" note={favoriteItems.length + ' 条'} />
       <StudyList items={favoriteItems} favorites empty="轻点书签，把想再看的事件、人物和篇目留在这里。" />
       <SectionHeading title="阅读设置" />
