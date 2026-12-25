@@ -364,7 +364,7 @@ export default function TimelineScreen() {
           <Text style={{fontSize:12,color:c.accent,fontWeight:'600',flex:1}}>第一次使用？从一段历史开始</Text>
           <Icon name={showIntro?'up':'down'} size={15} color={c.accent}/>
         </Pressable>
-        {showIntro && <Text style={{color:c.muted,lineHeight:22,paddingBottom:8}}>沿时间线选事件，读完标记已读；答题复习巩固记忆。在“我的”保存学习记录备份，离线也可持续学习。</Text>}
+        {showIntro && <Text style={{color:c.muted,lineHeight:22,paddingBottom:8}}>沿时间线选事件，读完标记已读；答题复习巩固记忆。</Text>}
       </View>}
       <View style={s.labelLine}>
         <Text style={[s.periodTitle, { color: c.ink }]}>历史时间线</Text>
