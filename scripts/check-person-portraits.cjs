@@ -42,7 +42,7 @@ for (const r of rows) {
   for (const k of ['title','creator','depictedDate','institution','sourcePage','imageUrl','license','licenseEvidence','credit','treatment','identityEvidence','classificationNote','verifiedAt']) assert.equal(typeof r[k] === 'string' && !!r[k].trim(), true, r.personId + ' ' + k);
   assert.match(r.sourcePage, /^https:\/\//); assert.match(r.imageUrl, /^https:\/\//);
   assert.equal(licenseUrls[r.license], r.licenseUrl, 'unsupported license: ' + r.personId); assert(r.licenseUrl);
-  assert.match(r.originalSha256, /^[a-f0-9]{64}$/); assert.match(r.sha256, /^[a-f0-9]{64}$/);
+  assert.match(r.downloadSha256, /^[a-f0-9]{64}$/); assert.match(r.sha256, /^[a-f0-9]{64}$/);
   assert.equal(r.file, r.personId + path.extname(r.file)); assert.match(r.file, /^person-[a-z0-9-]+\.(?:jpg|webp|png)$/);
   const b = fs.readFileSync(path.join(dir, r.file)); bytes += b.length;
   assert.equal(sha(b), r.sha256, r.file); assert(!hashes.has(r.sha256), 'duplicate asset ' + r.file); hashes.add(r.sha256); files.add(r.file);

@@ -18,7 +18,10 @@ export type PersonPortraitRecord = {
   licenseUrl: string;
   licenseEvidence: string;
   credit: string;
-  originalSha256: string;
+  downloadSha256: string;
+  downloadWidth?: number;
+  downloadHeight?: number;
+  originalSha256?: string;
   sha256: string;
   width: number;
   height: number;

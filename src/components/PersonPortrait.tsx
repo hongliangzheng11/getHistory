@@ -46,6 +46,7 @@ export function PersonPortraitPanel({ person }: { person: Person }) {
         <Text selectable style={{ color: c.muted, fontSize: 13, lineHeight: 21 }}>{record.creator} · {record.depictedDate}</Text>
         <Text selectable style={{ color: c.muted, fontSize: 13, lineHeight: 21 }}>{record.institution}{record.accession ? ' · ' + record.accession : ''}</Text>
         <Text selectable style={{ color: c.muted, fontSize: 12, lineHeight: 20 }}>{record.credit} · {record.license}{record.licenseUrl ? ' · ' + record.licenseUrl : ''}</Text>
+        {record.license.startsWith('CC BY') && <Text selectable style={{ color: c.muted, fontSize: 11, lineHeight: 18 }}>出处页（离线文字）：{record.sourcePage}{record.mirrorPage ? '；图像镜像：' + record.mirrorPage : ''}</Text>}
         <Text selectable style={{ color: c.muted, fontSize: 12, lineHeight: 20 }}>{record.treatment}</Text>
       </OriginalFold>
     </>}
