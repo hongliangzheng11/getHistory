@@ -6,7 +6,7 @@ import { useColors } from './AppUI';
 import { serif } from './Ink';
 import { OriginalFold } from './OriginalFold';
 
-const kinds = { photo: '历史照片', historical: '历史肖像', traditional: '后世画像' } as const;
+const kinds = { photo: '历史照片', historical: '历史肖像', traditional: '后世画像', uncertain: '传世画像' } as const;
 const sizes = { list: [58, 70], relation: [36, 44], detail: [156, 188] } as const;
 
 type AvatarProps = { person: Person; size?: keyof typeof sizes; label?: boolean };
@@ -41,6 +41,8 @@ export function PersonPortraitPanel({ person }: { person: Person }) {
     <PersonAvatar person={person} size="detail" label />
     {record && <>
       {record.kind === 'traditional' && <Text style={{ color: c.muted, fontSize: 12, lineHeight: 20, textAlign: 'center', marginTop: 2 }}>传统历史形象，不代表本人真实容貌</Text>}
+      {record.kind === 'uncertain' && <Text style={{ color: c.muted, fontSize: 12, lineHeight: 20, textAlign: 'center', marginTop: 2 }}>成画年代未明确，不作为本人真实容貌依据</Text>}
+      {record.kind === 'historical' && <Text style={{ color: c.muted, fontSize: 12, lineHeight: 20, textAlign: 'center', marginTop: 2 }}>同时代或接近同时代的绘画肖像，并非照片</Text>}
       <OriginalFold title="图像出处与版权">
         <Text selectable style={{ color: c.ink, fontWeight: '700', lineHeight: 23 }}>{record.title}</Text>
         <Text selectable style={{ color: c.muted, fontSize: 13, lineHeight: 21 }}>{record.creator} · {record.depictedDate}</Text>

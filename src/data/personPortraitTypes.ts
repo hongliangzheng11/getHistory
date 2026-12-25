@@ -1,4 +1,4 @@
-export type PortraitKind = 'photo' | 'historical' | 'traditional';
+export type PortraitKind = 'photo' | 'historical' | 'traditional' | 'uncertain';
 export type PersonPortraitRecord = {
   personId: string;
   personName: string;

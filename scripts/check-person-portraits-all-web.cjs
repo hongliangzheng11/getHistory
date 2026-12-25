@@ -2,7 +2,7 @@ const assert=require('node:assert/strict');
 const manifest=require('../assets/person-portraits/manifest.json');
 const {chromium}=require(process.env.GUANSHI_PLAYWRIGHT_MODULE||'playwright-core');
 const base=process.env.GUANSHI_WEB_URL||'http://localhost:8081';
-const labels={photo:'历史照片',historical:'历史肖像',traditional:'后世画像'};
+const labels={photo:'历史照片',historical:'历史肖像',traditional:'后世画像',uncertain:'传世画像'};
 (async()=>{
  const b=await chromium.launch({executablePath:process.env.GUANSHI_CHROME_PATH,headless:true});
  try{
