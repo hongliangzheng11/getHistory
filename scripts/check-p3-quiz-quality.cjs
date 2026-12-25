@@ -10,10 +10,12 @@ const ids=new Set(reviewedQuizDrafts.map(d=>'p1-fact-'+d[0]));
 assert.equal(ids.size,30);assert.equal(reviewedQuizDrafts.length,30);
 assert.equal(QUIZ_QUESTIONS.length,372);assert.equal(BASE_QUIZ_QUESTIONS.length,190);
 // Independently computed from committed P2 baseline 88dfb8b before review.
+// Reverse only the two approved person-ID association migrations for the original fingerprints.
+const baselineQuestions=QUIZ_QUESTIONS.map(q=>q.id==='p1-fact-me-latershu'?{...q,topics:q.topics.map(t=>t==='person-meng-chang'?'person-me-meng-chang':t)}:q.id==='p1-fact-me-xixia-writing'?{...q,topics:q.topics.map(t=>t==='person-yeli-renrong'?'person-me-yeli-renrong':t)}:q);
 // Whole-bank identity/answer/index/topic/kind/association must not drift.
-assert.equal(sha(QUIZ_QUESTIONS.map(q=>[q.id,q.answer,q.relatedId,q.kind,q.unit,q.topics,q.sourceEventIds])),'490791aa2844f8898c4271dd12d867859b3a92f5489db25b4e78ddd4ebb3591d');
+assert.equal(sha(baselineQuestions.map(q=>[q.id,q.answer,q.relatedId,q.kind,q.unit,q.topics,q.sourceEventIds])),'490791aa2844f8898c4271dd12d867859b3a92f5489db25b4e78ddd4ebb3591d');
 // Every non-reviewed question, including all 190 legacy questions, must remain identical.
-assert.equal(sha(QUIZ_QUESTIONS.filter(q=>!ids.has(q.id))),'71a761b65f3593d74cd3b1d1c678903499b8099c137725f5c413e5f921041d8b');
+assert.equal(sha(baselineQuestions.filter(q=>!ids.has(q.id))),'71a761b65f3593d74cd3b1d1c678903499b8099c137725f5c413e5f921041d8b');
 let state=DEFAULT_STATE, types={};
 for(const [slug,anchor,phrase,prompt,correct,wrong1,wrong2,explanation] of reviewedQuizDrafts){
  const id='p1-fact-'+slug,q=QUIZ_QUESTIONS.find(q=>q.id===id),article=eventArticles[slug];

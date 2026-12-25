@@ -3,7 +3,7 @@ const db=new DatabaseSync('assets/library.db',{readOnly:true});
 assert.equal(db.prepare('PRAGMA integrity_check').get().integrity_check,'ok');
 assert.deepEqual(db.prepare('PRAGMA foreign_key_check').all(),[]);
 const n=(table)=>db.prepare('SELECT count(*) AS n FROM '+table).get().n;
-assert.equal(n('events'),470);assert.equal(n('event_articles'),470);assert.equal(n('people'),1207);
+assert.equal(n('events'),470);assert.equal(n('event_articles'),470);assert.equal(n('people'),1205);
 assert.equal(n('event_metadata'),470);assert.equal(n('event_evidence'),2014);assert.equal(n('person_relation_evidence'),813);assert.equal(n('event_periods'),474);
 assert.equal(db.prepare('SELECT count(*) AS n FROM event_metadata m WHERE NOT EXISTS (SELECT 1 FROM event_periods p WHERE m.event_id=p.event_id AND m.primary_period_id=p.period_id)').get().n,0);
 assert.equal(db.prepare('SELECT count(*) AS n FROM event_metadata WHERE date_label<>(SELECT date FROM events WHERE id=event_id)').get().n,0);

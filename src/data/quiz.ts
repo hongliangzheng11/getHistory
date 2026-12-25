@@ -1,5 +1,6 @@
 import { SUI_TANG_QUIZ } from './suitang/questions';
 import { findLibraryItem } from './shiji';
+import { canonicalPersonId } from './personIdentity';
 import { UNIT_QUIZ } from './unitQuiz';
 import { SPRING_PILOT_QUIZ } from './spring/pilotQuiz';
 import { P1_QUESTIONS } from './p1Quiz';
@@ -22,7 +23,7 @@ export type QuizQuestion = {
 };
 
 export const quizUnit = (question: QuizQuestion): string => question.unit ?? 'chu';
-export const isRelatedQuestion = (question: QuizQuestion, id: string): boolean => question.relatedId === id || question.topics.includes(id);
+export const isRelatedQuestion = (question: QuizQuestion, id: string): boolean => canonicalPersonId(question.relatedId) === canonicalPersonId(id) || question.topics.some(topic => canonicalPersonId(topic) === canonicalPersonId(id));
 
 // 题目按史记篇目核对，id 供本机回顾记录使用，调整题序时保持不变。
 export const BASE_QUIZ_QUESTIONS: QuizQuestion[] = [

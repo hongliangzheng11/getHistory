@@ -1,4 +1,5 @@
 import { allEraEvents, allEraPeople } from './eraExpansion';
+import { canonicalPersonId, PERSON_ID_ALIASES } from './personIdentity';
 import { warringStatesEntries } from './warringStatesDeepening';
 import { westernZhouEvents, westernZhouPeople } from './westernZhouDeepening';
 import { supplementalEvents, supplementalPeople } from './supplementalEvents';
@@ -1023,10 +1024,15 @@ const originalPeople = [...supplementalPeople, ...withDeepenedPeople(withSpringP
   withSuiTangPeople([...SHIJI_PEOPLE, ...EXTRA_PEOPLE, ...HISTORY_PEOPLE, ...PERIOD_PEOPLE]),
 ))];
 const personIndex=new Map(originalPeople.map(person=>[person.id,person]));
+const mergedPersonIds = new Set<string>(Object.values(PERSON_ID_ALIASES));
 for(const person of [...westernZhouPeople,...allEraPeople]){
   const old=personIndex.get(person.id);
   personIndex.set(person.id,old?{
     ...person,...old,
+    ...(mergedPersonIds.has(person.id) ? {
+      biography: [...new Set([...old.biography,...person.biography])],
+      aliases: [...new Set([...(old.aliases??[]),...(person.aliases??[])])],
+    } : {}),
     eventIds:[...new Set([...old.eventIds,...person.eventIds])],
     chapterIds:[...new Set([...old.chapterIds,...person.chapterIds])],
     sourceIds:[...new Set([...(old.sourceIds??[]),...(person.sourceIds??[])])],
@@ -1114,11 +1120,11 @@ export const CHAPTER_CATEGORIES = ['全部', '本纪', '表', '书', '世家', '
 export const LIBRARY: LibraryItem[] = [...EVENTS, ...PEOPLE, ...CHAPTERS];
 const library = new Map(LIBRARY.map((entry) => [entry.id, entry]));
 export function findLibraryItem(id: string | undefined) {
-  return id ? library.get(id) : undefined;
+  return id ? library.get(canonicalPersonId(id)) : undefined;
 }
 export const nameOf = (item: LibraryItem) => (item.type === 'person' ? item.name : item.title);
 export function relatedPassages(id: string) {
   return CHAPTERS.flatMap((chapter) =>
-    chapter.passages.flatMap((p, index) => (p.itemIds.includes(id) ? [{ chapter, passage: p, index }] : [])),
+    chapter.passages.flatMap((p, index) => (p.itemIds.includes(canonicalPersonId(id)) ? [{ chapter, passage: p, index }] : [])),
   );
 }

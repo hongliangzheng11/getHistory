@@ -1,3 +1,4 @@
+import { canonicalPersonId } from './personIdentity';
 import { allTies, type Tie } from "./units";
 import { EVENTS, PEOPLE } from "./shiji";
 import { reviewedRelationEvidence, reviewedTies } from "./reviewedRelations";
@@ -217,7 +218,7 @@ export function relationCategory(label: string) {
   return '其他史事关联';
 }
 export function personRelationRows(subject: string, ties?: Tie[]) {
-  const key = subject.replace(/^person-/, '');
+  const key = canonicalPersonId(subject).replace(/^person-/, '');
   const primary = ties ? Array.from(new Map(ties.map(t=>[relationPair(t[0],t[1]),t])).values()) : directRelations;
   const rows = primary.flatMap(([a,b,fwd,rev]) => {
     const related = a===key ? b : b===key ? a : undefined;
@@ -243,6 +244,7 @@ export function personRelationRows(subject: string, ties?: Tie[]) {
 }
 // Show the explicit existing event cast, never infer personal ties from attendance.
 export function sharedEvents(subject: string) {
+  subject = canonicalPersonId(subject);
   return EVENTS.flatMap(event => {
     if (!event.personIds.includes(subject)) return [];
     const people = Array.from(new Set(event.personIds)).filter(id => id !== subject && known.has(id));

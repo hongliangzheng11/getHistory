@@ -4,6 +4,8 @@
  * current screen. Maps, source chapters and practice remain legitimate child
  * screens. Revisiting an ancestor closes that cycle instead of pushing it.
  */
+import { canonicalPersonId } from './data/personIdentity';
+
 export type TabName = "index" | "people" | "chapters" | "me";
 export type RouteEntry = { name: string; key: string; params?: object; tab?: TabName };
 type Snapshot = { index?: number; routes: readonly (Omit<RouteEntry, 'key'> & { key?: string; state?: Snapshot })[] };
@@ -28,7 +30,7 @@ export type NavigationPlan = { action: 'push' | 'replace' | 'stay' | 'tab' } | {
 
 function stringParams(params?: object): Record<string, string> {
   return Object.fromEntries(Object.entries(params ?? {}).filter(([, value]) => value != null)
-    .map(([key, value]) => [key, String(value)]));
+    .map(([key, value]) => [key, key === 'id' || key === 'relatedId' ? canonicalPersonId(String(value)) : String(value)]));
 }
 
 function matches(route: RouteEntry, destination: Destination) {
@@ -78,10 +80,10 @@ export function resolveDestination(href: string): Destination | null {
   if (!href.startsWith('/') || href.startsWith('//')) return null;
   const [path, search = ''] = href.split('?', 2);
   const params: Record<string, string> = {};
-  new URLSearchParams(search).forEach((value, key) => { params[key] = value; });
+  new URLSearchParams(search).forEach((value, key) => { params[key] = key === 'id' || key === 'relatedId' ? canonicalPersonId(value) : value; });
   const detail = /^\/detail\/([^/]+)$/.exec(path);
   if (detail) {
-    try { return { name: 'detail/[id]', params: { ...params, id: decodeURIComponent(detail[1]) } }; }
+    try { return { name: 'detail/[id]', params: { ...params, id: canonicalPersonId(decodeURIComponent(detail[1])) } }; }
     catch { return null; }
   }
   if (['/unit', '/topics', '/search', '/review', '/modal'].includes(path))

@@ -154,7 +154,7 @@ const targets:Record<string,Record<number,[string,string]>>={
       "孟知祥"
     ],
     "4": [
-      "me-meng-chang",
+      "meng-chang",
       "孟昶"
     ]
   },
@@ -236,7 +236,7 @@ const targets:Record<string,Record<number,[string,string]>>={
       "李元昊"
     ],
     "2": [
-      "me-yeli-renrong",
+      "yeli-renrong",
       "野利仁荣"
     ]
   },
@@ -366,7 +366,7 @@ const personRows: [string,string,Person['role'],string,string[]][]=[
     ]
   ],
   [
-    "me-meng-chang",
+    "meng-chang",
     "孟昶",
     "君主",
     "后蜀",
@@ -402,7 +402,7 @@ const personRows: [string,string,Person['role'],string,string[]][]=[
     ]
   ],
   [
-    "me-yeli-renrong",
+    "yeli-renrong",
     "野利仁荣",
     "学者",
     "西夏",

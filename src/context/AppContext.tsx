@@ -12,6 +12,8 @@ import {
 } from './learning';
 import Storage from './storage';
 import { recoverLocalState } from './learningRecovery';
+import { migratePersonAliases, personMigrationArchiveKey } from './personAliasMigration';
+import { canonicalPersonId } from '../data/personIdentity';
 import { applyLearningUpdates, type LearningUpdate } from './learningWrites';
 import { LearningWriteNotice } from './LearningWriteNotice';
 import { RESTORE_POINT_KEY, parseLearningBackup, restoreState, serializeLearningBackup, type LearningBackup, type RestoreMode } from './learningBackup';
@@ -58,6 +60,7 @@ async function loadState() {
 }
 
 function membership(key: 'favorites' | 'readItems', id: string, include: boolean): Update {
+  id=canonicalPersonId(id);
   return (s) => {
     const ids = s[key];
     if (ids.includes(id) === include) return s;
@@ -110,15 +113,17 @@ export function AppProvider({ children }: React.PropsWithChildren) {
     if (status !== 'loaded' || writing.current || writeFailed || (!migrated && !pending.length)) return;
     writing.current = true;
     const batch = pending;
-    let rejected = 0;
+    let rejected = 0, aliasChanged = false;
     Storage.updateItem(STORAGE_KEY, (raw) => {
-      const base = raw === null ? committed : parseState(raw);
+      const previous = raw === null ? committed : parseState(raw);
+      const base = migratePersonAliases(previous);
+      aliasChanged = base !== previous;
       const positionHeadings = migrateEventHeadings(base.positions, base.positionHeadings);
       const current = positionHeadings === base.positionHeadings ? base : applyLearningUpdates(base,[state => ({ ...state, positionHeadings })]).state;
       const result = applyLearningUpdates(current,batch);
       rejected = result.rejected;
-      return result.state === base && raw !== null ? raw : JSON.stringify(result.state);
-    }).then(async (raw) => {
+      return !aliasChanged && result.state === base && raw !== null ? raw : JSON.stringify(result.state);
+    }, {key: personMigrationArchiveKey(), snapshot: raw => aliasChanged ? raw ?? undefined : undefined}).then(async (raw) => {
       let next = parseState(raw);
       // Another tab can write immediately after our lock is released.
       try {
@@ -128,7 +133,8 @@ export function AppProvider({ children }: React.PropsWithChildren) {
         // The write itself succeeded. Never replay that acknowledged batch.
       }
       writing.current = false;
-      setSession(s => ({ ...s, committed: next, pending: s.pending.slice(batch.length), migrated: false, writeRejected: s.writeRejected || rejected > 0 }));
+      const canonical = migratePersonAliases(next);
+      setSession(s => ({ ...s, committed: canonical, pending: s.pending.slice(batch.length), migrated: canonical !== next, writeRejected: s.writeRejected || rejected > 0 }));
       setWriteFailed(false);
     }).catch(() => {
       writing.current = false;
@@ -138,9 +144,9 @@ export function AppProvider({ children }: React.PropsWithChildren) {
 
   useEffect(() => Storage.subscribe(STORAGE_KEY, () => {
     if (writing.current) return;
-    void loadState().then(({ saved: latest, isolated }) => {
+    void loadState().then(({ saved: latest, isolated, migrated }) => {
       if (isolated) setIsolatedRecords(isolated);
-      if (!writing.current) setSession(s => s.status === 'loaded' ? { ...s, committed: latest } : s);
+      if (!writing.current) setSession(s => s.status === 'loaded' ? { ...s, committed: latest, migrated: s.migrated || migrated } : s);
     }).catch(() => {});
   }), []);
 
@@ -166,27 +172,30 @@ export function AppProvider({ children }: React.PropsWithChildren) {
   }, []);
 
   const toggleFavorite = useCallback(
-    (id: string) => change((s) => membership('favorites', id, !s.favorites.includes(id))),
+    (id: string) => change((s) => membership('favorites', id, !s.favorites.includes(canonicalPersonId(id)))),
     [change],
   );
   const markRead = useCallback((id: string) => change(() => membership('readItems', id, true)), [change]);
   const toggleRead = useCallback(
-    (id: string) => change((s) => membership('readItems', id, !s.readItems.includes(id))),
+    (id: string) => change((s) => membership('readItems', id, !s.readItems.includes(canonicalPersonId(id)))),
     [change],
   );
   const recordVisit = useCallback(
-    (id: string) =>
+    (rawId: string) => {
+      const id=canonicalPersonId(rawId);
       change(
         () => (s) =>
           s.recentItems[0] === id
             ? s
             : { ...s, recentItems: [id, ...s.recentItems.filter((item) => item !== id)] },
-      ),
+      );
+    },
     [change],
   );
   const clearRecent = useCallback(() => change(() => s => s.recentItems.length ? { ...s, recentItems: [] } : s), [change]);
   const setPosition = useCallback(
-    (id: string, block: number) => {
+    (rawId: string, block: number) => {
+      const id=canonicalPersonId(rawId);
       if (!Number.isSafeInteger(block) || block < 0) return;
       const rows = /^shiji-\d+$/.test(id) ? tableRowCount(Number(id.slice(6))) : 0;
       if (rows && block >= rows) return;
@@ -235,6 +244,10 @@ export function AppProvider({ children }: React.PropsWithChildren) {
     writing.current = true;
     setRestoring(true);
     try {
+      // Imported aliases may also contain two different legacy positions. Keep
+      // the complete imported snapshot locally before resolving that collision.
+      if (migratePersonAliases(validated.state)!==validated.state)
+        await Storage.updateItem(personMigrationArchiveKey(),()=>JSON.stringify(validated));
       const raw = await Storage.updateItem(STORAGE_KEY, current => {
         return JSON.stringify(restoreState(base(current), validated, mode));
       }, { key: RESTORE_POINT_KEY, snapshot: current => serializeLearningBackup(base(current)) });
@@ -245,7 +258,8 @@ export function AppProvider({ children }: React.PropsWithChildren) {
       } catch {
         // Primary write already succeeded; never replay a confirmed replacement.
       }
-      setSession(s => ({ ...s, committed: next, migrated: false }));
+      const canonical=migratePersonAliases(next);
+      setSession(s => ({ ...s, committed: canonical, migrated: canonical!==next }));
       setWriteFailed(false);
     } catch (error) {
       setWriteFailed(true);

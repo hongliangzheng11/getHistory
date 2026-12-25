@@ -1,4 +1,5 @@
 import type { LearningState } from './learning';
+import { migratePersonAliases } from './personAliasMigration';
 import { decodeLearningState, exact, isRecord } from './learningValidation';
 
 export const BACKUP_FORMAT = 'guanshi-learning-backup';
@@ -47,6 +48,7 @@ export function backupStats(state: LearningState) {
 }
 
 export function mergeLearningState(current: LearningState, imported: LearningState): LearningState {
+  current=migratePersonAliases(current); imported=migratePersonAliases(imported);
   const positions = { ...imported.positions, ...current.positions };
   const headings = { ...imported.positionHeadings };
   // A reading position and its heading are a single piece of data. Never mix snapshots.
@@ -73,7 +75,7 @@ export function mergeLearningState(current: LearningState, imported: LearningSta
 
 export function restoreState(current: LearningState, imported: LearningBackup, mode: RestoreMode): LearningState {
   if (mode !== 'merge' && mode !== 'replace') invalid();
-  const source = parseLearningBackup(JSON.stringify(imported)).state;
+  const source = migratePersonAliases(parseLearningBackup(JSON.stringify(imported)).state);
   const next = mode === 'replace' ? source : mergeLearningState(current,source);
   // Validate merged result too before any persistence.
   const validated = validateState(next);
