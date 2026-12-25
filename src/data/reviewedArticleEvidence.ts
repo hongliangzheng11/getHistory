@@ -1,6 +1,8 @@
+import { secondReviewedArticleEvidence } from './reviewedArticleEvidenceSecond';
 import { shijiEvidence as s, textualEvidence as t, institutionEvidence as i, type EvidenceRecord } from './evidence';
 type ReviewedEntry = { match: string; evidence: EvidenceRecord; additional?: boolean };
 export const reviewedArticleEvidence: Record<string, ReviewedEntry[]> = {
+  ...secondReviewedArticleEvidence,
   'zz-republic': [{match:'/卷004', evidence:s(4,'周本纪','共和执政段','《周本纪》叙述厉王出奔、周召二公共行政及共和十四年；不据此排除共伯和执政的其他说法。','共和',true)}],
   'eastward-move': [
     {match:'/卷004', evidence:s(4,'周本纪','周平王段','诸侯共立宜臼，平王东迁洛邑以避戎寇。','平王立，東遷于雒邑')},

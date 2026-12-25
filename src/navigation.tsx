@@ -47,7 +47,11 @@ export function useAppRouter() {
     const current = routes[routes.length - 1];
     const plan = planNavigation(routes, result);
     if (plan.action === 'stay' || !guarded(current?.key ?? 'initial')) return;
-    if (dismissTo) router.dismissTo(href);
+    if (plan.action === 'tab') {
+      if (current?.name === '(tabs)') router.navigate(href);
+      else if (routes.some(route => route.name === '(tabs)')) router.dismissTo(href);
+      else router.replace(href);
+    } else if (dismissTo) router.dismissTo(href);
     else if (plan.action === 'pop') router.dismiss(plan.count);
     else if (plan.action === 'replace') router.replace(href);
     else router.push(href);

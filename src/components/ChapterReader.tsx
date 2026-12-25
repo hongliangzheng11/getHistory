@@ -377,7 +377,7 @@ const s = StyleSheet.create({
   page: { paddingHorizontal: 21, paddingVertical: 24 },
   controls: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 10, borderBottomWidth: 1 },
   mode: { paddingHorizontal: 8, minHeight: 44, justifyContent: 'center', borderBottomWidth: 2 },
-  scale: { width: 39, height: 44, alignItems: 'center', justifyContent: 'center' },
+  scale: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
   title: { fontSize: 26, fontFamily: serif, fontWeight: '700' },
   h2: { fontSize: 19, lineHeight: 28, fontWeight: '700', marginTop: 8, marginBottom: 15, fontFamily: serif },
   jump: {

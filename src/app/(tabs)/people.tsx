@@ -13,6 +13,7 @@ import {
   useColors,
 } from '../../components/AppUI';
 import { serif } from '../../components/Ink';
+import { useApp } from '../../context/AppContext';
 import { normalizeSearch } from '../../data/normalize';
 import { PERSON_PERIODS, personPeriods, type PersonPeriod } from '../../data/personPeriods';
 import { CATEGORIES, PEOPLE } from '../../data/shiji';
@@ -23,6 +24,7 @@ const periodIndex = new Map(PEOPLE.map((person) => [person.id, personPeriods(per
 export default function PeopleScreen() {
   const router = useRouter();
   const colors = useColors();
+  const { fontScale } = useApp();
   const [category, updateCategory] = useState<string>('全部');
   const [query, updateQuery] = useState('');
   const [period, updatePeriod] = useState<'所有时期' | PersonPeriod>('所有时期');
@@ -77,9 +79,9 @@ export default function PeopleScreen() {
           <Text style={{ color: colors.accent }}>暂无匹配人物　·　清除筛选</Text>
         </Pressable>
       )}
-      <View style={styles.list}>
-        {people.slice(0, limit).map((person) => (
-          <Card key={person.id} style={styles.personCard}>
+      {!!people.length && <Card style={styles.list}>
+        {people.slice(0, limit).map((person, index) => (
+          <View key={person.id} style={[styles.personCard, { borderTopWidth: index ? StyleSheet.hairlineWidth : 0, borderColor: colors.line }]}>
             <View style={styles.personTop}>
               <Pressable
                 accessibilityRole="button"
@@ -102,7 +104,7 @@ export default function PeopleScreen() {
                       <Text style={[styles.personEra, { color: colors.accent }]}>{person.era}</Text>
                     ) : null}
                   </View>
-                  <Text style={[styles.personSummary, { color: colors.muted }]}>{person.summary}</Text>
+                  <Text style={[styles.personSummary, { color: colors.muted, fontSize: 14 * fontScale, lineHeight: 22 * fontScale }]}>{person.summary}</Text>
                 </View>
               </Pressable>
               <FavoriteButton id={person.id} size={18} />
@@ -118,9 +120,9 @@ export default function PeopleScreen() {
               </Text>
               <Text style={{ color: colors.accent }}>读生平　→</Text>
             </Pressable>
-          </Card>
+          </View>
         ))}
-      </View>
+      </Card>}
       {people.length > limit && <Pressable accessibilityRole="button" onPress={() => setLimit(n => n + 40)} style={{ minHeight: 48, justifyContent: 'center', alignItems: 'center' }}>
         <Text style={{ color: colors.accent, fontWeight: '600' }}>加载更多 · 已显示 {limit} / {people.length}</Text>
       </Pressable>}
@@ -130,14 +132,14 @@ export default function PeopleScreen() {
 
 const styles = StyleSheet.create({
   filters: { flexDirection: 'row', flexWrap: 'wrap', marginBottom: 12 },
-  list: { gap: 10 },
-  personCard: { padding: 13, borderRadius: 13 },
+  list: { padding: 0, gap: 0, overflow: 'hidden', borderRadius: 16 },
+  personCard: { paddingHorizontal: 13, paddingTop: 14, paddingBottom: 4 },
   personTop: { flexDirection: 'row', alignItems: 'flex-start', gap: 6 },
   personLink: { flex: 1, flexDirection: 'row', alignItems: 'flex-start', gap: 12 },
   avatar: {
     width: 55,
     height: 55,
-    borderRadius: 18,
+    borderRadius: 12,
     alignItems: 'center',
     justifyContent: 'center',
     position: 'relative',
@@ -164,8 +166,9 @@ const styles = StyleSheet.create({
   personSummary: { fontSize: 14, lineHeight: 22, marginTop: 8 },
   cardFoot: {
     borderTopWidth: 1,
-    marginTop: 12,
-    paddingTop: 10,
+    marginTop: 9,
+    minHeight: 44,
+    gap: 8,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',

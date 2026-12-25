@@ -2,14 +2,13 @@ import { QUIZ_QUESTIONS, quizUnit, isRelatedQuestion, type QuizQuestion } from '
 import { UNITS } from '../data/units';
 import { periods } from '../data/timelinePeriods';
 import { findLibraryItem } from '../data/shiji';
+import { decodeLearningState, MAX_QUIZ_ATTEMPTS, MAX_CALENDAR_DAY } from './learningValidation';
 
 export const STORAGE_KEY = 'visual-shiji.learning-state.v2';
 export const LEGACY_KEY = 'visual-shiji.learning-state.v1';
 export const ROUND_SIZE = 3;
 const INTERVALS = [1, 3, 7, 14, 30];
-// Defensive limits for corrupted or imported local records. A billion answers is far beyond normal lifetime use.
-export const MAX_QUIZ_ATTEMPTS = 1_000_000_000;
-export const MAX_CALENDAR_DAY = 2_932_896; // 9999-12-31 UTC
+export { MAX_QUIZ_ATTEMPTS, MAX_CALENDAR_DAY } from './learningValidation';
 
 type Result = {
   attempts: number;
@@ -45,94 +44,13 @@ export const DEFAULT_STATE: LearningState = {
 };
 
 export const limitScale = (n: number) => Math.min(1.24, Math.max(0.9, Number(n.toFixed(2))));
-const isCount = (n: unknown): n is number => typeof n === 'number' && Number.isSafeInteger(n) && n >= 0;
-const isMap = (value: unknown): value is Record<string, unknown> =>
-  typeof value === 'object' && value !== null && !Array.isArray(value);
-
-function parseIds(value: unknown): string[] {
-  if (!Array.isArray(value) || value.some((id) => typeof id !== 'string' || !id)) {
-    throw new Error('无法识别学习记录中的条目');
-  }
-  return [...new Set<string>(value)];
+export function parseLocalState(raw: string, legacy = false) {
+  return decodeLearningState(JSON.parse(raw),legacy?'legacy':'local');
 }
-
-// 保留旧键。只在完整解析成功后允许写入，存储损坏时禁止用空白记录顶替旧数据。
 export function parseState(raw: string, legacy = false): LearningState {
-  const saved: unknown = JSON.parse(raw);
-  if (
-    !isMap(saved) ||
-    typeof saved.darkMode !== 'boolean' ||
-    typeof saved.fontScale !== 'number' ||
-    !Number.isFinite(saved.fontScale)
-  ) {
-    throw new Error('学习记录格式有误');
-  }
-  const favorites = parseIds(saved.favorites);
-  const recentItems = parseIds(saved.recentItems);
-  const readItems = parseIds(saved.readItems);
-  const prefs = { favorites, darkMode: saved.darkMode, fontScale: limitScale(saved.fontScale) };
-  if (legacy) {
-    // v1 曾把打开过的篇目全部记为已读。最近访问优先，较早的篇目也保留在浏览历史中。
-    return {
-      ...DEFAULT_STATE,
-      ...prefs,
-      recentItems: [...new Set([...recentItems, ...readItems.reverse()])],
-    };
-  }
-  if (!isMap(saved.positions) || !Object.values(saved.positions).every(isCount) || !isMap(saved.quiz)) {
-    throw new Error('阅读位置或复习记录有误');
-  }
-  const headings = saved.positionHeadings ?? {};
-  if (!isMap(headings) || !Object.values(headings).every(h => typeof h === 'string' && h.length > 0)) {
-    throw new Error('阅读小节标记有误');
-  }
-  const quiz: Record<string, Result> = {};
-  for (const [id, r] of Object.entries(saved.quiz)) {
-    if (
-      !isMap(r) ||
-      !isCount(r.attempts) ||
-      !isCount(r.correct) ||
-      r.correct > r.attempts ||
-      typeof r.lastCorrect !== 'boolean' ||
-      !isCount(r.day) ||
-      !isCount(r.due) ||
-      !isCount(r.stage) ||
-      r.stage > INTERVALS.length
-    ) {
-      throw new Error('复习记录有误');
-    }
-    quiz[id] = {
-      attempts: r.attempts,
-      correct: r.correct,
-      lastCorrect: r.lastCorrect,
-      day: r.day,
-      due: r.due,
-      stage: r.stage,
-    };
-  }
-  const last = saved.lastRound;
-  let lastRound: RoundResult | null = null;
-  if (last !== null) {
-    if (
-      !isMap(last) ||
-      !isCount(last.day) ||
-      !isCount(last.score) ||
-      !isCount(last.total) ||
-      last.score > last.total
-    ) {
-      throw new Error('复习成绩有误');
-    }
-    lastRound = { day: last.day, score: last.score, total: last.total };
-  }
-  return {
-    ...prefs,
-    recentItems,
-    readItems,
-    positions: saved.positions as Record<string, number>,
-    positionHeadings: headings as Record<string, string>,
-    quiz,
-    lastRound,
-  };
+  const result = parseLocalState(raw,legacy);
+  if (result.isolated) throw new Error('Invalid learning state; recovery required');
+  return result.state;
 }
 
 // 用本地日历日期计算天数，不用距离上次答题满 24 小时来判断是否跨天。

@@ -198,7 +198,7 @@ export default function ReviewScreen() {
         {!!scopeLabel && <Text style={[s.caption, { color: colors.muted }]}>{scopeLabel}</Text>}
         {!questions.length ? (
           <View style={s.result}>
-            <Text style={[s.title, { color: colors.ink }]}>
+            <Text style={[s.title, { color: colors.ink, fontSize: 21 * app.fontScale, lineHeight: 33 * app.fontScale }]}>
               {mode === 'due' ? '今天没有到期题' : mode === 'mistakes' ? '暂无待练错题' : '暂无相关练习'}
             </Text>
             {mode !== 'recommended' && <Action label="开始推荐练习" onPress={() => start('recommended')} />}
@@ -211,7 +211,7 @@ export default function ReviewScreen() {
               <Text accessibilityRole="header" style={[s.score, { color: colors.ink }]}>
                 {score} / {questions.length}
               </Text>
-              <Text style={[s.body, { color: colors.ink }]}>
+              <Text style={[s.body, { color: colors.ink, fontSize: 16 * app.fontScale, lineHeight: 25 * app.fontScale }]}>
                 {wrong.length ? '还有 ' + wrong.length + ' 题值得再读。' : '这一轮全部答对。'}
                 {Number.isFinite(nextDue) ? '下次复习在' + dayLabel(nextDue, today) + '。' : ''}
               </Text>
@@ -219,7 +219,7 @@ export default function ReviewScreen() {
             {wrong.map((q) => (
               <Card key={q.id} style={s.wrongCard}>
                 <Text style={[s.body, { color: colors.ink }]}>{q.question}</Text>
-                <Text style={[s.explanation, { color: colors.green }]}>正确答案　{q.options[q.answer]}</Text>
+                <Text style={[s.explanation, { color: colors.green, fontSize: 15 * app.fontScale, lineHeight: 24 * app.fontScale }]}>正确答案　{q.options[q.answer]}</Text>
                 <SourceLink question={q} />
               </Card>
             ))}
@@ -288,7 +288,7 @@ export default function ReviewScreen() {
                     ]}
                   >
                     <Text style={[s.letter, { color: tone }]}>{optionLetter(i)}</Text>
-                    <Text style={[s.body, s.flex, { color: colors.ink }]}>{option}</Text>
+                    <Text style={[s.body, s.flex, { color: colors.ink, fontSize: 16 * app.fontScale, lineHeight: 25 * app.fontScale }]}>{option}</Text>
                     {correct || wrongPick ? (
                       <Text style={[s.letter, { color: tone }]}>{correct ? '✓' : '×'}</Text>
                     ) : null}
@@ -308,7 +308,7 @@ export default function ReviewScreen() {
                   >
                     {selected === question.answer ? '答对了' : '正确答案是 ' + optionLetter(question.answer)}
                   </Text>
-                  <Text style={[s.explanation, { color: colors.ink }]}>{question.explanation}</Text>
+                  <Text style={[s.explanation, { color: colors.ink, fontSize: 15 * app.fontScale, lineHeight: 24 * app.fontScale }]}>{question.explanation}</Text>
                   <SourceLink question={question} />
                 </Card>
               </View>

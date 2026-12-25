@@ -32,6 +32,7 @@ import { serif } from '../../components/Ink';
 import { Bar, Connections, Translation } from '../../components/Reading';
 import { useApp } from '../../context/AppContext';
 import { reviewEntry } from '../../context/learning';
+import { masteryQuestionIds } from '../../context/progress';
 import { findLibraryItem, nameOf, relatedPassages, type Event, type Person } from '../../data/shiji';
 import { RelationshipTree } from '../../components/UnitGuide';
 
@@ -295,6 +296,7 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
       ) : event ? (
         <Text style={{ color: c.muted, marginTop: 12 }}>本事件暂未收录相关练习，可以继续阅读。</Text>
       ) : null}
+      {event && practice.count>0 && !masteryQuestionIds(event.id).length && <Text style={{color:c.muted,fontSize:12*fontScale,lineHeight:20*fontScale,marginTop:8}}>本篇可进行相关练习；目前尚无单篇证据题，不计作本篇掌握进度。</Text>}
     </ScrollView>
   );
 }

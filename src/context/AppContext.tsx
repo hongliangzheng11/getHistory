@@ -2,7 +2,6 @@ import React, { createContext, useCallback, useContext, useEffect, useMemo, useR
 import { ActivityIndicator, AppState, View } from 'react-native';
 import {
   DEFAULT_STATE,
-  LEGACY_KEY,
   STORAGE_KEY,
   limitScale,
   localDay,
@@ -12,6 +11,7 @@ import {
   type RoundResult,
 } from './learning';
 import Storage from './storage';
+import { recoverLocalState } from './learningRecovery';
 import { RESTORE_POINT_KEY, parseLearningBackup, restoreState, serializeLearningBackup, type LearningBackup, type RestoreMode } from './learningBackup';
 import { eventHeading, migrateEventHeadings, readingPositions } from '../data/readingPositions';
 import { tableRowCount } from '../data/tables';
@@ -21,6 +21,8 @@ type AppContextValue = LearningState & {
   clearRecent: () => void;
   ready: boolean;
   storageError: 'read' | 'write' | null;
+  isolatedRecords: number;
+  dismissIsolationNotice: () => void;
   retryStorage: () => void;
   backupReady: boolean;
   exportLearningBackup: () => Promise<string>;
@@ -46,16 +48,9 @@ type Session = {
 };
 
 async function loadState() {
-  const current = await Storage.getItem(STORAGE_KEY);
-  if (current !== null) {
-    const saved = parseState(current);
-    const positionHeadings = migrateEventHeadings(saved.positions, saved.positionHeadings);
-    return { saved: { ...saved, positionHeadings }, migrated: positionHeadings !== saved.positionHeadings };
-  }
-  const legacy = await Storage.getItem(LEGACY_KEY);
-  return legacy === null
-    ? { saved: DEFAULT_STATE, migrated: false }
-    : { saved: parseState(legacy, true), migrated: true };
+  const { saved, isolated, migrated } = await recoverLocalState();
+  const positionHeadings = migrateEventHeadings(saved.positions, saved.positionHeadings);
+  return { saved: { ...saved, positionHeadings }, isolated, migrated: migrated || positionHeadings !== saved.positionHeadings };
 }
 
 function membership(key: 'favorites' | 'readItems', id: string, include: boolean): Update {
@@ -75,6 +70,8 @@ export function AppProvider({ children }: React.PropsWithChildren) {
   });
   const [readAttempt, setReadAttempt] = useState(0);
   const [writeFailed, setWriteFailed] = useState(false);
+  const [isolatedRecords, setIsolatedRecords] = useState(0);
+  const dismissIsolationNotice = useCallback(() => setIsolatedRecords(0), []);
   const [restoring, setRestoring] = useState(false);
   const writing = useRef(false);
   const { committed, status, pending, migrated } = session;
@@ -83,8 +80,9 @@ export function AppProvider({ children }: React.PropsWithChildren) {
   useEffect(() => {
     let active = true;
     loadState()
-      .then(({ saved: previous, migrated }) => {
+      .then(({ saved: previous, migrated, isolated }) => {
         if (!active) return;
+        if (isolated) setIsolatedRecords(isolated);
         setSession(({ pending }) => ({
           committed: previous,
           status: 'loaded',
@@ -131,14 +129,19 @@ export function AppProvider({ children }: React.PropsWithChildren) {
 
   useEffect(() => Storage.subscribe(STORAGE_KEY, () => {
     if (writing.current) return;
-    void loadState().then(({ saved: latest }) => {
+    void loadState().then(({ saved: latest, isolated }) => {
+      if (isolated) setIsolatedRecords(isolated);
       if (!writing.current) setSession(s => s.status === 'loaded' ? { ...s, committed: latest } : s);
     }).catch(() => {});
   }), []);
 
   const retryStorage = useCallback(() => {
-    if (status === 'readFailed') setReadAttempt((n) => n + 1);
-    else if (writeFailed) setWriteFailed(false);
+    if (status === 'readFailed' || writeFailed) {
+      // A concurrent malformed write must be recovered before replaying our queued operations.
+      setSession(s => ({ ...s, status: 'loading' }));
+      setReadAttempt(n => n + 1);
+      setWriteFailed(false);
+    }
   }, [status, writeFailed]);
 
   // Keep concrete add/remove, visit, clear and answer operations until they
@@ -250,6 +253,8 @@ export function AppProvider({ children }: React.PropsWithChildren) {
       ready: status !== 'loading',
       storageError: status === 'readFailed' ? 'read' : writeFailed ? 'write' : null,
       retryStorage,
+      isolatedRecords,
+      dismissIsolationNotice,
       backupReady,
       exportLearningBackup,
       getRestorePoint,
@@ -269,6 +274,8 @@ export function AppProvider({ children }: React.PropsWithChildren) {
       status,
       writeFailed,
       retryStorage,
+      isolatedRecords,
+      dismissIsolationNotice,
       backupReady,
       exportLearningBackup,
       getRestorePoint,

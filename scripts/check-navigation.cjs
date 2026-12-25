@@ -51,4 +51,15 @@ assert.deepEqual(resolveDestination('/detail/event-red-cliffs?section=2&q=%E8%B5
   name: 'detail/[id]', params: { id: 'event-red-cliffs', section: '2', q: '\u8d64\u58c1' }
 });
 for (const href of ['https://a.test/', '//a.test/', '/bad', '/detail/%ZZ']) assert.equal(resolveDestination(href), null);
+const tabPaths = [['/','index'],['/people','people'],['/chapters','chapters'],['/me','me']];
+for (const [origin,tab] of tabPaths) {
+  const selected = {...tabs,tab};
+  for (const [target,targetTab] of tabPaths) {
+    const destination = resolveDestination(target);
+    assert.equal(destination.tab,targetTab);
+    expect([selected],destination,tab===targetTab?stay:{action:'tab'});
+    expect([selected,shun],destination,{action:'tab'});
+  }
+  assert.equal(appStack({index:1,routes:[{...tabs,state:{index:1,routes:[{name:'index'},{name:tab}]}},shun]})[0].tab,tab);
+}
 console.log('Navigation policy:', checks, 'stack decisions; deep-link parameters and offline allowlist passed.');

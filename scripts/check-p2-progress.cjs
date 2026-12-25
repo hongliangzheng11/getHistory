@@ -2,11 +2,11 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs'),ts=require('typescript');
 require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:1,esModuleInterop:true}}).outputText,f);
 const {DEFAULT_STATE, recordAnswer}=require('../src/context/learning.ts');
-const {progressIndex,uniqueEventIds,eventMemberships,periodMembershipCount,sharedEventIds}=require('../src/context/progress.ts');
+const {progressIndex,uniqueEventIds,eventMemberships,periodMembershipCount,sharedEventIds,masteryQuestionIds}=require('../src/context/progress.ts');
 const {periods}=require('../src/data/timelinePeriods.ts');
 const {granularityCounts}=require('../src/data/historicalGranularity.ts');
 const {recommendTopic,orderedUnits}=require('../src/data/topicOrder.ts');
-const {QUIZ_QUESTIONS}=require('../src/data/quiz.ts');
+const {QUIZ_QUESTIONS,masteryEventId}=require('../src/data/quiz.ts');
 assert.equal(uniqueEventIds.length,470);
 assert.equal(periodMembershipCount,474);
 assert.equal(sharedEventIds.length,4);
@@ -17,7 +17,32 @@ for(const p of periods) {
  for(const id of ids)assert(eventMemberships.get(id).includes(p.id));
 }
 const groups=new Map();
-for(const q of QUIZ_QUESTIONS)if(q.relatedId.startsWith('event-')&&(q.sourceEventIds?.length??0)<=1)groups.set(q.relatedId,[...(groups.get(q.relatedId)??[]),q.id]);
+for(const q of QUIZ_QUESTIONS){const id=masteryEventId(q);if(id)groups.set(id,[...(groups.get(id)??[]),q.id]);}
+const mapped={
+ 'event-chen-she':['dazexiang','zhangchu'], 'event-entry':['ziying','xiaohe-archives','bashang'],
+ 'event-hongmen':['hongmen-warning','hongmen-apology','hongmen-jade'], 'event-westward':['han-fief','zhangliang-counsel','hanxin-recommendation'],
+ 'event-gaixia':['gaixia-song','wujiang'],
+};
+let mappedCount=0;
+for(const [id,ids] of Object.entries(mapped)){
+ assert.ok(progressIndex(DEFAULT_STATE,20000).status(id).testable);
+ for(const qid of ids){
+  const q=QUIZ_QUESTIONS.find(x=>x.id===qid);assert.ok(q);assert.equal(masteryEventId(q),id);assert.ok(masteryQuestionIds(id).includes(qid));mappedCount++;
+ }
+ let state=DEFAULT_STATE;
+ for(const qid of masteryQuestionIds(id)){state=recordAnswer(state,qid,true,19999);state=recordAnswer(state,qid,true,20000);}
+ assert.ok(progressIndex(state,20000).status(id).mastered);
+ state=recordAnswer(state,ids[0],false,20000);assert.ok(!progressIndex(state,20000).status(id).mastered);
+}
+assert.equal(mappedCount,13);
+for(const id of ['event-sp-bei','event-sp-wan','event-sp-kuaiji','event-sp-jianqi','event-sp-jinf','event-pengcheng','event-honggou']){
+ assert.ok(!progressIndex(DEFAULT_STATE,20000).status(id).testable,id);assert.equal(masteryQuestionIds(id).length,0,id);
+}
+for(const id of ['guanzhong-pact','zi-fang','spring-bei-xing-kui-order','spring-wuyue-order','spring-tian-sequence','spring-tian-three-jins']){
+ const q=QUIZ_QUESTIONS.find(x=>x.id===id);assert.ok(q,id);assert.equal(masteryEventId(q),undefined,id);
+}
+for(const q of QUIZ_QUESTIONS.filter(q=>q.kind==='order'||(q.sourceEventIds?.length??0)>1))assert.equal(masteryEventId(q),undefined,q.id);
+assert.equal(QUIZ_QUESTIONS.length,372);
 const [id,questions]=[...groups].find(([,qs])=>qs.length>=2);
 const today=20000;
 let state={...DEFAULT_STATE,recentItems:[id]};

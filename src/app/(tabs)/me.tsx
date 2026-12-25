@@ -264,7 +264,7 @@ export default function MeScreen() {
           《史记》已读 {readVolumes} / {CHAPTERS.length} 篇 · 手动标记后计入
         </Text>
       </Card>
-      <Card><Text style={{color:colors.ink,fontWeight:"700",fontSize:15}}>历史事件学习进度（全库去重）</Text><ProgressSummary ids={uniqueEventIds} explain /></Card><ReviewCard />
+      <Card style={{borderRadius:16,marginBottom:10}}><Text style={{color:colors.ink,fontFamily:serif,fontWeight:"700",fontSize:16}}>历史事件学习进度（全库去重）</Text><ProgressSummary ids={uniqueEventIds} explain /></Card><ReviewCard />
       <SectionHeading title="阅读记录" note={list.length + ' 条'} />
       <View style={[s.tabs, { backgroundColor: colors.paperAlt }]}>
         {FILTERS.map((label) => (
@@ -340,7 +340,7 @@ export default function MeScreen() {
 const s = StyleSheet.create({
   row: { flexDirection: 'row' },
   flex: { flex: 1, gap: 4 },
-  statsCard: { paddingHorizontal: 14, paddingVertical: 16, borderRadius: 13 },
+  statsCard: { paddingHorizontal: 14, paddingVertical: 16, borderRadius: 16, marginBottom: 10 },
   stat: { flex: 1, alignItems: 'center', gap: 3 },
   count: { fontFamily: serif, fontSize: 29, fontWeight: '700', fontVariant: ['tabular-nums'] },
   caption: { fontSize: 12, lineHeight: 19 },

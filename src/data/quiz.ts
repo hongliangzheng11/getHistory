@@ -191,3 +191,22 @@ export const BASE_QUIZ_QUESTIONS: QuizQuestion[] = [
 ];
 
 export const QUIZ_QUESTIONS: QuizQuestion[] = [...BASE_QUIZ_QUESTIONS, ...P1_QUESTIONS];
+
+// Explicitly adjudicated single-article evidence from legacy chapter questions.
+// Keep old quiz objects, IDs, topics and answer indexes unchanged. Broad association
+// and cross-event comparison/order questions may guide practice but not prove mastery.
+const legacyMasteryEvent: Readonly<Record<string,string>> = {
+  dazexiang:'event-chen-she', zhangchu:'event-chen-she',
+  ziying:'event-entry', 'xiaohe-archives':'event-entry', bashang:'event-entry',
+  'hongmen-warning':'event-hongmen', 'hongmen-apology':'event-hongmen', 'hongmen-jade':'event-hongmen',
+  'han-fief':'event-westward', 'zhangliang-counsel':'event-westward', 'hanxin-recommendation':'event-westward',
+  'gaixia-song':'event-gaixia', wujiang:'event-gaixia',
+};
+const legacyCrossEventQuestions = new Set([
+  'spring-bei-xing-kui-order','spring-wuyue-order','spring-tian-sequence','spring-tian-three-jins',
+]);
+export function masteryEventId(question: QuizQuestion): string | undefined {
+  if (question.kind==='order'||(question.sourceEventIds?.length??0)>1||legacyCrossEventQuestions.has(question.id)) return undefined;
+  const id=legacyMasteryEvent[question.id]??(question.relatedId.startsWith('event-')?question.relatedId:undefined);
+  return id&&findLibraryItem(id)?.type==='event' ? id : undefined;
+}

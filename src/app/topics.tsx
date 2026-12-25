@@ -2,6 +2,7 @@ import { AppLink as Link } from '../navigation';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useColors } from '../components/AppUI';
+import { useApp } from '../context/AppContext';
 import { serif } from '../components/Ink';
 import { Bar } from '../components/Reading';
 import { useProgress, progressLabel } from '../components/LearningProgress';
@@ -10,6 +11,7 @@ import { UNITS, unitHref } from '../data/units';
 import { orderedUnits } from '../data/topicOrder';
 export default function Catalog() {
   const c = useColors();
+  const { fontScale } = useApp();
   const progress = useProgress();
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: c.background }}>
@@ -65,7 +67,7 @@ export default function Catalog() {
                       {progressLabel(state)}
                     </Text>
                   </View>
-                  <Text style={{ color: c.muted, fontSize: 14, lineHeight: 21 }}>{unit.question}</Text>
+                  <Text style={{ color: c.muted, fontSize: 14 * fontScale, lineHeight: 22 * fontScale }}>{unit.question}</Text>
                   <Text style={{ color: c.green, fontSize: 12, lineHeight: 20 }}>
                     脉络 · 人物关系 · 人物精读 · 制度 · 地图 · 图录
                   </Text>

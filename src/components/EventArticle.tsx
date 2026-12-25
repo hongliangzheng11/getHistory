@@ -95,7 +95,7 @@ export function EventArticle({ eventId, target, scrollTo }: Props) {
       )}
     </View>
     <SectionHeading title={eventId === 'diamond' ? '读懂这件经卷' : '按过程阅读'} note={`${sections.length}节 · 点标题展开`} />
-    {sections.map((section, index) => <View key={section.title + (open === index ? '-open' : '')} onLayout={e => measure('s' + index, e)} style={{ backgroundColor: c.paper, borderRadius: 12, overflow: 'hidden' }}>
+    {sections.map((section, index) => <View key={section.title + (open === index ? '-open' : '')} onLayout={e => measure('s' + index, e)} style={{ backgroundColor: c.paper, borderRadius: 14, borderWidth: 1, borderColor: c.line, overflow: 'hidden' }}>
       <Pressable accessibilityRole="button" accessibilityState={{ expanded: open === index }} onPress={() => open === index ? setOpen(null) : show(index)} style={{ minHeight: 56, padding: 14, flexDirection: 'row', alignItems: 'center', gap: 9 }}>
         <Text style={{ color: c.accent, fontWeight: '700' }}>{String(index + 1).padStart(2, '0')}</Text>
         <Text style={{ color: c.ink, fontWeight: '700', fontSize: 17, flex: 1 }}><Mark text={section.title} query={target.q} /></Text>

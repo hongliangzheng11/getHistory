@@ -4,7 +4,8 @@
  * current screen. Maps, source chapters and practice remain legitimate child
  * screens. Revisiting an ancestor closes that cycle instead of pushing it.
  */
-export type RouteEntry = { name: string; key: string; params?: object };
+export type TabName = "index" | "people" | "chapters" | "me";
+export type RouteEntry = { name: string; key: string; params?: object; tab?: TabName };
 type Snapshot = { index?: number; routes: readonly (Omit<RouteEntry, 'key'> & { key?: string; state?: Snapshot })[] };
 
 // Expo Router places the application stack under a generated root route.
@@ -14,13 +15,16 @@ export function appStack(state: Snapshot | undefined): RouteEntry[] {
   const index = state.index ?? state.routes.length - 1;
   const active = state.routes.slice(0, index + 1);
   if (state.routes.some(route => ['(tabs)', 'detail/[id]', 'unit', 'search', 'topics', 'review', 'modal'].includes(route.name))) {
-    return active.map(route => ({ ...route, key: route.key ?? route.name }));
+    return active.map(route => {
+      const tab = route.name === "(tabs)" ? route.state?.routes[route.state.index ?? 0]?.name as TabName | undefined : undefined;
+      return { ...route, key: route.key ?? route.name, ...(tab ? { tab } : {}) };
+    });
   }
   return appStack(state.routes[index]?.state);
 }
 
-export type Destination = { name: string; params: Record<string, string> };
-export type NavigationPlan = { action: 'push' | 'replace' | 'stay' } | { action: 'pop'; count: number };
+export type Destination = { name: string; params: Record<string, string>; tab?: TabName };
+export type NavigationPlan = { action: 'push' | 'replace' | 'stay' | 'tab' } | { action: 'pop'; count: number };
 
 function stringParams(params?: object): Record<string, string> {
   return Object.fromEntries(Object.entries(params ?? {}).filter(([, value]) => value != null)
@@ -29,6 +33,7 @@ function stringParams(params?: object): Record<string, string> {
 
 function matches(route: RouteEntry, destination: Destination) {
   if (route.name !== destination.name) return false;
+  if (route.name === "(tabs)" && destination.tab) return route.tab === destination.tab;
   const previous = stringParams(route.params);
   const next = destination.params;
   // A link without a reading anchor may re-use the existing article position.
@@ -54,6 +59,8 @@ export function planNavigation(routes: readonly RouteEntry[], destination: Desti
   const current = routes[routes.length - 1];
   if (!current) return { action: 'push' };
   if (matches(current, destination)) return { action: 'stay' };
+  // Explicit tabs must select the nested screen rather than only pop.
+  if (destination.name === '(tabs)' && destination.tab) return { action: 'tab' };
   // Keep the nearest collection/quiz as the business origin. A matching
   // article *below* a search or quiz must not close that active workflow.
   const origins = ['(tabs)', 'search', 'topics', 'review'];
@@ -79,6 +86,7 @@ export function resolveDestination(href: string): Destination | null {
   }
   if (['/unit', '/topics', '/search', '/review', '/modal'].includes(path))
     return { name: path.slice(1), params };
-  if (['/', '/people', '/chapters', '/me'].includes(path)) return { name: '(tabs)', params };
+  const tabPaths: Record<string, TabName> = { '/': 'index', '/people': 'people', '/chapters': 'chapters', '/me': 'me' };
+  if (Object.prototype.hasOwnProperty.call(tabPaths, path)) return { name: '(tabs)', params, tab: tabPaths[path] };
   return null;
 }

@@ -1,4 +1,5 @@
-import { parseState, MAX_QUIZ_ATTEMPTS, MAX_CALENDAR_DAY, type LearningState } from './learning';
+import type { LearningState } from './learning';
+import { decodeLearningState, exact, isRecord } from './learningValidation';
 
 export const BACKUP_FORMAT = 'guanshi-learning-backup';
 export const BACKUP_VERSION = 1;
@@ -6,40 +7,10 @@ export const BACKUP_LIMIT = 2 * 1024 * 1024;
 export const RESTORE_POINT_KEY = 'visual-shiji.learning-state.restore-point.v1';
 export type LearningBackup = { format: typeof BACKUP_FORMAT; version: typeof BACKUP_VERSION; exportedAt: string; state: LearningState };
 export type RestoreMode = 'merge' | 'replace';
-type RecordValue = Record<string, unknown>;
-const stateKeys = ['favorites','readItems','recentItems','positions','positionHeadings','darkMode','fontScale','quiz','lastRound'];
-const quizKeys = ['attempts','correct','lastCorrect','stage','day','due'];
-const roundKeys = ['day','score','total'];
-const unsafeKeys = new Set(['__proto__','prototype','constructor']);
 const own = (obj: object, key: string) => Object.prototype.hasOwnProperty.call(obj, key);
-const validId = (id: unknown): id is string => typeof id === 'string' && id.length > 0 && id.length <= 200 && id === id.trim() && !unsafeKeys.has(id) && !own(Object.prototype,id) && !/[\u0000-\u001f\u007f]/.test(id);
-const isRecord = (v: unknown): v is RecordValue => !!v && typeof v === 'object' && !Array.isArray(v);
-const count = (v: unknown): v is number => typeof v === 'number' && Number.isSafeInteger(v) && v >= 0;
-const calendarDay = (v: unknown): v is number => count(v) && v <= MAX_CALENDAR_DAY;
-const quizCount = (v: unknown): v is number => count(v) && v <= MAX_QUIZ_ATTEMPTS;
-const exact = (v: RecordValue, keys: string[]) => Object.keys(v).length === keys.length && keys.every(k => own(v, k));
-const validMap = (v: unknown, check: (value: unknown) => boolean) => isRecord(v) && Object.keys(v).length <= 20000 && Object.entries(v).every(([k,x]) => validId(k) && check(x));
-function invalid(): never { throw new Error('备份格式无效或版本不受支持，原记录未修改。'); }
-
+function invalid(): never { throw new Error('\u5907\u4efd\u683c\u5f0f\u65e0\u6548\u6216\u7248\u672c\u4e0d\u652f\u6301\uff0c\u539f\u8bb0\u5f55\u672a\u4fee\u6539\u3002'); }
 function validateState(value: unknown): LearningState {
-  if (!isRecord(value) || !exact(value,stateKeys)) invalid();
-  for (const key of ['favorites','readItems','recentItems']) {
-    const ids = value[key];
-    if (!Array.isArray(ids) || ids.length > 20000 || !ids.every(validId) || new Set(ids).size !== ids.length) invalid();
-  }
-  if (typeof value.darkMode !== 'boolean' || typeof value.fontScale !== 'number' || !Number.isFinite(value.fontScale) || value.fontScale < 0.9 || value.fontScale > 1.24) invalid();
-  if (!validMap(value.positions,count) || !validMap(value.positionHeadings,x => typeof x === 'string' && x.length > 0 && x.length <= 1000)) invalid();
-  if (!validMap(value.quiz, q => {
-    if (!isRecord(q) || !exact(q,quizKeys)) return false;
-    const { attempts,correct,lastCorrect,stage,day,due } = q;
-    return quizCount(attempts) && attempts > 0 && quizCount(correct) && correct <= attempts && typeof lastCorrect === 'boolean' &&
-      (!lastCorrect || correct > 0) && count(stage) && stage <= 5 && (lastCorrect ? stage > 0 : stage === 0) &&
-      calendarDay(day) && calendarDay(due) && due > day;
-  })) invalid();
-  const round = value.lastRound;
-  if (round !== null && (!isRecord(round) || !exact(round,roundKeys) || !calendarDay(round.day) || !quizCount(round.score) || !quizCount(round.total) || round.total === 0 || round.score > round.total)) invalid();
-  // The same persisted learning-state parser used by the rest of the app.
-  return parseState(JSON.stringify(value));
+  try { return decodeLearningState(value,'strict').state; } catch { return invalid(); }
 }
 
 export function parseLearningBackup(raw: string): LearningBackup {

@@ -158,7 +158,25 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
   const startLabel = period.range.split("—")[0];
   const categorized = granularityPeriods.some(id => id === period.id);
   const [level, setLevel] = useState<HistoricalGranularity | 'all'>('all');
+  const [showNote, setShowNote] = useState(false);
   const visibleEvents = categorized && level !== 'all' ? period.events.filter(e => historicalGranularity(e.id) === level) : period.events;
+  const periodNote = (
+    <View style={[s.note, { backgroundColor: c.paperAlt }]}>
+              <Text style={[s.small, { color: c.ink, fontSize:13*fontScale,lineHeight:22*fontScale }]}>{period.note}</Text>
+              {'confidence' in period && (
+                <Text style={[s.small, { color: accent, fontSize:13*fontScale,lineHeight:22*fontScale }]}>{period.confidence}</Text>
+              )}
+              {'regimes' in period &&
+                period.regimes.map((r) => (
+                  <View key={r.name}>
+                    <Text style={[s.small, { color: c.green, fontWeight: '700', fontSize:13*fontScale,lineHeight:22*fontScale }]}>
+                      {r.name}　{r.range}
+                    </Text>
+                    {!!r.note && <Text style={[s.small, { color: c.muted, fontSize:13*fontScale,lineHeight:22*fontScale }]}>{r.note}</Text>}
+                  </View>
+                ))}
+            </View>
+  );
   return (
     <View testID={"timeline-period-"+period.id} style={s.row} onLayout={onLayout}>
       <View style={[s.rail, { borderColor: c.accent }, expanded && s.railExpanded]}>
@@ -175,7 +193,7 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
         >
           <View style={{ flex: 1, minWidth:0, gap:3 }}>
             <Text style={[s.periodTitle, { color: c.ink, fontSize: 20 * fontScale, lineHeight: 28 * fontScale }]}>{period.name}</Text>
-            <View style={s.dateLine}><Text style={{ fontSize: 12 * fontScale, color: accent, lineHeight:19 * fontScale, flexShrink:1 }}>{period.range.split('（')[0]}</Text>{expanded && <Text accessibilityLabel="时期说明在下方" style={{color:c.muted,fontSize:14,lineHeight:19}}>ⓘ</Text>}</View>
+            <View style={s.dateLine}><Text style={{ fontSize: 12 * fontScale, color: accent, lineHeight:19 * fontScale, flexShrink:1 }}>{period.range.split('（')[0]}</Text></View>
           </View>
           <View style={s.periodProgress}>
             <Text style={{ fontSize:12*fontScale,lineHeight:18*fontScale,color:c.ink,textAlign:'right' }}>{countRead}/{period.events.length} 篇</Text>
@@ -187,6 +205,10 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
         </Pressable>
         {expanded && (
           <View style={s.expandedBody}>
+            <Pressable accessibilityRole="button" accessibilityState={{expanded:showNote}} onPress={()=>setShowNote(!showNote)} style={{minHeight:44,justifyContent:"center",paddingHorizontal:8}}>
+              <Text style={{color:c.accent,fontSize:13*fontScale,lineHeight:20*fontScale,fontWeight:"600"}}>{showNote ? "收起时期说明 −" : "时期说明与纪年依据 ＋"}</Text>
+            </Pressable>
+            {showNote && periodNote}
             {UNITS.filter((u) => u.eras.includes(period.id)).map((u) => (
               <Link key={u.id} href={unitHref(u.id)} asChild>
                 <Pressable style={StyleSheet.flatten([s.topicEntry, { backgroundColor: c.paperAlt }])}>
@@ -237,21 +259,7 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
               <Text style={{color:c.muted,fontSize:12*fontScale,lineHeight:20*fontScale}}>当前筛选 {visibleEvents.length} 篇 · 含 {visibleEvents.filter(e=>(eventMemberships.get(e.id)?.length ?? 0)>1).length} 篇跨期关联 · 学习进度</Text>
               <ProgressSummary ids={visibleEvents.map(e=>e.id)} />
               {categorized && <GranularityExplanation ids={period.events.map(e=>e.id)} />}
-              <View style={[s.note, { backgroundColor: c.paperAlt }]}>
-              <Text style={[s.small, { color: c.ink, fontSize:13*fontScale,lineHeight:22*fontScale }]}>{period.note}</Text>
-              {'confidence' in period && (
-                <Text style={[s.small, { color: accent, fontSize:13*fontScale,lineHeight:22*fontScale }]}>{period.confidence}</Text>
-              )}
-              {'regimes' in period &&
-                period.regimes.map((r) => (
-                  <View key={r.name}>
-                    <Text style={[s.small, { color: c.green, fontWeight: '700', fontSize:13*fontScale,lineHeight:22*fontScale }]}>
-                      {r.name}　{r.range}
-                    </Text>
-                    {!!r.note && <Text style={[s.small, { color: c.muted, fontSize:13*fontScale,lineHeight:22*fontScale }]}>{r.note}</Text>}
-                  </View>
-                ))}
-            </View>
+              {!showNote && periodNote}
             </View>
             <Pressable
               accessibilityRole="button"

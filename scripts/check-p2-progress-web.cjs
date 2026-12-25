@@ -4,14 +4,14 @@ const fs=require('node:fs'),ts=require('typescript');
 require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:1,esModuleInterop:true}}).outputText,f);
 const {chromium}=require(process.env.GUANSHI_PLAYWRIGHT_MODULE||'playwright-core');
 const {DEFAULT_STATE,localDay,recordAnswer}=require('../src/context/learning.ts');
-const {QUIZ_QUESTIONS}=require('../src/data/quiz.ts');
+const {QUIZ_QUESTIONS,masteryEventId}=require('../src/data/quiz.ts');
 const {orderedUnits}=require('../src/data/topicOrder.ts');
 const {progressIndex}=require('../src/context/progress.ts');
 const base=process.env.GUANSHI_WEB_URL||'http://localhost:8091';
 const key='visual-shiji.learning-state.v2';
 const unit=orderedUnits.find(u=>u.id==='spring'), today=localDay();
-const eventId=unit.eventIds.find(id=>QUIZ_QUESTIONS.some(q=>q.relatedId===id&&(q.sourceEventIds?.length??0)<=1));
-const questions=QUIZ_QUESTIONS.filter(q=>q.relatedId===eventId&&(q.sourceEventIds?.length??0)<=1);
+const eventId=unit.eventIds.find(id=>QUIZ_QUESTIONS.some(q=>masteryEventId(q)===id));
+const questions=QUIZ_QUESTIONS.filter(q=>masteryEventId(q)===eventId);
 let fixture={...DEFAULT_STATE,recentItems:[eventId]};
 const label=state=>{const p=progressIndex(state,today).counts(unit.eventIds);return '已读 '+p.read+'/'+p.total+' · 最近浏览 '+p.browsed+' · 已掌握 '+p.mastered+'/'+p.testable+' · 待复习 '+p.due;};
 (async()=>{

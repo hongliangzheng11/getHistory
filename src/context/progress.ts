@@ -1,16 +1,17 @@
-import { QUIZ_QUESTIONS } from '../data/quiz';
+import { QUIZ_QUESTIONS, masteryEventId } from '../data/quiz';
 import { eventContracts } from '../data/eventContract';
 import type { LearningState } from './learning';
 
 type ProgressState = Pick<LearningState, 'recentItems' | 'readItems' | 'quiz'>;
 const directQuestions = new Map<string, string[]>();
 for (const question of QUIZ_QUESTIONS) {
-  // Only primary article evidence counts, not stage fallback or ordering of several events.
-  if (!question.relatedId.startsWith('event-') || (question.sourceEventIds?.length ?? 0) > 1) continue;
-  const group = directQuestions.get(question.relatedId) ?? [];
+  const id=masteryEventId(question);
+  if(!id)continue;
+  const group=directQuestions.get(id)??[];
   group.push(question.id);
-  directQuestions.set(question.relatedId, group);
+  directQuestions.set(id,group);
 }
+export const masteryQuestionIds = (id:string): readonly string[] => directQuestions.get(id)??[];
 export const eventMemberships = new Map(eventContracts.map(row=>[row.id,row.periodIds]));
 export const uniqueEventIds = eventContracts.map(row=>row.id);
 export const periodMembershipCount = eventContracts.reduce((n,row) => n + row.periodIds.length, 0);

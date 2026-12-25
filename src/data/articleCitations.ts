@@ -51,20 +51,25 @@ export function articleCitations(event: Event) {
   const reviewed = reviewedArticleEvidence[event.id.slice(6)] ?? [];
   return articleSourceUrls(event).map(url => {
     const decoded = decodeURI(url);
-    const volume = Number(decoded.match(/\/史[記记]\/卷(\d{1,3})(?=$|[#?])/)?.[1]);
+    const host = new URL(url).hostname;
+    const isWikisource = host === 'wikisource.org' || host.endsWith('.wikisource.org');
+    const isWikipedia = host === 'wikipedia.org' || host.endsWith('.wikipedia.org');
+    const volume = isWikisource ? Number(decoded.match(/\/史[記记]\/卷(\d{1,3})(?=$|[#?])/)?.[1]) : NaN;
     const chapter = originals.get(volume);
     const sourceNote = notes[event.id.slice(6)] ?? {};
     const hint = chapter ? sourceNote[String(volume)] : Object.entries(sourceNote).find(([key]) => decoded.includes(key))?.[1];
-    const wiki = decoded.match(/\/wiki\/(.+)/)?.[1]?.replaceAll('_', ' ').replace('#', ' · ');
+    const wiki = decoded.match(/\/(?:wiki|zh-hans|zh-hant)\/(.+)/)?.[1]?.replaceAll('_', ' ').replace('#', ' · ');
+    const narrative = isWikisource && !!wiki && /演義|演义|列國志|列国志/.test(wiki);
+    const document = isWikisource && !!wiki && /條約|条约|約法|约法|憲法|宪法|詔書|诏书|宣言|協定|协定|申報|申报|公報|公报/.test(wiki);
     const label = chapter ? '《史记·' + chapter.title + '》卷' + volume : sourceTitles.get(url) ?? wiki ?? sourceInstitutions[new URL(url).hostname] ?? '参考资料（出处记录于本地数据）';
-    const precise = reviewed.find(entry => decoded.includes(entry.match));
+    const precise = reviewed.find(entry => entry.match.startsWith('https://') ? decoded === entry.match : decoded.includes(entry.match));
     const evidence: EvidenceRecord = precise?.evidence ?? {
       title: label,
-      edition: chapter ? '观史内置电子文本；原印本未核定' : wiki ? '维基文库电子文本；具体印本待核定' : '原资料记录；版本或藏品编号待核定',
+      edition: chapter ? '观史内置电子文本；原印本未核定' : isWikipedia ? '维基百科词条（二手资料，版本待核）' : narrative ? '维基文库文学作品电子文本；印本待核' : document ? '维基文库原始文献电子录入；版本待核' : isWikisource && wiki ? '维基文库电子文本；具体印本待核定' : '原资料记录；版本或藏品编号待核定',
       locator: chapter ? '卷' + volume + '；具体段落待核' : wiki ?? '具体段落或页码待核',
-      claim: hint ?? '原有参考资料；与本文具体结论的对应关系待复核。',
-      evidenceType: chapter || wiki ? '传世原典' : '待辨参考资料',
-      status: contextual.has(event.id+':'+volume) ? '存疑' : '尚未逐条复核',
+      claim: hint ?? (narrative ? '文学演义仅用于比较后世叙事，不可作为具体史实证据。' : '原有参考资料；与本文具体结论的对应关系待复核。'),
+      evidenceType: isWikipedia ? '二手参考资料' : narrative ? '文学演义' : document ? '历史原始文献' : chapter || (isWikisource && wiki) ? '传世原典' : '待辨参考资料',
+      status: narrative ? '演义' : contextual.has(event.id+':'+volume) ? '存疑' : '尚未逐条复核',
       chapterId: chapter?.id,
     };
     return { url, label, chapterId: chapter?.id, hint, evidence,

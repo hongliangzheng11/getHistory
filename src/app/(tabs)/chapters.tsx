@@ -21,7 +21,7 @@ import { CHAPTERS, CHAPTER_CATEGORIES } from '../../data/shiji';
 export default function ChaptersScreen() {
   const router = useRouter();
   const colors = useColors();
-  const { readItems, positions, adjustedPositions } = useApp();
+  const { readItems, positions, adjustedPositions, fontScale } = useApp();
   const [category, setCategory] = useState<string>('全部');
   const [mode, setMode] = useState('原书目录');
   const byEra = mode === '按时代';
@@ -80,15 +80,15 @@ export default function ChaptersScreen() {
         </Pressable>)}
       </Card>}
       {!!visibleChapters.length && <SectionHeading title="《史记》篇目" note={visibleChapters.length+' 卷'} />}
-      <View style={styles.list}>
-        {visibleChapters.map((chapter) => {
+      {!!visibleChapters.length && <Card style={styles.list}>
+        {visibleChapters.map((chapter, index) => {
           const read = readItems.includes(chapter.id);
           const started = positions[chapter.id] !== undefined;
           const rowCount = tableRowCount(Number(chapter.number));
           const progress = positions[chapter.id];
           const coverage = (rowCount ? '读表示范 · ' : '导读 · ') + selectionLabel(chapter);
           return (
-            <Card key={chapter.id} style={styles.chapterCard}>
+            <View key={chapter.id} style={[styles.chapterRow, { borderTopWidth: index ? StyleSheet.hairlineWidth : 0, borderColor: colors.line }]}>
               <View style={styles.chapterTop}>
                 <Pressable
                   accessibilityRole="button"
@@ -106,7 +106,7 @@ export default function ChaptersScreen() {
                       </Text>
                     </View>
                     <Text style={[styles.chapterTitle, { color: colors.ink }]}>{chapter.title}</Text>
-                    <Text style={[styles.chapterSummary,{color:colors.muted}]}>{chapter.summary}</Text>
+                    <Text style={[styles.chapterSummary,{color:colors.muted,fontSize:14*fontScale,lineHeight:22*fontScale}]}>{chapter.summary}</Text>
                   </View>
                 </Pressable>
                 <FavoriteButton id={chapter.id} size={18} />
@@ -132,10 +132,10 @@ export default function ChaptersScreen() {
                   {read ? '重新阅读' : started ? '继续阅读' : rowCount ? '学读此表' : '开始阅读'}　›
                 </Text>
               </Pressable>
-            </Card>
+            </View>
           );
         })}
-      </View>
+      </Card>}
     </AppScreen>
   );
 }
@@ -153,12 +153,15 @@ const styles = StyleSheet.create({
     borderRadius: 999,
     paddingHorizontal: 12,
     minHeight: 44,
+    minWidth: 44,
+    alignItems: 'center',
     justifyContent: 'center',
   },
   categoryText: { fontSize: 12, fontWeight: '600' },
   modeTabs: { flexDirection: 'row', padding: 3, borderRadius: 25, marginBottom: 14 },
   modeTab: { flex: 1, minHeight: 44, justifyContent: 'center', borderRadius: 22, paddingHorizontal: 5 },
-  list: { gap: 11 },
+  list: { padding: 0, gap: 0, borderRadius: 16, overflow: 'hidden' },
+  chapterRow: { paddingHorizontal: 13, paddingTop: 14, paddingBottom: 4 },
   chapterCard: { padding: 13, borderRadius: 13 },
   chapterTop: { flexDirection: 'row', alignItems: 'flex-start', gap: 5 },
   chapterLink: { flex: 1, flexDirection: 'row', alignItems: 'flex-start', gap: 11 },

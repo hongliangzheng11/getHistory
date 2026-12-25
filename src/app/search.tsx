@@ -8,6 +8,7 @@ import { lookup, type Hit } from '../data/search';
 import { Mark } from '../components/Reading';
 import { serif } from '../components/Ink';
 import { normalizeSearch } from '../data/normalize';
+import { useApp } from '../context/AppContext';
 
 const categoryLabels = ['全部', '事件', '人物', '篇目'] as const;
 type Category = (typeof categoryLabels)[number];
@@ -23,6 +24,7 @@ function typeOf(item: LibraryItem): Exclude<Category, '全部'> {
 export default function SearchScreen() {
   const router = useRouter();
   const colors = useColors();
+  const { fontScale } = useApp();
   const [query, updateQuery] = useState('');
   const [category, updateCategory] = useState<Category>('全部');
   const [limit, setLimit] = useState(40);
@@ -112,7 +114,8 @@ export default function SearchScreen() {
           keyboardShouldPersistTaps="handled"
           showsVerticalScrollIndicator={false}
         >
-          {results.slice(0, limit).map(({ item, target, preview }) => {
+          {!!results.length && <Card style={styles.resultGroup}>
+          {results.slice(0, limit).map(({ item, target, preview }, index) => {
             const label = typeOf(item);
             return (
               <Link
@@ -124,7 +127,7 @@ export default function SearchScreen() {
                   accessibilityRole="button"
                   style={({ pressed }) => ({ opacity: pressed ? 0.78 : 1 })}
                 >
-                  <Card style={styles.resultCard}>
+                  <View style={[styles.resultCard, { borderTopColor: colors.line, borderTopWidth: index ? StyleSheet.hairlineWidth : 0 }]}>
                     <View
                       style={[
                         styles.resultMarker,
@@ -161,16 +164,17 @@ export default function SearchScreen() {
                         </Tag>
                       </View>
                       <Text style={[styles.resultTitle, { color: colors.ink }]}>{titleOf(item)}</Text>
-                      <Text numberOfLines={2} style={[styles.resultDescription, { color: colors.muted }]}>
+                      <Text numberOfLines={2} style={[styles.resultDescription, { color: colors.muted, fontSize: 13 * fontScale, lineHeight: 21 * fontScale }]}>
                         <Mark text={preview} query={query} />
                       </Text>
                     </View>
                     <Text style={[styles.arrow, { color: colors.accent }]}>›</Text>
-                  </Card>
+                  </View>
                 </Pressable>
               </Link>
             );
           })}
+          </Card>}
           {results.length > limit && <Pressable accessibilityRole="button" onPress={() => setLimit(n => n + 40)} style={{ minHeight: 48, justifyContent: 'center', alignItems: 'center' }}>
             <Text style={{ color: colors.accent, fontWeight: '600' }}>加载更多 · 已显示 {limit} / {results.length}</Text>
           </Pressable>}
@@ -262,7 +266,8 @@ const styles = StyleSheet.create({
   queryLabel: { fontSize: 11, fontWeight: '700' },
   resultScroll: { flex: 1, width: '100%' },
   resultList: { width: '100%', gap: 9, paddingBottom: 26 },
-  resultCard: { flexDirection: 'row', alignItems: 'center', padding: 13, gap: 11, borderRadius: 13 },
+  resultGroup: { padding: 0, gap: 0, overflow: 'hidden', borderRadius: 16 },
+  resultCard: { flexDirection: 'row', alignItems: 'center', paddingVertical: 14, paddingHorizontal: 12, gap: 11 },
   resultMarker: { width: 37, height: 42, borderRadius: 12, alignItems: 'center', justifyContent: 'center' },
   resultMarkerText: { fontFamily: serif, fontSize: 18, fontWeight: '700' },
   resultCopy: { flex: 1, minWidth: 0 },

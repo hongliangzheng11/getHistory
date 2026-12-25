@@ -107,7 +107,7 @@ export function Translation({
       ))}
       {!!p.note && !p.note.includes('对读') && <Text style={[s.note, { color: c.muted }]}>{p.note}</Text>}
       {onOriginal ? (
-        <Pressable style={{ paddingVertical: 9 }} onPress={onOriginal} accessibilityRole="button">
+        <Pressable style={{ minHeight: 44, justifyContent: 'center', paddingVertical: 9 }} onPress={onOriginal} accessibilityRole="button">
           {jump}
         </Pressable>
       ) : (
@@ -123,7 +123,7 @@ export function Translation({
               }}
               asChild
             >
-              <Pressable style={{ paddingVertical: 9 }}>{jump}</Pressable>
+              <Pressable style={{ minHeight: 44, justifyContent: 'center', paddingVertical: 9 }}>{jump}</Pressable>
             </Link>
           )}
         </OriginalFold>
