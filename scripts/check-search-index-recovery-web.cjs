@@ -23,8 +23,8 @@ const blank={favorites:[],readItems:[],recentItems:[],positions:{},positionHeadi
     await page.goto(base+'/search',{timeout:90000});
     const input=page.getByRole('textbox').first();await input.waitFor();
     const resultCount=n=>page.getByText('\u627e\u5230 '+n+' \u6761\u76f8\u5173\u5185\u5bb9',{exact:true}).first();
-    const warning=page.getByText(/\u672c\u5730\u641c\u7d22\u7d22\u5f15\u6682\u4e0d\u53ef\u7528/);
-    const retry=page.getByRole('button',{name:/\u91cd\u8bd5\u7d22\u5f15/});
+    const warning=page.getByText(/\u641c\u7d22\u4ecd\u53ef\u6b63\u5e38\u4f7f\u7528\uff0c\u5df2\u5207\u6362\u81f3\u5907\u7528\u641c\u7d22\u65b9\u5f0f/);
+    const retry=page.getByRole('button',{name:/\u91cd\u65b0\u52a0\u8f7d\u641c\u7d22/});
     const noWarning=async()=>{assert.equal(await warning.count(),0);assert.equal(await retry.count(),0);};
     await input.fill('\u5173\u7fbd');await resultCount(23).waitFor();
     await page.locator('a[href*="/detail/person-guanyu"]').first().waitFor();await noWarning();

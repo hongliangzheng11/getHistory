@@ -142,12 +142,12 @@ export default function SearchScreen() {
           {showIndexWarning && (
             <View style={[styles.indexWarning, { backgroundColor: colors.paper, borderColor: colors.line }]}>
               <Text style={{ color: colors.muted, fontSize: 13 * fontScale, lineHeight: 20 * fontScale }}>
-                本地搜索索引暂不可用，已使用完整文本检索，结果仍可正常使用。
+                搜索仍可正常使用，已切换至备用搜索方式。
               </Text>
               <Pressable accessibilityRole="button" accessibilityState={{ disabled: retryingIndex }} disabled={retryingIndex}
                 onPress={retryIndex} style={styles.indexRetry}>
                 <Text style={{ color: colors.accent, fontWeight: '600' }}>
-                  {retryingIndex ? '正在重试索引…' : '重试索引'}
+                  {retryingIndex ? '正在重新加载…' : '重新加载搜索'}
                 </Text>
               </Pressable>
             </View>

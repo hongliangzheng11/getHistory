@@ -6,6 +6,7 @@ import { CHAPTERS, PEOPLE, EVENTS } from '../data/shiji';
 import React from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { AppScreen, Card, PageHeading, useColors } from '../components/AppUI';
+import { OriginalFold } from '../components/OriginalFold';
 
 export default function AboutScreen() {
   const router = useRouter();
@@ -33,11 +34,15 @@ export default function AboutScreen() {
       </Card>
       <View style={styles.spacer} />
       <Card style={styles.card}>
-        <Text style={[styles.label, { color: colors.green }]}>古文底本与许可</Text>
+        <Text style={[styles.label, { color: colors.green }]}>版权与资料说明</Text>
         <Text style={[styles.body, { color: colors.muted }]}>
           原文采用维基文库《史记（维基文库点校本）》电子文本，篇目页附校勘记。正文按自然段重排，十表按行显示。转录和标点遵循
           CC BY-SA 4.0 许可。底本名称及整理说明可在阅读页离线查阅。
         </Text>
+        <Text style={[styles.body, { color: colors.muted }]}>OpenCC 字表来源 · Apache 2.0 许可</Text>
+        <OriginalFold title="技术与字表说明">
+          <Text style={[styles.body, { color: colors.muted }]}>古文检索使用 OpenCC 1.1.9 的繁简字表，取首个等长映射并补充常用异体字。</Text>
+        </OriginalFold>
       </Card>
       <View style={styles.spacer} />
       <Card style={styles.card}>
@@ -53,11 +58,9 @@ export default function AboutScreen() {
       <Card style={styles.card}>
         <Text style={[styles.label, { color: colors.gold }]}>配图与阅读说明</Text>
         <Text style={[styles.body, { color: colors.muted }]}>
-          专题封面为艺术示意，地名图展示大致方位。古文检索使用 OpenCC 1.1.9
-          的繁简字表，取首个等长映射并补充常用异体字。
+          专题封面为艺术示意，地名图展示大致方位。
         </Text>
       </Card>
-      <Text style={[styles.body, { color: colors.muted }]}>OpenCC 字表来源 · Apache 2.0 许可</Text>
       <View style={styles.versionRow}>
         <Text style={[styles.body, { color: colors.muted }]}>版本 {Constants.expoConfig?.version ?? '0.10.0'} · 手机试读版</Text>
         <Text style={[styles.body, { color: colors.muted }]}>离线内容 · 本机保存</Text>
