@@ -58,7 +58,7 @@ const clickPractice=async(page,entry)=>{
      const event=EVENTS.find(e=>reviewEntry(e.id).scope===scope);
      assert.ok(event,scope);
      await go(p,'detail/'+event.id);await clickPractice(p,reviewEntry(event.id));
-     await visible(p,scope==='stage'?/以下练习来自同一阶段/:/同一历史时期的拓展/).waitFor();
+     await visible(p,scope==='stage'?/同阶段复习题/:/同一时期的拓展练习/).waitFor();
      scopeChecks.push([scope,event.id]);
    }
    const periodChecks=[];

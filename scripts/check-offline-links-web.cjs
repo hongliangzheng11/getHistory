@@ -32,7 +32,7 @@ const base = process.env.GUANSHI_WEB_URL || 'http://localhost:8081';
    await go('detail/event-'+id);
    await p.getByRole('button',{name:/本文依据/}).click();
    await audit();
-   assert.ok(await p.getByText(/其他出处保留文字信息，不进行外站跳转/).count()>0);
+   assert.ok(await p.locator('[data-testid="evidence-checked"], [data-testid="evidence-pending"]').count()>0, 'Visible source records remain after copy simplification: '+id);
  }
  await go('detail/event-eastward-move');
  await p.getByRole('button',{name:/本文依据/}).click();
