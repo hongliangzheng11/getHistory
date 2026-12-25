@@ -4,6 +4,7 @@ import { warTangFrames } from '../../data/suitang/warAtlas';
 import { midTangFrames } from '../../data/suitang/midAtlas';
 import { earlyTangFrames } from '../../data/suitang/earlyAtlas';
 import { OriginalFold } from '../../components/OriginalFold';
+import { PersonPortraitPanel } from '../../components/PersonPortrait';
 import { EventArticle } from '../../components/EventArticle';
 import { ArticleSources } from '../../components/ArticleSources';
 import { eventArticles } from '../../data/eventArticles';
@@ -76,6 +77,7 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
           {[...new Set([person.courtesy, ...(person.aliases ?? [])].filter(Boolean))].join('　·　')}
         </Text>
       )}
+      {person && <PersonPortraitPanel person={person} />}
       {!eventArticles[key] && !springById.has(item.id) && <Text style={[body, { color: c.muted }]}>{item.summary}</Text>}
       {territoryLinks[key] && (
         <Link

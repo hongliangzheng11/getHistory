@@ -1,0 +1,27 @@
+export type PortraitKind = 'photo' | 'historical' | 'traditional';
+export type PersonPortraitRecord = {
+  personId: string;
+  personName: string;
+  kind: PortraitKind;
+  title: string;
+  creator: string;
+  depictedDate: string;
+  institution: string;
+  accession: string;
+  sourcePage: string;
+  mirrorPage?: string;
+  identityEvidence: string;
+  classificationNote: string;
+  verifiedAt: string;
+  imageUrl: string;
+  license: string;
+  licenseUrl: string;
+  licenseEvidence: string;
+  credit: string;
+  originalSha256: string;
+  sha256: string;
+  width: number;
+  height: number;
+  file: string;
+  treatment: string;
+};

@@ -1,0 +1,30 @@
+[
+  {
+    "personId": "person-confucius",
+    "personName": "孔子",
+    "kind": "traditional",
+    "title": "歷代聖賢半身像　冊　孔子",
+    "creator": "未著录",
+    "depictedDate": "成画年代不详；题跋涉元武宗，非孔子同时代画像",
+    "institution": "國立故宮博物院，臺北",
+    "accession": "中畫00032800010",
+    "sourcePage": "https://digitalarchive.npm.gov.tw/Collection/Detail/17840?dep=P",
+    "mirrorPage": "https://commons.wikimedia.org/wiki/File:%E6%AD%B7%E4%BB%A3%E8%81%96%E8%B3%A2%E5%8D%8A%E8%BA%AB%E5%83%8F_%E5%86%8A_%E5%AD%94%E5%AD%90_(Kongzi).png",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/%E6%AD%B7%E4%BB%A3%E8%81%96%E8%B3%A2%E5%8D%8A%E8%BA%AB%E5%83%8F_%E5%86%8A_%E5%AD%94%E5%AD%90_%28Kongzi%29.png",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseEvidence": "Museum item page explicitly states 600萬像素 CC BY 4.0 and lists same title/accession; Commons file page explicitly CC BY 4.0, NPM accession matching, original file cropped by Cold Season 2024-08-04.",
+    "credit": "歷代聖賢半身像　冊　孔子。國立故宮博物院，臺北，CC BY 4.0 @ www.npm.gov.tw；經Wikimedia Commons閱覽、裁剪壓縮。 Commons cropping: Cold Season (2024-08-04).",
+    "originalSha256": "bc4f0f01ff0334f05b54ee5f49a1cd288cc806f2df4e2edd026424c6fc69e539",
+    "sha256": "d891687495b00c44a745625eabc9a8e53f7abca319d7161b7190c920098d1a26",
+    "width": 500,
+    "height": 720,
+    "file": "person-confucius.jpg",
+    "treatment": "图片按头像比例裁剪、缩小并压缩为JPEG，未生成或重构脸部。",
+    "identityEvidence": "https://digitalarchive.npm.gov.tw/Collection/Detail/17840?dep=P; 中畫00032800010",
+    "classificationNote": "成画年代不详；题跋涉元武宗，非孔子同时代画像",
+    "verifiedAt": "2026-12-25",
+    "originalWidth": 1750,
+    "originalHeight": 2000
+  }
+]

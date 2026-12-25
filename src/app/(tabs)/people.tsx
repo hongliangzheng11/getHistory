@@ -13,6 +13,7 @@ import {
   useColors,
 } from '../../components/AppUI';
 import { serif } from '../../components/Ink';
+import { PersonAvatar } from '../../components/PersonPortrait';
 import { useApp } from '../../context/AppContext';
 import { normalizeSearch } from '../../data/normalize';
 import { PERSON_PERIODS, personPeriods, type PersonPeriod } from '../../data/personPeriods';
@@ -88,9 +89,7 @@ export default function PeopleScreen() {
                 onPress={() => router.push({ pathname: '/detail/[id]', params: { id: person.id } })}
                 style={({ pressed }) => [styles.personLink, { opacity: pressed ? 0.8 : 1 }]}
               >
-                <View style={[styles.avatar, { backgroundColor: colors.accentSoft, borderColor: colors.line }]}>
-                  <Text style={[styles.avatarGlyph, { color: colors.accent }]}>{person.initial}</Text>
-                </View>
+                <PersonAvatar person={person} label />
                 <View style={styles.personText}>
                   <View style={styles.nameLine}>
                     <Text style={[styles.personName, { color: colors.ink }]}>{person.name}</Text>
@@ -136,27 +135,6 @@ const styles = StyleSheet.create({
   personCard: { paddingHorizontal: 13, paddingTop: 14, paddingBottom: 4 },
   personTop: { flexDirection: 'row', alignItems: 'flex-start', gap: 6 },
   personLink: { flex: 1, flexDirection: 'row', alignItems: 'flex-start', gap: 12 },
-  avatar: {
-    width: 55,
-    height: 55,
-    borderRadius: 12,
-    alignItems: 'center',
-    justifyContent: 'center',
-    position: 'relative',
-  },
-  avatarGlyph: { fontFamily: serif, fontSize: 23, fontWeight: '700' },
-  avatarSeal: {
-    position: 'absolute',
-    right: -3,
-    bottom: -3,
-    width: 20,
-    height: 20,
-    borderRadius: 7,
-    backgroundColor: '#F3F0E8',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  avatarSealText: { color: '#9F4E3D', fontSize: 9, fontWeight: '700' },
   personText: { flex: 1, minWidth: 0 },
   nameLine: { flexDirection: 'row', alignItems: 'baseline', flexWrap: 'wrap', gap: 6, marginBottom: 6 },
   personName: { fontFamily: serif, fontSize: 19, fontWeight: '700', lineHeight: 27 },
