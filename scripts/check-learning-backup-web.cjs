@@ -31,6 +31,15 @@ const envelope={format:'guanshi-learning-backup',version:1,exportedAt:'2026-11-0
       await (await pending).setFiles({name:'synthetic.json',mimeType:'application/json',buffer:Buffer.from(typeof obj==='string'?obj:JSON.stringify(obj))});
     };
     const load=async()=>{await page.goto(base+'/me',{timeout:90000});await button('导出学习记录备份').waitFor({state:'visible',timeout:90000});};
+    if(process.env.GUANSHI_TEST_BACKUP_UI!=='1'){
+      await page.goto(base+'/me',{timeout:90000});await page.getByText('我的书笺',{exact:true}).waitFor();
+      await page.getByText('阅读记录',{exact:true}).waitFor();
+      assert.equal(await page.getByText('学习记录备份',{exact:true}).count(),0);
+      assert.equal(await button('导出学习记录备份').count(),0);assert.equal(await button('选择备份文件导入').count(),0);
+      assert.deepEqual(await state(),initial);
+      await page.reload();await page.getByText('我的书笺',{exact:true}).waitFor();assert.deepEqual(await state(),initial);
+      assert.deepEqual(errors,[]);assert.deepEqual(remote,[]);console.log('Normal My page hides backup; synthetic existing records remain unchanged after reload. Full backup UI regression: opt-in development preview.');return;
+    }
     await load();
     const before=await raw();
     const downloadPending=page.waitForEvent('download');

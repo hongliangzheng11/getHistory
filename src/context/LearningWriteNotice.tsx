@@ -10,7 +10,7 @@ export function LearningWriteNotice({visible, darkMode, dismiss}:{visible:boolea
   const colors=darkMode?darkColors:lightColors;
   if(!visible) return null;
   return <View style={[styles.banner,{top:insets.top+6,backgroundColor:colors.paper,borderColor:colors.accent}]}>
-    <Text accessibilityRole="alert" accessibilityLiveRegion="assertive" style={[styles.text,{color:colors.ink}]}>{'\u672c\u6b21\u64cd\u4f5c\u8d85\u51fa\u5b66\u4e60\u8bb0\u5f55\u5bb9\u91cf\u6216\u683c\u5f0f\u9650\u5236\uff0c\u672a\u4fdd\u5b58\u3002\u539f\u6709\u8bb0\u5f55\u4ecd\u4fdd\u7559\u3002\u53ef\u4ece\u201c\u6211\u7684\u201d\u5bfc\u51fa\u5907\u4efd\uff0c\u51cf\u5c11\u4e0d\u9700\u8981\u7684\u8bb0\u5f55\u540e\u91cd\u8bd5\u3002'}</Text>
+    <Text accessibilityRole="alert" accessibilityLiveRegion="assertive" style={[styles.text,{color:colors.ink}]}>{'\u672c\u6b21\u64cd\u4f5c\u8d85\u51fa\u5b66\u4e60\u8bb0\u5f55\u5bb9\u91cf\u6216\u683c\u5f0f\u9650\u5236\uff0c\u672a\u4fdd\u5b58\u3002\u539f\u6709\u8bb0\u5f55\u4ecd\u4fdd\u7559\u3002\u51cf\u5c11\u4e0d\u9700\u8981\u7684\u8bb0\u5f55\u540e\u91cd\u8bd5\u3002'}</Text>
     <Pressable accessibilityRole="button" onPress={dismiss} style={styles.action}><Text style={{color:colors.accent,fontWeight:'700'}}>{'\u5173\u95ed\u63d0\u793a'}</Text></Pressable>
   </View>;
 }

@@ -16,7 +16,7 @@ try{
   const total=period.events.length,counts=granularityCounts(period.events.map(e=>e.id));
   await p.goto(base,{timeout:90000});
   await p.getByRole('button',{name:period.name+' 展开',exact:true}).click();
-  await p.getByText('按历史颗粒度学习',{exact:true}).waitFor();
+  assert.equal(await p.getByText('按历史颗粒度学习',{exact:true}).count(),0);
   await p.getByRole('button',{name:'全部 '+total,exact:true}).waitFor();
   if(counts.major){await p.getByRole('button',{name:'重大节点 '+counts.major,exact:true}).click();await p.getByText('当前筛选：重大节点',{exact:true}).waitFor();}
   await p.getByRole('button',{name:'全部 '+total,exact:true}).click();

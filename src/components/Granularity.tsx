@@ -19,7 +19,6 @@ export function GranularityFilter({ ids, active, onChange }: {
   const counts=granularityCounts(ids);
   const chip=(label:string,value:HistoricalGranularity|'all')=><Pressable key={value} accessibilityRole="button" accessibilityState={{selected:active===value}} onPress={()=>onChange(value)} style={({pressed})=>[styles.chip,{backgroundColor:active===value?c.ink:c.paper,borderColor:active===value?c.ink:c.line,opacity:pressed?0.75:1}]}><Text style={{color:active===value?c.paper:c.ink,fontSize:13*fontScale,lineHeight:19*fontScale,fontWeight:'600'}}>{label}</Text></Pressable>;
   return <View style={styles.filter}>
-    <Text style={{ color:c.muted,fontWeight:'600',fontSize:12*fontScale,lineHeight:18*fontScale }}>按历史颗粒度学习</Text>
     <Text style={{color:c.ink,fontSize:14*fontScale,lineHeight:22*fontScale}}>当前筛选：{active==='all'?'全部':granularityMeta[active].label}</Text>
     <View style={styles.chips}>
       {chip('全部 '+new Set(ids).size,'all')}

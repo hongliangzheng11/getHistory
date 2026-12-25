@@ -44,12 +44,12 @@ const route=(p,path)=>p.waitForURL(url=>url.pathname===path,{timeout:20000});
    await p.getByRole('alert').filter({hasText:/\u9694\u79bb\u5f02\u5e38\u9879/}).first().waitFor();
    const saved=await p.evaluate(({key,prefix})=>({primary:JSON.parse(localStorage.getItem(key)),archives:Object.keys(localStorage).filter(k=>k.startsWith(prefix)).map(k=>localStorage.getItem(k))}),{key,prefix});
    assert.deepEqual(saved.primary,valid);assert.deepEqual(saved.archives,[JSON.stringify(broken)]);
-   const exportButton=button(p,'\u5bfc\u51fa\u5b66\u4e60\u8bb0\u5f55\u5907\u4efd');await exportButton.waitFor();
+   if(process.env.GUANSHI_TEST_BACKUP_UI==='1'){const exportButton=button(p,'\u5bfc\u51fa\u5b66\u4e60\u8bb0\u5f55\u5907\u4efd');await exportButton.waitFor();
    const dl=p.waitForEvent('download');await exportButton.click();const chunks=[];for await(const chunk of await (await dl).createReadStream())chunks.push(chunk);assert.deepEqual(JSON.parse(Buffer.concat(chunks).toString()).state,valid);
    const chooser=p.waitForEvent('filechooser');await button(p,'\u9009\u62e9\u5907\u4efd\u6587\u4ef6\u5bfc\u5165').click();await (await chooser).setFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({format:'guanshi-learning-backup',version:1,exportedAt:'2026-12-25T00:00:00.000Z',state:broken}))});
-   await p.getByText(/\u5907\u4efd\u683c\u5f0f\u65e0\u6548/).first().waitFor();assert.deepEqual(await p.evaluate(key=>JSON.parse(localStorage.getItem(key)),key),valid);
-   await button(p,'\u77e5\u9053\u4e86').click();await p.reload({waitUntil:'domcontentloaded'});await exportButton.waitFor();assert.deepEqual(await p.evaluate(key=>JSON.parse(localStorage.getItem(key)),key),valid);
-   console.log('Corrupt startup state isolated, complete raw locally archived, valid reading/favorite/review retained and exported, malformed explicit import rejected, reload persists.');
+   await p.getByText(/\u5907\u4efd\u683c\u5f0f\u65e0\u6548/).first().waitFor();assert.deepEqual(await p.evaluate(key=>JSON.parse(localStorage.getItem(key)),key),valid);}else{assert.equal(await p.getByText('学习记录备份',{exact:true}).count(),0);}
+   await button(p,'\u77e5\u9053\u4e86').click();await p.reload({waitUntil:'domcontentloaded'});await p.getByText('我的书笺',{exact:true}).waitFor();assert.deepEqual(await p.evaluate(key=>JSON.parse(localStorage.getItem(key)),key),valid);
+   console.log('Corrupt startup state isolated, complete raw locally archived, valid reading/favorite/review retained, reload persists; '+(process.env.GUANSHI_TEST_BACKUP_UI==='1'?'export and invalid import checked.':'normal backup UI hidden.'));
  },JSON.stringify(broken));
  assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
  }finally{await browser.close();}

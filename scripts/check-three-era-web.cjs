@@ -12,7 +12,7 @@ const base=process.env.GUANSHI_WEB_URL||'http://localhost:8081';
  for(const id of ['western-zhou','spring-autumn','warring-states']){
    const p=periods.find(x=>x.id===id),counts=granularityCounts(p.events.map(e=>e.id));
    await page.goto(base);await page.getByRole('button',{name:p.name+' 展开',exact:true}).click();
-   await page.getByText('按历史颗粒度学习',{exact:true}).waitFor();
+   assert.equal(await page.getByText('按历史颗粒度学习',{exact:true}).count(),0);
    await page.getByRole('button',{name:'全部 '+p.events.length,exact:true}).waitFor();
    await page.getByRole('button',{name:'重大节点 '+counts.major,exact:true}).click();
    await page.getByText('当前筛选：重大节点',{exact:true}).waitFor();

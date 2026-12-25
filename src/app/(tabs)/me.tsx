@@ -319,7 +319,8 @@ export default function MeScreen() {
           <Pressable accessibilityRole="switch" accessibilityLabel="夜间阅读" accessibilityState={{checked:darkMode}} onPress={()=>setDarkMode(!darkMode)} style={{minHeight:44,minWidth:48,justifyContent:"center",alignItems:"center"}}><View style={{width:42,height:24,borderRadius:12,borderWidth:1,borderColor:darkMode?colors.green:colors.muted,backgroundColor:darkMode?colors.green:colors.paperAlt,justifyContent:"center",alignItems:darkMode?"flex-end":"flex-start",paddingHorizontal:2}}><View style={{width:18,height:18,borderRadius:9,backgroundColor:darkMode?colors.paper:colors.muted}}/></View></Pressable>
         </View>
       </Card>
-      <LearningBackupCard />
+      {/* Temporarily hidden in normal app builds; opt in only for isolated development regressions. */}
+      {__DEV__ && process.env.EXPO_PUBLIC_GUANSHI_TEST_BACKUP_UI === '1' && <LearningBackupCard />}
       {!storageError ? (
         <Text style={[s.localNote, { color: colors.muted }]}>{Platform.OS === 'android' ? '学习记录保存在本机，应用已关闭 Android 云备份与系统设备迁移。卸载或清除应用数据会丢失记录。' : Platform.OS === 'web' ? '学习记录保存在当前浏览器中，同源标签页共享。' : '学习记录保存在本机，系统备份设置可能影响换机恢复。'}</Text>
       ) : null}
