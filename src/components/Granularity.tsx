@@ -26,10 +26,10 @@ export function GranularityFilter({ ids, active, onChange }: {
     </View>
   </View>;
 }
-// The existing explanatory text remains visible beside the period's full learning summary.
+// Expanded counting guide; no changes to event membership or filters.
 export function GranularityExplanation({ids}:{ids:readonly string[]}) {
   const c=useColors(), {fontScale}=useApp(), counts=granularityCounts(ids);
-  return <Text style={{ color:c.muted,fontSize:12*fontScale,lineHeight:20*fontScale }}>共 {new Set(ids).size} 篇 · 独立节点 {counts.major+counts.event} · 延伸与总览 {counts.reading+counts.overview}。所有内容完整保留，选择筛选仅改变当前列表。</Text>;
+  return <Text style={{ color:c.muted,fontSize:12*fontScale,lineHeight:20*fontScale }}>共 {new Set(ids).size} 篇，其中历史事件 {counts.major+counts.event} 篇，延伸和总览 {counts.reading+counts.overview} 篇。筛选仅改变显示内容。</Text>;
 }
 export function GranularitySummary({ ids, topic }: { ids: readonly string[]; topic: string }) {
   const c=useColors();
@@ -39,9 +39,9 @@ export function GranularitySummary({ ids, topic }: { ids: readonly string[]; top
   return <View style={{padding:12,gap:5,borderRadius:12,backgroundColor:c.paperAlt}}>
     <Text style={{color:c.ink,fontWeight:'700',fontSize:13}}>研读层级 · {reviewed.length} 篇</Text>
     <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>{levelOrder.filter(l=>counts[l]).map(l=>granularityMeta[l].label+' '+counts[l]).join(' · ')}</Text>
-    {topic==='spring' && <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>专题含春秋101篇及进入战国的6篇；时间线按时期分开统计，不重复增加全库事件。</Text>}
-    {topic==='states' && <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>专题另保留秦朝衔接内容；综合总览与人物延伸不重复计作独立事件。</Text>}
-    {topic==='origins' && <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>上古、夏、商、西周均纳入同一层级；传世叙事、考古证据和争议纪年分别说明。</Text>}
+    {topic==='spring' && <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>最后部分延伸至战国初年，便于理解春秋到战国的过渡。</Text>}
+    {topic==='states' && <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>专题另包含秦朝衔接内容。</Text>}
+    {topic==='origins' && <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>从上古到西周，区分传世叙事、考古证据及争议纪年。</Text>}
   </View>;
 }
 

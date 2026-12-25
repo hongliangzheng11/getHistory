@@ -264,7 +264,7 @@ export default function MeScreen() {
           《史记》已读 {readVolumes} / {CHAPTERS.length} 篇 · 手动标记后计入
         </Text>
       </Card>
-      <Card style={{borderRadius:16,marginBottom:10}}><Text style={{color:colors.ink,fontFamily:serif,fontWeight:"700",fontSize:16}}>历史篇目学习进度（全库去重）</Text><Text style={{color:colors.muted,fontSize:12,lineHeight:20,marginVertical:4}}>跨时期相同篇目只计一次；同一史事的不同视角可分别学习。</Text><ProgressSummary ids={uniqueEventIds} explain /></Card><ReviewCard />
+      <Card style={{borderRadius:16,marginBottom:10}}><Text style={{color:colors.ink,fontFamily:serif,fontWeight:"700",fontSize:16}}>历史学习进度</Text><ProgressSummary ids={uniqueEventIds} explain countNote="跨时期相同文章只计一次；同一史事的不同视角可分别学习。" /></Card><ReviewCard />
       <SectionHeading title="阅读记录" note={list.length + ' 条'} />
       <View style={[s.tabs, { backgroundColor: colors.paperAlt }]}>
         {FILTERS.map((label) => (

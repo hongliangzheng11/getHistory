@@ -296,7 +296,7 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
       ) : event ? (
         <Text style={{ color: c.muted, marginTop: 12 }}>本事件暂未收录相关练习，可以继续阅读。</Text>
       ) : null}
-      {event && practice.count>0 && !masteryQuestionIds(event.id).length && <Text style={{color:c.muted,fontSize:12*fontScale,lineHeight:20*fontScale,marginTop:8}}>本篇可进行相关练习；目前尚无单篇证据题，不计作本篇掌握进度。</Text>}
+      {event && practice.count>0 && !masteryQuestionIds(event.id).length && <Text style={{color:c.muted,fontSize:12*fontScale,lineHeight:20*fontScale,marginTop:8}}>暂无本篇专项练习，可进行相关复习。</Text>}
     </ScrollView>
   );
 }

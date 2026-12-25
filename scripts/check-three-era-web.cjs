@@ -43,6 +43,6 @@ const base=process.env.GUANSHI_WEB_URL||'http://localhost:8081';
  }
  // The spring unit intentionally includes six transitions retained in the Warring States timeline.
  await page.goto(base+'/unit?topic=spring');
- await page.getByText(/专题含春秋101篇及进入战国的6篇/).waitFor();
+ await page.getByText(/最后部分延伸至战国初年，便于理解春秋到战国的过渡。/).waitFor();
  await context.close();console.log('Three-era mobile timeline filters, source cards and new routes passed');
  }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});

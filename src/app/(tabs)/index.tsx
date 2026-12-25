@@ -1,4 +1,5 @@
 import { ProgressSummary, EventProgress } from '../../components/LearningProgress';
+import { OriginalFold } from '../../components/OriginalFold';
 import { uniqueEventIds, eventMemberships, periodMembershipCount, sharedEventIds } from '../../context/progress';
 import { granularityPeriods, historicalGranularity, type HistoricalGranularity } from '../../data/historicalGranularity';
 import { GranularityExplanation, GranularityFilter, GranularityTag } from '../../components/Granularity';
@@ -255,11 +256,10 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
             )}
             {visibleEvents.length === 0 && <View style={[s.emptyFilter,{borderColor:c.line}]}><Text style={{color:c.muted,fontSize:14*fontScale,lineHeight:22*fontScale}}>当前筛选暂无条目，可切换其他分类。</Text></View>}
             <View style={[s.periodDetails,{borderColor:c.line}]}>
-              <Text style={{fontFamily:serif,color:c.ink,fontSize:16*fontScale,lineHeight:23*fontScale,fontWeight:'700'}}>时期说明与学习进度</Text>
-              <Text style={{color:c.muted,fontSize:12*fontScale,lineHeight:20*fontScale}}>当前筛选 {visibleEvents.length} 篇 · 含 {visibleEvents.filter(e=>(eventMemberships.get(e.id)?.length ?? 0)>1).length} 篇跨期关联 · 学习进度</Text>
+              <Text style={{fontFamily:serif,color:c.ink,fontSize:16*fontScale,lineHeight:23*fontScale,fontWeight:'700'}}>本期学习进度</Text>
+              <Text style={{color:c.muted,fontSize:12*fontScale,lineHeight:20*fontScale}}>当前显示 {visibleEvents.length} 篇</Text>
               <ProgressSummary ids={visibleEvents.map(e=>e.id)} />
-              {categorized && <GranularityExplanation ids={period.events.map(e=>e.id)} />}
-              {!showNote && periodNote}
+              {categorized && <OriginalFold title="篇目说明"><GranularityExplanation ids={period.events.map(e=>e.id)} /><Text style={{color:c.muted,fontSize:12*fontScale,lineHeight:20*fontScale}}>当前含 {visibleEvents.filter(e=>(eventMemberships.get(e.id)?.length ?? 0)>1).length} 篇与其他时期相关的文章。</Text></OriginalFold>}
             </View>
             <Pressable
               accessibilityRole="button"
@@ -386,7 +386,7 @@ export default function TimelineScreen() {
           <View><Text style={{color:c.accent,fontSize:12,fontWeight:'700'}}>{readPercent}%</Text><Text style={{color:c.muted,fontSize:10}}>已读</Text></View>
         </View>
       </View>
-      {filter!=='全部' && <View><Text style={{color:c.muted,fontSize:12}}>当前时期筛选 · 唯一篇数（跨期去重）</Text><ProgressSummary ids={rows.flatMap(p=>p.events.map(e=>e.id))}/></View>}
+      {filter!=='全部' && <View><Text style={{color:c.muted,fontSize:12}}>当前时期学习进度</Text><ProgressSummary ids={rows.flatMap(p=>p.events.map(e=>e.id))}/></View>}
       {rows.map((period, i) => (
         <React.Fragment key={period.id}>
           {period.later && !rows[i - 1]?.later && (
@@ -398,10 +398,9 @@ export default function TimelineScreen() {
         </React.Fragment>
       ))}
       <View style={[s.studySummary,{borderColor:c.line,backgroundColor:c.paper}]}>
-        <Text style={{color:c.ink,fontFamily:serif,fontWeight:'700',fontSize:16}}>全库学习概览</Text>
-        <Text style={{color:c.muted,fontSize:11,lineHeight:16}}>全库唯一篇目 {uniqueEventIds.length} 篇 · {periods.length} 个时期合计 {periodMembershipCount} 篇次 · {sharedEventIds.length} 篇跨期关联（不重复计入全库）</Text>
-        <Text style={{color:c.muted,fontSize:12,lineHeight:20}}>跨时期相同篇目只计一次；同一史事的不同视角可分别学习。</Text>
-        <ProgressSummary ids={uniqueEventIds} explain />
+        <Text style={{color:c.ink,fontFamily:serif,fontWeight:'700',fontSize:16}}>历史学习概览</Text>
+        <Text style={{color:c.muted,fontSize:11,lineHeight:16}}>共 {uniqueEventIds.length} 篇历史文章 · {periods.length} 个时期</Text>
+        <ProgressSummary ids={uniqueEventIds} explain countNote={'各时期共收录 '+periodMembershipCount+' 篇次，其中 '+sharedEventIds.length+' 篇与其他时期相关。同一文章仅计一次；同一史事的不同视角可分别学习。'} />
       </View>
       <Text style={[s.small, { color: c.muted, marginTop: 12 }]}>
         约数和传说按各期说明阅读。并立政权的起止年份可能重叠。

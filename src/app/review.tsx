@@ -124,8 +124,8 @@ export default function ReviewScreen() {
   const due = scope('due').questions;
   const mistakes = scope('mistakes').questions;
   const recommendedScope = scope('recommended').scope;
-  const scopeLabel = recommendedScope === 'stage' ? '本事件暂无直接题，以下练习来自同一阶段。'
-    : recommendedScope === 'period' ? '本事件暂无直接题，以下练习为同一历史时期的拓展，不计作本事件直接练习。'
+  const scopeLabel = recommendedScope === 'stage' ? '暂无本篇专项练习，以下为同阶段复习题。'
+    : recommendedScope === 'period' ? '暂无本篇专项练习，以下为同一时期的拓展练习。'
     : params.relatedId && !unit ? '按关联人物或史事选题，可能涉及多个专题。' : undefined;
   const nextDue = Math.min(...questions.map((q) => app.quiz[q.id]?.due ?? Infinity));
   const back = () => router.back();
