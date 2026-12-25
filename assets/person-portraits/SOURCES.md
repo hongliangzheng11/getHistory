@@ -21,4 +21,4 @@
 node scripts/check-person-portraits.cjs --write
 node scripts/check-person-portraits.cjs
 ```
-再启动本地离线 Web 预览，运行 `node scripts/check-person-portraits-web.cjs`、`node scripts/check-person-portraits-all-web.cjs`。缺乏证据先不配图。所有未收录/加载失败人物使用现有姓名印章。
+再启动本地离线 Web 预览，运行 `node scripts/check-person-portraits-web.cjs`、`node scripts/check-person-portraits-all-web.cjs`、`node scripts/check-person-portraits-relations-web.cjs`。缺乏证据先不配图。所有未收录/加载失败人物使用现有姓名印章。

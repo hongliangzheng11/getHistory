@@ -22,9 +22,9 @@ for(const width of (process.env.GUANSHI_P3_QUICK ? [320] : [320,390,480])) for(c
   if(route==='timeline'){
     await page.getByText(/第一次使用/).waitFor();
     await page.getByRole('button',{name:/学习进度如何计算/}).click();
-    await page.getByText(/已读由读者标记/).waitFor();
+    await page.getByText(/已读：手动标记/).waitFor();
     await page.getByRole('button',{name:/收起学习进度说明/}).click();
-    await page.getByText(/已读由读者标记/).waitFor({state:'hidden'});
+    await page.getByText(/已读：手动标记/).waitFor({state:'hidden'});
     await page.getByRole('button',{name:/春秋.*展开/}).first().click();
   }
   if(route==='search'){await page.locator('input:visible').first().fill('关羽');await page.locator('a[href*="/detail/person-guanyu"]').first().waitFor();}

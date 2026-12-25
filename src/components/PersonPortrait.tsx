@@ -17,14 +17,15 @@ function AvatarContent({ person, size = 'list', label = false }: AvatarProps) {
   const [failed, setFailed] = useState(false);
   const [width, height] = sizes[size];
   const showImage = !!record && !failed;
+  const testSuffix = size === 'relation' ? '-relation' : '';
   return (
-    <View testID={'person-avatar-' + person.id} style={{ width: size === 'detail' ? '100%' : width + (label ? 8 : 0), flexShrink: 0, alignItems: 'center', gap: 3 }}>
+    <View testID={'person-avatar-' + person.id + testSuffix} style={{ width: size === 'detail' ? '100%' : width + (label ? 8 : 0), flexShrink: 0, alignItems: 'center', gap: 3 }}>
       <View style={{ width: showImage ? width : size === 'detail' ? 82 : width, height: showImage ? height : size === 'detail' ? 82 : width, borderRadius: size === 'relation' ? 7 : 12, borderWidth: 1, borderColor: c.line, backgroundColor: showImage ? c.paperAlt : c.accentSoft, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' }}>
         {showImage
-          ? <Image testID={'person-image-' + person.id} accessible accessibilityLabel={person.name + ' · ' + kinds[record.kind]} source={record.image} resizeMode="contain" style={{width: '100%', height: '100%'}} onError={() => setFailed(true)} />
-          : <View testID={'person-seal-' + person.id} accessibilityLabel={person.name + ' · 姓名印章'} style={{ borderWidth: 1, borderColor: c.accent, borderRadius: 6, alignItems: 'center', justifyContent: 'center', width: '78%', height: '78%' }}><Text style={{ fontFamily: serif, fontSize: size === 'detail' ? 33 : size === 'relation' ? 16 : 24, color: c.accent, fontWeight: '700' }}>{person.initial || Array.from(person.name)[0]}</Text></View>}
+          ? <Image testID={'person-image-' + person.id + testSuffix} accessible accessibilityLabel={person.name + ' · ' + kinds[record.kind]} source={record.image} resizeMode="contain" style={{width: '100%', height: '100%'}} onError={() => setFailed(true)} />
+          : <View testID={'person-seal-' + person.id + testSuffix} accessibilityLabel={person.name + ' · 姓名印章'} style={{ borderWidth: 1, borderColor: c.accent, borderRadius: 6, alignItems: 'center', justifyContent: 'center', width: '78%', height: '78%' }}><Text style={{ fontFamily: serif, fontSize: size === 'detail' ? 33 : size === 'relation' ? 16 : 24, color: c.accent, fontWeight: '700' }}>{person.initial || Array.from(person.name)[0]}</Text></View>}
       </View>
-      {label && (showImage || size === 'detail') && <Text testID={'portrait-label-' + person.id} style={{ color: c.muted, fontSize: size === 'detail' ? 13 : 11, lineHeight: size === 'detail' ? 20 : 16, textAlign: 'center' }}>{showImage ? kinds[record.kind] : failed ? '图像未能显示' : '暂无收录肖像'}</Text>}
+      {label && (showImage || size === 'detail') && <Text testID={'portrait-label-' + person.id + testSuffix} style={{ color: c.muted, fontSize: size === 'detail' ? 13 : 11, lineHeight: size === 'detail' ? 20 : 16, textAlign: 'center' }}>{showImage ? kinds[record.kind] : failed ? '图像未能显示' : '暂无收录肖像'}</Text>}
     </View>
   );
 }

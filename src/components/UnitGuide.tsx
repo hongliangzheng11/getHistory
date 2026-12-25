@@ -1,4 +1,5 @@
 import { EvidenceDetails } from './EvidenceDetails';
+import { PersonAvatar } from './PersonPortrait';
 import { AppLink as Link } from '../navigation';
 import React, { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
@@ -33,11 +34,13 @@ export function RelationshipTree({ subject, ties }: { subject: string; ties?: Ti
         {isGuide ? (
           <Link asChild href={{ pathname: '/detail/[id]', params: { id: subject } }}>
             <Pressable style={StyleSheet.flatten([s.parent, { backgroundColor: c.greenSoft }])}>
+              {root.type === 'person' && <PersonAvatar person={root} size="relation" label />}
               <Text style={{ color: c.green, fontFamily: serif, fontWeight: '700', fontSize: 18 }}>{nameOf(root)} ›</Text>
             </Pressable>
           </Link>
         ) : (
           <View style={[s.parent, { backgroundColor: c.greenSoft }]}>
+            {root.type === 'person' && <PersonAvatar person={root} size="relation" label />}
             <Text style={{ color: c.green, fontFamily: serif, fontWeight: '700', fontSize: 18 }}>{nameOf(root)}</Text>
           </View>
         )}
@@ -60,7 +63,7 @@ export function RelationshipTree({ subject, ties }: { subject: string; ties?: Ti
             return (
               <Link href={{ pathname: '/detail/[id]', params: { id: row.id } }} key={row.id} asChild>
                 <Pressable testID="relationship-node" style={StyleSheet.flatten([s.branch, { borderColor: c.line }])}>
-                  <View style={{ width: 12, height: 2, backgroundColor: color, borderRadius: 1 }} />
+                  {person.type === 'person' ? <PersonAvatar person={person} size="relation" label /> : <View style={{ width: 12, height: 2, backgroundColor: color, borderRadius: 1 }} />}
                   <View style={{ flex: 1, minWidth: 0, gap: 4 }}>
                     <Text style={{ color, fontSize: 12, fontWeight: '700' }}>{row.category}</Text>
                     <Text style={{ color: c.accent, fontWeight: '700', fontSize: 15 }}>{nameOf(person)} ›</Text>
