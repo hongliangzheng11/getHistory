@@ -57,9 +57,35 @@ for(const [a,b] of directRelations){
  }
 }
 assert.equal(relations,Object.keys(reviewedRelationEvidence).length);
-assert.equal(directRelations.length,826);assert.equal(relations,66);assert.equal(Object.keys(secondRelationEvidence).length,30);
-assert.equal(thirdReviewedTies.length,13);assert.equal(Object.keys(thirdRelationEvidence).length,13);
+assert.equal(directRelations.length,825);assert.equal(relations,65);assert.equal(Object.keys(secondRelationEvidence).length,30);
+assert.equal(thirdReviewedTies.length,12);assert.equal(Object.keys(thirdRelationEvidence).length,12);
 assert.deepEqual(Object.keys(thirdRelationSourceUrls).sort(),Object.keys(thirdRelationEvidence).sort());
+// Pin both identities and the exact historical periods against the verified
+// source claim. A same-name ID from another dynasty is not valid evidence.
+const reviewedIdentityPairs=[
+ ['pangeng','盘庚','商','ae-wuding','武丁','商'],
+ ['ws-zhao-wuling','赵武灵王','战国','zhao-huiwen','赵惠文王','战国·赵'],
+ ['me-guoxiang-person','郭象','西晋','sima-yue','司马越','西晋'],
+ ['me-wangxizhi','王羲之','东晋','wang-dao','王导','东晋'],
+ ['me-wangxizhi','王羲之','东晋','wang-dun','王敦','东晋'],
+ ['me-wangxizhi','王羲之','东晋','xiean','谢安','东晋'],
+ ['me-tuoba-jun','北魏文成帝','北魏','tuoba-tao','拓跋焘','北魏'],
+ ['me-tuoba-jun','北魏文成帝','北魏','feng-taihou','冯太后','北魏'],
+ ['me-shenyue','沈约','南朝梁','xiao-yan','萧衍','南朝梁'],
+ ['me-zhuxi','朱熹','南宋','song-xiaozong','宋孝宗','南宋'],
+ ['kong-xiangxi','孔祥熙','民国','chiang-kai-shek','蒋介石','民国'],
+ ['kong-xiangxi','孔祥熙','民国','song-meiling','宋美龄','民国'],
+];
+assert.deepEqual(thirdReviewedTies.map(([a,b])=>relationPair(a,b)).sort(),reviewedIdentityPairs.map(([a,,,b])=>relationPair(a,b)).sort());
+for(const [a,name,era,b,otherName,otherEra] of reviewedIdentityPairs){
+ const p=PEOPLE.find(x=>x.id==='person-'+a),q=PEOPLE.find(x=>x.id==='person-'+b);
+ assert.deepEqual([p?.name,p?.era,q?.name,q?.era],[name,era,otherName,otherEra],a+'/'+b);
+ const record=thirdRelationEvidence[relationPair(a,b)];
+ assert.ok(record.title&&record.locator&&record.claim);
+}
+assert.equal(PEOPLE.find(x=>x.id==='person-wang-yan-shu')?.era,'前蜀');
+assert.equal(personRelationRows('person-me-guoxiang-person').some(x=>x.id==='person-wang-yan-shu'),false,'the Western Jin scholar Wang Yan is not the Former Shu ruler');
+assert.equal(personRelationRows('person-wang-yan-shu').some(x=>x.id==='person-me-guoxiang-person'),false);
 for(const urls of Object.values(thirdRelationSourceUrls))assert.ok(urls.length && urls.every(url=>new URL(url).protocol==='https:'));
 assert.equal(directRelations.filter(([a,b])=>!thirdRelationEvidence[relationPair(a,b)]).length,813);
 const previousPairs=directRelations.filter(([a,b])=>!thirdRelationEvidence[relationPair(a,b)]);
