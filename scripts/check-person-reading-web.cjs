@@ -8,6 +8,11 @@ const assert=require('node:assert/strict');const {chromium}=require(process.env.
  await go('person-yao');await page.getByTestId('person-life-timeline').getByText(/传说史事/).first().waitFor();
  await page.getByTestId('person-reading-sources').getByRole('button').first().click();await page.getByTestId('person-reading-sources').getByText(/离线查看原典/).first().waitFor();
  await page.getByTestId('person-reading-sources').getByText(/离线查看原典/).first().click();await page.waitForURL(url=>url.pathname.startsWith("/detail/shiji-"));
+ await go('person-sp-664b-6587-4faf');
+ await page.getByTestId('person-reading-sources').getByRole('button').first().click();const exact=page.getByTestId('person-biography-evidence');await exact.getByText(/穆侯太子仇/).waitFor();await exact.getByRole('link').click();
+ await page.waitForURL(url=>url.pathname==='/detail/shiji-039'&&url.searchParams.get('block')==='10');await page.getByText(/穆侯太子仇/).filter({visible:true}).first().waitFor();
+ await page.waitForFunction(()=>JSON.parse(localStorage.getItem('visual-shiji.learning-state.v2')).positions['shiji-039']===10);
+ await go('person-sp-5171-53d4-6bb5');await page.getByTestId('person-reading-sources').getByRole('button').first().click();const externalClassic=page.getByTestId('person-biography-evidence');await externalClassic.getByText(/左氏传/).waitFor();assert.equal(await externalClassic.getByRole('link').count(),0);
  await go('person-bi-sheng');await page.getByTestId('person-life-event-event-song-movable-type').waitFor();
  await page.getByTestId('person-reading-sources').getByRole('button').first().click();
  await page.getByTestId('person-reading-sources').getByText(/梦溪笔谈/).waitFor();assert.equal(await page.getByTestId('person-reading-sources').locator('a[href]').count(),0);
