@@ -14,6 +14,7 @@ const base=process.env.GUANSHI_WEB_URL||'http://localhost:8081';
   await article('event-eastward-move');
   assert.equal(await p.getByTestId('evidence-checked').count(),3);
   assert.equal(await p.getByTestId('evidence-pending').count(),1);
+  await byText('传世原典 · 本轮核对').waitFor();
   await byText('定位：周平王段').waitFor();
   await byText('核对日期：2026-12-24').waitFor();
   await byText('版本／藏品：').waitFor();await byText('支持的结论：').waitFor();
@@ -39,6 +40,11 @@ const base=process.env.GUANSHI_WEB_URL||'http://localhost:8081';
   await reverse.getByText(/韩信.*[›]/).waitFor();
   await reverse.getByText('史记》卷92 · 淮阴侯列传',{exact:false}).first().waitFor();
   assert.equal(await reverse.getByText(/版本／藏品：|支持的结论：/).count(),0);
+  for (const module of [reverse]) { assert.equal(await module.getByText(/编者导读|尚未逐条复核|传世原典|本轮核对/).count(),0); }
+  await go('person-shun');
+  const legendary=p.getByTestId('relationship-module');
+  await legendary.getByText('传说',{exact:true}).first().waitFor();
+  assert.equal(await legendary.getByText(/编者导读|尚未逐条复核|传世原典|本轮核对/).count(),0);
   assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
   console.log('P2 evidence web passed: 3 event samples, verified/pending status, offline original link, reciprocal relationship and zero external requests.');
  }finally{await browser.close();}
