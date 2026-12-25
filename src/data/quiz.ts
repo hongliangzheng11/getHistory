@@ -204,9 +204,14 @@ const legacyMasteryEvent: Readonly<Record<string,string>> = {
 };
 const legacyCrossEventQuestions = new Set([
   'spring-bei-xing-kui-order','spring-wuyue-order','spring-tian-sequence','spring-tian-three-jins',
+  // Existing cross-article dynasty/period comparisons are valid review questions,
+  // but answering them does not establish comprehension of the linked article.
+  'origins-shang-start','tang-tang-end','song-yashan','empire-qing-name','tang-wu-zhou',
 ]);
 export function masteryEventId(question: QuizQuestion): string | undefined {
-  if (question.kind==='order'||(question.sourceEventIds?.length??0)>1||legacyCrossEventQuestions.has(question.id)) return undefined;
+  // Sui/Tang glossary uses an event as a navigation anchor, not as a claim
+  // of single-article assessment. Keep glossary practice/records independent.
+  if (question.kind==='order'||(question.sourceEventIds?.length??0)>1||legacyCrossEventQuestions.has(question.id)||question.id.startsWith('st-term-')) return undefined;
   const id=legacyMasteryEvent[question.id]??(question.relatedId.startsWith('event-')?question.relatedId:undefined);
   return id&&findLibraryItem(id)?.type==='event' ? id : undefined;
 }

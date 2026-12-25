@@ -9,7 +9,7 @@ export default {
     // backup write must never proceed to the primary write.
     const snapshot = backup?.snapshot(raw);
     if (backup && snapshot !== undefined) await Storage.setItem(backup.key, snapshot);
-    await Storage.setItem(key, next);
+    if (next !== raw) await Storage.setItem(key, next);
     return next;
   },
   subscribe(_key: string, _listener: () => void) {

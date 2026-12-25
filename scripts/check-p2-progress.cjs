@@ -52,6 +52,28 @@ for(const id of ['guanzhong-pact','zi-fang','spring-bei-xing-kui-order','spring-
 }
 for(const q of QUIZ_QUESTIONS.filter(q=>q.kind==='order'||(q.sourceEventIds?.length??0)>1))assert.equal(masteryEventId(q),undefined,q.id);
 assert.equal(QUIZ_QUESTIONS.length,372);
+// Re-audit found glossary navigation placeholders and further old comparisons.
+const glossary=QUIZ_QUESTIONS.filter(q=>q.id.startsWith('st-term-'));
+assert.equal(glossary.length,20);
+for(const q of glossary){
+ assert.equal(masteryEventId(q),undefined,q.id);
+ assert.ok(!masteryQuestionIds(q.relatedId).includes(q.id),q.id);
+ assert.ok(q.topics.includes(q.relatedId),q.id); // review navigation remains intact
+}
+for(const id of ['origins-shang-start','tang-tang-end','song-yashan','empire-qing-name','tang-wu-zhou']){
+ const q=QUIZ_QUESTIONS.find(x=>x.id===id);assert.ok(q,id);assert.equal(masteryEventId(q),undefined,id);
+ assert.ok(!masteryQuestionIds(q.relatedId).includes(id));
+ let state=recordAnswer(recordAnswer(DEFAULT_STATE,id,true,19999),id,true,20000);
+ assert.equal(state.quiz[id].stage,2);assert.ok(!progressIndex(state,20000).status(q.relatedId).mastered,id);
+}
+for(const [id,event] of [['st-treaty-1','event-treaty'],['modern-republic-start','event-republic-start'],['three-red-cliffs','event-red-cliffs'],['st-daxing-1','event-daxing'],['st-fengtian-1','event-fengtian']]){
+ const q=QUIZ_QUESTIONS.find(x=>x.id===id);assert.ok(q,id);assert.equal(masteryEventId(q),event,id);
+ assert.ok(masteryQuestionIds(event).includes(id),id);
+}
+for(const [id,event] of [['st-term-漕运','event-daxing'],['st-term-神策军','event-fengtian'],['st-term-科举','event-wu-zhou'],['st-term-都护府','event-gao-chang']]){
+ const q=QUIZ_QUESTIONS.find(x=>x.id===id);assert.equal(q.relatedId,event,id);
+ assert.equal(masteryEventId(q),undefined,id);
+}
 const [id,questions]=[...groups].find(([,qs])=>qs.length>=2);
 const today=20000;
 let state={...DEFAULT_STATE,recentItems:[id]};

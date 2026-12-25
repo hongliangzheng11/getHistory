@@ -33,7 +33,7 @@ const Storage = {
       // Under the same cross-tab lock, keep the old snapshot before writing the new one.
       const snapshot = backup?.snapshot(raw);
       if (backup && snapshot !== undefined) window.localStorage.setItem(backup.key, snapshot);
-      window.localStorage.setItem(key, next);
+      if (next !== raw) window.localStorage.setItem(key, next);
       return next;
     };
     return navigator.locks

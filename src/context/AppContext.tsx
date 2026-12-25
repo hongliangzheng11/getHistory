@@ -12,6 +12,8 @@ import {
 } from './learning';
 import Storage from './storage';
 import { recoverLocalState } from './learningRecovery';
+import { applyLearningUpdates, type LearningUpdate } from './learningWrites';
+import { LearningWriteNotice } from './LearningWriteNotice';
 import { RESTORE_POINT_KEY, parseLearningBackup, restoreState, serializeLearningBackup, type LearningBackup, type RestoreMode } from './learningBackup';
 import { eventHeading, migrateEventHeadings, readingPositions } from '../data/readingPositions';
 import { tableRowCount } from '../data/tables';
@@ -39,18 +41,20 @@ type AppContextValue = LearningState & {
 };
 const AppContext = createContext<AppContextValue | undefined>(undefined);
 
-type Update = (saved: LearningState) => LearningState;
+type Update = LearningUpdate;
 type Session = {
   committed: LearningState;
   status: 'loading' | 'loaded' | 'readFailed';
   pending: Update[];
   migrated: boolean;
+  writeRejected: boolean;
 };
 
 async function loadState() {
   const { saved, isolated, migrated } = await recoverLocalState();
   const positionHeadings = migrateEventHeadings(saved.positions, saved.positionHeadings);
-  return { saved: { ...saved, positionHeadings }, isolated, migrated: migrated || positionHeadings !== saved.positionHeadings };
+  const next = positionHeadings === saved.positionHeadings ? saved : applyLearningUpdates(saved,[state => ({ ...state, positionHeadings })]).state;
+  return { saved: next, isolated, migrated: migrated || next !== saved };
 }
 
 function membership(key: 'favorites' | 'readItems', id: string, include: boolean): Update {
@@ -67,6 +71,7 @@ export function AppProvider({ children }: React.PropsWithChildren) {
     status: 'loading',
     pending: [],
     migrated: false,
+    writeRejected: false,
   });
   const [readAttempt, setReadAttempt] = useState(0);
   const [writeFailed, setWriteFailed] = useState(false);
@@ -75,7 +80,8 @@ export function AppProvider({ children }: React.PropsWithChildren) {
   const [restoring, setRestoring] = useState(false);
   const writing = useRef(false);
   const { committed, status, pending, migrated } = session;
-  const saved = useMemo(() => pending.reduce((state, update) => update(state), committed), [pending, committed]);
+  const saved = useMemo(() => applyLearningUpdates(committed,pending).state, [pending, committed]);
+  const dismissWriteNotice = useCallback(() => setSession(s => ({ ...s, writeRejected: false })), []);
 
   useEffect(() => {
     let active = true;
@@ -83,10 +89,10 @@ export function AppProvider({ children }: React.PropsWithChildren) {
       .then(({ saved: previous, migrated, isolated }) => {
         if (!active) return;
         if (isolated) setIsolatedRecords(isolated);
-        setSession(({ pending }) => ({
+        setSession(s => ({
+          ...s,
           committed: previous,
           status: 'loaded',
-          pending,
           migrated,
         }));
       })
@@ -104,11 +110,14 @@ export function AppProvider({ children }: React.PropsWithChildren) {
     if (status !== 'loaded' || writing.current || writeFailed || (!migrated && !pending.length)) return;
     writing.current = true;
     const batch = pending;
+    let rejected = 0;
     Storage.updateItem(STORAGE_KEY, (raw) => {
       const base = raw === null ? committed : parseState(raw);
       const positionHeadings = migrateEventHeadings(base.positions, base.positionHeadings);
-      const current = positionHeadings === base.positionHeadings ? base : { ...base, positionHeadings };
-      return JSON.stringify(batch.reduce((state, update) => update(state), current));
+      const current = positionHeadings === base.positionHeadings ? base : applyLearningUpdates(base,[state => ({ ...state, positionHeadings })]).state;
+      const result = applyLearningUpdates(current,batch);
+      rejected = result.rejected;
+      return result.state === base && raw !== null ? raw : JSON.stringify(result.state);
     }).then(async (raw) => {
       let next = parseState(raw);
       // Another tab can write immediately after our lock is released.
@@ -119,7 +128,7 @@ export function AppProvider({ children }: React.PropsWithChildren) {
         // The write itself succeeded. Never replay that acknowledged batch.
       }
       writing.current = false;
-      setSession(s => ({ ...s, committed: next, pending: s.pending.slice(batch.length), migrated: false }));
+      setSession(s => ({ ...s, committed: next, pending: s.pending.slice(batch.length), migrated: false, writeRejected: s.writeRejected || rejected > 0 }));
       setWriteFailed(false);
     }).catch(() => {
       writing.current = false;
@@ -148,9 +157,11 @@ export function AppProvider({ children }: React.PropsWithChildren) {
   // are committed. Optimistic local state is derived from that same queue.
   const change = useCallback((prepare: (current: LearningState) => Update) => {
     setSession(s => {
-      const current = s.pending.reduce((state, update) => update(state), s.committed);
+      const current = applyLearningUpdates(s.committed,s.pending).state;
       const update = prepare(current);
-      return update(current) === current ? s : { ...s, pending: [...s.pending, update] };
+      const result = applyLearningUpdates(current,[update]);
+      if (result.rejected) return { ...s, writeRejected: true };
+      return result.state === current ? s : { ...s, pending: [...s.pending, update] };
     });
   }, []);
 
@@ -299,7 +310,7 @@ export function AppProvider({ children }: React.PropsWithChildren) {
       </View>
     );
   }
-  return <AppContext.Provider value={value}>{children}</AppContext.Provider>;
+  return <AppContext.Provider value={value}>{children}<LearningWriteNotice visible={session.writeRejected} darkMode={saved.darkMode} dismiss={dismissWriteNotice} /></AppContext.Provider>;
 }
 
 export function useApp() {
