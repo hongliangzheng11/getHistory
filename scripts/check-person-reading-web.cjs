@@ -15,7 +15,7 @@ const assert=require('node:assert/strict');const {chromium}=require(process.env.
  await go('person-sp-5171-53d4-6bb5');await page.getByTestId('person-reading-sources').getByRole('button').first().click();const externalClassic=page.getByTestId('person-biography-evidence');await externalClassic.getByText(/左氏传/).waitFor();assert.equal(await externalClassic.getByRole('link').count(),0);
  await go('person-bi-sheng');await page.getByTestId('person-life-event-event-song-movable-type').waitFor();
  await page.getByTestId('person-reading-sources').getByRole('button').first().click();
- await page.getByTestId('person-reading-sources').getByText(/梦溪笔谈/).waitFor();assert.equal(await page.getByTestId('person-reading-sources').locator('a[href]').count(),0);
+ await page.getByTestId('person-reading-sources').getByText(/梦溪笔谈/).first().waitFor();assert.equal(await page.getByTestId('person-reading-sources').locator('a[href]').count(),0);
  await go('person-meng-chang');assert.equal(await page.getByTestId('person-life-timeline').locator('[data-testid^="person-life-event-"]').count(),2);
  await page.getByTestId('person-life-event-event-me-latershu').click();await page.waitForURL(/event-me-latershu/);
  await go('person-jinwen');await page.getByTestId('person-life-timeline').locator('a[href*="node="],a[href*="section="]').first().waitFor();assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
