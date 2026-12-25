@@ -24,5 +24,15 @@ for (const row of PERSON_DOSSIERS) {
   assert.equal(personDossier(row.id),row);
 }
 assert.equal(PEOPLE.length,1205);
-console.log(JSON.stringify({reviewedDossiers:ids.size,total:PEOPLE.length,remaining:PEOPLE.length-ids.size}));
-
+const ledger=require('../docs/person-dossiers-review-016.json');
+const ledgerIds=new Set();
+let retained=0;
+for(const row of ledger){
+ const p=findLibraryItem(row.id);assert.equal(p?.type,'person',row.id);assert.equal(p.name,row.name,row.id);assert.ok(!ledgerIds.has(row.id),row.id);ledgerIds.add(row.id);
+ const d=personDossier(row.id);
+ if(row.status==='existing-local-profile-retained'){
+  assert.ok(!d,row.id);assert.ok((p.biography??[]).join('').length>=100,row.id);retained++;
+ } else {assert.equal(row.status,'new-profile-key-facts-reviewed');assert.ok(d,row.id);assert.equal(d.profile.length,row.newChars,row.id);assert.equal(d.evidence.length,row.sourceCount,row.id);}
+}
+assert.equal(ledgerIds.size,1205);assert.equal(ids.size,990);assert.equal(retained,215);assert.ok(PEOPLE.every(p=>ledgerIds.has(p.id)));
+console.log(JSON.stringify({newDossiers:ids.size,retainedReviewedProfiles:retained,totalReviewed:ledgerIds.size,unaccounted:0}));
