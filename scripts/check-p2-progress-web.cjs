@@ -45,10 +45,12 @@ const label=state=>{const p=progressIndex(state,today).counts(unit.eventIds);ret
  await go('/me');await see(/已读 1\/470 · 已掌握 1\/.*待复习 1/);
  const comparative=QUIZ_QUESTIONS.find(q=>q.id==='song-yashan');assert(comparative);
  fixture=recordAnswer(fixture,comparative.id,true,today-1);fixture=recordAnswer(fixture,comparative.id,true,today);
- assert.equal(progressIndex(fixture,today).status(comparative.relatedId).testable,false);
+ assert.equal(masteryEventId(comparative),undefined);
+ assert.equal(progressIndex(fixture,today).status(comparative.relatedId).testable,true);
+ assert.equal(progressIndex(fixture,today).status(comparative.relatedId).mastered,false);
  await page.evaluate(({key,fixture})=>localStorage.setItem(key,JSON.stringify(fixture)),{key,fixture});
- await go('/detail/'+comparative.relatedId);await see(/暂无本篇专项练习/);await see(/复习相关内容/);
- await go('/me');await see(/已掌握 1\/311/);
+ await go('/detail/'+comparative.relatedId);await see(/复习相关内容/);assert.equal(await page.getByText(/暂无本篇专项练习/).count(),0);
+ await go('/me');await see(/已掌握 1\/318/);
  assert.equal(remote.length,0,JSON.stringify(remote));assert.equal(errors.length,0,JSON.stringify(errors));
  console.log('P2 mobile web passed: visible unique vs membership counts; actual mark-read action and identical catalog/topic/me progress; reviewed direct mastery and due independently from reading; no remote requests or page errors.');
  }finally{await browser.close();}

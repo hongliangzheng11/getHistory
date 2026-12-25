@@ -4,6 +4,7 @@ import { canonicalPersonId } from './personIdentity';
 import { UNIT_QUIZ } from './unitQuiz';
 import { SPRING_PILOT_QUIZ } from './spring/pilotQuiz';
 import { P1_QUESTIONS } from './p1Quiz';
+import { P2_CORE_QUESTIONS } from './p2CoreQuiz';
 
 export type QuizKind = 'fact' | 'cause' | 'person' | 'evidence' | 'order';
 
@@ -191,7 +192,7 @@ export const BASE_QUIZ_QUESTIONS: QuizQuestion[] = [
   }),
 ];
 
-export const QUIZ_QUESTIONS: QuizQuestion[] = [...BASE_QUIZ_QUESTIONS, ...P1_QUESTIONS];
+export const QUIZ_QUESTIONS: QuizQuestion[] = [...BASE_QUIZ_QUESTIONS, ...P1_QUESTIONS, ...P2_CORE_QUESTIONS];
 
 // Explicitly adjudicated single-article evidence from legacy chapter questions.
 // Keep old quiz objects, IDs, topics and answer indexes unchanged. Broad association

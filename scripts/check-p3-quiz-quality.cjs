@@ -8,10 +8,12 @@ const {masteryQuestionIds}=require('../src/context/progress.ts');
 const sha=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
 const ids=new Set(reviewedQuizDrafts.map(d=>'p1-fact-'+d[0]));
 assert.equal(ids.size,30);assert.equal(reviewedQuizDrafts.length,30);
-assert.equal(QUIZ_QUESTIONS.length,372);assert.equal(BASE_QUIZ_QUESTIONS.length,190);
+assert.equal(QUIZ_QUESTIONS.length,379);assert.equal(BASE_QUIZ_QUESTIONS.length,190);
+const newCoreIds=new Set(['shang-start','sp-kuaiji','sp-jianqi','sp-jinf','wu-zhou','yashan','qing-name'].map(slug=>'p2-core-'+slug));
+assert.deepEqual(QUIZ_QUESTIONS.filter(q=>newCoreIds.has(q.id)).map(q=>q.id),[...newCoreIds]);
 // Independently computed from committed P2 baseline 88dfb8b before review.
 // Reverse only the two approved person-ID association migrations for the original fingerprints.
-const baselineQuestions=QUIZ_QUESTIONS.map(q=>q.id==='p1-fact-me-latershu'?{...q,topics:q.topics.map(t=>t==='person-meng-chang'?'person-me-meng-chang':t)}:q.id==='p1-fact-me-xixia-writing'?{...q,topics:q.topics.map(t=>t==='person-yeli-renrong'?'person-me-yeli-renrong':t)}:q);
+const baselineQuestions=QUIZ_QUESTIONS.filter(q=>!newCoreIds.has(q.id)).map(q=>q.id==='p1-fact-me-latershu'?{...q,topics:q.topics.map(t=>t==='person-meng-chang'?'person-me-meng-chang':t)}:q.id==='p1-fact-me-xixia-writing'?{...q,topics:q.topics.map(t=>t==='person-yeli-renrong'?'person-me-yeli-renrong':t)}:q);
 // Whole-bank identity/answer/index/topic/kind/association must not drift.
 assert.equal(sha(baselineQuestions.map(q=>[q.id,q.answer,q.relatedId,q.kind,q.unit,q.topics,q.sourceEventIds])),'490791aa2844f8898c4271dd12d867859b3a92f5489db25b4e78ddd4ebb3591d');
 // Every non-reviewed question, including all 190 legacy questions, must remain identical.
@@ -36,4 +38,4 @@ for(const [slug,anchor,phrase,prompt,correct,wrong1,wrong2,explanation] of revie
  types[q.kind]=(types[q.kind]??0)+1;
 }
 assert.equal(Object.keys(state.quiz).length,30);assert.ok(types.cause>0&&types.person>0);
-console.log(JSON.stringify({reviewed:ids.size,verifiedAnchors:30,uniqueOptions:30,unchanged:342,total:372,types,legacyAnswerIdentity:'same as 88dfb8b',sample:'article anchors and existing answer history retained'}));
+console.log(JSON.stringify({reviewed:ids.size,verifiedAnchors:30,uniqueOptions:30,unchanged:342,addedCore:7,total:379,types,legacyAnswerIdentity:'same as 88dfb8b',sample:'article anchors and existing answer history retained'}));

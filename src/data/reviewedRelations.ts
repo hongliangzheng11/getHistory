@@ -1,7 +1,8 @@
+import { thirdRelationEvidence, thirdReviewedTies } from './reviewedRelationsThird';
 import { secondRelationEvidence, secondReviewedTies } from './reviewedRelationsSecond';
 import { shijiEvidence as s, textualEvidence as t, type EvidenceRecord } from './evidence';
 import { type Tie } from './units';
-export const reviewedRelationEvidence: Record<string,EvidenceRecord> = {...secondRelationEvidence};
+export const reviewedRelationEvidence: Record<string,EvidenceRecord> = {...secondRelationEvidence, ...thirdRelationEvidence};
 function evidence(a:string,b:string,e:EvidenceRecord) { reviewedRelationEvidence[[a,b].sort().join('/')]=e; }
 evidence('guanyu','zhang-fei',t('《三国志》卷36 张飞传','张飞传首段','张飞与关羽同事刘备，关羽年长，张飞以兄相事；不证明演义中的桃园结义。'));
 evidence('guanyu','caocao',t('《三国志》卷36 关羽传','建安五年段','曹操俘关羽并授偏将军，关羽离去归刘备，曹操不许追赶。'));
@@ -22,6 +23,7 @@ function tie(a:string,b:string,forward:string,reverse:string,category:string,e:E
 }
 export const reviewedTies: CheckedTie[] = [
   ...secondReviewedTies,
+  ...thirdReviewedTies,
   tie('guanyu','liubei','早年随刘备，受任别部司马，后督荆州','任用关羽为将，委以荆州事务','君臣·上下级',t('《三国志》卷36 关羽传','关羽传首段及定益州后段','刘备任关羽为别部司马，后使其督荆州；亲密记载不等同于血缘或演义结义。')),
   tie('qinshihuang','lisi','采纳李斯兼并诸侯建议，授官','入秦献兼并之策，受秦王任用','君臣·上下级',s(87,'李斯列传','李斯入秦段','李斯向秦王献兼并之策，受任长史、客卿。','秦王乃拜斯為長史')),
   tie('liubang','xiaohe','立萧何为丞相，委其政务','辅助刘邦，收秦律令图书，任丞相','君臣·上下级',s(53,'萧相国世家','入咸阳与封汉王段','萧何整理秦律令图书；刘邦封汉王后任其丞相。','以何為丞相')),

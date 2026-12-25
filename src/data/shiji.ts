@@ -3,7 +3,7 @@ import { canonicalPersonId, PERSON_ID_ALIASES } from './personIdentity';
 import { warringStatesEntries } from './warringStatesDeepening';
 import { westernZhouEvents, westernZhouPeople } from './westernZhouDeepening';
 import { supplementalEvents, supplementalPeople } from './supplementalEvents';
-import { bookPassages } from './bookPassages';
+import { bookPassages, isP2SpringReading } from './bookPassages';
 import { chronologicalEvents } from './eventYears';
 import { tableExamples } from './tableExamples';
 import { zhaoPassages } from './zhaoPassages';
@@ -277,7 +277,11 @@ const volumes: Chapter[] = CLASSICAL_BOOK.map((entry) => {
     readingTime: `约 ${Math.max(1, Math.ceil(entry.text.length / 250))} 分钟`,
     peopleIds: [...(featured?.peopleIds ?? []), ...exampleLinks.filter(id => id.startsWith('person-'))],
     eventIds: [...(featured?.eventIds ?? []), ...exampleLinks.filter(id => id.startsWith('event-'))],
-    passages: translated.sort((a, b) => anchorPosition(a) - anchorPosition(b)),
+    // Preserve previously saved translation ordinals. New selections follow
+    // existing ones, with original anchor order maintained inside both groups.
+    passages: translated.sort((a, b) =>
+      Number(isP2SpringReading(entry.volume, a.anchor)) - Number(isP2SpringReading(entry.volume, b.anchor)) ||
+      anchorPosition(a) - anchorPosition(b)),
     classicalBlocks: blocks,
     classicalPrivateUseGlyphCount: entry.privateUseGlyphCount,
     classicalSourceUrl: entry.sourceUrl,

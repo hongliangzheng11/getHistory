@@ -44,14 +44,21 @@ for(const [id,ids] of Object.entries(mapped)){
  state=recordAnswer(state,ids[0],false,20000);assert.ok(!progressIndex(state,20000).status(id).mastered);
 }
 assert.equal(mappedCount,13);
-for(const id of ['event-sp-bei','event-sp-wan','event-sp-kuaiji','event-sp-jianqi','event-sp-jinf','event-pengcheng','event-honggou']){
+for(const id of ['event-sp-bei','event-sp-wan','event-pengcheng','event-honggou']){
  assert.ok(!progressIndex(DEFAULT_STATE,20000).status(id).testable,id);assert.equal(masteryQuestionIds(id).length,0,id);
 }
 for(const id of ['guanzhong-pact','zi-fang','spring-bei-xing-kui-order','spring-wuyue-order','spring-tian-sequence','spring-tian-three-jins']){
  const q=QUIZ_QUESTIONS.find(x=>x.id===id);assert.ok(q,id);assert.equal(masteryEventId(q),undefined,id);
 }
 for(const q of QUIZ_QUESTIONS.filter(q=>q.kind==='order'||(q.sourceEventIds?.length??0)>1))assert.equal(masteryEventId(q),undefined,q.id);
-assert.equal(QUIZ_QUESTIONS.length,372);
+assert.equal(QUIZ_QUESTIONS.length,379);
+for(const slug of ['shang-start','sp-kuaiji','sp-jianqi','sp-jinf','wu-zhou','yashan','qing-name']) {
+ const id='event-'+slug,qid='p2-core-'+slug;
+ assert.deepEqual(masteryQuestionIds(id),[qid]);
+ assert.equal(progressIndex(DEFAULT_STATE,20000).status(id).testable,true);
+ const s=recordAnswer(recordAnswer(DEFAULT_STATE,qid,true,19999),qid,true,20000);
+ assert.equal(progressIndex(s,20000).status(id).mastered,true);
+}
 // Re-audit found glossary navigation placeholders and further old comparisons.
 const glossary=QUIZ_QUESTIONS.filter(q=>q.id.startsWith('st-term-'));
 assert.equal(glossary.length,20);

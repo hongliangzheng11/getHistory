@@ -43,6 +43,29 @@ const base=process.env.GUANSHI_WEB_URL||'http://localhost:8081';
   const legendary=p.getByTestId('relationship-module');
   await legendary.getByText('传说',{exact:true}).first().waitFor();
   assert.equal(await legendary.getByText(/编者导读|尚未逐条复核|传世原典|本轮核对|核对日期：|观史原有导读|具体段落待核/).count(),0);
+  // Third-round specific sources retain the old citation order and expose
+  // reviewed original evidence, including explicitly disputed ancient claims.
+  await article('event-shang-start');
+  assert.equal(await p.getByTestId('evidence-checked').count(),1);
+  await byText('成汤代夏段').waitFor();
+  await article('event-ws-qin-relocate');
+  assert.equal(await p.getByTestId('evidence-checked').count(),1);
+  await byText('秦孝公十二年段').waitFor();
+  // Both directions of a newly verified relationship must be accessible and
+  // include the same source; this is not merely a shared-event participant.
+  await go('person-ws-zhao-wuling');
+  let added=p.getByTestId('relationship-module');
+  await added.getByText('传国于儿子何，即赵惠文王',{exact:true}).waitFor();
+  await added.getByTestId('evidence-checked').waitFor();
+  await added.getByTestId('relationship-node').filter({hasText:'传国于儿子何，即赵惠文王'}).click();
+  await p.waitForURL(/detail\/person-zhao-huiwen/);
+  added=p.getByTestId('relationship-module');
+  const more=added.getByRole('button',{name:/查看全部关系/});
+  if(await more.count())await more.click();
+  const reverseNew=added.getByTestId('relationship-node').filter({hasText:'父武灵王传位于自己'});
+  await reverseNew.waitFor();
+  assert.equal(await reverseNew.getByTestId('evidence-checked').count(),1);
+  await reverseNew.getByText(/史记.*卷43.*赵世家/).waitFor();
   assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
   console.log('P2 evidence web passed: 3 event samples, verified/pending status, offline original link, reciprocal relationship and zero external requests.');
  }finally{await browser.close();}

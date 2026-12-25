@@ -5,10 +5,11 @@ import { midTangFrames } from '../../data/suitang/midAtlas';
 import { earlyTangFrames } from '../../data/suitang/earlyAtlas';
 import { OriginalFold } from '../../components/OriginalFold';
 import { PersonPortraitPanel } from '../../components/PersonPortrait';
+import { PersonLifeTimeline, PersonReadSources } from '../../components/PersonReading';
 import { EventArticle } from '../../components/EventArticle';
 import { ArticleSources } from '../../components/ArticleSources';
 import { eventArticles } from '../../data/eventArticles';
-import { LongBiography, SpringContext, SpringExcerptMatch } from '../../components/Spring';
+import { Journeys, LongBiography, SpringContext, SpringExcerptMatch } from '../../components/Spring';
 import { visibleReadingNote } from '../../data/readingVisibility';
 import { springById } from '../../data/spring';
 import { topicStudies } from '../../data/topics/studies';
@@ -227,11 +228,13 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
               ))}
             </>
           )}
+          <PersonLifeTimeline person={person} />
           <RelationshipTree subject={person.id} />
         </>
       )}
       {event && <ArticleSources event={event} />}
-      <SpringContext item={item} target={target} />
+      {event && <SpringContext item={event} target={target} />}
+      {person && person.eventIds.some(id=>springById.has(id)) && <Journeys name={person.name} />}
       {event &&
         Object.values(topicTerms)
           .flat()
@@ -262,8 +265,8 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
         </Link>
       ))}
       {event && <Connections title="相关人物" ids={event.personIds} />}
-      {person && <Connections title="相关事件" ids={person.eventIds} />}
-      {!!item.chapterIds.length && !springById.has(item.id) && (
+      {person && <PersonReadSources person={person} />}
+      {!person && !!item.chapterIds.length && !springById.has(item.id) && (
         <OriginalFold title="《史记》古文 · 相关篇目">
           <Connections ids={item.chapterIds} />
         </OriginalFold>

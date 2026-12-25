@@ -5,6 +5,7 @@ require.extensions['.ts'] = (m, f) => m._compile(ts.transpileModule(fs.readFileS
 }).outputText, f);
 const { BASE_QUIZ_QUESTIONS, QUIZ_QUESTIONS, isRelatedQuestion } = require('../src/data/quiz.ts');
 const { P1_FACT_QUESTIONS, P1_ORDER_QUESTIONS, P1_QUESTIONS } = require('../src/data/p1Quiz.ts');
+const { P2_CORE_QUESTIONS } = require('../src/data/p2CoreQuiz.ts');
 const { EVENTS, findLibraryItem } = require('../src/data/shiji.ts');
 const { periods } = require('../src/data/timelinePeriods.ts');
 const { UNITS } = require('../src/data/units.ts');
@@ -16,7 +17,7 @@ const { DEFAULT_STATE, parseState, recordAnswer, reviewEntry, scopedReview, plan
 assert.equal(BASE_QUIZ_QUESTIONS.length, 190);
 assert.equal(crypto.createHash('sha256').update(JSON.stringify(BASE_QUIZ_QUESTIONS)).digest('hex'),
   'ef147cbda3b9844b1091ce02129d09824bea0ed353282a3642f2f50ce5483a4d', 'legacy questions, answer indices and IDs are unchanged');
-assert.equal(QUIZ_QUESTIONS.length, BASE_QUIZ_QUESTIONS.length + P1_QUESTIONS.length);
+assert.equal(QUIZ_QUESTIONS.length, BASE_QUIZ_QUESTIONS.length + P1_QUESTIONS.length + P2_CORE_QUESTIONS.length);
 assert.equal(new Set(QUIZ_QUESTIONS.map(q => q.id)).size, QUIZ_QUESTIONS.length);
 assert.equal(P1_FACT_QUESTIONS.length, 165);
 assert.equal(P1_ORDER_QUESTIONS.length, 17);
