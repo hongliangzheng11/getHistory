@@ -1,0 +1,259 @@
+[
+  {
+    "a": "chiang-kai-shek",
+    "b": "li-zongren",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "台儿庄战役期间第五战区司令长官李宗仁曾致电蒋介石并请求调动中央军。",
+    "reason": "中央档案馆展示具体往来电报，证实军事层级及实际联系。",
+    "sources": [
+      {
+        "url": "https://www.saac.gov.cn/zt/2014-09/03/content_65286.htm",
+        "title": "国家档案局·台儿庄战役",
+        "locator": "1938年4月6日李宗仁致蒋电及战役背景"
+      }
+    ],
+    "forwardLabel": "第五战区司令长官李宗仁",
+    "reverseLabel": "受其电报的军事统帅蒋介石"
+  },
+  {
+    "a": "mao-zedong",
+    "b": "peng-dehuai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "1937年中共中央军委主席毛泽东等签发改编命令，彭德怀任八路军副总指挥。",
+    "reason": "正式任职及中央军委命令可核对，不笼统推断私人关系。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1937年8月八路军改编"
+      },
+      {
+        "url": "https://www.dytyzx.gov.cn/shows/30/11.html",
+        "title": "德阳市委统战部·抗战时期统一战线",
+        "locator": "1937年8月25日中央军委命令"
+      }
+    ],
+    "forwardLabel": "八路军副总指挥彭德怀",
+    "reverseLabel": "中央军委主席毛泽东"
+  },
+  {
+    "a": "zhang-zhizhong",
+    "b": "tang-shengzhi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张治中、唐生智分别担任淞沪及南京保卫战指挥职责。另据永州党史人物资料，1948年张治中曾向唐生智转达蒋介石拟请其任衡州绥靖主任的意见，唐未接受。",
+    "reason": "前期两场战事仅为同期关联；1948年职务邀请资料才是具体交往证据，不推断1937两人曾直接交接。",
+    "sources": [
+      {
+        "url": "https://dsfz.yzcity.gov.cn/yzdqw/dsrwzz/202004/cf9c2ab0961e48c495ec457f9b8e0677/files/91ee92210e0f4371a438886b0d9e779a.pdf#page=228",
+        "title": "永州党史地方志·唐生智人物资料",
+        "locator": "1948年11月24日张治中转达拟任衡州绥靖主任一事"
+      }
+    ],
+    "forwardLabel": "曾收到其转达任职邀请的唐生智",
+    "reverseLabel": "1948年转达任职意见的张治中",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "tang-shengzhi",
+    "b": "john-rabe",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "南京保卫战期间，拉贝与安全区国际委员会其他成员拜会南京卫戍司令唐生智，就安全区保护平民及撤出军政设施等问题交涉。",
+    "reason": "中国档案报依据日记记录了双方实际会见；确认人道救济交涉，不据此断言所有承诺完全落实。",
+    "sources": [
+      {
+        "url": "https://www.cngsda.net/dhsz/35663.jhtml",
+        "title": "中国档案报·档海拾珍《拉贝日记》",
+        "locator": "南京保卫战期间拉贝等拜会唐生智段"
+      }
+    ],
+    "forwardLabel": "就南京安全区进行交涉的拉贝",
+    "reverseLabel": "就南京安全区进行交涉的唐生智",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "mei-yiqi",
+    "b": "jiang-menglin",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "梅贻琦、蒋梦麟、张伯苓组成西南联大常务委员会，共同领导校务。",
+    "reason": "校史明确共同校务，不仅是同时代教育家。",
+    "sources": [
+      {
+        "url": "https://www.tsinghua.edu.cn/info/1960/76470.htm",
+        "title": "清华大学·梅贻琦校长与西南联大",
+        "locator": "三校校长组成常委会"
+      }
+    ],
+    "forwardLabel": "联大常委蒋梦麟",
+    "reverseLabel": "联大常委梅贻琦"
+  },
+  {
+    "a": "mei-yiqi",
+    "b": "zhang-boling",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "梅贻琦与张伯苓、蒋梦麟担任西南联大常务委员会成员，共同领导联合办学。",
+    "reason": "校史确认共同校务及校长身份。",
+    "sources": [
+      {
+        "url": "https://www.tsinghua.edu.cn/info/1960/76470.htm",
+        "title": "清华大学·梅贻琦校长与西南联大",
+        "locator": "三校校长组成常委会"
+      }
+    ],
+    "forwardLabel": "联大常委张伯苓",
+    "reverseLabel": "联大常委梅贻琦"
+  },
+  {
+    "a": "mei-yiqi",
+    "b": "wen-yiduo",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "梅贻琦主持西南联大校务，闻一多为联大教授；闻一多遇害后梅曾处理家属安抚、追悼与案件调查相关事务。",
+    "reason": "校史同时证明机构联系与具体后续行动，非推测。",
+    "sources": [
+      {
+        "url": "https://www.tsinghua.edu.cn/info/1182/51011.htm",
+        "title": "清华大学·梅贻琦在西南联大",
+        "locator": "闻一多遇害后校务处置段"
+      }
+    ],
+    "forwardLabel": "联大教授闻一多",
+    "reverseLabel": "主持联大校务的梅贻琦"
+  },
+  {
+    "a": "xu-yongchang",
+    "b": "he-yingqin",
+    "reviewedAt": "2026-12-28",
+    "disposition": "insufficient",
+    "claim": "徐永昌代表中国参加东京湾盟国受降仪式；何应钦代表中国战区接受日军投降。",
+    "reason": "是两场不同层级的受降仪式；证实事件联系但未证两人之间直接互动。",
+    "sources": [
+      {
+        "url": "https://www.archives.gov/milestone-documents/surrender-of-japan",
+        "title": "美国国家档案馆·日本投降书",
+        "locator": "签署人名单"
+      },
+      {
+        "url": "https://www.saac.gov.cn/zt/2014-08/26/content_63967.htm",
+        "title": "国家档案局·中国战区受降",
+        "locator": "南京受降仪式"
+      }
+    ],
+    "forwardLabel": "中国战区受降代表何应钦",
+    "reverseLabel": "盟国受降中国代表徐永昌",
+    "contextOnly": true,
+    "category": "其他史事关联"
+  },
+  {
+    "a": "chiang-kai-shek",
+    "b": "mao-zedong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "抗战胜利后毛泽东赴重庆，与蒋介石方面就战后政治安排进行谈判。",
+    "reason": "谈判双方身份清楚，不能将协议等同于所谈问题全部解决。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1945年8至10月重庆谈判"
+      }
+    ],
+    "forwardLabel": "重庆谈判对方毛泽东",
+    "reverseLabel": "重庆谈判对方蒋介石"
+  },
+  {
+    "a": "mao-zedong",
+    "b": "zhou-enlai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "1945年毛泽东、周恩来等赴重庆参与国共谈判。",
+    "reason": "大事记确认共同谈判，不能把双方所有协商归于个人。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1945年8月赴重庆谈判"
+      }
+    ],
+    "forwardLabel": "共同赴重庆谈判的周恩来",
+    "reverseLabel": "共同赴重庆谈判的毛泽东"
+  },
+  {
+    "a": "liu-bocheng",
+    "b": "deng-xiaoping",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "刘伯承任晋冀鲁豫野战军军事指挥，与政治委员邓小平共同领导所部。",
+    "reason": "传记确认合作指挥和职务分工。",
+    "sources": [
+      {
+        "url": "https://cpc.people.com.cn/GB/64162/126778/126780/7490151.html",
+        "title": "人民网党史人物资料·刘伯承",
+        "locator": "晋冀鲁豫野战军段"
+      }
+    ],
+    "forwardLabel": "政治委员邓小平",
+    "reverseLabel": "军事指挥刘伯承"
+  },
+  {
+    "a": "chen-yi",
+    "b": "su-yu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "陈毅、粟裕是华东野战军重要领导，后与刘伯承等同任淮海战役总前委。",
+    "reason": "具体组织及共同指挥有据，区分各自职责。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1948年淮海战役总前委"
+      },
+      {
+        "url": "https://cpc.people.com.cn/GB/33837/2534619.html",
+        "title": "中国共产党新闻网·淮海战役",
+        "locator": "总前委组成"
+      }
+    ],
+    "forwardLabel": "华东野战军领导粟裕",
+    "reverseLabel": "华东野战军领导陈毅"
+  },
+  {
+    "a": "liu-bocheng",
+    "b": "su-yu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "刘伯承与粟裕同为1948年淮海战役总前委成员，参加统筹中原、华东两大野战军。",
+    "reason": "总前委组成明确，不能表述为单一军事上下级。",
+    "sources": [
+      {
+        "url": "https://cpc.people.com.cn/n1/2017/0622/c69113-29355883.html",
+        "title": "人民网·淮海战役总前委成员",
+        "locator": "1948年11月16日总前委决议"
+      }
+    ],
+    "forwardLabel": "淮海总前委成员粟裕",
+    "reverseLabel": "淮海总前委成员刘伯承"
+  },
+  {
+    "a": "lin-biao",
+    "b": "nie-rongzhen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "林彪、罗荣桓、聂荣臻参与平津战役的领导工作。",
+    "reason": "明确总前委共同组织领导关系，不把战役简化为两人。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1948年平津战役总前委"
+      }
+    ],
+    "forwardLabel": "平津战役领导者聂荣臻",
+    "reverseLabel": "平津战役领导者林彪"
+  }
+]

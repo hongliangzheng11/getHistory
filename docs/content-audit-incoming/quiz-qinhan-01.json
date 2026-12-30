@@ -1,0 +1,470 @@
+[
+  {
+    "eventId": "event-qin-death",
+    "sectionTitle": "巡行中的突然变故",
+    "studyKind": "evidence",
+    "question": "关于秦始皇沙丘去世与二世继位，下列哪种结论最符合史料证据的边界？",
+    "options": [
+      "秦始皇在巡行途中去世，李斯等秘不发丧；改诏过程须区别传世叙事和直接证据",
+      "沙丘去世和赵高等更改诏书的每一项细节，都有同一时期诏书直接证实",
+      "二世朝政恶化是始皇在巡行途中生病的直接结果"
+    ],
+    "answer": 0,
+    "explanation": "《秦始皇本纪》记始皇卒于巡行途中及秘不发丧；继承改诏细节是传世记述，证据层次不同。",
+    "optionExplanations": [
+      "《秦始皇本纪》记始皇卒于巡行途中及秘不发丧；继承改诏细节是传世记述，证据层次不同。",
+      "相关改诏叙事缺少可逐项独立核对的同时期诏书，不能都视为直接实证。",
+      "二世朝政恶化涉及继承、官僚关系、征发等多重因素，并非巡行中的疾病直接造成。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-qin-death",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-qin-death",
+        "claimId": "qh-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-xiangliang",
+    "sectionTitle": "为什么奉熊心为楚怀王",
+    "studyKind": "institution",
+    "question": "项梁为什么在反秦联盟扩大的阶段拥立怀王之孙熊心？",
+    "options": [
+      "代表秦廷恢复对旧楚地区的行政控制",
+      "借恢复楚王室名义组织反秦力量",
+      "由熊心取代项梁，直接担任各地反秦军队的主将"
+    ],
+    "answer": 1,
+    "explanation": "范增建议恢复楚王室的政治名义，项梁由此奉熊心为楚怀王。",
+    "optionExplanations": [
+      "项梁所组织的是反秦力量，并非代表秦廷复设地方政权。",
+      "范增建议恢复楚王室的政治名义，项梁由此奉熊心为楚怀王。",
+      "拥立王室后人解决政治名分问题，不意味着熊心直接替代各军统帅。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-xiangliang",
+        "claimId": "qh-3"
+      },
+      {
+        "eventId": "event-xiangliang",
+        "claimId": "qh-5"
+      }
+    ]
+  },
+  {
+    "eventId": "event-julu",
+    "sectionTitle": "战场胜负与秦军分裂",
+    "studyKind": "chronology",
+    "question": "巨鹿救赵之后，王离与章邯两支秦军的结局应如何区分？",
+    "options": [
+      "章邯先议降，随后王离在巨鹿被俘",
+      "王离、章邯都在巨鹿解围阶段向项羽降服",
+      "王离被俘在先，章邯后来议降，属于不同阶段"
+    ],
+    "answer": 2,
+    "explanation": "《项羽本纪》区分巨鹿战事与之后章邯议降，两者不能合并为一个结果。",
+    "optionExplanations": [
+      "史书记章邯议降晚于王离被俘，先后颠倒。",
+      "王离被俘和章邯与诸侯军议降并非同时发生。",
+      "《项羽本纪》区分巨鹿战事与之后章邯议降，两者不能合并为一个结果。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-julu",
+        "claimId": "qh-4"
+      }
+    ]
+  },
+  {
+    "eventId": "event-hanxin-appointed",
+    "sectionTitle": "为什么要正式拜将",
+    "studyKind": "institution",
+    "question": "为什么萧何建议刘邦按正式仪式任命韩信为大将，而不是仅将他留在军中？",
+    "options": [
+      "需要使韩信获得明确的统帅身份和授权，承担统军责任",
+      "需要让韩信只作为萧何的私人谋士，不参与军队组织",
+      "希望夏侯婴继续担任统帅，韩信仅负责举荐人才"
+    ],
+    "answer": 0,
+    "explanation": "萧何追荐韩信后建议正式拜将，刘邦任命韩信并向他询问政军形势，明确了其统帅身份。",
+    "optionExplanations": [
+      "萧何追荐韩信后建议正式拜将，刘邦任命韩信并向他询问政军形势，明确了其统帅身份。",
+      "韩信不是萧何的私人谋士，正式拜将指向汉王授予的军队职权。",
+      "夏侯婴曾识荐韩信，但这次正式任命的是韩信。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-hanxin-appointed",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-hanxin-appointed",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-hanxin-appointed",
+        "claimId": "qh-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-pengcheng",
+    "sectionTitle": "怎样从失败中重建力量",
+    "studyKind": "cause",
+    "question": "彭城失利之后，哪一项最能解释汉军仍然能够继续与楚军对抗？",
+    "options": [
+      "重新占领彭城后，汉军马上恢复了此前联盟的全部兵力",
+      "汉军在荥阳重新集结，并继续得到萧何组织的军粮供应",
+      "楚军因获胜即与汉军达成永久和平"
+    ],
+    "answer": 1,
+    "explanation": "汉军后方并未被全部摧毁，荥阳重集与萧何供军使抵抗得以继续。",
+    "optionExplanations": [
+      "彭城重新由楚军控制，汉军此前的联盟还发生动荡。",
+      "汉军后方并未被全部摧毁，荥阳重集与萧何供军使抵抗得以继续。",
+      "彭城战后战争继续，并未立即产生长期和平。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-pengcheng",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-pengcheng",
+        "claimId": "qh-4"
+      }
+    ]
+  },
+  {
+    "eventId": "event-xingyang",
+    "sectionTitle": "荥阳与成皋为何重要",
+    "studyKind": "cause",
+    "question": "从荥阳、成皋长期相持的叙述看，为什么需要同时关注关中后方和中原交通节点？",
+    "options": [
+      "敖仓及运输通道只用于管理地方户口，与长期相持无关",
+      "陈平的政治离间一度结束了双方全部后勤压力",
+      "粮食由关中等后方补充，敖仓和运输通道关系前线能否维持"
+    ],
+    "answer": 2,
+    "explanation": "汉军由敖仓取得粮食，并得到萧何供补，控制相应交通节点关系持续战争。",
+    "optionExplanations": [
+      "敖仓是重要粮仓，史书记汉军自此取粮，不能当作仅有户籍功能。",
+      "离间影响楚汉内部关系，但没有立即解决持续战争的一切粮食问题。",
+      "汉军由敖仓取得粮食，并得到萧何供补，控制相应交通节点关系持续战争。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-xingyang",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-xingyang",
+        "claimId": "qh-4"
+      }
+    ]
+  },
+  {
+    "eventId": "event-jingxing",
+    "sectionTitle": "战后为何重视李左车",
+    "studyKind": "person",
+    "question": "井陉战后，韩信怎样对待此前赵方提出不同意见的李左车？",
+    "options": [
+      "礼遇李左车并向他请教后续事务",
+      "任李左车为赵王，与张耳交换政治职位",
+      "只允许李左车追随张耳，韩信未曾向其询问意见"
+    ],
+    "answer": 0,
+    "explanation": "《淮阴侯列传》记韩信礼遇李左车并向其问策。",
+    "optionExplanations": [
+      "《淮阴侯列传》记韩信礼遇李左车并向其问策。",
+      "赵地后来的王位授予张耳，史书没有记李左车获赵王封号。",
+      "史书明确韩信直接向李左车问策，不能说没有请教。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-jingxing",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-jingxing",
+        "claimId": "qh-4"
+      }
+    ]
+  },
+  {
+    "eventId": "event-hanxin-qi",
+    "sectionTitle": "韩信为何没有停兵",
+    "studyKind": "cause",
+    "question": "郦食其出使已经使齐王同意合作，为什么后来齐汉之间又爆发冲突？",
+    "options": [
+      "田广始终拒绝郦食其提出的合作，没有任何缓和",
+      "韩信在蒯通建议下继续进兵，齐王误以为郦食其出卖自己",
+      "刘邦已放弃取得齐地，韩信因此解除军职并返回关中"
+    ],
+    "answer": 1,
+    "explanation": "《淮阴侯列传》记韩信听蒯通建议继续进兵，齐方因而认为郦食其欺骗自己。",
+    "optionExplanations": [
+      "齐王已同意归汉并放松戒备，不能把起初交涉写成失败。",
+      "《淮阴侯列传》记韩信听蒯通建议继续进兵，齐方因而认为郦食其欺骗自己。",
+      "史书记韩信继续军事行动，后来取得齐地并获封齐王。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-hanxin-qi",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-hanxin-qi",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-hanxin-qi",
+        "claimId": "qh-4"
+      }
+    ]
+  },
+  {
+    "eventId": "event-honggou",
+    "sectionTitle": "刘邦为何没有遵循撤兵计划",
+    "studyKind": "chronology",
+    "question": "鸿沟议和为何不能作为楚汉战争的结束日期？",
+    "options": [
+      "议和后韩信已自动成为汉军最后统帅，双方不再争夺",
+      "议和只涉及粮食供应，未涉及双方地域或家属问题",
+      "刘邦在议和后改变撤回计划，追击楚军，并在固陵失利后重组联盟"
+    ],
+    "answer": 2,
+    "explanation": "张良、陈平建议继续追击；固陵失利后汉方又明确诸侯封地，随后会兵。",
+    "optionExplanations": [
+      "鸿沟约定并未结束军事对抗，韩信等后来才会合。",
+      "和议明确划分地域，并包含交还刘邦家属的安排。",
+      "张良、陈平建议继续追击；固陵失利后汉方又明确诸侯封地，随后会兵。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-honggou",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-honggou",
+        "claimId": "qh-3"
+      },
+      {
+        "eventId": "event-honggou",
+        "claimId": "qh-4"
+      }
+    ]
+  },
+  {
+    "eventId": "event-wen-jing",
+    "sectionTitle": "为何景帝时期仍会爆发内战",
+    "studyKind": "cause",
+    "question": "文景时期为什么可以同时出现经济恢复与七国之乱？",
+    "options": [
+      "经济恢复不等于中央与诸侯王的土地及权力矛盾已经解决",
+      "休养生息政策在七国之乱前已完全终止，经济恢复也随之消失",
+      "七国之乱说明文景时期所有赋役和司法政策都没有实施"
+    ],
+    "answer": 0,
+    "explanation": "朝廷能够推进社会恢复，同时王国的地方权力与中央削藩政策仍发生冲突，两条历史线可以并存。",
+    "optionExplanations": [
+      "朝廷能够推进社会恢复，同时王国的地方权力与中央削藩政策仍发生冲突，两条历史线可以并存。",
+      "内战与休养生息政策发生于相同历史时期，并不能证明二者此前完全终止。",
+      "七国之乱不能否定文帝明确施行的刑罚改革等政策，也不能证明所有经济政策均未实施。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-wen-jing",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-wen-jing",
+        "claimId": "qh-4"
+      },
+      {
+        "eventId": "event-wen-jing",
+        "claimId": "qh-5"
+      }
+    ]
+  },
+  {
+    "eventId": "event-wudi",
+    "sectionTitle": "长期战争为什么需要财政变化",
+    "studyKind": "institution",
+    "question": "武帝时期的盐铁官营、均输与平准，应当放在怎样的历史背景下理解？",
+    "options": [
+      "诸侯王扩大独立财权，中央将盐铁收入直接分给各王国",
+      "长期国家动员增加财政压力，朝廷试图组织和管理重要物产、货物流通",
+      "中央为减轻与经营者的竞争，立即取消对盐铁与货物流通的管理"
+    ],
+    "answer": 1,
+    "explanation": "桑弘羊等参与的财政政策应联系长期边疆事务与中央资源需求来理解。",
+    "optionExplanations": [
+      "武帝时期中央试图强化国家财政资源，而非将相关财政收益全面分给诸侯王。",
+      "桑弘羊等参与的财政政策应联系长期边疆事务与中央资源需求来理解。",
+      "削减官营与财政负担成为后来的讨论议题，并非武帝设置这些制度时的直接做法。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-wudi",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-wudi",
+        "claimId": "qh-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-han-xiongnu",
+    "sectionTitle": "长期军事胜利带来怎样的财政影响",
+    "studyKind": "cause",
+    "question": "理解汉武帝时期河西和漠北战事的长期影响，还应关注哪一项？",
+    "options": [
+      "每次取得军事战果都使财政支出立即下降",
+      "一旦取得河西部分地区，汉匈政治关系便再无变化",
+      "军事行动与新置边郡需要持续资源投入，推动财政安排变化"
+    ],
+    "answer": 2,
+    "explanation": "长距离用兵与边地治理需要财力和组织能力，学习时应把战事与盐铁等财政政策相联系。",
+    "optionExplanations": [
+      "史料记载长期战争消耗财政，不能将军事战果直接换算成即时财政收入。",
+      "战争、交涉及迁徙在此后仍有变化。",
+      "长距离用兵与边地治理需要财力和组织能力，学习时应把战事与盐铁等财政政策相联系。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-han-xiongnu",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-han-xiongnu",
+        "claimId": "qh-5"
+      }
+    ]
+  },
+  {
+    "eventId": "event-han-salt-iron",
+    "sectionTitle": "会议真正改变了什么",
+    "studyKind": "institution",
+    "question": "昭帝时期盐铁会议的实际政策结果，更准确的是哪一项？",
+    "options": [
+      "取消酒类专卖，主要盐铁官营制度并未因一次会议全面废止",
+      "全面废止盐铁酒榷及各类财政制度，不再征收相关收入",
+      "只讨论地方商人生活，没有任何具体政策调整"
+    ],
+    "answer": 0,
+    "explanation": "《汉书·昭帝纪》载议盐铁、罢榷酤，说明酒榷取消，但不能把盐铁会议的议论当作全面撤销官营。",
+    "optionExplanations": [
+      "《汉书·昭帝纪》载议盐铁、罢榷酤，说明酒榷取消，但不能把盐铁会议的议论当作全面撤销官营。",
+      "会议中提出不同意见，实际决定不能理解为全部制度同时废止。",
+      "昭帝朝议民间疾苦后有明确罢榷酤结果，不是没有行政改变。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-han-salt-iron",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-han-salt-iron",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-han-salt-iron",
+        "claimId": "qh-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-zhaojun-heqin",
+    "sectionTitle": "外交承诺与边防选择",
+    "studyKind": "institution",
+    "question": "王昭君出塞后，呼韩邪请求改变边防安排，汉廷对此的处理说明什么？",
+    "options": [
+      "汉廷应呼韩邪请求立即取消全部北方边防",
+      "和亲是外交关系改善的一项安排，但边备的撤留仍需另外讨论",
+      "汉廷拒绝了婚姻，改以边防征伐取代全部交往"
+    ],
+    "answer": 1,
+    "explanation": "《汉书·匈奴传》分别记结亲、请求罢边备及汉臣反对，体现外交承诺和制度安排并非一事。",
+    "optionExplanations": [
+      "史书记侯应反对罢边备，汉廷没有因结亲而取消全部设施。",
+      "《汉书·匈奴传》分别记结亲、请求罢边备及汉臣反对，体现外交承诺和制度安排并非一事。",
+      "元帝已经同意以王昭君与单于结亲，故不是拒绝婚姻。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-zhaojun-heqin",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-zhaojun-heqin",
+        "claimId": "qh-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-eastern-han-court",
+    "sectionTitle": "159年的宫廷行动",
+    "studyKind": "person",
+    "question": "159年桓帝清除梁氏势力后，为什么不能把它理解成宫廷内所有权力集团同时失势？",
+    "options": [
+      "梁冀失势后，宫廷权力全部移交外戚邓氏，其他近臣未获封赏",
+      "桓帝以限制内廷人员参与政务为主要结果，未再任用单超",
+      "单超等宦官因参与行动而获封侯，内廷权力结构发生了重新分配"
+    ],
+    "answer": 2,
+    "explanation": "桓帝纪明确列单超等人的封侯，外戚失势伴随宦官政治影响变化。",
+    "optionExplanations": [
+      "桓帝纪明确记参与清除梁氏的宦官得到封赏，不能将权力变化理解为仅转交另一外戚集团。",
+      "单超等因参与宫廷行动获封，与立即限制其政治活动的说法不符。",
+      "桓帝纪明确列单超等人的封侯，外戚失势伴随宦官政治影响变化。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-eastern-han-court",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-eastern-han-court",
+        "claimId": "qh-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-xuzhou",
+    "sectionTitle": "刘备在淮水边打仗，谁替他守下邳",
+    "studyKind": "chronology",
+    "question": "在陶谦死后至曹操征讨下邳之间，徐州的政治归属怎样发生变化？",
+    "options": [
+      "刘备先受推领徐州，后来吕布乘刘备对袁术用兵时取得下邳",
+      "吕布先继承陶谦的州牧地位，后由刘备攻下邳接管",
+      "曹操先任陶谦为徐州牧，后来命吕布和刘备共同管理"
+    ],
+    "answer": 0,
+    "explanation": "陶谦死后麋竺等迎刘备；其后吕布乘刘备与袁术交战夺取下邳，政治归属发生变化。",
+    "optionExplanations": [
+      "陶谦死后麋竺等迎刘备；其后吕布乘刘备与袁术交战夺取下邳，政治归属发生变化。",
+      "陶谦临终荐刘备，最先接掌徐州的是刘备而非吕布。",
+      "文中记刘备由州内推荐继任、吕布夺下邳，并非曹操委任两人共同管理。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-xuzhou",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-xuzhou",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-xuzhou",
+        "claimId": "qh-3"
+      }
+    ]
+  }
+]

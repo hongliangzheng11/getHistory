@@ -51,7 +51,7 @@ async function worker(factor, coldOnly) {
   const originalTestableCount=new Set(questions.map(masteryOf).filter(Boolean)).size;
   const initialEvents=events.length, initialPeople=shiji.PEOPLE.length, initialChapters=shiji.CHAPTERS.length;
   const byId=contract.eventContractById;
-  assert.equal(initialEvents,470,'reviewed baseline event count');
+  assert.equal(initialEvents,482,'reviewed baseline event count');
   const longest=from('src/data/timelinePeriods.ts').periods
     .map(p=>({ id:p.id, events:p.events.map(e=>e.id) })).sort((a,b)=>b.events.length-a.events.length)[0];
   const longestIds=longest.events.slice();

@@ -1,4 +1,5 @@
 import { QUIZ_QUESTIONS, quizUnit, isRelatedQuestion, type QuizQuestion } from '../data/quiz';
+import { connectionQuestions } from '../data/connectionPractice';
 import { UNITS } from '../data/units';
 import { periods } from '../data/timelinePeriods';
 import { findLibraryItem } from '../data/shiji';
@@ -20,6 +21,11 @@ type Result = {
 };
 export type RoundResult = { day: number; score: number; total: number };
 export type LearningState = {
+  pilot?: import('./pilotState').PilotLog;
+  plan?: import('./studyPlan').StudyPlan;
+  recall?: Record<string, { day: number; correct: boolean }>;
+  notes?: Record<string, string>;
+  timelines?: Record<string, string[]>;
   favorites: string[];
   readItems: string[];
   recentItems: string[];
@@ -91,7 +97,15 @@ export function recordAnswer(
     day,
     due,
   };
-  return { ...state, quiz: { ...state.quiz, [id]: result }, lastRound: round ?? state.lastRound };
+  const next = { ...state, quiz: { ...state.quiz, [id]: result }, lastRound: round ?? state.lastRound };
+  // Only count a delayed attempt after a correct answer. An early retry
+  // resets the observed interval, even when the due date stays unchanged.
+  const gap = previous?.lastCorrect ? day - previous.day : 0;
+  if (gap >= 7) {
+    const key = (gap >= 30 ? '30/' : '7/') + id;
+    next.recall = { ...state.recall, [key]: { day, correct } };
+  }
+  return next;
 }
 
 export type QuizMode = 'recommended' | 'mistakes' | 'due';
@@ -108,7 +122,10 @@ export function planReview(
 ): QuizQuestion[] {
   const { quiz } = state;
   const learned = [...new Set([...state.recentItems, ...state.readItems, ...state.favorites])];
-  const ranked = QUIZ_QUESTIONS.filter(
+  // New connection exercises have an explicit entry. Once attempted, they
+  // participate in the same due and mistake queues as the original deck.
+  const active = connectionQuestions.filter(q => quiz[q.id]);
+  const ranked = [...QUIZ_QUESTIONS, ...active].filter(
     (q) => quizInScope(q, unit, sectionIds),
   ).map((q) => {
     const r = quiz[q.id];

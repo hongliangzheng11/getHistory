@@ -39,6 +39,12 @@ function Read-ApkCertificate([string[]]$Lines) {
   return $digests[0]
 }
 
+function Read-ApkPublicKey([string[]]$Lines) {
+  $digests = @($Lines | Where-Object { $_ -match 'public key SHA-256 digest:' } |
+    ForEach-Object { ($_ -replace '^.*public key SHA-256 digest:\s*','').Trim().ToLowerInvariant() } | Sort-Object -Unique)
+  if ($digests.Count -ne 1 -or $digests[0] -notmatch '^[0-9a-f]{64}$') { throw 'APK public key digest missing or inconsistent' }
+  return $digests[0]
+}
 function Assert-AndroidReleaseConfig($Config) {
   if (!$Config.version -or $Config.version -notmatch '^\d+\.\d+\.\d+(?:[-+][A-Za-z0-9.-]+)?$' -or
       !$Config.android.package -or $Config.android.versionCode -le 0) { throw 'Invalid Android release package/version configuration' }

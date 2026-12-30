@@ -1,0 +1,368 @@
+[
+  {
+    "a": "du-fu",
+    "b": "gao-shi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "杜甫追忆与高适、李白交游登台，说明三人曾有共同交游经历。",
+    "reason": "《李太白全集》卷三十二所录杜诗及注注明高、李指高适、李白；不由诗歌推断每次同行地点。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/李太白全集/卷三十二",
+        "title": "《李太白全集》卷三十二·杜诗引文",
+        "locator": "昔遊及遣怀引文",
+        "quote": "昔者與高李〈適白〉晚登單父臺"
+      }
+    ]
+  },
+  {
+    "a": "li-longji",
+    "b": "li-bai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "天宝初吴筠荐李白入朝，玄宗遣使召之，与吴筠俱待诏翰林。",
+    "reason": "《旧唐书》李白传明确任用，足证宫廷文学供奉关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷190下",
+        "title": "《旧唐书》卷190下 李白传",
+        "locator": "天宝初召李白段",
+        "quote": "遣使召之，與筠俱待詔翰林"
+      }
+    ],
+    "forwardLabel": "待诏翰林的李白",
+    "reverseLabel": "召入待诏翰林的唐玄宗"
+  },
+  {
+    "a": "li-longji",
+    "b": "yang-yuhuan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "杨氏以太真身份进见玄宗并获宠，史书称其为玄宗贵妃，马嵬事变时死亡。",
+    "reason": "后妃传明确身份，不能将其身份简化为普通婚姻。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷51",
+        "title": "《旧唐书》卷51 杨贵妃传",
+        "locator": "杨贵妃条",
+        "quote": "玄宗楊貴妃"
+      }
+    ]
+  },
+  {
+    "a": "yang-yuhuan",
+    "b": "yang-guozhong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "杨贵妃为杨国忠从祖妹，属同族亲属。",
+    "reason": "《旧唐书》明确为从祖亲，修正笼统族亲标签，不称亲兄妹。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷106",
+        "title": "《旧唐书》卷106 杨国忠传",
+        "locator": "首段",
+        "quote": "太真妃，即國忠從祖妹也"
+      }
+    ],
+    "forwardLabel": "从祖兄杨国忠",
+    "reverseLabel": "从祖妹杨贵妃"
+  },
+  {
+    "a": "li-longji",
+    "b": "yang-guozhong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "天宝十一载李林甫死后，杨国忠继任右相，兼掌多项政务。",
+    "reason": "杨国忠传明确任命时间与官职；不以褒贬评语替代史事。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷106",
+        "title": "《旧唐书》卷106 杨国忠传",
+        "locator": "天宝十一载李林甫卒段",
+        "quote": "遂代為右相"
+      }
+    ],
+    "forwardLabel": "天宝后期右相杨国忠",
+    "reverseLabel": "任其为右相的唐玄宗"
+  },
+  {
+    "a": "li-longji",
+    "b": "anlushan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "玄宗宠信安禄山并令其掌握河北军权；后来安禄山起兵反唐。",
+    "reason": "杨国忠传交代受宠掌兵和后来反叛，不能据此简化安史之乱成因。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷106",
+        "title": "《旧唐书》卷106 杨国忠传",
+        "locator": "安禄山受宠及起兵段",
+        "quote": "祿山恩寵特深，總握兵柄"
+      }
+    ]
+  },
+  {
+    "a": "yang-guozhong",
+    "b": "anlushan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "杨国忠频向玄宗奏陈安禄山不法，安禄山后以诛杨国忠为名起兵。",
+    "reason": "列传记政治冲突及起兵名义；史官归责不是全部历史成因。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷106",
+        "title": "《旧唐书》卷106 杨国忠传",
+        "locator": "祿山恩宠段",
+        "quote": "遂舉兵以誅國忠為名"
+      }
+    ]
+  },
+  {
+    "a": "jianzhen",
+    "b": "rongrui",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "日本留学僧荣叡与普照在扬州大明寺邀请鉴真东渡传戒；荣叡未能完成旅程。",
+    "reason": "《唐大和上东征传》原文明确请求并记荣叡在端州迁化。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/唐大和上東征傳",
+        "title": "《唐大和上东征传》",
+        "locator": "天宝元载大明寺及端州段",
+        "quote": "願大和上東遊興化"
+      }
+    ],
+    "forwardLabel": "邀其赴日的日本僧荣叡",
+    "reverseLabel": "受邀东渡的鉴真"
+  },
+  {
+    "a": "jianzhen",
+    "b": "puzhao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "日本僧普照与荣叡邀请鉴真，参与多次尝试，最终同达日本。",
+    "reason": "《唐大和上东征传》总结普照与鉴真、思托始终参与六度东渡。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/唐大和上東征傳",
+        "title": "《唐大和上东征传》",
+        "locator": "第六度渡海总结段",
+        "quote": "始終六度"
+      }
+    ],
+    "forwardLabel": "同赴日本的普照",
+    "reverseLabel": "共同东渡日本的鉴真"
+  },
+  {
+    "a": "li-longji",
+    "b": "chen-xuanli",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "陈玄礼作为禁军将领随玄宗至马嵬，后又扈从玄宗往返巴蜀。",
+    "reason": "《旧唐书》陈玄礼附传明确随从关系及入蜀，马嵬事件史料不应简化为单一动机。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷106",
+        "title": "《旧唐书》卷106 陈玄礼附传",
+        "locator": "安禄山反后段",
+        "quote": "從玄宗入巴蜀回"
+      }
+    ]
+  },
+  {
+    "a": "li-longji",
+    "b": "li-heng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "肃宗李亨是玄宗第三子，安史乱中即帝位。",
+    "reason": "本纪首句明确父子及排行，非仅皇位前后承继。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷10",
+        "title": "《旧唐书》卷10 肃宗本纪",
+        "locator": "篇首",
+        "quote": "玄宗第三子"
+      }
+    ]
+  },
+  {
+    "a": "li-heng",
+    "b": "li-mi-tang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "肃宗即位后召见李泌，李泌在彭原赴行在并参与军政谋议。",
+    "reason": "李泌传记载召访及参议，足证君臣谋议关系，不夸大其独自决策。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷130",
+        "title": "《旧唐书》卷130 李泌传",
+        "locator": "天宝末赴行在段",
+        "quote": "皆與泌參議"
+      }
+    ]
+  },
+  {
+    "a": "li-heng",
+    "b": "guoziyi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "肃宗即位后召郭子仪班师，加授兵部尚书、同中书门下平章事，参与收复两京。",
+    "reason": "郭子仪传明确肃宗授官及部署。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷120",
+        "title": "《旧唐书》卷120 郭子仪传",
+        "locator": "至德元载七月",
+        "quote": "詔子儀班師"
+      }
+    ]
+  },
+  {
+    "a": "li-heng",
+    "b": "li-yu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "唐代宗李豫是肃宗长子，先为广平王，后继位。",
+    "reason": "代宗本纪开篇明确父子及排行。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷11",
+        "title": "《旧唐书》卷11 代宗本纪",
+        "locator": "篇首",
+        "quote": "肅宗長子"
+      }
+    ]
+  },
+  {
+    "a": "guoziyi",
+    "b": "li-guangbi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "郭子仪、李光弼共同对抗叛军史思明，并同在唐军承担平叛任务。",
+    "reason": "郭子仪传明确两人联合作战；不据此推断私人交情。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷120",
+        "title": "《旧唐书》卷120 郭子仪传",
+        "locator": "天宝十五载二至六月",
+        "quote": "子儀與河東節度使李光弼率師"
+      }
+    ]
+  },
+  {
+    "a": "guoziyi",
+    "b": "li-yu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "广平王李豫任天下兵马元帅时，郭子仪参与其麾下平叛并收复两京。",
+    "reason": "代宗本纪明确广平王统率及郭子仪等功劳，代宗当时尚未即帝位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷11",
+        "title": "《旧唐书》卷11 代宗本纪",
+        "locator": "至德收复两京段",
+        "quote": "雖子儀、嗣業之奮命"
+      }
+    ],
+    "forwardLabel": "统率郭子仪等收复两京的广平王",
+    "reverseLabel": "随广平王李豫平叛的郭子仪"
+  },
+  {
+    "a": "guoziyi",
+    "b": "anlushan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "郭子仪参与对安禄山势力的平叛；现有原典明确的前线对手主要为史思明等将。",
+    "reason": "郭子仪传和叛军列传可证阵营对立，但未核得他与安禄山本人直接会面或交战；改为阵营关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷120",
+        "title": "《旧唐书》卷120 郭子仪传",
+        "locator": "至德元载唐军平叛段",
+        "quote": "以賊據兩京，方謀收復"
+      }
+    ],
+    "forwardLabel": "对立阵营首领安禄山",
+    "reverseLabel": "对立阵营唐将郭子仪"
+  },
+  {
+    "a": "anlushan",
+    "b": "an-qingxu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "安庆绪为安禄山第二子；安禄山死于严庄等发动的宫中政变，庆绪继为燕主。",
+    "reason": "安庆绪传明记父子及行事，具体杀害过程依列传，不据此为独自执行。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷200上",
+        "title": "《旧唐书》卷200上 安庆绪传",
+        "locator": "篇首及至德二年",
+        "quote": "慶緒，祿山第二子也"
+      }
+    ]
+  },
+  {
+    "a": "anlushan",
+    "b": "shisiming",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "史思明与安禄山同乡早年相善，安禄山造反以后命史思明参与叛军行动。",
+    "reason": "史思明传明确早年交往及后来上下级军事关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷200上",
+        "title": "《旧唐书》卷200上 史思明传",
+        "locator": "篇首及天宝十四载",
+        "quote": "安祿山反，命思明討饒陽"
+      }
+    ]
+  },
+  {
+    "a": "an-qingxu",
+    "b": "shisiming",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "安庆绪困守相州曾向史思明求援，史思明后来杀安庆绪并吞其众。",
+    "reason": "史思明传明记求援后并众取代。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷200上",
+        "title": "《旧唐书》卷200上 史思明传",
+        "locator": "乾元二年三月",
+        "quote": "思明召慶緒等殺之"
+      }
+    ]
+  },
+  {
+    "a": "shisiming",
+    "b": "shi-chaoyi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "史朝义为史思明之子；史思明遭部下发难后，史朝义继为燕主。",
+    "reason": "史朝义传明确父子与继承变局。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷200上",
+        "title": "《旧唐书》卷200上 史朝义传",
+        "locator": "篇首",
+        "quote": "朝義，思明孽子也"
+      }
+    ]
+  },
+  {
+    "a": "shisiming",
+    "b": "li-guangbi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "史思明陷洛阳后与李光弼对峙； 此前史思明与李光弼在常山等处交战。",
+    "reason": "史思明传明确交战及相拒，非仅同场出现。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷200上",
+        "title": "《旧唐书》卷200上 史思明传",
+        "locator": "天宝十五载及乾元二年",
+        "quote": "又陷洛陽，與太尉光弼相拒"
+      }
+    ]
+  }
+]

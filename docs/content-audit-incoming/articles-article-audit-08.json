@@ -1,0 +1,1548 @@
+[
+  {
+    "eventId": "event-ws-yan-dynastic",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "燕王把国政交给相子之",
+        "disposition": "verified",
+        "reason": "燕世家明确让国结果",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷034",
+            "title": "《史记·燕召公世家》卷34（观史内置电子文本，未核纸本版本）",
+            "locator": "卷34；原文“燕王因屬國於子之”所在段",
+            "quote": "燕王因屬國於子之",
+            "chapterId": "shiji-034",
+            "anchor": "燕王因屬國於子之"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "燕内乱后齐派军干预并得胜",
+        "disposition": "verified",
+        "reason": "燕世家说明燕王死，后续复国与此分开",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷034",
+            "title": "《史记·燕召公世家》卷34（观史内置电子文本，未核纸本版本）",
+            "locator": "卷34；原文“燕君噲死，齊大勝”所在段",
+            "quote": "燕君噲死，齊大勝",
+            "chapterId": "shiji-034",
+            "anchor": "燕君噲死，齊大勝"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷034",
+        "disposition": "verified",
+        "reason": "燕世家说明燕王死，后续复国与此分开",
+        "locator": "卷34；原文“燕君噲死，齊大勝”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷046",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“燕王把国政交给相子之”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷46；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "约前316—314年",
+      "people": "燕王哙、子之、齐王",
+      "background": "燕权力交接",
+      "course": "让国、内乱齐干预",
+      "outcome": "燕政权重建",
+      "evidence": "齐王身份与纪年需校"
+    }
+  },
+  {
+    "eventId": "event-story-zhangyi",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "张仪列传称张仪以商於土地相诱",
+        "disposition": "verified",
+        "reason": "是传记所载外交承诺，里数不当作精确测绘",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷070",
+            "title": "《史记·张仪列传》卷70（观史内置电子文本，未核纸本版本）",
+            "locator": "卷70；原文“臣請獻商於之地六百里”所在段",
+            "quote": "臣請獻商於之地六百里",
+            "chapterId": "shiji-070",
+            "anchor": "臣請獻商於之地六百里"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "楚使认为双方承诺相悖，回报怀王",
+        "disposition": "tradition",
+        "reason": "史记叙六百里与六里的反差，原始外交记录未能补核",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷070",
+            "title": "《史记·张仪列传》卷70（观史内置电子文本，未核纸本版本）",
+            "locator": "卷70；原文“不聞六里”所在段",
+            "quote": "不聞六里",
+            "chapterId": "shiji-070",
+            "anchor": "不聞六里"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷015",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“张仪列传称张仪以商於土地相诱”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷15；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷040",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“张仪列传称张仪以商於土地相诱”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷40；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷070",
+        "disposition": "tradition",
+        "reason": "史记叙六百里与六里的反差，原始外交记录未能补核",
+        "locator": "卷70；原文“不聞六里”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "约前313—312年",
+      "people": "张仪、楚怀王、陈轸",
+      "background": "秦楚齐关系",
+      "course": "土地许诺争议",
+      "outcome": "楚发兵攻秦",
+      "evidence": "故事细节为传世文本"
+    }
+  },
+  {
+    "eventId": "event-story-quyuan",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "屈原列传称屈平均被楚王疏远",
+        "disposition": "verified",
+        "reason": "史记此处给出失势原因，但不证明具体时间与所有细节",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷084",
+            "title": "《史记·屈原贾生列传》卷84（观史内置电子文本，未核纸本版本）",
+            "locator": "卷84；原文“王怒而疏屈平”所在段",
+            "quote": "王怒而疏屈平",
+            "chapterId": "shiji-084",
+            "anchor": "王怒而疏屈平"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "列传记屈原投汨罗而死",
+        "disposition": "tradition",
+        "reason": "传世人物叙事，确切日期未载",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷084",
+            "title": "《史记·屈原贾生列传》卷84（观史内置电子文本，未核纸本版本）",
+            "locator": "卷84；原文“汨羅以死”所在段",
+            "quote": "汨羅以死",
+            "chapterId": "shiji-084",
+            "anchor": "汨羅以死"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷040",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“屈原列传称屈平均被楚王疏远”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷40；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷070",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“屈原列传称屈平均被楚王疏远”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷70；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷084",
+        "disposition": "tradition",
+        "reason": "传世人物叙事，确切日期未载",
+        "locator": "卷84；原文“汨羅以死”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "战国中后期，具体年谱争议",
+      "people": "屈原、楚怀王、顷襄王",
+      "background": "秦楚战争与朝争",
+      "course": "失势放逐",
+      "outcome": "汨罗投江",
+      "evidence": "传记与文学分读"
+    }
+  },
+  {
+    "eventId": "event-ws-danyang",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "楚怀王十七年秦楚于丹阳战、楚败",
+        "disposition": "verified",
+        "reason": "楚世家确认地点和战果",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷040",
+            "title": "《史记·楚世家》卷40（观史内置电子文本，未核纸本版本）",
+            "locator": "卷40；原文“與秦戰丹陽，秦大敗我軍”所在段",
+            "quote": "與秦戰丹陽，秦大敗我軍",
+            "chapterId": "shiji-040",
+            "anchor": "與秦戰丹陽，秦大敗我軍"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "秦攻楚后取得汉中",
+        "disposition": "verified",
+        "reason": "原文支持控制关系变化，不能由此断言现代行政疆界精确",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷040",
+            "title": "《史记·楚世家》卷40（观史内置电子文本，未核纸本版本）",
+            "locator": "卷40；原文“遂取漢中之郡”所在段",
+            "quote": "遂取漢中之郡",
+            "chapterId": "shiji-040",
+            "anchor": "遂取漢中之郡"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷005",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“楚怀王十七年秦楚于丹阳战、楚败”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷5；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷015",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“楚怀王十七年秦楚于丹阳战、楚败”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷15；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷040",
+        "disposition": "verified",
+        "reason": "原文支持控制关系变化，不能由此断言现代行政疆界精确",
+        "locator": "卷40；原文“遂取漢中之郡”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷070",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“楚怀王十七年秦楚于丹阳战、楚败”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷70；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前312年",
+      "people": "楚怀王、秦",
+      "background": "土地承诺争议",
+      "course": "丹阳战争",
+      "outcome": "楚失汉中",
+      "evidence": "后来怀王被留属另一事"
+    }
+  },
+  {
+    "eventId": "event-ws-zhao-hufu",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "赵武灵王提出推广胡服与骑射",
+        "disposition": "verified",
+        "reason": "赵世家载政策及争论",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷043",
+            "title": "《史记·赵世家》卷43（观史内置电子文本，未核纸本版本）",
+            "locator": "卷43；原文“今吾將胡服騎射以教百姓”所在段",
+            "quote": "今吾將胡服騎射以教百姓",
+            "chapterId": "shiji-043",
+            "anchor": "今吾將胡服騎射以教百姓"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "赵武灵王表达拓展胡地与中山的目标",
+        "disposition": "verified",
+        "reason": "属于传世政策动机叙述，不能将全部后续战果归一项政策",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷043",
+            "title": "《史记·赵世家》卷43（观史内置电子文本，未核纸本版本）",
+            "locator": "卷43；原文“胡地中山吾必有之”所在段",
+            "quote": "胡地中山吾必有之",
+            "chapterId": "shiji-043",
+            "anchor": "胡地中山吾必有之"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷043",
+        "disposition": "verified",
+        "reason": "属于传世政策动机叙述，不能将全部后续战果归一项政策",
+        "locator": "卷43；原文“胡地中山吾必有之”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷015",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“赵武灵王提出推广胡服与骑射”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷15；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前307年",
+      "people": "赵武灵王、肥义",
+      "background": "赵北方环境",
+      "course": "胡服改革",
+      "outcome": "扩展中山等地",
+      "evidence": "传位另年"
+    }
+  },
+  {
+    "eventId": "event-story-mengchang",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "孟尝君列传记出秦经函谷关",
+        "disposition": "tradition",
+        "reason": "可以核实其故事出处，但具体夜程非官方同时代记录",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷075",
+            "title": "《史记·孟尝君列传》卷75（观史内置电子文本，未核纸本版本）",
+            "locator": "卷75；原文“夜半至函谷關”所在段",
+            "quote": "夜半至函谷關",
+            "chapterId": "shiji-075",
+            "anchor": "夜半至函谷關"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "鸡鸣过关故事见孟尝君列传",
+        "disposition": "tradition",
+        "reason": "文学性传记细节，不应认作独立考古证实",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷075",
+            "title": "《史记·孟尝君列传》卷75（观史内置电子文本，未核纸本版本）",
+            "locator": "卷75；原文“客之居下坐者有能爲鷄鳴”所在段",
+            "quote": "客之居下坐者有能爲鷄鳴",
+            "chapterId": "shiji-075",
+            "anchor": "客之居下坐者有能爲鷄鳴"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷046",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“孟尝君列传记出秦经函谷关”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷46；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷075",
+        "disposition": "tradition",
+        "reason": "文学性传记细节，不应认作独立考古证实",
+        "locator": "卷75；原文“客之居下坐者有能爲鷄鳴”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "战国中后期，确切纪年有异",
+      "people": "孟尝君田文、秦昭王、门客",
+      "background": "诸侯间流动",
+      "course": "孟尝君出秦经函谷关",
+      "outcome": "归齐",
+      "evidence": "鸡鸣狗盗传统故事"
+    }
+  },
+  {
+    "eventId": "event-ws-chu-huai-detained",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "秦留楚怀王以求割地",
+        "disposition": "verified",
+        "reason": "屈原列传记录外交危机",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷084",
+            "title": "《史记·屈原贾生列传》卷84（观史内置电子文本，未核纸本版本）",
+            "locator": "卷84；原文“因留懷王，以求割地”所在段",
+            "quote": "因留懷王，以求割地",
+            "chapterId": "shiji-084",
+            "anchor": "因留懷王，以求割地"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "怀王最终死于秦，楚归葬",
+        "disposition": "verified",
+        "reason": "同篇明确继承背景及长子顷襄王立",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷084",
+            "title": "《史记·屈原贾生列传》卷84（观史内置电子文本，未核纸本版本）",
+            "locator": "卷84；原文“竟死於秦而歸葬”所在段",
+            "quote": "竟死於秦而歸葬",
+            "chapterId": "shiji-084",
+            "anchor": "竟死於秦而歸葬"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷015",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“秦留楚怀王以求割地”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷15；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷040",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“秦留楚怀王以求割地”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷40；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷084",
+        "disposition": "verified",
+        "reason": "同篇明确继承背景及长子顷襄王立",
+        "locator": "卷84；原文“竟死於秦而歸葬”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前299—296年",
+      "people": "楚怀王、顷襄王、秦",
+      "background": "秦楚交涉",
+      "course": "怀王留秦",
+      "outcome": "死于秦、继位",
+      "evidence": "郢在后来才失守"
+    }
+  },
+  {
+    "eventId": "event-ws-song-falls",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "宋微子世家记齐和魏楚共同伐宋",
+        "disposition": "verified",
+        "reason": "不可据齐灭宋标题省略他国在该史记篇中的参与",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷038",
+            "title": "《史记·宋微子世家》卷38（观史内置电子文本，未核纸本版本）",
+            "locator": "卷38；原文“齊湣王與魏、楚伐宋”所在段",
+            "quote": "齊湣王與魏、楚伐宋",
+            "chapterId": "shiji-038",
+            "anchor": "齊湣王與魏、楚伐宋"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "史记称宋亡而三分其地",
+        "disposition": "verified",
+        "reason": "支持宋退出政治序列，实际疆域分配需其他文献对照",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷038",
+            "title": "《史记·宋微子世家》卷38（观史内置电子文本，未核纸本版本）",
+            "locator": "卷38；原文“遂滅宋而三分其地”所在段",
+            "quote": "遂滅宋而三分其地",
+            "chapterId": "shiji-038",
+            "anchor": "遂滅宋而三分其地"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷015",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“宋微子世家记齐和魏楚共同伐宋”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷15；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷038",
+        "disposition": "verified",
+        "reason": "支持宋退出政治序列，实际疆域分配需其他文献对照",
+        "locator": "卷38；原文“遂滅宋而三分其地”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷046",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“宋微子世家记齐和魏楚共同伐宋”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "湣王伐宋段",
+        "retainPriorEvidence": true
+      }
+    ],
+    "dimensions": {
+      "time": "前286年",
+      "people": "齐湣王、宋王偃、魏楚",
+      "background": "宋齐军事竞争",
+      "course": "齐联合诸国灭宋",
+      "outcome": "宋独立政权终止",
+      "evidence": "宋地分配后续有差异"
+    }
+  },
+  {
+    "eventId": "event-yan-qi-war",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "诸侯攻齐在济西得胜",
+        "disposition": "verified",
+        "reason": "乐毅列传列参与国家，但诸篇参战记述可异",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷080",
+            "title": "《史记·乐毅列传》卷80（观史内置电子文本，未核纸本版本）",
+            "locator": "卷80；原文“破之濟西”所在段",
+            "quote": "破之濟西",
+            "chapterId": "shiji-080",
+            "anchor": "破之濟西"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "田单反攻燕军并迎襄王",
+        "disposition": "verified",
+        "reason": "田齐世家明确恢复结果，不必以传记计谋代全程",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷046",
+            "title": "《史记·田敬仲完世家》卷46（观史内置电子文本，未核纸本版本）",
+            "locator": "卷46；原文“田單以卽墨攻破燕軍”所在段",
+            "quote": "田單以卽墨攻破燕軍",
+            "chapterId": "shiji-046",
+            "anchor": "田單以卽墨攻破燕軍"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷015",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“诸侯攻齐在济西得胜”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷15；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷034",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“诸侯攻齐在济西得胜”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷34；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷046",
+        "disposition": "verified",
+        "reason": "田齐世家明确恢复结果，不必以传记计谋代全程",
+        "locator": "卷46；原文“田單以卽墨攻破燕軍”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷080",
+        "disposition": "verified",
+        "reason": "乐毅列传列参与国家，但诸篇参战记述可异",
+        "locator": "卷80；原文“破之濟西”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷082",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“诸侯攻齐在济西得胜”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷82；具体段落待核"
+      },
+      {
+        "url": "https://www.qingdao.gov.cn/lslm/zt/whyc/wwzl/202111/t20211126_3877114.shtml",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“诸侯攻齐在济西得胜”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "具体段落或页码待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前284—279年",
+      "people": "乐毅、齐湣王、田单、燕惠王",
+      "background": "多国制衡齐",
+      "course": "济西败齐、占领及反攻",
+      "outcome": "齐复故地",
+      "evidence": "火牛细节传记性质"
+    }
+  },
+  {
+    "eventId": "event-ws-yan-qi-invasion",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "乐毅攻入齐都临淄",
+        "disposition": "verified",
+        "reason": "乐毅列传明确攻占",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷080",
+            "title": "《史记·乐毅列传》卷80（观史内置电子文本，未核纸本版本）",
+            "locator": "卷80；原文“樂毅攻入臨菑”所在段",
+            "quote": "樂毅攻入臨菑",
+            "chapterId": "shiji-080",
+            "anchor": "樂毅攻入臨菑"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "莒、即墨未归燕",
+        "disposition": "verified",
+        "reason": "史记明载齐未全面灭亡",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷080",
+            "title": "《史记·乐毅列传》卷80（观史内置电子文本，未核纸本版本）",
+            "locator": "卷80；原文“唯獨莒、即墨未服”所在段",
+            "quote": "唯獨莒、即墨未服",
+            "chapterId": "shiji-080",
+            "anchor": "唯獨莒、即墨未服"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷015",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“乐毅攻入齐都临淄”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷15；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷034",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“乐毅攻入齐都临淄”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷34；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷046",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“乐毅攻入齐都临淄”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷46；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷080",
+        "disposition": "verified",
+        "reason": "史记明载齐未全面灭亡",
+        "locator": "卷80；原文“唯獨莒、即墨未服”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前284年",
+      "people": "燕乐毅、齐湣王与列国",
+      "background": "宋亡后多国制衡",
+      "course": "济西战与入临淄",
+      "outcome": "齐政权危机",
+      "evidence": "莒即墨仍守"
+    }
+  },
+  {
+    "eventId": "event-story-linxiangru",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "秦昭王在列传中提出以十五城交换和氏璧",
+        "disposition": "verified",
+        "reason": "十五城承诺见史记传世记载，不能直接等同外交文书原件",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷081",
+            "title": "《史记·廉颇蔺相如列传》卷81（观史内置电子文本，未核纸本版本）",
+            "locator": "卷81；原文“原以十五城請易璧”所在段",
+            "quote": "原以十五城請易璧",
+            "chapterId": "shiji-081",
+            "anchor": "原以十五城請易璧"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "史记叙和氏璧回赵",
+        "disposition": "tradition",
+        "reason": "传记记录结果，具体行动细节属古籍叙事",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷081",
+            "title": "《史记·廉颇蔺相如列传》卷81（观史内置电子文本，未核纸本版本）",
+            "locator": "卷81；原文“歸璧於趙”所在段",
+            "quote": "歸璧於趙",
+            "chapterId": "shiji-081",
+            "anchor": "歸璧於趙"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷043",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“秦昭王在列传中提出以十五城交换和氏璧”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷43；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷081",
+        "disposition": "tradition",
+        "reason": "传记记录结果，具体行动细节属古籍叙事",
+        "locator": "卷81；原文“歸璧於趙”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "赵惠文王时期，确切年份未定",
+      "people": "赵王、秦昭王、蔺相如",
+      "background": "秦赵和氏璧交涉",
+      "course": "秦未交城、璧返赵",
+      "outcome": "相如政治地位上升",
+      "evidence": "外交故事传记文本"
+    }
+  },
+  {
+    "eventId": "event-ws-tian-dan-restores",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "即墨防守中田单被推立为将",
+        "disposition": "verified",
+        "reason": "田单列传说明地方组织作用",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷082",
+            "title": "《史记·田单列传》卷82（观史内置电子文本，未核纸本版本）",
+            "locator": "卷82；原文“城中相與推田單”所在段",
+            "quote": "城中相與推田單",
+            "chapterId": "shiji-082",
+            "anchor": "城中相與推田單"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "田单反攻后迎齐襄王复都",
+        "disposition": "verified",
+        "reason": "田齐世家明确政治中心恢复",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷046",
+            "title": "《史记·田敬仲完世家》卷46（观史内置电子文本，未核纸本版本）",
+            "locator": "卷46；原文“迎襄王於莒，入臨菑”所在段",
+            "quote": "迎襄王於莒，入臨菑",
+            "chapterId": "shiji-046",
+            "anchor": "迎襄王於莒，入臨菑"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷034",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“即墨防守中田单被推立为将”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷34；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷046",
+        "disposition": "verified",
+        "reason": "田齐世家明确政治中心恢复",
+        "locator": "卷46；原文“迎襄王於莒，入臨菑”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷080",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“即墨防守中田单被推立为将”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷80；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷082",
+        "disposition": "verified",
+        "reason": "田单列传说明地方组织作用",
+        "locator": "卷82；原文“城中相與推田單”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前279年前后",
+      "people": "田单、齐襄王、燕惠王",
+      "background": "燕控制齐多城",
+      "course": "田单反攻",
+      "outcome": "齐襄王入临淄",
+      "evidence": "齐复国非单一策略"
+    }
+  },
+  {
+    "eventId": "event-ws-ying-falls",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "秦攻郢并设南郡、楚王离开",
+        "disposition": "verified",
+        "reason": "秦本纪据昭襄王二十九年记事",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷005",
+            "title": "《史记·秦本纪》卷5（观史内置电子文本，未核纸本版本）",
+            "locator": "卷5；原文“取郢為南郡，楚王走”所在段",
+            "quote": "取郢為南郡，楚王走",
+            "chapterId": "shiji-005",
+            "anchor": "取郢為南郡，楚王走"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "楚国后来另迁寿春仍称郢",
+        "disposition": "verified",
+        "reason": "楚世家载考烈王时期新都，说明前278失郢不等同楚亡",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷040",
+            "title": "《史记·楚世家》卷40（观史内置电子文本，未核纸本版本）",
+            "locator": "卷40；原文“楚東徙都壽春，命曰郢”所在段",
+            "quote": "楚東徙都壽春，命曰郢",
+            "chapterId": "shiji-040",
+            "anchor": "楚東徙都壽春，命曰郢"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷005",
+        "disposition": "verified",
+        "reason": "秦本纪据昭襄王二十九年记事",
+        "locator": "卷5；原文“取郢為南郡，楚王走”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷015",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“秦攻郢并设南郡、楚王离开”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷15；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷040",
+        "disposition": "verified",
+        "reason": "楚世家载考烈王时期新都，说明前278失郢不等同楚亡",
+        "locator": "卷40；原文“楚東徙都壽春，命曰郢”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷073",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“秦攻郢并设南郡、楚王离开”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷73；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前278年",
+      "people": "秦白起、楚顷襄王",
+      "background": "秦楚长期冲突",
+      "course": "秦取郢",
+      "outcome": "楚东迁未灭",
+      "evidence": "后续都城与亡国分开"
+    }
+  },
+  {
+    "eventId": "event-ws-xunzi",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "荀卿曾在齐担任祭酒",
+        "disposition": "verified",
+        "reason": "孟子荀卿列传记其在齐的学术地位",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷074",
+            "title": "《史记·孟子荀卿列传》卷74（观史内置电子文本，未核纸本版本）",
+            "locator": "卷74；原文“荀卿三為祭酒焉”所在段",
+            "quote": "荀卿三為祭酒焉",
+            "chapterId": "shiji-074",
+            "anchor": "荀卿三為祭酒焉"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "荀卿赴楚任兰陵令",
+        "disposition": "verified",
+        "reason": "列传记入楚任职；李斯弟子关系虽记，不能概括其全部学说",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷074",
+            "title": "《史记·孟子荀卿列传》卷74（观史内置电子文本，未核纸本版本）",
+            "locator": "卷74；原文“春申君以為蘭陵令”所在段",
+            "quote": "春申君以為蘭陵令",
+            "chapterId": "shiji-074",
+            "anchor": "春申君以為蘭陵令"
+          }
+        ]
+      },
+      {
+        "id": "claim-3",
+        "sectionTitle": "摘要",
+        "claim": "荀子讲礼以调节人的欲求与公共秩序",
+        "disposition": "verified",
+        "reason": "礼论开篇直接讨论欲、求、争、乱以及礼义建立，不是以李斯后来政治行为代替荀子思想。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/荀子/禮論篇",
+            "title": "《荀子·礼论篇》维基文库电子文本",
+            "locator": "礼论第十九开篇",
+            "quote": "故制禮義以分之，以養人之欲，給人之求"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷074",
+        "disposition": "verified",
+        "reason": "列传记入楚任职；李斯弟子关系虽记，不能概括其全部学说",
+        "locator": "卷74；原文“春申君以為蘭陵令”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/荀子",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“荀卿曾在齐担任祭酒”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "荀子"
+      }
+    ],
+    "dimensions": {
+      "time": "约前3世纪",
+      "people": "荀卿、李斯、春申君",
+      "background": "齐学术环境",
+      "course": "讲学、任兰陵令",
+      "outcome": "思想传播",
+      "evidence": "从政背景不代替思想"
+    }
+  },
+  {
+    "eventId": "event-ws-fan-ju",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "范睢受封应侯",
+        "disposition": "verified",
+        "reason": "列传明载昭王四十一年封应侯",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷079",
+            "title": "《史记·范睢蔡泽列传》卷79（观史内置电子文本，未核纸本版本）",
+            "locator": "卷79；原文“秦封范睢以應，號為應侯”所在段",
+            "quote": "秦封范睢以應，號為應侯",
+            "chapterId": "shiji-079",
+            "anchor": "秦封范睢以應，號為應侯"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "范睢担任秦相、曾用张禄名",
+        "disposition": "verified",
+        "reason": "列传可核人物与官职，不把权力变化归个人唯一决定",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷079",
+            "title": "《史记·范睢蔡泽列传》卷79（观史内置电子文本，未核纸本版本）",
+            "locator": "卷79；原文“范睢既相秦，秦號曰張祿”所在段",
+            "quote": "范睢既相秦，秦號曰張祿",
+            "chapterId": "shiji-079",
+            "anchor": "范睢既相秦，秦號曰張祿"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷005",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“范睢受封应侯”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷5；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷079",
+        "disposition": "verified",
+        "reason": "列传可核人物与官职，不把权力变化归个人唯一决定",
+        "locator": "卷79；原文“范睢既相秦，秦號曰張祿”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "约前270—266年",
+      "people": "范睢、秦昭王",
+      "background": "秦权臣格局",
+      "course": "范睢入秦并受封",
+      "outcome": "政治权力调整",
+      "evidence": "字形及音译应统一"
+    }
+  },
+  {
+    "eventId": "event-changping",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "白起列传记上党守冯亭议归赵",
+        "disposition": "verified",
+        "reason": "上党归属是长平战争背景",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷073",
+            "title": "《史记·白起王翦列传》卷73（观史内置电子文本，未核纸本版本）",
+            "locator": "卷73；原文“不如以上黨歸趙”所在段",
+            "quote": "不如以上黨歸趙",
+            "chapterId": "shiji-073",
+            "anchor": "不如以上黨歸趙"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "史记记赵括替代廉颇",
+        "disposition": "verified",
+        "reason": "支持换将事实，不把失败简单归一人；传记中的人数需独立考证",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷073",
+            "title": "《史记·白起王翦列传》卷73（观史内置电子文本，未核纸本版本）",
+            "locator": "卷73；原文“使趙括代廉頗將以擊秦”所在段",
+            "quote": "使趙括代廉頗將以擊秦",
+            "chapterId": "shiji-073",
+            "anchor": "使趙括代廉頗將以擊秦"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷015",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“白起列传记上党守冯亭议归赵”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷15；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷043",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“白起列传记上党守冯亭议归赵”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷43；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷073",
+        "disposition": "verified",
+        "reason": "支持换将事实，不把失败简单归一人；传记中的人数需独立考证",
+        "locator": "卷73；原文“使趙括代廉頗將以擊秦”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷081",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“白起列传记上党守冯亭议归赵”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷81；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "约前262—260年",
+      "people": "冯亭、赵孝成王、廉颇赵括、白起王龁",
+      "background": "上党争夺",
+      "course": "秦赵交战换将",
+      "outcome": "赵军失败",
+      "evidence": "伤亡人数及细节勿精确化"
+    }
+  },
+  {
+    "eventId": "event-story-pingyuan",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "史记记毛遂自荐并随平原君赴楚",
+        "disposition": "tradition",
+        "reason": "传记叙述，不能证明所有对话逐字真实",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷076",
+            "title": "《史记·平原君虞卿列传》卷76（观史内置电子文本，未核纸本版本）",
+            "locator": "卷76；原文“平原君竟與毛遂偕”所在段",
+            "quote": "平原君竟與毛遂偕",
+            "chapterId": "shiji-076",
+            "anchor": "平原君竟與毛遂偕"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "楚春申君及魏公子援助赵",
+        "disposition": "verified",
+        "reason": "白起列传证实列国介入邯郸战争",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷073",
+            "title": "《史记·白起王翦列传》卷73（观史内置电子文本，未核纸本版本）",
+            "locator": "卷73；原文“楚使春申君及魏公子”所在段",
+            "quote": "楚使春申君及魏公子",
+            "chapterId": "shiji-073",
+            "anchor": "楚使春申君及魏公子"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷043",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“史记记毛遂自荐并随平原君赴楚”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷43；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷073",
+        "disposition": "verified",
+        "reason": "白起列传证实列国介入邯郸战争",
+        "locator": "卷73；原文“楚使春申君及魏公子”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷076",
+        "disposition": "tradition",
+        "reason": "传记叙述，不能证明所有对话逐字真实",
+        "locator": "卷76；原文“平原君竟與毛遂偕”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷078",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“史记记毛遂自荐并随平原君赴楚”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷78；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前259—257年",
+      "people": "赵胜、毛遂、楚王",
+      "background": "邯郸被围",
+      "course": "赴楚争取援助",
+      "outcome": "楚魏援赵",
+      "evidence": "毛遂对话是古籍故事"
+    }
+  },
+  {
+    "eventId": "event-story-xinling",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "史记叙如姬帮助信陵君取得军队调动凭证",
+        "disposition": "tradition",
+        "reason": "魏公子列传的具体情节，属于传世记载",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷077",
+            "title": "《史记·魏公子列传》卷77（观史内置电子文本，未核纸本版本）",
+            "locator": "卷77；原文“如姬果盜晉鄙兵符與公子”所在段",
+            "quote": "如姬果盜晉鄙兵符與公子",
+            "chapterId": "shiji-077",
+            "anchor": "如姬果盜晉鄙兵符與公子"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "信陵君援赵后秦兵退、赵保存",
+        "disposition": "verified",
+        "reason": "列传明确解围结果，应联系白起列传的楚援军等因素",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷077",
+            "title": "《史记·魏公子列传》卷77（观史内置电子文本，未核纸本版本）",
+            "locator": "卷77；原文“已卻秦存趙”所在段",
+            "quote": "已卻秦存趙",
+            "chapterId": "shiji-077",
+            "anchor": "已卻秦存趙"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷044",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“史记叙如姬帮助信陵君取得军队调动凭证”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷44；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷073",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“史记叙如姬帮助信陵君取得军队调动凭证”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷73；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷076",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“史记叙如姬帮助信陵君取得军队调动凭证”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷76；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷077",
+        "disposition": "verified",
+        "reason": "列传明确解围结果，应联系白起列传的楚援军等因素",
+        "locator": "卷77；原文“已卻秦存趙”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前259—257年",
+      "people": "魏无忌、晋鄙、侯嬴、如姬",
+      "background": "邯郸被围",
+      "course": "信陵君取得兵权救赵",
+      "outcome": "秦退赵存",
+      "evidence": "个人传记与政治结果分开"
+    }
+  },
+  {
+    "eventId": "event-ws-zhou-ends",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "周赧王及西周君去世，周民东亡",
+        "disposition": "verified",
+        "reason": "周本纪据前256年前后交代周室终结",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "卷4；原文“周君、王赧卒，周民遂東亡”所在段",
+            "quote": "周君、王赧卒，周民遂東亡",
+            "chapterId": "shiji-004",
+            "anchor": "周君、王赧卒，周民遂東亡"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "庄襄王期秦吞并东周君领地",
+        "disposition": "verified",
+        "reason": "秦本纪记后续东周政权灭，其祭祀仍获保留",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷005",
+            "title": "《史记·秦本纪》卷5（观史内置电子文本，未核纸本版本）",
+            "locator": "卷5；原文“秦使相國呂不韋誅之，盡入其國”所在段",
+            "quote": "秦使相國呂不韋誅之，盡入其國",
+            "chapterId": "shiji-005",
+            "anchor": "秦使相國呂不韋誅之，盡入其國"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷004",
+        "disposition": "verified",
+        "reason": "周本纪据前256年前后交代周室终结",
+        "locator": "卷4；原文“周君、王赧卒，周民遂東亡”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷005",
+        "disposition": "verified",
+        "reason": "秦本纪记后续东周政权灭，其祭祀仍获保留",
+        "locator": "卷5；原文“秦使相國呂不韋誅之，盡入其國”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷015",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“周赧王及西周君去世，周民东亡”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷15；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前256年、前249年",
+      "people": "周赧王、西周君、东周君、秦",
+      "background": "周权力收缩",
+      "course": "西周王室终结、东周君后灭",
+      "outcome": "周政治秩序退出",
+      "evidence": "不同节点并列"
+    }
+  },
+  {
+    "eventId": "event-ws-dujiangyan",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "河渠书记蜀守冰开凿离堆治理水害",
+        "disposition": "verified",
+        "reason": "史记可核治水，并记穿二江于成都及灌溉",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷029",
+            "title": "《史记·河渠书》卷29（观史内置电子文本，未核纸本版本）",
+            "locator": "卷29；原文“蜀守冰鑿離碓，辟沫水之害”所在段",
+            "quote": "蜀守冰鑿離碓，辟沫水之害",
+            "chapterId": "shiji-029",
+            "anchor": "蜀守冰鑿離碓，辟沫水之害"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "都江堰始建于公元前3世纪，长期调节岷江水流灌溉成都平原",
+        "disposition": "verified",
+        "reason": "联合国教科文组织世界遗产项目说明明确始建世纪及持久灌溉功能，不代替李冰个人生平史料。",
+        "sources": [
+          {
+            "url": "https://whc.unesco.org/en/list/1001/",
+            "title": "UNESCO World Heritage Centre: Mount Qingcheng and the Dujiangyan Irrigation System",
+            "locator": "项目中文说明开头（青城山—都江堰）",
+            "quote": "都江堰灌溉系统始建于公元前3世纪"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷029",
+        "disposition": "verified",
+        "reason": "史记可核治水，并记穿二江于成都及灌溉",
+        "locator": "卷29；原文“蜀守冰鑿離碓，辟沫水之害”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷005",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“河渠书记蜀守冰开凿离堆治理水害”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷5；具体段落待核"
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/1001/",
+        "disposition": "verified",
+        "reason": "世界遗产项目说明核对前3世纪及灌溉功能",
+        "locator": "项目中文说明开头"
+      }
+    ],
+    "dimensions": {
+      "time": "约前3世纪中期",
+      "people": "李冰",
+      "background": "秦取蜀后治理",
+      "course": "发展水路灌溉",
+      "outcome": "长期农业水利",
+      "evidence": "民间细节与现代遗产资料区分"
+    }
+  },
+  {
+    "eventId": "event-ws-zhengguo",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "河渠书记韩派水工郑国游说秦修渠",
+        "disposition": "verified",
+        "reason": "原文说明韩方政治动机",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷029",
+            "title": "《史记·河渠书》卷29（观史内置电子文本，未核纸本版本）",
+            "locator": "卷29；原文“韓聞秦之好興事”所在段",
+            "quote": "韓聞秦之好興事",
+            "chapterId": "shiji-029",
+            "anchor": "韓聞秦之好興事"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "秦了解韩方意图后仍完成修渠",
+        "disposition": "verified",
+        "reason": "河渠书记录决定与渠成后的农业收益，但数字不宜作现代精确统计",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷029",
+            "title": "《史记·河渠书》卷29（观史内置电子文本，未核纸本版本）",
+            "locator": "卷29；原文“秦以為然，卒使就渠”所在段",
+            "quote": "秦以為然，卒使就渠",
+            "chapterId": "shiji-029",
+            "anchor": "秦以為然，卒使就渠"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷029",
+        "disposition": "verified",
+        "reason": "河渠书记录决定与渠成后的农业收益，但数字不宜作现代精确统计",
+        "locator": "卷29；原文“秦以為然，卒使就渠”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷005",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“河渠书记韩派水工郑国游说秦修渠”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷5；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷006",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“河渠书记韩派水工郑国游说秦修渠”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷6；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷087",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“河渠书记韩派水工郑国游说秦修渠”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷87；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前246年前后，施工多年",
+      "people": "韩国、郑国、秦",
+      "background": "秦兴水利韩试图延缓秦",
+      "course": "开郑国渠",
+      "outcome": "灌溉改善",
+      "evidence": "古代统计需考证"
+    }
+  },
+  {
+    "eventId": "event-jingke",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "秦始皇本纪记燕太子丹派荆轲刺秦王",
+        "disposition": "verified",
+        "reason": "本纪确认前227年事件及随后秦燕战争",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》卷6（观史内置电子文本，未核纸本版本）",
+            "locator": "卷6；原文“使荊軻刺秦王”所在段",
+            "quote": "使荊軻刺秦王",
+            "chapterId": "shiji-006",
+            "anchor": "使荊軻刺秦王"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "刺客列传记荆轲刺秦王一事",
+        "disposition": "tradition",
+        "reason": "可核叙事出处，不应以个人行动取代燕秦军事与政治背景",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷086",
+            "title": "《史记·刺客列传》卷86（观史内置电子文本，未核纸本版本）",
+            "locator": "卷86；原文“荊軻之刺秦王”所在段",
+            "quote": "荊軻之刺秦王",
+            "chapterId": "shiji-086",
+            "anchor": "荊軻之刺秦王"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷015",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“秦始皇本纪记燕太子丹派荆轲刺秦王”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷15；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷034",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“秦始皇本纪记燕太子丹派荆轲刺秦王”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷34；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷006",
+        "disposition": "verified",
+        "reason": "本纪确认前227年事件及随后秦燕战争",
+        "locator": "卷6；原文“使荊軻刺秦王”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷086",
+        "disposition": "tradition",
+        "reason": "可核叙事出处，不应以个人行动取代燕秦军事与政治背景",
+        "locator": "卷86；原文“荊軻之刺秦王”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前227年",
+      "people": "燕太子丹、荆轲、秦王政",
+      "background": "秦燕竞争",
+      "course": "刺秦失败",
+      "outcome": "燕最终灭亡",
+      "evidence": "史记区分事后秦军进攻与燕亡年份"
+    }
+  }
+]

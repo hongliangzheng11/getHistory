@@ -1,8 +1,10 @@
+import { timelineReadings } from './timelineReadings';
 import { allEraEvents, allEraPeople } from './eraExpansion';
+import { canonicalPersonId, PERSON_ID_ALIASES } from './personIdentity';
 import { warringStatesEntries } from './warringStatesDeepening';
 import { westernZhouEvents, westernZhouPeople } from './westernZhouDeepening';
 import { supplementalEvents, supplementalPeople } from './supplementalEvents';
-import { bookPassages } from './bookPassages';
+import { bookPassages, isP2SpringReading } from './bookPassages';
 import { chronologicalEvents } from './eventYears';
 import { tableExamples } from './tableExamples';
 import { zhaoPassages } from './zhaoPassages';
@@ -276,7 +278,11 @@ const volumes: Chapter[] = CLASSICAL_BOOK.map((entry) => {
     readingTime: `约 ${Math.max(1, Math.ceil(entry.text.length / 250))} 分钟`,
     peopleIds: [...(featured?.peopleIds ?? []), ...exampleLinks.filter(id => id.startsWith('person-'))],
     eventIds: [...(featured?.eventIds ?? []), ...exampleLinks.filter(id => id.startsWith('event-'))],
-    passages: translated.sort((a, b) => anchorPosition(a) - anchorPosition(b)),
+    // Preserve previously saved translation ordinals. New selections follow
+    // existing ones, with original anchor order maintained inside both groups.
+    passages: translated.sort((a, b) =>
+      Number(isP2SpringReading(entry.volume, a.anchor)) - Number(isP2SpringReading(entry.volume, b.anchor)) ||
+      anchorPosition(a) - anchorPosition(b)),
     classicalBlocks: blocks,
     classicalPrivateUseGlyphCount: entry.privateUseGlyphCount,
     classicalSourceUrl: entry.sourceUrl,
@@ -1023,10 +1029,15 @@ const originalPeople = [...supplementalPeople, ...withDeepenedPeople(withSpringP
   withSuiTangPeople([...SHIJI_PEOPLE, ...EXTRA_PEOPLE, ...HISTORY_PEOPLE, ...PERIOD_PEOPLE]),
 ))];
 const personIndex=new Map(originalPeople.map(person=>[person.id,person]));
+const mergedPersonIds = new Set<string>(Object.values(PERSON_ID_ALIASES));
 for(const person of [...westernZhouPeople,...allEraPeople]){
   const old=personIndex.get(person.id);
   personIndex.set(person.id,old?{
     ...person,...old,
+    ...(mergedPersonIds.has(person.id) ? {
+      biography: [...new Set([...old.biography,...person.biography])],
+      aliases: [...new Set([...(old.aliases??[]),...(person.aliases??[])])],
+    } : {}),
     eventIds:[...new Set([...old.eventIds,...person.eventIds])],
     chapterIds:[...new Set([...old.chapterIds,...person.chapterIds])],
     sourceIds:[...new Set([...(old.sourceIds??[]),...(person.sourceIds??[])])],
@@ -1081,6 +1092,10 @@ export const EVENTS: Event[] = chronologicalEvents(events
     ]),
     chapterIds: unique([
       ...event.chapterIds,
+      ...(event.id === 'event-shang-end' ? ['shiji-003'] : []),
+      ...(event.id === 'event-ae-han-taixue' ? ['shiji-121'] : []),
+      ...timelineReadings.flatMap(reading => reading.eventId === event.id && reading.source
+        ? [reading.source[0] === 7 ? 'chapter-xiangyu' : 'shiji-' + String(reading.source[0]).padStart(3, '0')] : []),
       ...volumes.filter((v) => v.eventIds.includes(event.id) || citedBy(v, event.id)).map((v) => v.id),
     ]),
   }))
@@ -1114,11 +1129,11 @@ export const CHAPTER_CATEGORIES = ['全部', '本纪', '表', '书', '世家', '
 export const LIBRARY: LibraryItem[] = [...EVENTS, ...PEOPLE, ...CHAPTERS];
 const library = new Map(LIBRARY.map((entry) => [entry.id, entry]));
 export function findLibraryItem(id: string | undefined) {
-  return id ? library.get(id) : undefined;
+  return id ? library.get(canonicalPersonId(id)) : undefined;
 }
 export const nameOf = (item: LibraryItem) => (item.type === 'person' ? item.name : item.title);
 export function relatedPassages(id: string) {
   return CHAPTERS.flatMap((chapter) =>
-    chapter.passages.flatMap((p, index) => (p.itemIds.includes(id) ? [{ chapter, passage: p, index }] : [])),
+    chapter.passages.flatMap((p, index) => (p.itemIds.includes(canonicalPersonId(id)) ? [{ chapter, passage: p, index }] : [])),
   );
 }

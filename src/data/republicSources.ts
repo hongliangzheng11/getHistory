@@ -9,6 +9,7 @@ export const R = {
   academy: 'https://www.minge.gov.cn/n1/2024/0613/c415698-40255955.html',
   mukden: 'https://www.chnmuseum.cn/zx/gbxw/202509/t20250918_272757.shtml',
   xian: 'https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211207_252694.shtml',
+  xianPolicy: 'https://english.scio.gov.cn/m/featured/chinakeywords/2022-07/13/content_78321975.htm',
   battles: 'https://www.mod.gov.cn/gfbw/gfjy_index/16393444.html',
   taierzhuang: 'https://www.mod.gov.cn/gfbw/gfjy_index/16398839.html',
   nanjing: 'https://www.saac.gov.cn/daj/njdts/zt_njdtx.shtml',

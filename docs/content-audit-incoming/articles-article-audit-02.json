@@ -1,0 +1,1434 @@
+[
+  {
+    "eventId": "event-audit-liangzhu",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "complex",
+        "sectionTitle": "水利设施意味着什么",
+        "claim": "良渚有谷口高坝、平原低坝和城址等区域",
+        "disposition": "verified",
+        "reason": "UNESCO确列四区；城址和水利的物证不等于能复原全部工程组织。",
+        "sources": [
+          {
+            "url": "https://whc.unesco.org/en/list/1592",
+            "title": "UNESCO世界遗产中心：良渚古城遗址",
+            "locator": "中文遗产描述四组成区、年代、稻作、墓葬差异段"
+          }
+        ]
+      },
+      {
+        "id": "multiple",
+        "sectionTitle": "文明并非只在中原产生",
+        "claim": "国家文物局公布古国时代区域多样性和良渚水利",
+        "disposition": "verified",
+        "reason": "探源工程发布会将良渚列古国时代第二阶段代表，和中原阶段分别讨论。",
+        "sources": [
+          {
+            "url": "https://wwj.zhengzhou.gov.cn/wwyw/8058561.jhtml",
+            "title": "郑州市文物局转载：国家文物局发布中华文明探源工程最新进展",
+            "locator": "2023年12月9日发布会，古国时代及王朝时代阶段划分"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://whc.unesco.org/en/list/1592",
+        "disposition": "verified",
+        "reason": "遗产页含年代与稻作、水坝、社会分层",
+        "locator": "中文遗产描述四组成区、年代、稻作、墓葬差异段"
+      },
+      {
+        "url": "https://wwj.zhengzhou.gov.cn/wwyw/8058561.jhtml",
+        "disposition": "verified",
+        "reason": "官方发布会说明不同区域及古国时代水利",
+        "locator": "2023年12月9日发布会，古国时代及王朝时代阶段划分"
+      }
+    ],
+    "dimensions": {
+      "time": "约前3300—2300据遗产描述",
+      "people": "不对应具体帝王",
+      "background": "长江下游稻作社会",
+      "course": "城址水坝、墓葬差异",
+      "outcome": "区域文明发展非单线",
+      "evidence": "官方遗产描述与国家发布会互参"
+    }
+  },
+  {
+    "eventId": "event-audit-taosi-shimao",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "district",
+        "sectionTitle": "陶寺：一个有分区的中心聚落",
+        "claim": "陶寺发现宫墙、墓地、居住仓储与手工业区",
+        "disposition": "verified",
+        "reason": "人民日报转载具体列陶寺城市分区与面积至少280万平方米。",
+        "sources": [
+          {
+            "url": "https://fgw.weihai.gov.cn/art/2024/1/23/art_4178_4416465.html",
+            "title": "威海发改委转载人民日报：黄河文化见证中华早期文明的形成",
+            "locator": "陶寺、石峁超大型都邑与二里头多宫格布局段"
+          }
+        ]
+      },
+      {
+        "id": "walls",
+        "sectionTitle": "石峁：陕北的石筑城市",
+        "claim": "石峁皇城台、内城、外城三重城区及礼器遗存",
+        "disposition": "verified",
+        "reason": "同文明确三重城垣及玉器、骨器、乐器、陶器；不证明具体传说人物。",
+        "sources": [
+          {
+            "url": "https://fgw.weihai.gov.cn/art/2024/1/23/art_4178_4416465.html",
+            "title": "威海发改委转载人民日报：黄河文化见证中华早期文明的形成",
+            "locator": "陶寺、石峁超大型都邑与二里头多宫格布局段"
+          }
+        ]
+      },
+      {
+        "id": "sources-date",
+        "sectionTitle": "为什么把两处遗址放在一起",
+        "claim": "两遗址绝对分期范围存在近似与研究差异",
+        "disposition": "insufficient",
+        "reason": "临汾资料本轮仅返回导航；地方文章给前2300年前后都邑而未逐项给陶寺终年。保留此前近似分期，后续找考古报告。",
+        "sources": [
+          {
+            "url": "https://lfrc.gov.cn/policy/oldlinfendetail?id=5",
+            "title": "临汾市高层次人才一站式服务平台",
+            "locator": "页面仅列表导航，正文未返回"
+          },
+          {
+            "url": "https://www.nopss.gov.cn/n1/2020/1202/c430756-31952495.html",
+            "title": "袁广阔：龙图腾 考古学视野下中华龙的起源、认同与传承",
+            "locator": "陶寺与石峁遗存及文物比较段"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://lfrc.gov.cn/policy/oldlinfendetail?id=5",
+        "disposition": "insufficient",
+        "reason": "本轮仅显示当前位置导航，没有正文，不能复核此前具体分期",
+        "locator": "页面仅列表导航，正文未返回",
+        "retainPriorEvidence": true
+      },
+      {
+        "url": "https://www.nopss.gov.cn/n1/2020/1202/c430756-31952495.html",
+        "disposition": "verified",
+        "reason": "研究文章有石峁与陶寺考古遗存比较；非完整分期报告",
+        "locator": "陶寺与石峁遗存及文物比较段"
+      },
+      {
+        "url": "https://fgw.weihai.gov.cn/art/2024/1/23/art_4178_4416465.html",
+        "disposition": "verified",
+        "reason": "具体列陶寺城市分区和石峁城垣",
+        "locator": "陶寺、石峁超大型都邑与二里头多宫格布局段"
+      }
+    ],
+    "dimensions": {
+      "time": "范围为遗址分期重叠",
+      "people": "无王名对应",
+      "background": "不同区域大型中心",
+      "course": "陶寺分区与石峁三重城垣",
+      "outcome": "并行不等于传说世系",
+      "evidence": "临汾链接本轮未呈正文，另两处资料有具体内容"
+    }
+  },
+  {
+    "eventId": "event-audit-erlitou",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "grid",
+        "sectionTitle": "从聚落到都邑空间",
+        "claim": "二里头呈路网围垣的多宫格布局",
+        "disposition": "verified",
+        "reason": "人民日报文具体描述约300万平方米遗址、宫城和专门手工业区。",
+        "sources": [
+          {
+            "url": "https://fgw.weihai.gov.cn/art/2024/1/23/art_4178_4416465.html",
+            "title": "威海发改委转载人民日报：黄河文化见证中华早期文明的形成",
+            "locator": "陶寺、石峁超大型都邑与二里头多宫格布局段"
+          }
+        ]
+      },
+      {
+        "id": "era",
+        "sectionTitle": "二里头是不是夏都",
+        "claim": "二里头文化时代归属与夏对应尚要论证",
+        "disposition": "disputed",
+        "reason": "国家探源工程以二里头为王朝时代代表；陈淳质疑考古学文化等于史籍王朝的直接推断。",
+        "sources": [
+          {
+            "url": "https://wwj.zhengzhou.gov.cn/wwyw/8058561.jhtml",
+            "title": "郑州市文物局转载：国家文物局发布中华文明探源工程最新进展",
+            "locator": "2023年12月9日发布会，古国时代及王朝时代阶段划分"
+          },
+          {
+            "url": "https://www.nopss.gov.cn/n1/2019/0610/c219470-31127449.html",
+            "title": "陈淳：《科学地探寻夏朝与最早中国》",
+            "locator": "2019-06-10，论夏代信史与二重证据法段",
+            "quote": "考古学文化并不能等同于族属、朝代和国家"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://wwj.zhengzhou.gov.cn/wwyw/8058561.jhtml",
+        "disposition": "verified",
+        "reason": "官方发布会将二里头列王朝时代代表",
+        "locator": "2023年12月9日发布会，古国时代及王朝时代阶段划分"
+      },
+      {
+        "url": "https://fgw.weihai.gov.cn/art/2024/1/23/art_4178_4416465.html",
+        "disposition": "verified",
+        "reason": "具体城市布局和工艺",
+        "locator": "陶寺、石峁超大型都邑与二里头多宫格布局段"
+      },
+      {
+        "url": "https://www.ly.gov.cn/2024/12-27/499371.html",
+        "disposition": "insufficient",
+        "reason": "此前引用有具体分期记录，本轮URL无法直接打开；不新加核证",
+        "locator": "本轮检索端无法打开",
+        "retainPriorEvidence": true
+      }
+    ],
+    "dimensions": {
+      "time": "距今范围近似，原洛阳页本轮未打开",
+      "people": "不认定具体夏王",
+      "background": "中原早期复杂都邑",
+      "course": "多宫格道路和铜玉礼器",
+      "outcome": "与夏信史对应有争论",
+      "evidence": "另有考古发布及学术不同观点"
+    }
+  },
+  {
+    "eventId": "event-xia-end",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "mingtiao",
+        "sectionTitle": "鸣条之后",
+        "claim": "《殷本纪》将桀奔鸣条与汤践天子位相连",
+        "disposition": "tradition",
+        "reason": "卷3明记败于有娀、奔鸣条与汤立，无法单凭古籍确定绝对年月。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷003",
+            "title": "《史记·殷本纪》卷3（观史内置电子文本，未核纸本版本）",
+            "locator": "汤克夏段",
+            "chapterId": "shiji-003",
+            "anchor": "湯乃踐天子位",
+            "quote": "湯乃踐天子位"
+          }
+        ]
+      },
+      {
+        "id": "boundary",
+        "sectionTitle": "怎样理解约前1600年",
+        "claim": "前1600是史学分期而非原典精确纪年",
+        "disposition": "disputed",
+        "reason": "夏王统文本与考古文化识别属不同问题；文章保留约数正确。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷002",
+            "title": "《史记·夏本纪》卷2（观史内置电子文本，未核纸本版本）",
+            "locator": "夏末桀汤段",
+            "chapterId": "shiji-002",
+            "anchor": "湯乃踐天子位",
+            "quote": "湯乃踐天子位"
+          },
+          {
+            "url": "https://www.nopss.gov.cn/n1/2019/0610/c219470-31127449.html",
+            "title": "陈淳：《科学地探寻夏朝与最早中国》",
+            "locator": "2019-06-10，论夏代信史与二重证据法段",
+            "quote": "考古学文化并不能等同于族属、朝代和国家"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷002",
+        "disposition": "tradition",
+        "reason": "《夏本纪》叙桀失德汤继王统，非同期年表",
+        "locator": "夏末桀汤段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷003",
+        "disposition": "tradition",
+        "reason": "卷3明写桀奔鸣条、诸侯归附汤",
+        "locator": "汤克夏段"
+      }
+    ],
+    "dimensions": {
+      "time": "约前1600为分期估算",
+      "people": "桀汤伊尹传统角色",
+      "background": "诸侯转向与政治失德叙事",
+      "course": "汤伐桀、鸣条和放逐",
+      "outcome": "传世王统交替",
+      "evidence": "两卷均为后世传述"
+    }
+  },
+  {
+    "eventId": "event-shang-start",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "yi-yin",
+        "sectionTitle": "商方不是从汤一人开始",
+        "claim": "《殷本纪》写汤举伊尹任国政",
+        "disposition": "tradition",
+        "reason": "卷3名阿衡及两种求见说法，不证实其政治过程与动机。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷003",
+            "title": "《史记·殷本纪》卷3（观史内置电子文本，未核纸本版本）",
+            "locator": "伊尹入汤幕段",
+            "chapterId": "shiji-003",
+            "anchor": "湯舉任以國政",
+            "quote": "湯舉任以國政"
+          }
+        ]
+      },
+      {
+        "id": "succession",
+        "sectionTitle": "伐桀与取得承认",
+        "claim": "古籍写汤战胜夏后践天子位",
+        "disposition": "tradition",
+        "reason": "卷3汤克夏段确认文献记载，不能用殷墟晚商证据推广早商。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷003",
+            "title": "《史记·殷本纪》卷3（观史内置电子文本，未核纸本版本）",
+            "locator": "汤克夏段",
+            "chapterId": "shiji-003",
+            "anchor": "湯乃踐天子位",
+            "quote": "湯乃踐天子位"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷003",
+        "disposition": "tradition",
+        "reason": "卷3为汤伐夏主要传世叙事",
+        "locator": "汤克夏段"
+      },
+      {
+        "url": "https://www.nopss.gov.cn/n1/2019/0610/c219470-31127449.html",
+        "disposition": "disputed",
+        "reason": "现代学者讨论夏的考古证据与信史界线，不能直接证成商初细节",
+        "locator": "2019-06-10，论夏代信史与二重证据法段"
+      }
+    ],
+    "dimensions": {
+      "time": "约前1600为年表边界",
+      "people": "商汤伊尹人物叙事",
+      "background": "商兴起非单一人物",
+      "course": "伊尹任国政、汤克夏",
+      "outcome": "早商与晚商材料区分",
+      "evidence": "夏信史与分期存在争议"
+    }
+  },
+  {
+    "eventId": "event-audit-sanxingdui",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "phases",
+        "sectionTitle": "祭祀坑的时间与性质",
+        "claim": "遗址形成时代和祭祀坑埋藏时间不同",
+        "disposition": "verified",
+        "reason": "四川考古院资料分四期，祭祀坑埋藏约商末而遗物稍早，支持区分。",
+        "sources": [
+          {
+            "url": "https://www.xiongan.gov.cn/2023-12/11/c_1212313782.htm",
+            "title": "三星堆遗址形成于什么时候？四川省文物考古研究院信息经雄安官网转载",
+            "locator": "四期分段与坑内器物、埋藏时代段"
+          }
+        ]
+      },
+      {
+        "id": "objects",
+        "sectionTitle": "青铜器为何如此不同",
+        "claim": "2021年八号坑新出土金面具笄发青铜人头像",
+        "disposition": "verified",
+        "reason": "上海文旅局展示该器物的修复与展出，证实实物，不说明具体历史人物肖像。",
+        "sources": [
+          {
+            "url": "https://whlyj.sh.gov.cn/wlyw/20240202/a95f1d3c881f46bca966f18dbc35bf44.html",
+            "title": "上海文旅局：星耀中国：三星堆·金沙古蜀文明展",
+            "locator": "2021年八号祭祀坑金面具笄发青铜人头像的修复展出段"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://www.xiongan.gov.cn/2023-12/11/c_1212313782.htm",
+        "disposition": "verified",
+        "reason": "资料列四期、器类及祭祀坑埋藏时间",
+        "locator": "四期分段与坑内器物、埋藏时代段"
+      },
+      {
+        "url": "https://whlyj.sh.gov.cn/wlyw/20240202/a95f1d3c881f46bca966f18dbc35bf44.html",
+        "disposition": "verified",
+        "reason": "特定三星堆八号坑出土物展览与修复",
+        "locator": "2021年八号祭祀坑金面具笄发青铜人头像的修复展出段"
+      }
+    ],
+    "dimensions": {
+      "time": "约前1600—1100聚焦青铜阶段，非完整遗址始终",
+      "people": "不认定具体蜀王",
+      "background": "古蜀区域文明",
+      "course": "分四期与祭祀坑埋藏区别",
+      "outcome": "古蜀礼仪与工艺",
+      "evidence": "来源为考古研究机构信息和馆展"
+    }
+  },
+  {
+    "eventId": "event-pan-geng",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "speech",
+        "sectionTitle": "盘庚怎样说服人",
+        "claim": "《盘庚上》和史记都叙迁居反对与说服",
+        "disposition": "tradition",
+        "reason": "盘庚篇首与卷3盘庚王世相合；文字整理背景与现场细节仍待考。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷003",
+            "title": "《史记·殷本纪》卷3（观史内置电子文本，未核纸本版本）",
+            "locator": "盘庚迁都段",
+            "chapterId": "shiji-003",
+            "anchor": "殷民咨胥皆怨",
+            "quote": "殷民咨胥皆怨"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/尚書/盤庚上",
+            "title": "《尚书·盘庚上》（维基文库电子文本）",
+            "locator": "篇首盘庚迁殷、民不适有居及迁都训诰",
+            "quote": "盤庚遷于殷，民不適有居"
+          }
+        ]
+      },
+      {
+        "id": "site",
+        "sectionTitle": "“殷”与遗址如何对应",
+        "claim": "殷墟甲骨、宫殿宗庙等实物支持晚商都城属性",
+        "disposition": "verified",
+        "reason": "国博殷墟志愿者文章列晚商都城前1300—前1046及考古与甲骨证据；不能据此直接确定迁殷具体路线。",
+        "sources": [
+          {
+            "url": "https://www.chnmuseum.cn/fw/zyzfwfc/202206/t20220617_256504.shtml",
+            "title": "国博志愿者活动：国博带你共享文化遗产",
+            "locator": "殷墟、妇好青铜偶方彝段"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷003",
+        "disposition": "tradition",
+        "reason": "卷3盘庚迁徙和民怨段",
+        "locator": "盘庚迁都段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/尚書/盤庚上",
+        "disposition": "tradition",
+        "reason": "盘庚上训诰文本传世材料",
+        "locator": "篇首盘庚迁殷、民不适有居及迁都训诰"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/fw/zyzfwfc/202206/t20220617_256504.shtml",
+        "disposition": "verified",
+        "reason": "馆方晚商都城科普支持遗址属性",
+        "locator": "殷墟、妇好青铜偶方彝段"
+      }
+    ],
+    "dimensions": {
+      "time": "约前1300方案、具体迁都地点复杂",
+      "people": "盘庚与诸侯大臣",
+      "background": "迁都争议",
+      "course": "史记及盘庚上均有劝迁内容",
+      "outcome": "殷为晚商政治中心",
+      "evidence": "馆活动概述而非盘庚行动直接同期记录"
+    }
+  },
+  {
+    "eventId": "event-ae-shang-wuding",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "fuyue",
+        "sectionTitle": "任用傅说的叙事",
+        "claim": "《殷本纪》记武丁访求傅说后举相",
+        "disposition": "tradition",
+        "reason": "卷3记梦中见说及举相，不将梦兆确证化。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷003",
+            "title": "《史记·殷本纪》卷3（观史内置电子文本，未核纸本版本）",
+            "locator": "武丁求傅说段",
+            "chapterId": "shiji-003",
+            "anchor": "號曰傅說",
+            "quote": "號曰傅說"
+          }
+        ]
+      },
+      {
+        "id": "oracle-culture",
+        "sectionTitle": "甲骨文的独立价值",
+        "claim": "晚商甲骨涉及祭祀、战争、农业等",
+        "disposition": "verified",
+        "reason": "国博殷墟展卜辞单元列不同事务类型及整坑甲骨。",
+        "sources": [
+          {
+            "url": "https://www.chnmuseum.cn/zl/zlhg/201812/t20181220_32319.shtml",
+            "title": "中国国家博物馆、中国社科院考古所：殷墟文物里的晚商盛世",
+            "locator": "展览戎马生涯单元、妇好青铜钺与青铜鼎器物说明、考古分期说明"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷003",
+        "disposition": "tradition",
+        "reason": "傅说求贤叙事属古籍传统",
+        "locator": "武丁求傅说段"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/zl/zlhg/201812/t20181220_32319.shtml",
+        "disposition": "verified",
+        "reason": "妇好与甲骨实物提供武丁期社会材料",
+        "locator": "展览戎马生涯单元、妇好青铜钺与青铜鼎器物说明、考古分期说明"
+      }
+    ],
+    "dimensions": {
+      "time": "武丁在晚商甲骨分期",
+      "people": "武丁傅说见史记，妇好有物证",
+      "background": "盘庚后王室背景",
+      "course": "求贤与卜辞不同证据",
+      "outcome": "王室与制度史",
+      "evidence": "梦兆非实录，考古物证独立"
+    }
+  },
+  {
+    "eventId": "event-ae-shang-oracle",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "ancestor",
+        "sectionTitle": "祭祀与王室谱系",
+        "claim": "上甲祭祀刻辞支持商先公世系研究",
+        "disposition": "verified",
+        "reason": "国博具体释读龟腹甲涉及上甲，并说明王国维据王亥等材料校史记。",
+        "sources": [
+          {
+            "url": "https://www.chnmuseum.cn/zp/zpml/csp/202008/t20200826_247305.shtml",
+            "title": "国博：祭祀刻辞龟甲",
+            "locator": "祭祀上甲刻辞器物说明、王国维1917年先公先王考与续考"
+          }
+        ]
+      },
+      {
+        "id": "type",
+        "sectionTitle": "文字中的社会信息",
+        "claim": "卜辞涉及多类王室社会活动",
+        "disposition": "verified",
+        "reason": "国博殷墟展列宗教、天象、农业、方国事务；问卜内容与记验须区分。",
+        "sources": [
+          {
+            "url": "https://www.chnmuseum.cn/zl/zlhg/201812/t20181220_32319.shtml",
+            "title": "中国国家博物馆、中国社科院考古所：殷墟文物里的晚商盛世",
+            "locator": "展览戎马生涯单元、妇好青铜钺与青铜鼎器物说明、考古分期说明"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷003",
+        "disposition": "insufficient",
+        "reason": "殷本纪提供传世对比，不直接记甲骨出土与文字研究",
+        "locator": "卷3商王世次"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/zp/zpml/csp/202008/t20200826_247305.shtml",
+        "disposition": "verified",
+        "reason": "刻辞龟甲及1917考证",
+        "locator": "祭祀上甲刻辞器物说明、王国维1917年先公先王考与续考"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/zl/zlhg/201812/t20181220_32319.shtml",
+        "disposition": "verified",
+        "reason": "殷墟展卜甲实例与文字社会信息",
+        "locator": "展览戎马生涯单元、妇好青铜钺与青铜鼎器物说明、考古分期说明"
+      }
+    ],
+    "dimensions": {
+      "time": "晚商时期，1917研究与古代年代分开",
+      "people": "王国维、商先公上甲等",
+      "background": "占卜与王室祭祀",
+      "course": "文字发现、释读、世系统计",
+      "outcome": "部分王统纠误",
+      "evidence": "器物说明和展览结合"
+    }
+  },
+  {
+    "eventId": "event-shang-end",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "battle",
+        "sectionTitle": "牧野之战发生了什么",
+        "claim": "利簋铭文记甲子武征商",
+        "disposition": "verified",
+        "reason": "国博馆藏释读确定甲子朝征商，能与传世牧誓互证；不能单独定前1046公历。",
+        "sources": [
+          {
+            "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202108/t20210802_250931.shtml",
+            "title": "国博：“利”青铜簋",
+            "locator": "内底4行32字铭文及甲子朝文本互证段"
+          }
+        ]
+      },
+      {
+        "id": "after",
+        "sectionTitle": "商亡之后仍有什么问题",
+        "claim": "战后周王室封商纣子及相关人员治理殷民",
+        "disposition": "verified",
+        "reason": "周本纪战后封赏段写祿父殷之餘民及管蔡相之，不等于全部治理措施当日完成。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "武王战后封授段",
+            "chapterId": "shiji-004",
+            "anchor": "封商紂子祿父殷之餘民",
+            "quote": "封商紂子祿父殷之餘民"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷003",
+        "disposition": "verified",
+        "reason": "卷3述武王伐商及商亡的传世叙事",
+        "locator": "周武王攻殷段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷004",
+        "disposition": "verified",
+        "reason": "卷4牧野、战后安排的传统记载；甲子公历转换须独立",
+        "locator": "周本纪武王伐商、封商纣子段"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/Portals/0/web/zt/100n/guobao_content-5.html?id=27",
+        "disposition": "insufficient",
+        "reason": "原国宝展览URL本轮无法打开；以新查同藏品正式页面互证",
+        "locator": "无法读取页面"
+      }
+    ],
+    "dimensions": {
+      "time": "前1046为断代方案",
+      "people": "帝辛武王双方",
+      "background": "商周冲突在古籍中",
+      "course": "牧野誓师、甲子征商",
+      "outcome": "新王朝仍有治理问题",
+      "evidence": "利簋实物明确甲子而非公历绝对年"
+    }
+  },
+  {
+    "eventId": "event-zhou-start",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "tribute",
+        "sectionTitle": "利簋：同期铭文怎样印证",
+        "claim": "利簋内底四行铭文含甲子征商",
+        "disposition": "verified",
+        "reason": "正式藏品页将武征商、甲子朝与牧誓及世俘互证；不支持全部战役叙事。",
+        "sources": [
+          {
+            "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202108/t20210802_250931.shtml",
+            "title": "国博：“利”青铜簋",
+            "locator": "内底4行32字铭文及甲子朝文本互证段"
+          }
+        ]
+      },
+      {
+        "id": "fief",
+        "sectionTitle": "从胜利到统治",
+        "claim": "周本纪和鲁周公世家记克商后封武庚祿父、宗亲功臣",
+        "disposition": "verified",
+        "reason": "卷4封旧商王子、管蔡相之，卷33写遍封同姓功臣与周公于鲁。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "武王战后封授段",
+            "chapterId": "shiji-004",
+            "anchor": "封商紂子祿父殷之餘民",
+            "quote": "封商紂子祿父殷之餘民"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷033",
+            "title": "《史记·鲁周公世家》卷33（观史内置电子文本，未核纸本版本）",
+            "locator": "周公封鲁、伯禽就国段",
+            "chapterId": "shiji-033",
+            "anchor": "而使其子伯禽代就封於魯",
+            "quote": "而使其子伯禽代就封於魯"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷004",
+        "disposition": "verified",
+        "reason": "卷4写战后旧商安排及封诸侯",
+        "locator": "武王战后封授段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷033",
+        "disposition": "verified",
+        "reason": "卷33反映周公与鲁国受封",
+        "locator": "周公封鲁、伯禽就国段"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/Portals/0/web/zt/100n/guobao_content-5.html?id=27",
+        "disposition": "insufficient",
+        "reason": "原国宝URL本轮不能打开；国博正式藏品页可查",
+        "locator": "无法读取正文"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202108/t20210802_250931.shtml",
+        "disposition": "verified",
+        "reason": "甲子征商金文字句",
+        "locator": "内底4行32字铭文及甲子朝文本互证段"
+      }
+    ],
+    "dimensions": {
+      "time": "前1046为采用的年代框架",
+      "people": "武王、周公及旧商王族",
+      "background": "建立制度需要战后经营",
+      "course": "克商、分封和东部经营",
+      "outcome": "非一次战役完成",
+      "evidence": "金文加古籍，仍需保留纪年差异"
+    }
+  },
+  {
+    "eventId": "event-zz-fengjian",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "lu",
+        "sectionTitle": "事件发展",
+        "claim": "周公封鲁，令伯禽代就国",
+        "disposition": "verified",
+        "reason": "卷33明确周公摄政而伯禽代就封，说明授权与地方执行分开。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷033",
+            "title": "《史记·鲁周公世家》卷33（观史内置电子文本，未核纸本版本）",
+            "locator": "周公封鲁、伯禽就国段",
+            "chapterId": "shiji-033",
+            "anchor": "而使其子伯禽代就封於魯",
+            "quote": "而使其子伯禽代就封於魯"
+          }
+        ]
+      },
+      {
+        "id": "qi",
+        "sectionTitle": "关键联系",
+        "claim": "《齐太公世家》记太公赴封国",
+        "disposition": "verified",
+        "reason": "卷32受封营丘段与鲁世家分别记家族治理故事，不能证明统一行政流程。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷032",
+            "title": "《史记·齐太公世家》卷32（观史内置电子文本，未核纸本版本）",
+            "locator": "太公受封齐段",
+            "chapterId": "shiji-032",
+            "anchor": "封師尚父於齊營丘",
+            "quote": "封師尚父於齊營丘"
+          }
+        ]
+      },
+      {
+        "id": "ritual",
+        "sectionTitle": "历史辨析",
+        "claim": "宗亲关系和封建存在政治义务",
+        "disposition": "verified",
+        "reason": "上轮已核《左传正义》卷14富辰谏及大传宗族礼学；本轮按同一出处保留此前结论，不用后出礼学复原每个封国。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左傳正義/卷14",
+            "title": "《春秋左传正义》卷14",
+            "locator": "僖公二十四年传富辰谏周王",
+            "quote": "封建親戚以蕃屏周"
+          },
+          {
+            "url": "https://zh.wikisource.org/zh/禮記/大傳",
+            "title": "《礼记·大传》",
+            "locator": "宗族、祭祀、尊祖敬宗收族段"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷004",
+        "disposition": "verified",
+        "reason": "卷4封授王族及功臣",
+        "locator": "武王战后封授段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷033",
+        "disposition": "verified",
+        "reason": "卷33周公、伯禽代就封",
+        "locator": "周公封鲁、伯禽就国段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷032",
+        "disposition": "verified",
+        "reason": "齐太公世家记封营丘",
+        "locator": "太公受封齐段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左傳正義/卷14",
+        "disposition": "insufficient",
+        "reason": "保留此前已有明确核证记录；本轮未对原定位作独立逐字复查。",
+        "locator": "僖公二十四年传富辰谏周王",
+        "retainPriorEvidence": true
+      },
+      {
+        "url": "https://zh.wikisource.org/zh/禮記/大傳",
+        "disposition": "insufficient",
+        "reason": "保留此前已有明确核证记录；本轮未对原定位作独立逐字复查。",
+        "locator": "宗族、祭祀、尊祖敬宗收族段",
+        "retainPriorEvidence": true
+      }
+    ],
+    "dimensions": {
+      "time": "西周初相对时间",
+      "people": "姜尚、周公、伯禽传世记载",
+      "background": "王室授权宗亲功臣",
+      "course": "受封及不同地方治理",
+      "outcome": "权力网络并非现代行政区划",
+      "evidence": "正史、左传、礼学的视角区别"
+    }
+  },
+  {
+    "eventId": "event-zz-rebellion",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "rebel",
+        "sectionTitle": "事件发展",
+        "claim": "管蔡武庚率淮夷反周、周公奉成王命东伐",
+        "disposition": "verified",
+        "reason": "鲁周公世家直接描述该事件；周本纪称三年而毕定，鲁世家称东土二年而毕定，时间口径有异。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "周公成王东征段",
+            "chapterId": "shiji-004",
+            "anchor": "成王少，周初定天下",
+            "quote": "成王少，周初定天下"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷033",
+            "title": "《史记·鲁周公世家》卷33（观史内置电子文本，未核纸本版本）",
+            "locator": "管蔡武庚东征段",
+            "chapterId": "shiji-033",
+            "anchor": "管、蔡、武庚等果率淮夷而反",
+            "quote": "管、蔡、武庚等果率淮夷而反"
+          }
+        ]
+      },
+      {
+        "id": "resettle",
+        "sectionTitle": "关键联系",
+        "claim": "战后立微子于宋、封康叔于卫以安排殷余民",
+        "disposition": "verified",
+        "reason": "两部史记均有相关记载，不应写成同一天的封授地图。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷033",
+            "title": "《史记·鲁周公世家》卷33（观史内置电子文本，未核纸本版本）",
+            "locator": "管蔡武庚东征段",
+            "chapterId": "shiji-033",
+            "anchor": "管、蔡、武庚等果率淮夷而反",
+            "quote": "管、蔡、武庚等果率淮夷而反"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "周公成王东征段",
+            "chapterId": "shiji-004",
+            "anchor": "成王少，周初定天下",
+            "quote": "成王少，周初定天下"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷004",
+        "disposition": "verified",
+        "reason": "周本纪成王段",
+        "locator": "周公成王东征段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷033",
+        "disposition": "verified",
+        "reason": "鲁周公世家东征及战后处置段",
+        "locator": "管蔡武庚东征段"
+      }
+    ],
+    "dimensions": {
+      "time": "成王初年；两卷东土平定时长有别",
+      "people": "管蔡、武庚、成王周公",
+      "background": "克商后东方秩序不稳",
+      "course": "王命东讨、处置旧殷人",
+      "outcome": "周的控制得到调整",
+      "evidence": "传世文献，纪年细节不强合"
+    }
+  },
+  {
+    "eventId": "event-zz-luoyi",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "survey",
+        "sectionTitle": "事件发展",
+        "claim": "《鲁周公世家》成王七年相土营洛邑",
+        "disposition": "verified",
+        "reason": "鲁世家写召公先相土、周公卜居营成周；周本纪亦叙营建。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷033",
+            "title": "《史记·鲁周公世家》卷33（观史内置电子文本，未核纸本版本）",
+            "locator": "成王七年营洛邑段",
+            "chapterId": "shiji-033",
+            "anchor": "成王七年二月乙未",
+            "quote": "成王七年二月乙未"
+          }
+        ]
+      },
+      {
+        "id": "material",
+        "sectionTitle": "关键联系",
+        "claim": "何尊保存成王营建成周的物证资料",
+        "disposition": "verified",
+        "reason": "宝鸡何尊释读及国博展录何尊成王五年训诰；不同王年所指活动有别，不能强同一日。",
+        "sources": [
+          {
+            "url": "https://wwj.baoji.gov.cn/zzzb/wbwy/202505/t20250512_1147496.html",
+            "title": "宝鸡市文物局：首批禁止出国（境）展览文物——何尊",
+            "locator": "何尊铭文说明段"
+          },
+          {
+            "url": "https://www.chnmuseum.cn/portals/0/web/zt/202008zzzg/",
+            "title": "国博宅兹中国",
+            "locator": "何尊铭文大意成王五年、营建成周及争议"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷004",
+        "disposition": "verified",
+        "reason": "周本纪成王命召公复营洛邑段",
+        "locator": "成王段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷033",
+        "disposition": "verified",
+        "reason": "鲁周公世家记相土营建",
+        "locator": "成王七年营洛邑段"
+      },
+      {
+        "url": "https://wwj.baoji.gov.cn/zzzb/wbwy/202505/t20250512_1147496.html",
+        "disposition": "verified",
+        "reason": "宝鸡文物局述何尊与洛邑",
+        "locator": "何尊铭文说明段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/尚書",
+        "disposition": "verified",
+        "reason": "召诰记召公相宅卜宅及营建，原资料总入口应指定篇章",
+        "locator": "召诰"
+      }
+    ],
+    "dimensions": {
+      "time": "成王时期与平王东迁分层",
+      "people": "周公召公、何",
+      "background": "东方中心治理需求",
+      "course": "相土、卜居、建成周",
+      "outcome": "与东周时期迁都不等同",
+      "evidence": "何尊铭文及传世典籍互证"
+    }
+  },
+  {
+    "eventId": "event-zz-land",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "transfer",
+        "sectionTitle": "事件发展",
+        "claim": "卫盉铭文记录土地交换的价格、仪式主持与实际授田",
+        "disposition": "verified",
+        "reason": "国博展录卫盉具体释读；不把一个案例推广为全社会土地私有。",
+        "sources": [
+          {
+            "url": "https://www.chnmuseum.cn/portals/0/web/zt/202008zzzg/",
+            "title": "国博：宅兹中国——宝鸡出土青铜器与金文精华",
+            "locator": "卫盉：交换价格、仪式见证、授田过程说明"
+          }
+        ]
+      },
+      {
+        "id": "comparison",
+        "sectionTitle": "关键联系",
+        "claim": "大盂鼎王命授予资源可与中期卫盉交换比较",
+        "disposition": "verified",
+        "reason": "大盂鼎职事、车马及人鬲赏赐与卫盉土地转让属不同类型，非同一文物直接互证。",
+        "sources": [
+          {
+            "url": "https://www.chnmuseum.cn/zp/zpml/csp/202008/t20200826_247375.shtml",
+            "title": "中国国家博物馆：“盂”青铜鼎",
+            "locator": "铭文19行291字释读、九月/王廿又三祀纪时段"
+          },
+          {
+            "url": "https://www.chnmuseum.cn/portals/0/web/zt/202008zzzg/",
+            "title": "国博：宅兹中国——宝鸡出土青铜器与金文精华",
+            "locator": "卫盉：交换价格、仪式见证、授田过程说明"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://www.chnmuseum.cn/portals/0/web/zt/202008zzzg/",
+        "disposition": "verified",
+        "reason": "卫盉实际交换及见证相关",
+        "locator": "卫盉：交换价格、仪式见证、授田过程说明"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/zp/zpml/csp/202008/t20200826_247375.shtml",
+        "disposition": "verified",
+        "reason": "大盂鼎作制度背景比较，不直接记土地交易",
+        "locator": "铭文19行291字释读、九月/王廿又三祀纪时段"
+      }
+    ],
+    "dimensions": {
+      "time": "西周中期，使用相对王世",
+      "people": "裘卫等贵族交换",
+      "background": "资源与地方社会关系",
+      "course": "卫盉记录土地价格见证及授田",
+      "outcome": "个案非普遍产权法",
+      "evidence": "国博两藏品用途不同"
+    }
+  },
+  {
+    "eventId": "event-zz-li-crisis",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "profit",
+        "sectionTitle": "历史背景",
+        "claim": "《周本纪》记厉王亲荣夷公，芮良夫以专利为谏",
+        "disposition": "verified",
+        "reason": "卷4芮良夫长篇谏语见文字；措施的具体地域和征收制度仍不能凭文本逐项确定。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "厉王好利、芮良夫谏段",
+            "chapterId": "shiji-004",
+            "anchor": "夫榮公好專利",
+            "quote": "夫榮公好專利"
+          }
+        ]
+      },
+      {
+        "id": "rebellion",
+        "sectionTitle": "事件发展",
+        "claim": "监谤、国人相与畔后厉王出奔彘",
+        "disposition": "verified",
+        "reason": "卷4监谤及出奔段直接相连；前841按传统通行年表，不通过该段演算为绝对时日。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "监谤出奔段",
+            "chapterId": "shiji-004",
+            "anchor": "厲王出奔於彘",
+            "quote": "厲王出奔於彘"
+          }
+        ]
+      },
+      {
+        "id": "different-view",
+        "sectionTitle": "历史辨析",
+        "claim": "资源冲突具有王室与贵族关系背景",
+        "disposition": "verified",
+        "reason": "国博厉王㝬簋说明王室与贵族土地冲突及专利的财政解释，这是现代研究解释，并非确定唯一原因。",
+        "sources": [
+          {
+            "url": "https://www.chnmuseum.cn/portals/0/web/zt/202008zzzg/",
+            "title": "国博：宅兹中国——宝鸡出土青铜器与金文精华",
+            "locator": "逨盘及四十三年逨鼎、厉王㝬簋说明"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷004",
+        "disposition": "verified",
+        "reason": "卷4专利、监谤及出奔段支撑主线",
+        "locator": "厉王好利、芮良夫谏段"
+      }
+    ],
+    "dimensions": {
+      "time": "前841传统共和起点",
+      "people": "厉王荣夷公芮良夫召公",
+      "background": "专利争议与压制批评",
+      "course": "诸侯不朝、国人反、出奔",
+      "outcome": "厉王去位而王统延续",
+      "evidence": "本纪与厉王㝬簋提示统治者不同叙事"
+    }
+  },
+  {
+    "eventId": "event-zz-republic",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "joint",
+        "sectionTitle": "事件发展",
+        "claim": "史记二相行政，竹书传本记共伯和摄政",
+        "disposition": "disputed",
+        "reason": "卷4明确召公周公二相；今本竹书纪年周纪写王在彘，共伯和摄行天子事。两说需并列，不能用其中一版排除另一版。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "共和段",
+            "chapterId": "shiji-004",
+            "anchor": "召公、周公二相行政",
+            "quote": "召公、周公二相行政"
+          },
+          {
+            "url": "https://zh.wikisource.org/zh-hans/今本竹书纪年/周纪",
+            "title": "《今本竹书纪年·周纪》（电子文本，流传版本有别）",
+            "locator": "厉王条王在彘、共伯和摄行天子事；幽王条二王",
+            "quote": "王在彘，共伯和摄行天子事"
+          }
+        ]
+      },
+      {
+        "id": "heir",
+        "sectionTitle": "关键联系",
+        "claim": "共和十四年厉王死，太子静继王位",
+        "disposition": "verified",
+        "reason": "卷4共和段记太子静在召公家，二相立之为宣王；扶立程序细节属该传统。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "共和段",
+            "chapterId": "shiji-004",
+            "anchor": "召公、周公二相行政",
+            "quote": "召公、周公二相行政"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷004",
+        "disposition": "disputed",
+        "reason": "卷4的行政主体与竹书传本不同",
+        "locator": "共和段"
+      },
+      {
+        "url": "https://www.saac.gov.cn/mowcn/cn/6sbs/202512/3ab95315183f4f9a894b60a85cacaf75.shtml",
+        "disposition": "insufficient",
+        "reason": "申报书所列铭文与王世关系可作背景，未凭该材料确立共和执政者",
+        "locator": "概述：何尊、四十二年逨鼎、四十三年逨鼎、逨盘、秦公镈"
+      },
+      {
+        "url": "https://chinesezh.sysu.edu.cn/zh-hans/node/1575",
+        "disposition": "insufficient",
+        "reason": "本轮该中大链接无法打开；替代具体原典为今本竹书纪年周纪",
+        "locator": "网址未返回正文"
+      }
+    ],
+    "dimensions": {
+      "time": "采用前841—前828共十四年",
+      "people": "周公召公与共伯和说法差别",
+      "background": "厉王出奔后政权延续",
+      "course": "二相和共伯和不同传统",
+      "outcome": "厉王死后太子继承",
+      "evidence": "原典传本不同不排他"
+    }
+  },
+  {
+    "eventId": "event-zz-xuan-restore",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "renew",
+        "sectionTitle": "事件发展",
+        "claim": "厉王死后宣王立而修政",
+        "disposition": "verified",
+        "reason": "卷4共和末及宣王叙事明确继位和法先王、诸侯复宗周。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "宣王修政段",
+            "chapterId": "shiji-004",
+            "anchor": "二相乃共立之為王",
+            "quote": "二相乃共立之為王"
+          }
+        ]
+      },
+      {
+        "id": "appointment",
+        "sectionTitle": "关键联系",
+        "claim": "逨鼎保留宣王册命、职务和赏赐",
+        "disposition": "verified",
+        "reason": "国博四十三年逨鼎展录记录职守调整与王室赏赐；国家档案局亦说明逨鼎金文年代及册命价值。",
+        "sources": [
+          {
+            "url": "https://www.chnmuseum.cn/portals/0/web/zt/202008zzzg/",
+            "title": "国博：宅兹中国——宝鸡出土青铜器与金文精华",
+            "locator": "逨盘及四十三年逨鼎、厉王㝬簋说明"
+          },
+          {
+            "url": "https://www.saac.gov.cn/mowcn/cn/6sbs/202512/3ab95315183f4f9a894b60a85cacaf75.shtml",
+            "title": "国家档案局：何尊等五组周代有铭青铜器申报书",
+            "locator": "概述：何尊、四十二年逨鼎、四十三年逨鼎、逨盘、秦公镈"
+          }
+        ]
+      },
+      {
+        "id": "pressure",
+        "sectionTitle": "历史辨析",
+        "claim": "宣王失南国之师和料民被劝阻",
+        "disposition": "verified",
+        "reason": "卷4载仲山甫反对料民，史书记述不能逐项还原人口调查。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "宣王料民段",
+            "chapterId": "shiji-004",
+            "anchor": "宣王既亡南國之師",
+            "quote": "宣王既亡南國之師"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷004",
+        "disposition": "verified",
+        "reason": "卷4共和末、宣王修政和料民段"
+      },
+      {
+        "url": "https://www.saac.gov.cn/mowcn/cn/6sbs/202512/3ab95315183f4f9a894b60a85cacaf75.shtml",
+        "disposition": "verified",
+        "reason": "逨鼎为册命和历谱重要文献",
+        "locator": "概述：何尊、四十二年逨鼎、四十三年逨鼎、逨盘、秦公镈"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/portals/0/web/zt/202008zzzg/",
+        "disposition": "verified",
+        "reason": "逨鼎与逨盘具体铭文释读",
+        "locator": "逨盘及四十三年逨鼎、厉王㝬簋说明"
+      }
+    ],
+    "dimensions": {
+      "time": "前827—782通行王年转换",
+      "people": "宣王、太子静与王室群臣",
+      "background": "厉王危机后的修政",
+      "course": "逨鼎册命、边疆及料民争论",
+      "outcome": "中兴不等于结构矛盾消失",
+      "evidence": "古籍和晚周铭文分别支持"
+    }
+  },
+  {
+    "eventId": "event-zz-you-succession",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "succession",
+        "sectionTitle": "事件发展",
+        "claim": "幽王欲废申后宜臼，立褒姒伯服",
+        "disposition": "verified",
+        "reason": "卷4幽王三年段明确后妃太子改变；其中神龙等叙事应分层。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "幽王废后废太子段",
+            "chapterId": "shiji-004",
+            "anchor": "欲廢申后，并去太子宜臼",
+            "quote": "欲廢申后，并去太子宜臼"
+          }
+        ]
+      },
+      {
+        "id": "coalition",
+        "sectionTitle": "关键联系",
+        "claim": "申侯与缯、犬戎等攻幽王与废立争议相连",
+        "disposition": "verified",
+        "reason": "卷4申侯怒段明示，不能将此因素等同唯一亡国原因。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "申侯犬戎攻周段",
+            "chapterId": "shiji-004",
+            "anchor": "申侯怒，與繒、西夷犬戎攻幽王",
+            "quote": "申侯怒，與繒、西夷犬戎攻幽王"
+          }
+        ]
+      },
+      {
+        "id": "beacon",
+        "sectionTitle": "历史辨析",
+        "claim": "著名烽火取悦褒姒传说未独立实证",
+        "disposition": "tradition",
+        "reason": "卷4有数举烽火叙述，但并非同期军事档案。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "烽燧叙事段",
+            "chapterId": "shiji-004",
+            "anchor": "褒姒不好笑",
+            "quote": "褒姒不好笑"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷004",
+        "disposition": "verified",
+        "reason": "幽王段载废立、申侯等反周及烽火传说，分开证据层次",
+        "locator": "幽王废后废太子段"
+      }
+    ],
+    "dimensions": {
+      "time": "幽王时期，前771覆亡另条",
+      "people": "幽王、申后、褒姒、宜臼、伯服",
+      "background": "王位安排改变支持关系",
+      "course": "废后太子及申侯冲突",
+      "outcome": "西周覆亡的前因，不把烽火当确证",
+      "evidence": "史记混有神异故事,具体过程待考"
+    }
+  },
+  {
+    "eventId": "event-western-end",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "attack",
+        "sectionTitle": "骊山之变",
+        "claim": "申侯等攻幽王，幽王死，史记记诸侯立宜臼",
+        "disposition": "verified",
+        "reason": "周本纪申侯怒段明确传统主干，不能将烽火与战地细节等量确证。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "申侯犬戎攻周段",
+            "chapterId": "shiji-004",
+            "anchor": "申侯怒，與繒、西夷犬戎攻幽王",
+            "quote": "申侯怒，與繒、西夷犬戎攻幽王"
+          }
+        ]
+      },
+      {
+        "id": "east",
+        "sectionTitle": "前771与前770不能合并",
+        "claim": "平王即位后东迁洛邑，与前一年的王室危机不同",
+        "disposition": "verified",
+        "reason": "卷4平王段写东迁辟戎寇；周初营洛邑另篇。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "平王东迁段",
+            "chapterId": "shiji-004",
+            "anchor": "平王立，東遷于雒邑",
+            "quote": "平王立，東遷于雒邑"
+          }
+        ]
+      },
+      {
+        "id": "two-kings",
+        "sectionTitle": "分期背后的文献差异",
+        "claim": "存在宜臼与王子余臣两王争立的其他说法",
+        "disposition": "disputed",
+        "reason": "《今本竹书纪年·周纪》幽王条载申侯等立宜臼、虢公翰立余臣于携，和周本纪叙法不同；传本层次不能直接实证。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/zh-hans/今本竹书纪年/周纪",
+            "title": "《今本竹书纪年·周纪》（电子文本，流传版本有别）",
+            "locator": "厉王条王在彘、共伯和摄行天子事；幽王条二王",
+            "quote": "王在彘，共伯和摄行天子事"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷004",
+        "disposition": "verified",
+        "reason": "卷4载废立、攻周、幽王死及拥立宜臼",
+        "locator": "申侯犬戎攻周段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷033",
+        "disposition": "insufficient",
+        "reason": "鲁周公世家为较早周公与鲁国史事背景，未直接查到幽王覆亡段",
+        "locator": "卷33"
+      },
+      {
+        "url": "https://www.saac.gov.cn/mowcn/cn/6sbs/202512/3ab95315183f4f9a894b60a85cacaf75.shtml",
+        "disposition": "insufficient",
+        "reason": "何尊及逨盘/鼎证西周前中晚期王世，不能直接说明末年二王站队或东迁具体过程",
+        "locator": "概述：何尊、四十二年逨鼎、四十三年逨鼎、逨盘、秦公镈"
+      }
+    ],
+    "dimensions": {
+      "time": "前771与前770分记；同时代王年解释仍有差异",
+      "people": "幽王、申侯、宜臼及其他王位竞争者",
+      "background": "王室内外压力",
+      "course": "申缯犬戎攻周、平王东迁",
+      "outcome": "王统延续而中心迁移",
+      "evidence": "原典两王争立传本异说需保留"
+    }
+  }
+]

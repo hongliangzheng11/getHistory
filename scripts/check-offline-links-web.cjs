@@ -32,7 +32,8 @@ const base = process.env.GUANSHI_WEB_URL || 'http://localhost:8081';
    await go('detail/event-'+id);
    await p.getByRole('button',{name:/本文依据/}).click();
    await audit();
-   assert.ok(await p.getByText(/其他出处保留文字信息，不进行外站跳转/).count()>0);
+   for(const name of [/关键结论与依据/,/其他资料辨析/]){const nested=p.getByRole('button',{name});if(await nested.count()){await nested.first().click();await audit();}}
+   assert.ok(await p.locator('[data-testid="evidence-checked"], [data-testid="evidence-pending"], [data-testid="audit-claim-source"]').count()>0, 'Visible source records remain in primary or explicitly classified source folds: '+id);
  }
  await go('detail/event-eastward-move');
  await p.getByRole('button',{name:/本文依据/}).click();

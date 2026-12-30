@@ -1,0 +1,849 @@
+[
+  {
+    "eventId": "event-goguryeo",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "612、613、614三次出兵；598先前行动",
+      "people": "炀帝、宇文述、乙支文德、来护儿、杨玄感",
+      "background": "隋高句丽外交和边境矛盾",
+      "course": "攻城、后勤中断、杨玄感起兵后回师",
+      "outcome": "614请和、返军；内地负担需量化证据",
+      "evidence": "隋书帝纪和高丽传互证，不直接采用史载夸张人数"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "为什么辽东关系日趋紧张",
+        "claim": "开皇年间隋曾征高句丽，因疾疫撤军",
+        "disposition": "verified",
+        "reason": "高丽传记军队不振、疾病与高丽王遣使谢罪、罢兵。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷81",
+            "title": "隋书卷81",
+            "locator": "高丽列传开皇年间遣使谢罪段"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "第一次远征怎样组织",
+        "claim": "612年隋军围辽东多城，城守使进攻困难",
+        "disposition": "verified",
+        "reason": "炀帝纪记渡辽围城、多城攻不下，高丽传记转输不继。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷04",
+            "title": "隋书卷4",
+            "locator": "大业八年辽东战事"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷81",
+            "title": "隋书卷81",
+            "locator": "高丽传大业七年开始筹征及各城固守段"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "萨水与粮运怎样影响战局",
+        "claim": "萨水撤退遭反击；具体人数和地点谨慎",
+        "disposition": "insufficient",
+        "reason": "原文已定位粮尽和转输不继，但萨水与乙支文德的具体段落尚未核对；需高句丽及隋方战事原文。",
+        "sources": []
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "613年为何中途回师",
+        "claim": "613年杨玄感起于黎阳，炀帝回师",
+        "disposition": "verified",
+        "reason": "炀帝纪大业九年六月详载玄感反与庚午班师；高丽传同述。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷04",
+            "title": "隋书卷4",
+            "locator": "大业九年六月乙巳、庚午"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷81",
+            "title": "隋书卷81",
+            "locator": "高丽传明年亲征、会杨玄感作乱段"
+          }
+        ]
+      },
+      {
+        "id": "ts-5",
+        "sectionTitle": "614年第三次行动怎样结束",
+        "claim": "614年高句丽送还斛斯政，隋受降款返师",
+        "disposition": "verified",
+        "reason": "高丽传大业十年条明确囚送斛斯政、怀远镇受降及归京。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷81",
+            "title": "隋书卷81",
+            "locator": "高丽传大业十年乞降段"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷04",
+        "disposition": "verified",
+        "reason": "612年隋军围辽东多城，城守使进攻困难；613年杨玄感起于黎阳，炀帝回师",
+        "locator": "大业八年辽东战事"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷81",
+        "disposition": "verified",
+        "reason": "开皇年间隋曾征高句丽，因疾疫撤军；612年隋军围辽东多城，城守使进攻困难；613年杨玄感起于黎阳，炀帝回师；614年高句丽送还斛斯政，隋受降款返师",
+        "locator": "高丽列传开皇年间遣使谢罪段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷64",
+        "disposition": "insufficient",
+        "reason": "卷64阅读到李圆通等传，尚未定位具体辽东军将及萨水段，不作为直接证据。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-xuangan",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "613年黎阳举兵、八月败亡",
+      "people": "杨玄感、李密、樊子盖等",
+      "background": "军需转运与政治反对",
+      "course": "玄感围东都、回援、退向关中",
+      "outcome": "第二次征辽终止，起义失败",
+      "evidence": "隋书帝纪及玄感传，李密传直接支持策略叙事"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "杨玄感怎样取得行动条件",
+        "claim": "玄感于黎阳负责运输军粮",
+        "disposition": "verified",
+        "reason": "杨玄感传明载炀帝征辽、命玄感于黎阳督运；并记其延迟运输。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷70",
+            "title": "隋书卷70",
+            "locator": "杨玄感传帝征辽东、黎阳督运段"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "李密提出怎样的选择",
+        "claim": "李密建议扼辽东归路、取关中、攻洛阳三策",
+        "disposition": "verified",
+        "reason": "旧唐书李密传直接记三策及其排序；史载为传记叙事，不可当作现代作战效评。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷53",
+            "title": "旧唐书卷53",
+            "locator": "李密传玄感黎阳监运、三策段"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "洛阳为何没有迅速失守",
+        "claim": "洛阳未失，樊子盖、卫玄、屈突通与宇文述等参与回援",
+        "disposition": "verified",
+        "reason": "玄感传记录子盖及屈突通会师，玄感频败；炀帝纪同时下诏诸将讨之。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷70",
+            "title": "隋书卷70",
+            "locator": "玄感围东都后官军增援段"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷04",
+            "title": "隋书卷4",
+            "locator": "大业九年六月庚午"
+          }
+        ]
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "西撤怎样走向失败",
+        "claim": "613年八月玄感败于阌乡",
+        "disposition": "verified",
+        "reason": "炀帝纪壬寅记宇文述等破玄感、余党平。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷04",
+            "title": "隋书卷4",
+            "locator": "大业九年八月壬寅"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷04",
+        "disposition": "verified",
+        "reason": "洛阳未失，樊子盖、卫玄、屈突通与宇文述等参与回援；613年八月玄感败于阌乡",
+        "locator": "大业九年六月庚午"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷70",
+        "disposition": "verified",
+        "reason": "玄感于黎阳负责运输军粮；洛阳未失，樊子盖、卫玄、屈突通与宇文述等参与回援",
+        "locator": "杨玄感传帝征辽东、黎阳督运段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷63",
+        "disposition": "insufficient",
+        "reason": "卷63现已读到樊子盖早年官历与升迁诏，具体东都守城段尚未定位。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-wagan",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "617夺仓、后因内斗等失势",
+      "people": "李密、翟让、王世充、徐世勣",
+      "background": "隋末粮食压力",
+      "course": "李密归瓦岗、夺粮仓、名号与内斗",
+      "outcome": "618被王世充击败、投唐",
+      "evidence": "旧唐书李密传实见归附、控仓、杀翟让；夺仓日另核"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "李密如何进入瓦岗",
+        "claim": "杨玄感败后李密辗转投翟让",
+        "disposition": "verified",
+        "reason": "李密传记其逃脱、在地方隐姓后投翟让，借王伯当进言。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷53",
+            "title": "旧唐书卷53",
+            "locator": "李密传隋军追捕至往归翟让段"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "兴洛仓为何是关键目标",
+        "claim": "瓦岗曾控制洛口及回洛仓，后又袭破黎阳仓",
+        "disposition": "verified",
+        "reason": "传记明确回洛仓失复及据黎阳仓、洛口，粮食与控制资源的联系可见。617夺兴洛仓确切日和开仓详细情况尚未定位。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷53",
+            "title": "旧唐书卷53",
+            "locator": "李密传柴孝和议西袭及洛口回洛段"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "魏公政权怎样形成",
+        "claim": "李密以魏公行政治军政名义",
+        "disposition": "verified",
+        "reason": "传内讨隋文告以魏公名号并列翟让等官衔，政治主张属当事文告。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷53",
+            "title": "旧唐书卷53",
+            "locator": "李密传讨隋檄文魏公段"
+          }
+        ]
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "内部冲突为何使力量减弱",
+        "claim": "李密杀翟让，并由徐世勣等分统其部众",
+        "disposition": "verified",
+        "reason": "传记叙明王儒信等劝夺权、李密杀让并分其众。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷53",
+            "title": "旧唐书卷53",
+            "locator": "李密传翟让部将王儒信至分统其众"
+          }
+        ]
+      },
+      {
+        "id": "ts-5",
+        "sectionTitle": "从夺仓到李密退出",
+        "claim": "李密败后于618年归唐",
+        "disposition": "verified",
+        "reason": "唐高祖纪武德元年冬十月载李密来降；败因不能只归于内斗。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷1",
+            "title": "旧唐书卷1",
+            "locator": "武德元年冬十月李密来降"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷53",
+        "disposition": "verified",
+        "reason": "杨玄感败后李密辗转投翟让；瓦岗曾控制洛口及回洛仓，后又袭破黎阳仓；李密以魏公行政治军政名义；李密杀翟让，并由徐世勣等分统其部众",
+        "locator": "李密传隋军追捕至往归翟让段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-jinyang",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "617年太原起兵、十一月拥杨侑",
+      "people": "李渊、李建成、李世民、裴寂、刘文静",
+      "background": "太原地方军权与隋末割据",
+      "course": "分兵、结突厥、南下西进",
+      "outcome": "拥隋帝为权力承接，次年另建唐",
+      "evidence": "高祖纪、裴寂传与地方史介绍；发起动机有后世叙述偏向"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "为什么太原成为起兵基地",
+        "claim": "李渊617任太原留守",
+        "disposition": "verified",
+        "reason": "旧唐书高祖纪记大业十三年太原留守及属官；静宁县人物介绍也列617。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷1",
+            "title": "旧唐书卷1",
+            "locator": "大业十三年太原留守"
+          },
+          {
+            "url": "https://www.gsjn.gov.cn/zjjn/cjmr/art/2022/art_f54451b9681e41da95a044f52708f59a.html",
+            "title": "静宁县·李渊",
+            "locator": "李渊生平大业十三年"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "李氏父子怎样筹备",
+        "claim": "起兵首谋归属史料存在唐初胜者叙述",
+        "disposition": "disputed",
+        "reason": "高祖纪与地方介绍强调太宗、刘文静、裴寂，裴寂传亦强调太宗筹谋；不是独立同时代证词，不宜坐实私人动机。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷1",
+            "title": "旧唐书卷1",
+            "locator": "大业十三年五月前起兵叙事"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷57",
+            "title": "旧唐书卷57",
+            "locator": "裴寂传大业末筹谋"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "起兵怎样争取外部支持",
+        "claim": "李渊遣刘文静使突厥、建大将军府",
+        "disposition": "verified",
+        "reason": "本纪五月、六月条明确使突厥及建府分领左右。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷1",
+            "title": "旧唐书卷1",
+            "locator": "大业十三年五月甲戌、六月癸巳"
+          }
+        ]
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "为什么先拥立隋恭帝",
+        "claim": "617十一月在大兴拥立隋恭帝，改元义宁",
+        "disposition": "verified",
+        "reason": "《隋书》恭帝纪义宁元年十一月壬戌明载即位及诏改元；旧唐书旧记录可参。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷05",
+            "title": "隋书卷5",
+            "locator": "义宁元年十一月壬戌"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷1",
+            "title": "旧唐书卷1",
+            "locator": "大业十三年五月至十一月"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷1",
+        "disposition": "verified",
+        "reason": "李渊617任太原留守；起兵首谋归属史料存在唐初胜者叙述；李渊遣刘文静使突厥、建大将军府；617十一月在大兴拥立隋恭帝，改元义宁",
+        "locator": "大业十三年太原留守"
+      },
+      {
+        "url": "https://www.gsjn.gov.cn/zjjn/cjmr/art/2022/art_f54451b9681e41da95a044f52708f59a.html",
+        "disposition": "verified",
+        "reason": "李渊617任太原留守",
+        "locator": "李渊生平大业十三年"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷57",
+        "disposition": "disputed",
+        "reason": "起兵首谋归属史料存在唐初胜者叙述",
+        "locator": "裴寂传大业末筹谋"
+      }
+    ]
+  },
+  {
+    "eventId": "event-jiangdu",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "618江都兵变；杨侑617已立，杨侗后立",
+      "people": "宇文化及、杨广、杨侑、杨侗、杨浩、李密",
+      "background": "骁果军归乡诉求及地方政权",
+      "course": "江都杀帝、拥立杨浩，宇文化及北进",
+      "outcome": "唐建立而洛阳政权尚存",
+      "evidence": "隋书诸纪及两人列传，时间并立须区分"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "618年宫廷发生什么",
+        "claim": "618江都炀帝被杀、宇文化及拥杨浩",
+        "disposition": "verified",
+        "reason": "唐高祖纪义宁二年三月明记弑隋太上皇、立秦王浩。现有隋书记载可参。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷1",
+            "title": "旧唐书卷1",
+            "locator": "义宁二年三月丙辰"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷04",
+            "title": "隋书卷4",
+            "locator": "大业十四年三月江都事变"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "长安、洛阳和江都的政权",
+        "claim": "大兴杨侑与洛阳杨侗、江都杨浩为部分并立",
+        "disposition": "verified",
+        "reason": "隋书恭帝纪义宁元年十一月大兴即位，旧唐书王世充传记江都事变后东都立杨侗。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷05",
+            "title": "隋书卷5",
+            "locator": "义宁元年十一月壬戌"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷54",
+            "title": "旧唐书卷54",
+            "locator": "王世充传宇文化及作难、奉越王侗"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "兵变军为何未能统一局面",
+        "claim": "化及北进，与李密争粮而后败于窦建德",
+        "disposition": "verified",
+        "reason": "隋书化及传明记李密据黎阳仓、化及粮尽，以及窦建德破聊城诛化及。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷85",
+            "title": "隋书卷85",
+            "locator": "宇文化及传黎阳战事至聊城败亡"
+          }
+        ]
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "隋朝何时结束怎样理解",
+        "claim": "618后洛阳等旧隋政治延续，隋末诸帝不能串为单线",
+        "disposition": "verified",
+        "reason": "恭帝与越王侗记载不同地点时间，唐高祖纪亦记江都杨浩，证实并立格局。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷05",
+            "title": "隋书卷5",
+            "locator": "恭帝大兴即位"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷54",
+            "title": "旧唐书卷54",
+            "locator": "东都奉杨侗"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷04",
+        "disposition": "verified",
+        "reason": "618江都炀帝被杀、宇文化及拥杨浩",
+        "locator": "大业十四年三月江都事变"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷05",
+        "disposition": "verified",
+        "reason": "大兴杨侑与洛阳杨侗、江都杨浩为部分并立；618后洛阳等旧隋政治延续，隋末诸帝不能串为单线",
+        "locator": "义宁元年十一月壬戌"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷54",
+        "disposition": "verified",
+        "reason": "大兴杨侑与洛阳杨侗、江都杨浩为部分并立；618后洛阳等旧隋政治延续，隋末诸帝不能串为单线",
+        "locator": "王世充传宇文化及作难、奉越王侗"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷85",
+        "disposition": "verified",
+        "reason": "化及北进，与李密争粮而后败于窦建德",
+        "locator": "宇文化及传黎阳战事至聊城败亡"
+      }
+    ]
+  },
+  {
+    "eventId": "event-tang-founding",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "618五月禅代建唐",
+      "people": "李渊、杨侑、李建成、李世民、李元吉",
+      "background": "承继关中旧机构",
+      "course": "受禅、分封、各地割据未统一",
+      "outcome": "隋唐制度延续、下一步统一",
+      "evidence": "高祖纪、萧铣等列传，统一阶段需另对照"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "618年政权如何交接",
+        "claim": "618年五月杨侑退位、唐高祖即位",
+        "disposition": "verified",
+        "reason": "高祖纪相关段记群臣劝进、隋帝逊位，旧核证定位义宁二年五月甲子。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷1",
+            "title": "旧唐书卷1",
+            "locator": "义宁二年五月甲子"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "唐朝建立时尚有哪些政权",
+        "claim": "江陵萧铣等地方集团独立",
+        "disposition": "verified",
+        "reason": "萧铣传大业十三年记董景珍等推举萧铣之事，建唐不是全部统一。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷56",
+            "title": "旧唐书卷56",
+            "locator": "萧铣列传大业十三年岳州举事段"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "统一怎样逐步展开",
+        "claim": "唐初还有刘武周、地方军事力量，宗室参与平叛",
+        "disposition": "verified",
+        "reason": "宗室列传记武德二年刘武周进军，孝基战事及其他响应。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷60",
+            "title": "旧唐书卷60",
+            "locator": "永安王孝基传武德二年"
+          }
+        ]
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "从军事胜利到行政恢复",
+        "claim": "唐承袭隋赋役及户籍制度，后续改革",
+        "disposition": "insufficient",
+        "reason": "上述纪传足证政权接续，但经济制度需食货志及法令对应。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷1",
+        "disposition": "verified",
+        "reason": "618年五月杨侑退位、唐高祖即位",
+        "locator": "义宁二年五月甲子"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷56",
+        "disposition": "verified",
+        "reason": "江陵萧铣等地方集团独立",
+        "locator": "萧铣列传大业十三年岳州举事段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷60",
+        "disposition": "verified",
+        "reason": "唐初还有刘武周、地方军事力量，宗室参与平叛",
+        "locator": "永安王孝基传武德二年"
+      }
+    ]
+  },
+  {
+    "eventId": "event-luoyang-war",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "620围洛阳、621虎牢结果",
+      "people": "李世民、王世充、窦建德、刘黑闼",
+      "background": "中原多政权，洛阳为要地",
+      "course": "围洛阳与阻河北援军连续",
+      "outcome": "窦旧部仍反，秦王获得天策上将",
+      "evidence": "旧唐书太宗纪及相关列传；战术和动机细节待核"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "洛阳为何决定中原局势",
+        "claim": "王世充由隋朝东都军事力量演变",
+        "disposition": "verified",
+        "reason": "王世充传记隋末抗李密、江都事变后东都拥立杨侗，明确政权演变背景。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷54",
+            "title": "旧唐书卷54",
+            "locator": "王世充传江都事变后东都段"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "窦建德为什么援助王世充",
+        "claim": "窦建德援洛阳及政治动机",
+        "disposition": "insufficient",
+        "reason": "已核对太宗纪结果和王世充早年；关于窦建德援郑的具体利益判断需其列传及通鉴对证，不能仅凭地缘推断证实私人动机。",
+        "sources": []
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "两国失利如何相连",
+        "claim": "621虎牢胜负及王世充投降、窦建德被俘",
+        "disposition": "insufficient",
+        "reason": "当前太宗纪读取到后续天策上将、刘黑闼与早年起兵，战役正文还未取得具体日期，保留待核。",
+        "sources": []
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "中原胜利如何改变唐初政治",
+        "claim": "秦王受天策上将、窦旧将刘黑闼再起",
+        "disposition": "verified",
+        "reason": "太宗纪武德四年十月记加号天策上将，后接刘黑闼起兵。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷2",
+            "title": "旧唐书卷2",
+            "locator": "太宗纪武德四年十月天策上将及刘黑闼段"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷2",
+        "disposition": "verified",
+        "reason": "秦王受天策上将、窦旧将刘黑闼再起",
+        "locator": "太宗纪武德四年十月天策上将及刘黑闼段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷54",
+        "disposition": "verified",
+        "reason": "王世充由隋朝东都军事力量演变",
+        "locator": "王世充传江都事变后东都段"
+      },
+      {
+        "url": "https://www.gsjn.gov.cn/zjjn/cjmr/art/2022/art_f54451b9681e41da95a044f52708f59a.html",
+        "disposition": "insufficient",
+        "reason": "静宁县李渊介绍读取了晋阳起兵，还未定位虎牢战役段。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷55",
+        "disposition": "insufficient",
+        "reason": "旧唐书卷55本轮读取薛举、李轨诸传，不足以直接证明窦建德虎牢援郑。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-coin",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "621武德四年始铸；713开元年号不同",
+      "people": "唐高祖、欧阳询",
+      "background": "旧钱混杂，具体市场程度需另考",
+      "course": "钱文、尺寸及衡制",
+      "outcome": "宝文钱体系、长期流通",
+      "evidence": "国博实物结合旧唐书食货志所引"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "621年制定怎样的新钱标准",
+        "claim": "621开元通宝始铸，十文一两",
+        "disposition": "verified",
+        "reason": "国家博物馆藏品说明明确武德四年及援引《旧唐书·食货志》尺寸重量。",
+        "sources": [
+          {
+            "url": "https://www.chnmuseum.cn/zp/zpml/hb/202208/t20220810_256911.shtml",
+            "title": "中国国家博物馆·开元通宝青铜钱",
+            "locator": "青铜钱藏品描述：武德四年及钱币衡制"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "钱文怎样读",
+        "claim": "欧阳询制词书写；流俗旋读开通元宝",
+        "disposition": "verified",
+        "reason": "同馆藏品资料引食货志并解释两种读法。",
+        "sources": [
+          {
+            "url": "https://www.chnmuseum.cn/zp/zpml/hb/202208/t20220810_256911.shtml",
+            "title": "中国国家博物馆·开元通宝青铜钱",
+            "locator": "钱文读序及欧阳询段"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "新币从官铸进入民间",
+        "claim": "官铸逐步替换、并存现象与币制管控",
+        "disposition": "verified",
+        "reason": "旧唐书食货志记开元五年至六年禁恶钱及回炉，江淮钱币复杂；不能倒推621即全部统一。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷48",
+            "title": "旧唐书卷48",
+            "locator": "开元五、六年禁断恶钱段"
+          }
+        ]
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "币制改革留下什么影响",
+        "claim": "开元通宝宝文钱命名体系逐步发展",
+        "disposition": "verified",
+        "reason": "国博说明其货币单位转变、长期使用，不能仅凭钱面四字鉴年。",
+        "sources": [
+          {
+            "url": "https://www.chnmuseum.cn/zp/zpml/hb/202208/t20220810_256911.shtml",
+            "title": "中国国家博物馆·开元通宝青铜钱",
+            "locator": "藏品货币史意义段"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷48",
+        "disposition": "verified",
+        "reason": "官铸逐步替换、并存现象与币制管控",
+        "locator": "开元五、六年禁断恶钱段"
+      },
+      {
+        "url": "https://www.nationalreading.gov.cn/tshzx/202403/t20240319_838521.html",
+        "disposition": "insufficient",
+        "reason": "全民阅读网古代货币综述所读到海贝等早期货币段，未定位唐开元钱具体描述。"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/zp/zpml/hb/202208/t20220810_256911.shtml",
+        "disposition": "verified",
+        "reason": "621开元通宝始铸，十文一两；欧阳询制词书写；流俗旋读开通元宝；开元通宝宝文钱命名体系逐步发展",
+        "locator": "青铜钱藏品描述：武德四年及钱币衡制"
+      }
+    ]
+  },
+  {
+    "eventId": "event-rebuild",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "624武德七年田令；780后两税",
+      "people": "唐高祖、杨炎",
+      "background": "隋末土地与赋税恢复",
+      "course": "世业口分、租庸调、登记",
+      "outcome": "制度规定与实际授田区别，后两税法",
+      "evidence": "旧唐书食货志与税务部门历史介绍"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "624年的田令规定了什么",
+        "claim": "624年规定世业田、口分田及返还方式",
+        "disposition": "verified",
+        "reason": "食货志武德七年条列田亩标准、世业承户、口分还官。注意当时原文称世业，后称永业。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷48",
+            "title": "旧唐书卷48",
+            "locator": "武德七年始定律令田制段"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "租庸调如何关联家庭",
+        "claim": "租粟、调随当地物产、劳役可折庸",
+        "disposition": "verified",
+        "reason": "食货志列租调庸具体单位及差别；天津税务历史介绍互证。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷48",
+            "title": "旧唐书卷48",
+            "locator": "武德七年赋役之法"
+          },
+          {
+            "url": "https://tianjin.chinatax.gov.cn/11248000000/8000/800001/80000105/20191025153613963.shtml",
+            "title": "天津市税务局·中国古代赋税",
+            "locator": "唐武德七年租庸调法"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "实际授田受到哪些限制",
+        "claim": "实际授田未必达到法定额度",
+        "disposition": "insufficient",
+        "reason": "现有法令说明应授额，不支持各地实授比例；需敦煌吐鲁番籍帐契约的具体记录。",
+        "sources": []
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "为何后来实行两税法",
+        "claim": "780年两税法回应人丁均田课役变化",
+        "disposition": "verified",
+        "reason": "天津税务资料明确建中元年杨炎创两税法及均田、财政困难背景；不把一项原因说成全部。",
+        "sources": [
+          {
+            "url": "https://tianjin.chinatax.gov.cn/11248000000/8000/800001/80000105/20191025153613963.shtml",
+            "title": "天津市税务局·中国古代赋税",
+            "locator": "唐中后期均田破坏与两税法"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷48",
+        "disposition": "verified",
+        "reason": "624年规定世业田、口分田及返还方式；租粟、调随当地物产、劳役可折庸",
+        "locator": "武德七年始定律令田制段"
+      },
+      {
+        "url": "https://tianjin.chinatax.gov.cn/11248000000/8000/800001/80000105/20191025153613963.shtml",
+        "disposition": "verified",
+        "reason": "租粟、调随当地物产、劳役可折庸；780年两税法回应人丁均田课役变化",
+        "locator": "唐武德七年租庸调法"
+      }
+    ]
+  }
+]

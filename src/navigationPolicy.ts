@@ -4,7 +4,9 @@
  * current screen. Maps, source chapters and practice remain legitimate child
  * screens. Revisiting an ancestor closes that cycle instead of pushing it.
  */
-export type TabName = "index" | "people" | "chapters" | "me";
+import { canonicalPersonId } from './data/personIdentity';
+
+export type TabName = "index" | "people" | "chapters" | "practice" | "me";
 export type RouteEntry = { name: string; key: string; params?: object; tab?: TabName };
 type Snapshot = { index?: number; routes: readonly (Omit<RouteEntry, 'key'> & { key?: string; state?: Snapshot })[] };
 
@@ -14,7 +16,7 @@ export function appStack(state: Snapshot | undefined): RouteEntry[] {
   if (!state?.routes.length) return [];
   const index = state.index ?? state.routes.length - 1;
   const active = state.routes.slice(0, index + 1);
-  if (state.routes.some(route => ['(tabs)', 'detail/[id]', 'unit', 'search', 'topics', 'review', 'modal'].includes(route.name))) {
+  if (state.routes.some(route => ['(tabs)', 'detail/[id]', 'unit', 'search', 'topics', 'review', 'history', 'relations', 'evolution', 'ask', 'plan', 'stories', 'pilot', 'modal', 'image-viewer'].includes(route.name))) {
     return active.map(route => {
       const tab = route.name === "(tabs)" ? route.state?.routes[route.state.index ?? 0]?.name as TabName | undefined : undefined;
       return { ...route, key: route.key ?? route.name, ...(tab ? { tab } : {}) };
@@ -28,7 +30,7 @@ export type NavigationPlan = { action: 'push' | 'replace' | 'stay' | 'tab' } | {
 
 function stringParams(params?: object): Record<string, string> {
   return Object.fromEntries(Object.entries(params ?? {}).filter(([, value]) => value != null)
-    .map(([key, value]) => [key, String(value)]));
+    .map(([key, value]) => [key, key === 'id' || key === 'relatedId' ? canonicalPersonId(String(value)) : String(value)]));
 }
 
 function matches(route: RouteEntry, destination: Destination) {
@@ -55,7 +57,7 @@ function peerLane(route: Pick<RouteEntry, 'name' | 'params'>) {
   return null;
 }
 
-export function planNavigation(routes: readonly RouteEntry[], destination: Destination): NavigationPlan {
+export function planNavigation(routes: readonly RouteEntry[], destination: Destination, preserveProfile = false): NavigationPlan {
   const current = routes[routes.length - 1];
   if (!current) return { action: 'push' };
   if (matches(current, destination)) return { action: 'stay' };
@@ -63,14 +65,15 @@ export function planNavigation(routes: readonly RouteEntry[], destination: Desti
   if (destination.name === '(tabs)' && destination.tab) return { action: 'tab' };
   // Keep the nearest collection/quiz as the business origin. A matching
   // article *below* a search or quiz must not close that active workflow.
-  const origins = ['(tabs)', 'search', 'topics', 'review'];
+  const origins = ['(tabs)', 'search', 'topics', 'review', 'history', 'relations', 'evolution', 'ask', 'plan', 'stories', 'pilot'];
   // Opening an existing collection or practice itself is an explicit return
   // to that workflow, even if another collection was opened in between.
   const boundary = origins.includes(destination.name) ? -1 : routes.findLastIndex(route => origins.includes(route.name));
   const ancestor = routes.findLastIndex((route, index) => index >= boundary && matches(route, destination));
   if (ancestor >= 0) return { action: 'pop', count: routes.length - 1 - ancestor };
   const lane = peerLane(current);
-  return lane && lane === peerLane(destination) ? { action: 'replace' } : { action: 'push' };
+  const preserve = preserveProfile && lane === 'profile';
+  return !preserve && lane && lane === peerLane(destination) ? { action: 'replace' } : { action: 'push' };
 }
 
 /** Only known bundled app destinations are accepted by the shared navigator. */
@@ -78,15 +81,15 @@ export function resolveDestination(href: string): Destination | null {
   if (!href.startsWith('/') || href.startsWith('//')) return null;
   const [path, search = ''] = href.split('?', 2);
   const params: Record<string, string> = {};
-  new URLSearchParams(search).forEach((value, key) => { params[key] = value; });
+  new URLSearchParams(search).forEach((value, key) => { params[key] = key === 'id' || key === 'relatedId' ? canonicalPersonId(value) : value; });
   const detail = /^\/detail\/([^/]+)$/.exec(path);
   if (detail) {
-    try { return { name: 'detail/[id]', params: { ...params, id: decodeURIComponent(detail[1]) } }; }
+    try { return { name: 'detail/[id]', params: { ...params, id: canonicalPersonId(decodeURIComponent(detail[1])) } }; }
     catch { return null; }
   }
-  if (['/unit', '/topics', '/search', '/review', '/modal'].includes(path))
+  if (['/unit', '/topics', '/search', '/review', '/history', '/relations', '/evolution', '/ask', '/plan', '/stories', '/pilot', '/modal', '/image-viewer'].includes(path))
     return { name: path.slice(1), params };
-  const tabPaths: Record<string, TabName> = { '/': 'index', '/people': 'people', '/chapters': 'chapters', '/me': 'me' };
+  const tabPaths: Record<string, TabName> = { '/': 'index', '/people': 'people', '/chapters': 'chapters', '/practice': 'practice', '/me': 'me' };
   if (Object.prototype.hasOwnProperty.call(tabPaths, path)) return { name: '(tabs)', params, tab: tabPaths[path] };
   return null;
 }

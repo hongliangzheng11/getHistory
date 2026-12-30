@@ -1,0 +1,1097 @@
+[
+  {
+    "eventId": "event-hongmen",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "汉元年十二月中为古历。",
+      "people": "项羽刘邦、项伯张良范增樊哙曹无伤。",
+      "background": "先入关约与诸侯联军地位。",
+      "course": "守关、交涉、会面、离席。",
+      "outcome": "延迟冲突而分封争议未解。",
+      "evidence": "本纪与留侯、樊哙列传，非对话实录。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "为何先入关会引起军事危机",
+        "claim": "先入关刘邦与项羽因守关、王关中安排起冲突",
+        "disposition": "verified",
+        "reason": "本纪记守关与曹无伤报告。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第17段",
+            "quote": "行略定秦地。函谷關有兵守關，不得入。又聞沛公已破咸陽，項羽大怒，使當陽君等擊關。項羽遂入，至于戲西。沛公軍霸上",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "行略定秦地。函谷關有兵守關，不得入。又聞"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第24段",
+            "quote": "或說沛公曰：「秦富十倍天下，地形彊。今聞章邯降項羽，項羽乃號為雍王，王關中。今則來，沛公恐不得有此。可急使兵守",
+            "chapterId": "chapter-gaozu",
+            "anchor": "或說沛公曰：「秦富十倍天下，地形彊。今聞"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "项伯为何连夜到汉营",
+        "claim": "项伯借张良旧交夜入刘邦营",
+        "disposition": "verified",
+        "reason": "本纪、世家互证。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第18段",
+            "quote": "楚左尹項伯者，項羽季父也，素善留侯張良。張良是時從沛公，項伯乃夜馳之沛公軍，私見張良，具告以事，欲呼張良與俱去",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "楚左尹項伯者，項羽季父也，素善留侯張良。"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷055",
+            "title": "《史记·留侯世家》",
+            "locator": "卷55，内置原文第10段",
+            "quote": "項羽至鴻門下，欲擊沛公，項伯乃夜馳入沛公軍，私見張良，欲與俱去。良曰：「臣為韓王送沛公，今事有急，亡去不義。」",
+            "chapterId": "chapter-liuhou",
+            "anchor": "項羽至鴻門下，欲擊沛公，項伯乃夜馳入沛公"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "项庄舞剑与樊哙闯帐",
+        "claim": "项庄、范增、樊哙等宴会活动",
+        "disposition": "verified",
+        "reason": "本纪与樊哙列传相照；具体言辞非逐字独证。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第19段",
+            "quote": "沛公旦日從百餘騎來見項王，至鴻門，謝曰：「臣與將軍戮力而攻秦，將軍戰河北，臣戰河南，然不自意能先入關破秦，得復",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "沛公旦日從百餘騎來見項王，至鴻門，謝曰："
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷095",
+            "title": "《史记·樊郦滕灌列传》",
+            "locator": "卷95，内置原文第4段",
+            "quote": "項羽在戲下，欲攻沛公。沛公從百餘騎因項伯面見項羽，謝無有閉關事。項羽既饗軍士，中酒，亞父謀欲殺沛公，令項莊拔劍",
+            "chapterId": "shiji-095",
+            "anchor": "項羽在戲下，欲攻沛公。沛公從百餘騎因項伯"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "刘邦怎样脱离宴会",
+        "claim": "刘邦先返霸上，张良留谢，曹无伤后被诛",
+        "disposition": "verified",
+        "reason": "二本纪记离席结果。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第20段",
+            "quote": "沛公已出，項王使都尉陳平召沛公。沛公曰：「今者出，未辭也，為之柰何？」樊噲曰：「大行不顧細謹，大禮不辭小讓。如",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "沛公已出，項王使都尉陳平召沛公。沛公曰："
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第24段",
+            "quote": "或說沛公曰：「秦富十倍天下，地形彊。今聞章邯降項羽，項羽乃號為雍王，王關中。今則來，沛公恐不得有此。可急使兵守",
+            "chapterId": "chapter-gaozu",
+            "anchor": "或說沛公曰：「秦富十倍天下，地形彊。今聞"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "disposition": "verified",
+        "reason": "先入关刘邦与项羽因守关、王关中安排起冲突；项伯借张良旧交夜入刘邦营；项庄、范增、樊哙等宴会活动；刘邦先返霸上，张良留谢，曹无伤后被诛",
+        "locator": "卷7，内置原文第17段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷008",
+        "disposition": "verified",
+        "reason": "先入关刘邦与项羽因守关、王关中安排起冲突；刘邦先返霸上，张良留谢，曹无伤后被诛",
+        "locator": "卷8，内置原文第24段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷016",
+        "disposition": "insufficient",
+        "reason": "月表内置序未载该宴会月日详情。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷055",
+        "disposition": "verified",
+        "reason": "项伯借张良旧交夜入刘邦营",
+        "locator": "卷55，内置原文第10段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷095",
+        "disposition": "verified",
+        "reason": "项庄、范增、樊哙等宴会活动",
+        "locator": "卷95，内置原文第4段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-chu-partition",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "汉元年分封至四月诸侯就国。",
+      "people": "怀王义帝、项羽霸王、十八诸侯另列。",
+      "background": "战功及旧王室名义兼顾。",
+      "course": "三秦、齐赵等封号见本纪。",
+      "outcome": "田荣陈余反封，分封体系迅速动荡。",
+      "evidence": "本纪和田儋张耳陈余诸传，边界非现代省界。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "秦亡后谁掌握分封权",
+        "claim": "项羽尊怀王为义帝，自掌分封号西楚霸王",
+        "disposition": "verified",
+        "reason": "项羽本纪与高祖本纪均记。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第22段",
+            "quote": "項王使人致命懷王。懷王曰：「如約。」乃尊懷王為義帝。項王欲自王，先王諸將相。謂曰：「天下初發難時，假立諸侯後以",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "項王使人致命懷王。懷王曰：「如約。」乃尊"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第26段",
+            "quote": "項羽使人還報懷王。懷王曰：「如約。」項羽怨懷王不肯令與沛公俱西入關，而北救趙，後天下約。乃曰：「懷王者，吾家項",
+            "chapterId": "chapter-gaozu",
+            "anchor": "項羽使人還報懷王。懷王曰：「如約。」項羽"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第27段",
+            "quote": "正月，項羽自立為西楚霸王，王梁、楚地九郡，都彭城。負約，更立沛公為漢王，王巴、蜀、漢中，都南鄭。三分關中，立秦",
+            "chapterId": "chapter-gaozu",
+            "anchor": "正月，項羽自立為西楚霸王，王梁、楚地九郡"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "西楚与关中的分配",
+        "claim": "刘邦王巴蜀汉中，三秦王章邯司马欣董翳，18王及霸王另列",
+        "disposition": "verified",
+        "reason": "本纪逐一列封号及都邑。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第22段",
+            "quote": "項王使人致命懷王。懷王曰：「如約。」乃尊懷王為義帝。項王欲自王，先王諸將相。謂曰：「天下初發難時，假立諸侯後以",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "項王使人致命懷王。懷王曰：「如約。」乃尊"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第27段",
+            "quote": "正月，項羽自立為西楚霸王，王梁、楚地九郡，都彭城。負約，更立沛公為漢王，王巴、蜀、漢中，都南鄭。三分關中，立秦",
+            "chapterId": "chapter-gaozu",
+            "anchor": "正月，項羽自立為西楚霸王，王梁、楚地九郡"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "齐地为什么最早反抗",
+        "claim": "田荣反分封并助陈余恢复赵地,田横继起",
+        "disposition": "verified",
+        "reason": "田儋、张耳陈余列传记齐赵互助。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷094",
+            "title": "《史记·田儋列传》",
+            "locator": "卷94，内置原文第7段",
+            "quote": "項羽既存趙，降章邯等，西屠咸陽，滅秦而立侯王也，乃徙齊王田市更王膠東，治即墨。齊將田都從共救趙，因入關，故立都",
+            "chapterId": "shiji-094",
+            "anchor": "項羽既存趙，降章邯等，西屠咸陽，滅秦而立"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷094",
+            "title": "《史记·田儋列传》",
+            "locator": "卷94，内置原文第8段",
+            "quote": "項王既歸，諸侯各就國，田榮使人將兵助陳餘，令反趙地，而榮亦發兵以距擊田都，田都亡走楚。田榮留齊王市，無令之膠東",
+            "chapterId": "shiji-094",
+            "anchor": "項王既歸，諸侯各就國，田榮使人將兵助陳餘"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷094",
+            "title": "《史记·田儋列传》",
+            "locator": "卷94，内置原文第9段",
+            "quote": "項王聞之，大怒，乃北伐齊。齊王田榮兵敗，走平原，平原人殺榮。項王遂燒夷齊城郭，所過者盡屠之。齊人相聚畔之。榮弟",
+            "chapterId": "shiji-094",
+            "anchor": "項王聞之，大怒，乃北伐齊。齊王田榮兵敗，"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷089",
+            "title": "《史记·张耳陈馀列传》",
+            "locator": "卷89，内置原文第21段",
+            "quote": "張耳之國，陳餘愈益怒，曰：「張耳與餘功等也，今張耳王，餘獨侯，此項羽不平。」及齊王田榮畔楚，陳餘乃使夏説説田榮",
+            "chapterId": "shiji-089",
+            "anchor": "張耳之國，陳餘愈益怒，曰：「張耳與餘功等"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷089",
+            "title": "《史记·张耳陈馀列传》",
+            "locator": "卷89，内置原文第22段",
+            "quote": "陳餘已敗張耳，皆復收趙地，迎趙王於代，復爲趙王。趙王德陳餘，立以爲代王。陳餘爲趙王弱，國初定，不之國，留傅趙王",
+            "chapterId": "shiji-089",
+            "anchor": "陳餘已敗張耳，皆復收趙地，迎趙王於代，復"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "为何分封迅速变成楚汉战争",
+        "claim": "义帝遇害后汉王发丧反楚；英布九江王身份",
+        "disposition": "verified",
+        "reason": "高祖本纪、黥布传可证。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第34段",
+            "quote": "三月，漢王從臨晉渡，魏王豹將兵從。下河內，虜殷王，置河內郡。南渡平陰津，至雒陽。新城三老董公遮說漢王以義帝死故",
+            "chapterId": "chapter-gaozu",
+            "anchor": "三月，漢王從臨晉渡，魏王豹將兵從。下河內"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷091",
+            "title": "《史记·黥布列传》",
+            "locator": "卷91，内置原文第5段",
+            "quote": "項籍之引兵西至新安，又使布等夜擊阬章邯秦卒二十餘萬人。至關，不得入，又使布等先從閒道破關下軍，遂得入，至咸陽。",
+            "chapterId": "shiji-091",
+            "anchor": "項籍之引兵西至新安，又使布等夜擊阬章邯秦"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷091",
+            "title": "《史记·黥布列传》",
+            "locator": "卷91，内置原文第6段",
+            "quote": "漢元年四月，諸侯皆罷戲下，各就國。項氏立懷王為義帝，徙都長沙，乃陰令九江王布等行擊之。其八月，布使將擊義帝，追",
+            "chapterId": "shiji-091",
+            "anchor": "漢元年四月，諸侯皆罷戲下，各就國。項氏立"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "disposition": "verified",
+        "reason": "项羽尊怀王为义帝，自掌分封号西楚霸王；刘邦王巴蜀汉中，三秦王章邯司马欣董翳，18王及霸王另列",
+        "locator": "卷7，内置原文第22段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷008",
+        "disposition": "verified",
+        "reason": "项羽尊怀王为义帝，自掌分封号西楚霸王；刘邦王巴蜀汉中，三秦王章邯司马欣董翳，18王及霸王另列；义帝遇害后汉王发丧反楚；英布九江王身份",
+        "locator": "卷8，内置原文第26段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷016",
+        "disposition": "insufficient",
+        "reason": "月表内置序无18王详细表格。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷089",
+        "disposition": "verified",
+        "reason": "田荣反分封并助陈余恢复赵地,田横继起",
+        "locator": "卷89，内置原文第21段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷090",
+        "disposition": "insufficient",
+        "reason": "魏豹彭越列传不作为完整18王清单的依据。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷091",
+        "disposition": "verified",
+        "reason": "义帝遇害后汉王发丧反楚；英布九江王身份",
+        "locator": "卷91，内置原文第5段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷094",
+        "disposition": "verified",
+        "reason": "田荣反分封并助陈余恢复赵地,田横继起",
+        "locator": "卷94，内置原文第7段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-westward",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "汉元年四月赴封地，非前202称帝。",
+      "people": "刘邦张良萧何韩信、三秦王。",
+      "background": "南郑、汉中、关中交通。",
+      "course": "从杜南入蚀中、烧道、将士亡归。",
+      "outcome": "经营后方，后出兵故道；成语不能补事实。",
+      "evidence": "留侯世家与本纪，地方宣传非古道精确路线证据。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "为何刘邦失去关中王位",
+        "claim": "项羽改封刘邦王巴蜀汉中、都南郑",
+        "disposition": "verified",
+        "reason": "二本纪分封记载。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第22段",
+            "quote": "項王使人致命懷王。懷王曰：「如約。」乃尊懷王為義帝。項王欲自王，先王諸將相。謂曰：「天下初發難時，假立諸侯後以",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "項王使人致命懷王。懷王曰：「如約。」乃尊"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第27段",
+            "quote": "正月，項羽自立為西楚霸王，王梁、楚地九郡，都彭城。負約，更立沛公為漢王，王巴、蜀、漢中，都南鄭。三分關中，立秦",
+            "chapterId": "chapter-gaozu",
+            "anchor": "正月，項羽自立為西楚霸王，王梁、楚地九郡"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "汉中有哪些地理条件",
+        "claim": "从杜南入蚀中；到南郑后诸将士卒多亡归",
+        "disposition": "verified",
+        "reason": "高祖本纪记古地名和逃亡。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第28段",
+            "quote": "四月，兵罷戲下，諸侯各就國。漢王之國，項王使卒三萬人從，楚與諸侯之慕從者數萬人，從杜南入蝕中。去輒燒絕棧道，以",
+            "chapterId": "chapter-gaozu",
+            "anchor": "四月，兵罷戲下，諸侯各就國。漢王之國，項"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "烧绝栈道意图是什么",
+        "claim": "张良建议烧道示无归心；明修栈道细节属于后世流传",
+        "disposition": "disputed",
+        "reason": "留侯世家记烧道而本纪故道出兵，汉台区政府地方文化宣传沿用成语非独立证据。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷055",
+            "title": "《史记·留侯世家》",
+            "locator": "卷55，内置原文第11段",
+            "quote": "漢元年正月，沛公為漢王，王巴蜀。漢王賜良金百鎰，珠二斗，良具以獻項伯。漢王亦因令良厚遺項伯，使請漢中地。項王乃",
+            "chapterId": "chapter-liuhou",
+            "anchor": "漢元年正月，沛公為漢王，王巴蜀。漢王賜良"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷055",
+            "title": "《史记·留侯世家》",
+            "locator": "卷55，内置原文第12段",
+            "quote": "良至韓，韓王成以良從漢王故，項王不遣成之國，從與俱東。良說項王曰：「漢王燒絕棧道，無還心矣。」乃以齊王田榮反，",
+            "chapterId": "chapter-liuhou",
+            "anchor": "良至韓，韓王成以良從漢王故，項王不遣成之"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第30段",
+            "quote": "八月，漢王用韓信之計，從故道還，襲雍王章邯。邯迎擊漢陳倉，雍兵敗，還走；止戰好畤，又復敗，走廢丘。漢王遂定雍地",
+            "chapterId": "chapter-gaozu",
+            "anchor": "八月，漢王用韓信之計，從故道還，襲雍王章"
+          },
+          {
+            "url": "https://www.htq.gov.cn/hzshtqzf/zjht/lswh/201004/b3532f0f77b3420a8a772d419a16684c.shtml",
+            "title": "汉台区政府：巍巍汉家发祥地--汉中古汉台",
+            "locator": "地方文化说明第7行"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "汉中怎样转化成战略基地",
+        "claim": "萧何追韩信及后方供给与汉军经营有关",
+        "disposition": "verified",
+        "reason": "淮阴侯和萧相国传详明。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷092",
+            "title": "《史记·淮阴侯列传》",
+            "locator": "卷92，内置原文第5段",
+            "quote": "信數與蕭何語，何奇之。至南鄭，諸將行道亡者數十人，信度何等已數言上，上不我用，即亡。何聞信亡，不及以聞，自追之",
+            "chapterId": "shiji-092",
+            "anchor": "信數與蕭何語，何奇之。至南鄭，諸將行道亡"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷053",
+            "title": "《史记·萧相国世家》",
+            "locator": "卷53，内置原文第6段",
+            "quote": "漢王引兵東定三秦，何以丞相留收巴蜀，填撫諭告，使給軍食。漢二年，漢王與諸侯擊楚，何守關中，侍太子，治櫟陽。為法",
+            "chapterId": "shiji-053",
+            "anchor": "漢王引兵東定三秦，何以丞相留收巴蜀，填撫"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "disposition": "verified",
+        "reason": "项羽改封刘邦王巴蜀汉中、都南郑",
+        "locator": "卷7，内置原文第22段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷008",
+        "disposition": "verified",
+        "reason": "项羽改封刘邦王巴蜀汉中、都南郑；从杜南入蚀中；到南郑后诸将士卒多亡归；张良建议烧道示无归心；明修栈道细节属于后世流传",
+        "locator": "卷8，内置原文第27段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷016",
+        "disposition": "insufficient",
+        "reason": "月表序未定位赴汉中具体日期。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷053",
+        "disposition": "verified",
+        "reason": "萧何追韩信及后方供给与汉军经营有关",
+        "locator": "卷53，内置原文第6段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷055",
+        "disposition": "disputed",
+        "reason": "张良建议烧道示无归心；明修栈道细节属于后世流传",
+        "locator": "卷55，内置原文第11段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷092",
+        "disposition": "verified",
+        "reason": "萧何追韩信及后方供给与汉军经营有关",
+        "locator": "卷92，内置原文第5段"
+      },
+      {
+        "url": "https://www.htq.gov.cn/hzshtqzf/zjht/lswh/201004/b3532f0f77b3420a8a772d419a16684c.shtml",
+        "disposition": "disputed",
+        "reason": "张良建议烧道示无归心；明修栈道细节属于后世流传",
+        "locator": "地方文化说明第7行"
+      }
+    ]
+  },
+  {
+    "eventId": "event-hanxin-appointed",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "约汉元年赴汉中后、出陈仓前；不定月夜。",
+      "people": "韩信、萧何、夏侯婴、刘邦。",
+      "background": "南郑将士逃亡与未获任用。",
+      "course": "归汉、追赶、正式拜将。",
+      "outcome": "随后参与还定三秦，非一人决定。",
+      "evidence": "淮阴侯列传与萧相国世家。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "韩信从楚军到汉军",
+        "claim": "韩信随项梁项羽后归汉，夏侯婴识而荐",
+        "disposition": "verified",
+        "reason": "淮阴侯列传叙归属。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷092",
+            "title": "《史记·淮阴侯列传》",
+            "locator": "卷92，内置原文第4段",
+            "quote": "及項梁渡淮，信杖劍從之，居戲下，無所知名。項梁敗，又屬項羽，羽以爲郎中。數以策干項羽，羽不用。漢王之入蜀，信亡",
+            "chapterId": "shiji-092",
+            "anchor": "及項梁渡淮，信杖劍從之，居戲下，無所知名"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "为什么南郑出现逃亡",
+        "claim": "韩信南郑出走，萧何追赶",
+        "disposition": "verified",
+        "reason": "淮阴侯列传直述，萧何世家记荐信。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷092",
+            "title": "《史记·淮阴侯列传》",
+            "locator": "卷92，内置原文第5段",
+            "quote": "信數與蕭何語，何奇之。至南鄭，諸將行道亡者數十人，信度何等已數言上，上不我用，即亡。何聞信亡，不及以聞，自追之",
+            "chapterId": "shiji-092",
+            "anchor": "信數與蕭何語，何奇之。至南鄭，諸將行道亡"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷053",
+            "title": "《史记·萧相国世家》",
+            "locator": "卷53，内置原文第5段",
+            "quote": "及高祖起為沛公，何常為丞督事。沛公至咸陽，諸將皆爭走金帛財物之府分之，何獨先入收秦丞相御史律令圖書藏之。沛公為",
+            "chapterId": "shiji-053",
+            "anchor": "及高祖起為沛公，何常為丞督事。沛公至咸陽"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "为什么要正式拜将",
+        "claim": "萧何建议正式拜将，刘邦任韩信并问策",
+        "disposition": "verified",
+        "reason": "淮阴侯传两段可证。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷092",
+            "title": "《史记·淮阴侯列传》",
+            "locator": "卷92，内置原文第5段",
+            "quote": "信數與蕭何語，何奇之。至南鄭，諸將行道亡者數十人，信度何等已數言上，上不我用，即亡。何聞信亡，不及以聞，自追之",
+            "chapterId": "shiji-092",
+            "anchor": "信數與蕭何語，何奇之。至南鄭，諸將行道亡"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷092",
+            "title": "《史记·淮阴侯列传》",
+            "locator": "卷92，内置原文第6段",
+            "quote": "信拜禮畢，上坐。王曰：『丞相數言將軍，將軍何以教寡人計策？』信謝，因問王曰：『今東鄉爭權天下，豈非項王邪？』漢",
+            "chapterId": "shiji-092",
+            "anchor": "信拜禮畢，上坐。王曰：『丞相數言將軍，將"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "从拜将到军事执行",
+        "claim": "月夜追赶地点时刻未见原典",
+        "disposition": "insufficient",
+        "reason": "列传只载追赶与归营，不补戏曲细节。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷008",
+        "disposition": "insufficient",
+        "reason": "高祖本纪载汉中与陈仓背景，未独立记追将细节。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷016",
+        "disposition": "insufficient",
+        "reason": "月表序无追将具体日期。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷053",
+        "disposition": "verified",
+        "reason": "韩信南郑出走，萧何追赶",
+        "locator": "卷53，内置原文第5段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷092",
+        "disposition": "verified",
+        "reason": "韩信随项梁项羽后归汉，夏侯婴识而荐；韩信南郑出走，萧何追赶；萧何建议正式拜将，刘邦任韩信并问策",
+        "locator": "卷92，内置原文第4段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sanqin",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "汉元年八月出兵，二年六月废丘降。",
+      "people": "章邯司马欣董翳、韩信、萧何。",
+      "background": "三王阻隔汉中王国。",
+      "course": "故道出兵，陈仓、废丘阶段分开。",
+      "outcome": "萧何守关中供军。",
+      "evidence": "本纪与曹参、樊哙、萧何列传；地方成语非路线实证。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "三秦是怎样形成的",
+        "claim": "项羽封章邯、司马欣、董翳为雍塞翟王",
+        "disposition": "verified",
+        "reason": "本纪列都邑。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第22段",
+            "quote": "項王使人致命懷王。懷王曰：「如約。」乃尊懷王為義帝。項王欲自王，先王諸將相。謂曰：「天下初發難時，假立諸侯後以",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "項王使人致命懷王。懷王曰：「如約。」乃尊"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第27段",
+            "quote": "正月，項羽自立為西楚霸王，王梁、楚地九郡，都彭城。負約，更立沛公為漢王，王巴、蜀、漢中，都南鄭。三分關中，立秦",
+            "chapterId": "chapter-gaozu",
+            "anchor": "正月，項羽自立為西楚霸王，王梁、楚地九郡"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "从故道出兵怎样改变战局",
+        "claim": "从故道攻章邯，章邯退废丘，汉二年六月才降",
+        "disposition": "verified",
+        "reason": "本纪与淮阴侯、曹相国、樊哙列传分阶段可查。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第30段",
+            "quote": "八月，漢王用韓信之計，從故道還，襲雍王章邯。邯迎擊漢陳倉，雍兵敗，還走；止戰好畤，又復敗，走廢丘。漢王遂定雍地",
+            "chapterId": "chapter-gaozu",
+            "anchor": "八月，漢王用韓信之計，從故道還，襲雍王章"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第31段",
+            "quote": "二年，漢王東略地，塞王欣、翟王翳、河南王申陽皆降。韓王昌不聽，使韓信擊破之。於是置隴西、北地、上郡、渭南、河上",
+            "chapterId": "chapter-gaozu",
+            "anchor": "二年，漢王東略地，塞王欣、翟王翳、河南王"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第37段",
+            "quote": "漢王之敗彭城而西，行使人求家室，家室亦亡，不相得。敗後乃獨得孝惠，六月，立為太子，大赦罪人。令太子守櫟陽，諸侯",
+            "chapterId": "chapter-gaozu",
+            "anchor": "漢王之敗彭城而西，行使人求家室，家室亦亡"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷092",
+            "title": "《史记·淮阴侯列传》",
+            "locator": "卷92，内置原文第7段",
+            "quote": "八月，漢王舉兵東出陳倉，定三秦。漢二年，出關，收魏、河南，韓、殷王皆降。合齊、趙共擊楚。四月，至彭城，漢兵敗散",
+            "chapterId": "shiji-092",
+            "anchor": "八月，漢王舉兵東出陳倉，定三秦。漢二年，"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷054",
+            "title": "《史记·曹相国世家》",
+            "locator": "卷54，内置原文第4段",
+            "quote": "項羽至，以沛公為漢王。漢王封參為建成侯。從至漢中，遷為將軍。從還定三秦，初攻下辯、故道、雍、斄。擊章平軍於好畤",
+            "chapterId": "shiji-054",
+            "anchor": "項羽至，以沛公為漢王。漢王封參為建成侯。"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷095",
+            "title": "《史记·樊郦滕灌列传》",
+            "locator": "卷95，内置原文第6段",
+            "quote": "還定三秦，別擊西丞白水北，雍輕車騎於雍南，破之。從攻雍、斄城，先登。擊章平軍好畤，攻城，先登陷陣，斬縣令丞各一",
+            "chapterId": "shiji-095",
+            "anchor": "還定三秦，別擊西丞白水北，雍輕車騎於雍南"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "萧何如何把关中变为后方",
+        "claim": "萧何留收巴蜀，后守关中供给军食",
+        "disposition": "verified",
+        "reason": "世家明确记。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷053",
+            "title": "《史记·萧相国世家》",
+            "locator": "卷53，内置原文第6段",
+            "quote": "漢王引兵東定三秦，何以丞相留收巴蜀，填撫諭告，使給軍食。漢二年，漢王與諸侯擊楚，何守關中，侍太子，治櫟陽。為法",
+            "chapterId": "shiji-053",
+            "anchor": "漢王引兵東定三秦，何以丞相留收巴蜀，填撫"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "从三秦到楚汉战争的扩大",
+        "claim": "明修栈道具体说法与史籍记载需要区别",
+        "disposition": "disputed",
+        "reason": "地方政府材料使用成语，但本纪只记故道出兵与陈仓。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第30段",
+            "quote": "八月，漢王用韓信之計，從故道還，襲雍王章邯。邯迎擊漢陳倉，雍兵敗，還走；止戰好畤，又復敗，走廢丘。漢王遂定雍地",
+            "chapterId": "chapter-gaozu",
+            "anchor": "八月，漢王用韓信之計，從故道還，襲雍王章"
+          },
+          {
+            "url": "https://www.baoji.gov.cn/col26/col95/201506/t20150629_10328.html",
+            "title": "宝鸡市政府：宝鸡重要兵事",
+            "locator": "概况第43行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "disposition": "verified",
+        "reason": "项羽封章邯、司马欣、董翳为雍塞翟王",
+        "locator": "卷7，内置原文第22段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷008",
+        "disposition": "verified",
+        "reason": "项羽封章邯、司马欣、董翳为雍塞翟王；从故道攻章邯，章邯退废丘，汉二年六月才降；明修栈道具体说法与史籍记载需要区别",
+        "locator": "卷8，内置原文第27段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷016",
+        "disposition": "insufficient",
+        "reason": "月表序无三秦详细表格。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷053",
+        "disposition": "verified",
+        "reason": "萧何留收巴蜀，后守关中供给军食",
+        "locator": "卷53，内置原文第6段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷054",
+        "disposition": "verified",
+        "reason": "从故道攻章邯，章邯退废丘，汉二年六月才降",
+        "locator": "卷54，内置原文第4段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷092",
+        "disposition": "verified",
+        "reason": "从故道攻章邯，章邯退废丘，汉二年六月才降",
+        "locator": "卷92，内置原文第7段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷095",
+        "disposition": "verified",
+        "reason": "从故道攻章邯，章邯退废丘，汉二年六月才降",
+        "locator": "卷95，内置原文第6段"
+      },
+      {
+        "url": "https://www.baoji.gov.cn/col26/col95/201506/t20150629_10328.html",
+        "disposition": "disputed",
+        "reason": "明修栈道具体说法与史籍记载需要区别",
+        "locator": "概况第43行"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-chu-yidi",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "前206—205阶段，勿定具体日。",
+      "people": "熊心尊义帝，项羽刘邦及诸侯。",
+      "background": "名分与分封权分离。",
+      "course": "迁郴遇害与洛阳发丧。",
+      "outcome": "发丧成为讨楚政治理由。",
+      "evidence": "不同列传所记执行者有不同侧重。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "分封后的义帝地位",
+        "claim": "怀王尊义帝后迁长莎郴县",
+        "disposition": "verified",
+        "reason": "项羽本纪与高祖本纪均记。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第22段",
+            "quote": "項王使人致命懷王。懷王曰：「如約。」乃尊懷王為義帝。項王欲自王，先王諸將相。謂曰：「天下初發難時，假立諸侯後以",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "項王使人致命懷王。懷王曰：「如約。」乃尊"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第23段",
+            "quote": "漢之元年四月，諸侯罷戲下，各就國。項王出之國，使人徙義帝，曰：「古之帝者地方千里，必居上游。」乃使使徙義帝長沙",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "漢之元年四月，諸侯罷戲下，各就國。項王出"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第29段",
+            "quote": "項羽出關，使人徙義帝。曰：「古之帝者地方千里，必居上游。」乃使使徙義帝長沙郴縣，趣義帝行，群臣稍倍叛之，乃陰令",
+            "chapterId": "chapter-gaozu",
+            "anchor": "項羽出關，使人徙義帝。曰：「古之帝者地方"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "义帝遇害与名分变化",
+        "claim": "义帝遇害；本纪为衡山临江王，黥布传则另记九江王",
+        "disposition": "disputed",
+        "reason": "史书执行者记述不同，保留差异。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第23段",
+            "quote": "漢之元年四月，諸侯罷戲下，各就國。項王出之國，使人徙義帝，曰：「古之帝者地方千里，必居上游。」乃使使徙義帝長沙",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "漢之元年四月，諸侯罷戲下，各就國。項王出"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第29段",
+            "quote": "項羽出關，使人徙義帝。曰：「古之帝者地方千里，必居上游。」乃使使徙義帝長沙郴縣，趣義帝行，群臣稍倍叛之，乃陰令",
+            "chapterId": "chapter-gaozu",
+            "anchor": "項羽出關，使人徙義帝。曰：「古之帝者地方"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷091",
+            "title": "《史记·黥布列传》",
+            "locator": "卷91，内置原文第6段",
+            "quote": "漢元年四月，諸侯皆罷戲下，各就國。項氏立懷王為義帝，徙都長沙，乃陰令九江王布等行擊之。其八月，布使將擊義帝，追",
+            "chapterId": "shiji-091",
+            "anchor": "漢元年四月，諸侯皆罷戲下，各就國。項氏立"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "刘邦的政治主张",
+        "claim": "刘邦洛阳闻义帝死，发丧告诸侯",
+        "disposition": "verified",
+        "reason": "高祖本纪汉二年三月。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第34段",
+            "quote": "三月，漢王從臨晉渡，魏王豹將兵從。下河內，虜殷王，置河內郡。南渡平陰津，至雒陽。新城三老董公遮說漢王以義帝死故",
+            "chapterId": "chapter-gaozu",
+            "anchor": "三月，漢王從臨晉渡，魏王豹將兵從。下河內"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "disposition": "verified",
+        "reason": "怀王尊义帝后迁长莎郴县；义帝遇害；本纪为衡山临江王，黥布传则另记九江王",
+        "locator": "卷7，内置原文第22段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷008",
+        "disposition": "verified",
+        "reason": "怀王尊义帝后迁长莎郴县；义帝遇害；本纪为衡山临江王，黥布传则另记九江王；刘邦洛阳闻义帝死，发丧告诸侯",
+        "locator": "卷8，内置原文第29段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-pengcheng",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "汉二年四月即传统前205年。",
+      "people": "项刘、太公吕后、夏侯婴、萧何。",
+      "background": "田荣反楚、项羽在齐。",
+      "course": "入彭城、楚军回师、汉军退。",
+      "outcome": "荥阳重整，诸侯改附。",
+      "evidence": "本纪与诸人列传，传统兵数非精确统计。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "秦地优势怎样转为东进机会",
+        "claim": "义帝发丧、项羽击齐后汉东进",
+        "disposition": "verified",
+        "reason": "高祖本纪发丧与田氏活动。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第34段",
+            "quote": "三月，漢王從臨晉渡，魏王豹將兵從。下河內，虜殷王，置河內郡。南渡平陰津，至雒陽。新城三老董公遮說漢王以義帝死故",
+            "chapterId": "chapter-gaozu",
+            "anchor": "三月，漢王從臨晉渡，魏王豹將兵從。下河內"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第35段",
+            "quote": "是時項王北擊齊，田榮與戰城陽。田榮敗，走平原，平原民殺之。齊皆降楚。楚因焚燒其城郭，系虜其子女。齊人叛之。田榮",
+            "chapterId": "chapter-gaozu",
+            "anchor": "是時項王北擊齊，田榮與戰城陽。田榮敗，走"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷094",
+            "title": "《史记·田儋列传》",
+            "locator": "卷94，内置原文第9段",
+            "quote": "項王聞之，大怒，乃北伐齊。齊王田榮兵敗，走平原，平原人殺榮。項王遂燒夷齊城郭，所過者盡屠之。齊人相聚畔之。榮弟",
+            "chapterId": "shiji-094",
+            "anchor": "項王聞之，大怒，乃北伐齊。齊王田榮兵敗，"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "为何汉军能够进入彭城",
+        "claim": "汉二年四月入彭城，楚军回师使汉军败",
+        "disposition": "verified",
+        "reason": "两本纪互证。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第26段",
+            "quote": "春，漢王部五諸侯兵，凡五十六萬人，東伐楚。項王聞之，即令諸將擊齊，而自以精兵三萬人南從魯出胡陵。四月，漢皆已入",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "春，漢王部五諸侯兵，凡五十六萬人，東伐楚"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第35段",
+            "quote": "是時項王北擊齊，田榮與戰城陽。田榮敗，走平原，平原民殺之。齊皆降楚。楚因焚燒其城郭，系虜其子女。齊人叛之。田榮",
+            "chapterId": "chapter-gaozu",
+            "anchor": "是時項王北擊齊，田榮與戰城陽。田榮敗，走"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "汉军溃败后刘邦处境如何",
+        "claim": "太公吕后为楚所得，夏侯婴护送子女；魏豹等联盟动荡",
+        "disposition": "verified",
+        "reason": "高祖本纪、夏侯婴与魏豹传。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第35段",
+            "quote": "是時項王北擊齊，田榮與戰城陽。田榮敗，走平原，平原民殺之。齊皆降楚。楚因焚燒其城郭，系虜其子女。齊人叛之。田榮",
+            "chapterId": "chapter-gaozu",
+            "anchor": "是時項王北擊齊，田榮與戰城陽。田榮敗，走"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷095",
+            "title": "《史记·樊郦滕灌列传》",
+            "locator": "卷95，内置原文第21段",
+            "quote": "還定三秦，從擊項籍。至彭城，項羽大破漢軍。漢王敗，不利，馳去。見孝惠、魯元，載之。漢王急，馬罷，虜在後，常蹶兩",
+            "chapterId": "shiji-095",
+            "anchor": "還定三秦，從擊項籍。至彭城，項羽大破漢軍"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷090",
+            "title": "《史记·魏豹彭越列传》",
+            "locator": "卷90，内置原文第5段",
+            "quote": "漢王還定三秦，渡臨晉，魏王豹以國屬焉，遂從擊楚於彭城。漢敗，還至滎陽，豹請歸視親病，至國，即絕河津畔漢。漢王聞",
+            "chapterId": "shiji-090",
+            "anchor": "漢王還定三秦，渡臨晉，魏王豹以國屬焉，遂"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "怎样从失败中重建力量",
+        "claim": "汉军至荥阳重集，萧何供军",
+        "disposition": "verified",
+        "reason": "项羽本纪、萧相国世家、淮阴侯传。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第27段",
+            "quote": "是時呂后兄周呂侯為漢將兵居下邑，漢王閒往從之，稍稍收其士卒。至滎陽，諸敗軍皆會，蕭何亦發關中老弱未傅悉詣滎陽，",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "是時呂后兄周呂侯為漢將兵居下邑，漢王閒往"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷053",
+            "title": "《史记·萧相国世家》",
+            "locator": "卷53，内置原文第6段",
+            "quote": "漢王引兵東定三秦，何以丞相留收巴蜀，填撫諭告，使給軍食。漢二年，漢王與諸侯擊楚，何守關中，侍太子，治櫟陽。為法",
+            "chapterId": "shiji-053",
+            "anchor": "漢王引兵東定三秦，何以丞相留收巴蜀，填撫"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷092",
+            "title": "《史记·淮阴侯列传》",
+            "locator": "卷92，内置原文第7段",
+            "quote": "八月，漢王舉兵東出陳倉，定三秦。漢二年，出關，收魏、河南，韓、殷王皆降。合齊、趙共擊楚。四月，至彭城，漢兵敗散",
+            "chapterId": "shiji-092",
+            "anchor": "八月，漢王舉兵東出陳倉，定三秦。漢二年，"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "disposition": "verified",
+        "reason": "汉二年四月入彭城，楚军回师使汉军败；汉军至荥阳重集，萧何供军",
+        "locator": "卷7，内置原文第26段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷008",
+        "disposition": "verified",
+        "reason": "义帝发丧、项羽击齐后汉东进；汉二年四月入彭城，楚军回师使汉军败；太公吕后为楚所得，夏侯婴护送子女；魏豹等联盟动荡",
+        "locator": "卷8，内置原文第34段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷016",
+        "disposition": "insufficient",
+        "reason": "内置月表序无彭城详细月序。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷055",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“彭城之战，汉军由胜转败”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷056",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“彭城之战，汉军由胜转败”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷090",
+        "disposition": "verified",
+        "reason": "太公吕后为楚所得，夏侯婴护送子女；魏豹等联盟动荡",
+        "locator": "卷90，内置原文第5段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷091",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“彭城之战，汉军由胜转败”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷092",
+        "disposition": "verified",
+        "reason": "汉军至荥阳重集，萧何供军",
+        "locator": "卷92，内置原文第7段"
+      }
+    ]
+  }
+]

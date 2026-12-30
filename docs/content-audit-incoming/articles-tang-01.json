@@ -1,0 +1,996 @@
+[
+  {
+    "eventId": "event-sui-start",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "577年北周灭齐至581年代周，禅代与统一不同",
+      "people": "宣帝、静帝、杨坚、尉迟迥等",
+      "background": "北周末继承及地方势力",
+      "course": "580年诸地起兵，韦孝宽等平定",
+      "outcome": "581隋建立，589灭陈另述",
+      "evidence": "周书、通鉴与隋书本纪互证，废立动机不作定论"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "杨坚为什么能进入最高权力中心",
+        "claim": "580年周末杨坚掌辅政，刘昉等参与",
+        "disposition": "verified",
+        "reason": "通鉴明确记刘昉处理汉王与静帝继承，杨坚承顾命；隋书九月授大丞相。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/資治通鑑/卷174",
+            "title": "资治通鉴卷174",
+            "locator": "卷174周宣帝崩后刘昉及杨坚段"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷01",
+            "title": "隋书卷1",
+            "locator": "周末九月诏授大丞相"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "哪些地方将领发动反对行动",
+        "claim": "尉迟迥、司马消难、王谦反对杨坚，韦孝宽战胜尉迟迥",
+        "disposition": "verified",
+        "reason": "北周静帝纪七八月记录三方起兵及邺城失败；不采纳夸大的兵数。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/周書/卷08",
+            "title": "周书卷8",
+            "locator": "静帝大象二年秋七月、八月庚午"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/周書/卷21",
+            "title": "周书卷21",
+            "locator": "尉迟迥传：史臣论起兵"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "581年禅代怎样完成",
+        "claim": "581年二月杨坚受禅建隋",
+        "disposition": "verified",
+        "reason": "既有核证定位开皇元年二月甲子，隋书本纪可读；静帝死因及时间另核。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷01",
+            "title": "隋书卷1",
+            "locator": "开皇元年二月甲子"
+          }
+        ]
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "新朝为什么等待数年才渡江",
+        "claim": "隋任命南边将领准备攻陈",
+        "disposition": "verified",
+        "reason": "通鉴卷175记贺若弼镇广陵、韩擒虎镇庐江及高颎推荐。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/資治通鑑/卷175",
+            "title": "资治通鉴卷175",
+            "locator": "隋初三月设置南方经略将领"
+          }
+        ]
+      },
+      {
+        "id": "ts-5",
+        "sectionTitle": "建隋与灭陈为什么是两个节点",
+        "claim": "北方代周与八年后灭陈不是同一节点",
+        "disposition": "verified",
+        "reason": "开皇元年受禅与开皇九年灭陈为不同本纪条目。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷01",
+            "title": "隋书卷1",
+            "locator": "开皇元年二月甲子"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷02",
+            "title": "隋书卷2",
+            "locator": "开皇八、九年伐陈"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷06",
+        "disposition": "insufficient",
+        "reason": "已查阅页面可访问部分，未定位到对应具体结论的文本/档案；待补足与《杨坚代周建隋》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷07",
+        "disposition": "insufficient",
+        "reason": "已查阅页面可访问部分，未定位到对应具体结论的文本/档案；待补足与《杨坚代周建隋》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷08",
+        "disposition": "verified",
+        "reason": "尉迟迥、司马消难、王谦反对杨坚，韦孝宽战胜尉迟迥",
+        "locator": "静帝大象二年秋七月、八月庚午"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷21",
+        "disposition": "verified",
+        "reason": "尉迟迥、司马消难、王谦反对杨坚，韦孝宽战胜尉迟迥",
+        "locator": "尉迟迥传：史臣论起兵"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷1",
+        "disposition": "insufficient",
+        "reason": "单数卷1链接实测打开失败，应使用卷01本文已有另列链接。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷2",
+        "disposition": "insufficient",
+        "reason": "单数卷2链接实测打开失败；对应南征条文可另用卷02。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷174",
+        "disposition": "verified",
+        "reason": "580年周末杨坚掌辅政，刘昉等参与",
+        "locator": "卷174周宣帝崩后刘昉及杨坚段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷175",
+        "disposition": "verified",
+        "reason": "隋任命南边将领准备攻陈",
+        "locator": "隋初三月设置南方经略将领"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷01",
+        "disposition": "verified",
+        "reason": "580年周末杨坚掌辅政，刘昉等参与；581年二月杨坚受禅建隋；北方代周与八年后灭陈不是同一节点",
+        "locator": "周末九月诏授大丞相"
+      }
+    ]
+  },
+  {
+    "eventId": "event-daxing",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "开皇二年建新都、三年迁入",
+      "people": "隋文帝、高颎等",
+      "background": "前都设施及水运解释待城址研究",
+      "course": "下令新都、命名、入驻",
+      "outcome": "唐承袭及扩建需按时代区分",
+      "evidence": "《隋书》可证行政时间；西安方志页本轮不可读"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "为什么必须另建都城",
+        "claim": "隋初新建都城的供水和行政背景",
+        "disposition": "insufficient",
+        "reason": "本纪能确认造新都及迁入，不能单凭诏令证明旧城供水实际不足。需城市考古与水利资料。",
+        "sources": []
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "新址怎样选定",
+        "claim": "高颎等奉命建新都",
+        "disposition": "verified",
+        "reason": "隋书开皇二年记高颎、刘龙等创立新都；宇文恺设计细节需列传、建筑研究进一步核。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷01",
+            "title": "隋书卷1",
+            "locator": "高祖纪开皇二年命有司造新都"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "宫城和皇城如何分工",
+        "claim": "宫城、皇城与朱雀大街关系",
+        "disposition": "insufficient",
+        "reason": "该链接目前不能定位考古布局，不能以唐后期遗址反推隋初全部结构。",
+        "sources": []
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "从开工到迁都",
+        "claim": "开皇二年十二月名大兴，三年春迁入",
+        "disposition": "verified",
+        "reason": "本纪列大兴命名及丙辰入新都两条。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷01",
+            "title": "隋书卷1",
+            "locator": "开皇二年十二月丙子、三年春入新都"
+          }
+        ]
+      },
+      {
+        "id": "ts-5",
+        "sectionTitle": "为什么唐长安沿用隋都",
+        "claim": "唐继承大兴基本格局",
+        "disposition": "insufficient",
+        "reason": "本文另一方志链接返回错误，暂缺对照隋唐两阶段城址材料。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷01",
+        "disposition": "verified",
+        "reason": "高颎等奉命建新都；开皇二年十二月名大兴，三年春迁入",
+        "locator": "高祖纪开皇二年命有司造新都"
+      },
+      {
+        "url": "https://xadfz.xa.gov.cn/xadq/rwxa/1960625284585664514.html",
+        "disposition": "insufficient",
+        "reason": "实际打开返回错误，无法读取；待补足与《营建大兴城》的具体对应，不能覆盖全文。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-kaihuang-law",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "583年复修律；581先制定",
+      "people": "文帝、高颎、苏威等",
+      "background": "继承南北朝律令且删订",
+      "course": "五刑、名例与法典结构",
+      "outcome": "唐律继承调整，不能等同隋原文",
+      "evidence": "史志及官方廉史介绍，具体适用实践另考"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "十二篇与五百条",
+        "claim": "开皇律500条并为唐律基础",
+        "disposition": "verified",
+        "reason": "廉史资料明确500条与继承关系；隋书刑法志原文此轮已读到南朝法制及大业律，开皇十二篇细节须进一步定位。",
+        "sources": [
+          {
+            "url": "https://www.dcqjw.gov.cn/ljcq/lsbl/201702/t20170221_477831.html",
+            "title": "东城廉史博览·开皇律",
+            "locator": "《开皇律》条目正文"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "五刑与十恶",
+        "claim": "开皇律五刑及十恶、议请减",
+        "disposition": "insufficient",
+        "reason": "本轮已定位大业律五百条、十八篇，不可误作为开皇律。需要另核开皇年间的刑法志条文。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷25",
+            "title": "隋书卷25",
+            "locator": "刑法志：大业三年新律"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "成文法如何落实",
+        "claim": "法典不等于全部司法实际",
+        "disposition": "insufficient",
+        "reason": "需具体法外用刑案例与律文对读；现有简介只证明法典与惩贪条款。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷25",
+        "disposition": "insufficient",
+        "reason": "已查阅页面可访问部分，未定位到对应具体结论的文本/档案；待补足与《修订《开皇律》》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://www.dcqjw.gov.cn/ljcq/lsbl/201702/t20170221_477831.html",
+        "disposition": "verified",
+        "reason": "开皇律500条并为唐律基础",
+        "locator": "《开皇律》条目正文"
+      }
+    ]
+  },
+  {
+    "eventId": "event-register",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "585年户籍整顿，后续计帐增加",
+      "people": "隋文帝、高颎",
+      "background": "逃避徭役与依附人口",
+      "course": "貌阅、析籍、定户等",
+      "outcome": "登记人口增加不等于人口自然增加",
+      "evidence": "《隋书·食货志》及福建统计部门历史介绍"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "大索貌阅怎样核验人口",
+        "claim": "隋令大索貌阅，析籍并查虚报年龄",
+        "disposition": "verified",
+        "reason": "食货志记假老假小、开相纠、分户并记新附人口。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷24",
+            "title": "隋书卷24",
+            "locator": "食货志：高祖令州县大索貌阅段"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "为什么有人隐瞒户口",
+        "claim": "逃避租赋、豪强依附人口与国家征收",
+        "disposition": "verified",
+        "reason": "福建省统计局历史介绍直接讨论豪强据有土地人口与国家统计政策；食货志记避役。",
+        "sources": [
+          {
+            "url": "https://tjj.fj.gov.cn/ztzl/tjzs/tjls/201210/t20121024_44256.htm",
+            "title": "福建省统计局·统计历史",
+            "locator": "隋朝统计历史段"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷24",
+            "title": "隋书卷24",
+            "locator": "食货志貌阅前因"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "输籍定样改变了什么",
+        "claim": "输籍定样评定户等与赋役基准",
+        "disposition": "insufficient",
+        "reason": "已定位貌阅与析籍；尚未读取高颎输籍针对户资与差等的具体条段。",
+        "sources": []
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "户口数字应怎样理解",
+        "claim": "新增户口反映登记变化，非自然增长",
+        "disposition": "verified",
+        "reason": "食货志把计帐进丁与新附人口分别记载，统计口径需区分。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷24",
+            "title": "隋书卷24",
+            "locator": "貌阅后计帐进丁及新附口数"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷24",
+        "disposition": "verified",
+        "reason": "隋令大索貌阅，析籍并查虚报年龄；逃避租赋、豪强依附人口与国家征收；新增户口反映登记变化，非自然增长",
+        "locator": "食货志：高祖令州县大索貌阅段"
+      },
+      {
+        "url": "https://tjj.fj.gov.cn/ztzl/tjzs/tjls/201210/t20121024_44256.htm",
+        "disposition": "verified",
+        "reason": "逃避租赋、豪强依附人口与国家征收",
+        "locator": "隋朝统计历史段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-granary",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "开皇五年585倡仓；十五年调整",
+      "people": "长孙平、隋文帝",
+      "background": "面对季节性歉收",
+      "course": "乡社出粮、社司存管、饥荒赈给",
+      "outcome": "隋唐后沿用，后期管理调整",
+      "evidence": "食货志与社科研究有明确原文对应"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "长孙平怎样提出办法",
+        "claim": "585年长孙平奏请建立义仓",
+        "disposition": "verified",
+        "reason": "社科研究援引《隋书·食货志》开皇五年条，指出从北齐已有先例，隋正式设立。",
+        "sources": [
+          {
+            "url": "https://www.nopss.gov.cn/n1/2023/0215/c219544-32624190.html",
+            "title": "全国哲学社会科学工作办公室·义仓历史演变",
+            "locator": "义仓的历史溯源段"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "义仓粮食从哪里来",
+        "claim": "百姓军人依社出粮，歉收时分发",
+        "disposition": "verified",
+        "reason": "食货志明确收获后按所得出粟麦，社司执帐、灾时赈济。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷24",
+            "title": "隋书卷24",
+            "locator": "食货志立义仓段"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "义仓与官仓各自用途",
+        "claim": "开皇十五年部分北境义仓改纳本州",
+        "disposition": "verified",
+        "reason": "原文明确人间存储损耗、北方地区所储改纳本州；不能扩大为所有地区立即全面官营。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷24",
+            "title": "隋书卷24",
+            "locator": "开皇十五年二月诏北境诸州义仓"
+          }
+        ]
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "隋唐之间的制度传承",
+        "claim": "唐宋沿用发展",
+        "disposition": "verified",
+        "reason": "社科研究追溯唐宋义仓制度并比较元明清。",
+        "sources": [
+          {
+            "url": "https://www.nopss.gov.cn/n1/2023/0215/c219544-32624190.html",
+            "title": "义仓历史演变",
+            "locator": "义仓的历史溯源段"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷24",
+        "disposition": "verified",
+        "reason": "百姓军人依社出粮，歉收时分发；开皇十五年部分北境义仓改纳本州",
+        "locator": "食货志立义仓段"
+      },
+      {
+        "url": "https://www.nopss.gov.cn/n1/2023/0215/c219544-32624190.html",
+        "disposition": "verified",
+        "reason": "585年长孙平奏请建立义仓；唐宋沿用发展",
+        "locator": "义仓的历史溯源段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sui-unification",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "588出师、589建康失守；后续590地方治理",
+      "people": "杨广、贺若弼、韩擒虎、陈叔宝",
+      "background": "陈朝长期据江南，隋南方准备",
+      "course": "多路过江、建康城外决战",
+      "outcome": "陈亡后地方招抚及治理",
+      "evidence": "隋书、陈书和通鉴互证；岭南具体过程需再查"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "陈朝为什么仍能在江南立足",
+        "claim": "582年陈叔宝继位",
+        "disposition": "verified",
+        "reason": "陈书后主纪太建十四年高宗死、太子即位。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/陳書/卷6",
+            "title": "陈书卷6",
+            "locator": "后主纪太建十四年正月甲寅、丁巳"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "隋为何能同时从上中下游进攻",
+        "claim": "隋开皇八年发伐陈诏，次年攻克建康",
+        "disposition": "verified",
+        "reason": "隋书卷02有陈书征伐诏及既有核证，注意诏书贬陈辞是行动者立场，不能作客观全貌。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷02",
+            "title": "隋书卷2",
+            "locator": "开皇八年冬至九年春正月"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "贺若弼和韩擒虎从哪里渡江",
+        "claim": "贺若弼从广陵、韩擒虎自采石渡江",
+        "disposition": "verified",
+        "reason": "通鉴卷177见两路并进；韩擒虎传记采石、姑熟和新林。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/資治通鑑/卷177",
+            "title": "资治通鉴卷177",
+            "locator": "隋开皇九年正月进军建康"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷52",
+            "title": "隋书卷52",
+            "locator": "韩擒虎传开皇伐陈"
+          }
+        ]
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "建康城外如何决出胜负",
+        "claim": "陈朝萧摩诃、鲁广达、任忠参与军政",
+        "disposition": "verified",
+        "reason": "通鉴卷177明确各路屯兵位置、任忠从吴兴入赴。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/資治通鑑/卷177",
+            "title": "资治通鉴卷177",
+            "locator": "开皇九年正月己卯陈方军队部署"
+          }
+        ]
+      },
+      {
+        "id": "ts-5",
+        "sectionTitle": "为什么建康陷落之后仍要接管各地",
+        "claim": "地方接管持续，冼夫人及江南起事需另查",
+        "disposition": "insufficient",
+        "reason": "隋书卷80目前检到公主传，未定位冼氏本传；需重新确认对应篇卷，不能直接据此证明。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷1",
+        "disposition": "insufficient",
+        "reason": "原单数卷1链接打开错误，非本轮可读证据。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷2",
+        "disposition": "insufficient",
+        "reason": "原单数卷2链接打开错误，应用卷02已核证链接。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷52",
+        "disposition": "verified",
+        "reason": "贺若弼从广陵、韩擒虎自采石渡江",
+        "locator": "韩擒虎传开皇伐陈"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷80",
+        "disposition": "insufficient",
+        "reason": "卷80实际页面读到隋公主传，冼夫人及岭南接管具体记载未定位。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/陳書/卷5",
+        "disposition": "insufficient",
+        "reason": "已查阅页面可访问部分，未定位到对应具体结论的文本/档案；待补足与《隋灭陈，南北统一》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/陳書/卷6",
+        "disposition": "verified",
+        "reason": "582年陈叔宝继位",
+        "locator": "后主纪太建十四年正月甲寅、丁巳"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷177",
+        "disposition": "verified",
+        "reason": "贺若弼从广陵、韩擒虎自采石渡江；陈朝萧摩诃、鲁广达、任忠参与军政",
+        "locator": "隋开皇九年正月进军建康"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷178",
+        "disposition": "insufficient",
+        "reason": "已查阅页面可访问部分，未定位到对应具体结论的文本/档案；待补足与《隋灭陈，南北统一》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷02",
+        "disposition": "verified",
+        "reason": "隋开皇八年发伐陈诏，次年攻克建康",
+        "locator": "开皇八年冬至九年春正月"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-zhaozhou",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "595—618宽纪年，石家庄文旅记598—618",
+      "people": "李春；张嘉贞铭文后出",
+      "background": "赵州跨洨河地方交通",
+      "course": "单孔敞肩石拱",
+      "outcome": "经历多代维修、国保",
+      "evidence": "文旅部门现存桥体说明；铭及另一纪年尚待原文"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "匠师的名字",
+        "claim": "文旅部门将赵州桥设计归于李春",
+        "disposition": "verified",
+        "reason": "石家庄市文旅说明给出李春与隋代年代；《石桥铭并序》正文尚未取得，不能独立核其记述。",
+        "sources": [
+          {
+            "url": "https://wglj.sjz.gov.cn/columns/4bccb071-c987-46a8-9718-77801cb4eb16/202405/29/960f3812-2763-408a-ac8f-17213a09bb9a.html",
+            "title": "石家庄文旅·千年古迹焕发新生机",
+            "locator": "2024年报道：建造年代及设计者"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "敞肩结构",
+        "claim": "单孔敞肩式石拱，有利过水",
+        "disposition": "verified",
+        "reason": "文旅部门说明敞肩结构及排水作用。",
+        "sources": [
+          {
+            "url": "https://wglj.sjz.gov.cn/columns/4bccb071-c987-46a8-9718-77801cb4eb16/202405/29/960f3812-2763-408a-ac8f-17213a09bb9a.html",
+            "title": "千年古迹焕发新生机",
+            "locator": "报道敞肩拱结构段"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "交通与洪水",
+        "claim": "多次修缮，构件保留时代差异",
+        "disposition": "verified",
+        "reason": "报道明确历代多次修缮及栏板望柱不同年代。",
+        "sources": [
+          {
+            "url": "https://wglj.sjz.gov.cn/columns/4bccb071-c987-46a8-9718-77801cb4eb16/202405/29/960f3812-2763-408a-ac8f-17213a09bb9a.html",
+            "title": "千年古迹焕发新生机",
+            "locator": "桥梁使用、修缮及构件段"
+          }
+        ]
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "年代为什么有差异",
+        "claim": "595—605与598—618两种纪年",
+        "disposition": "disputed",
+        "reason": "第二个官方来源明确598—618；第一个县情页面已读但未定位595—605。宽纪年保留，待第一出处对应。",
+        "sources": [
+          {
+            "url": "https://wglj.sjz.gov.cn/columns/4bccb071-c987-46a8-9718-77801cb4eb16/202405/29/960f3812-2763-408a-ac8f-17213a09bb9a.html",
+            "title": "千年古迹焕发新生机",
+            "locator": "建于隋开皇十八年至大业年间"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://www.zhaoxian.gov.cn/columns/ecc643f3-ad3e-4ec8-95d7-6ae86cbea99b/202601/20/f9a57278-fbab-4c5e-9533-f501899325a5.html",
+        "disposition": "insufficient",
+        "reason": "县情页面确认赵州桥为国保，搜索595未见桥梁施工年代对应段。"
+      },
+      {
+        "url": "https://wglj.sjz.gov.cn/columns/4bccb071-c987-46a8-9718-77801cb4eb16/202405/29/960f3812-2763-408a-ac8f-17213a09bb9a.html",
+        "disposition": "verified",
+        "reason": "文旅部门将赵州桥设计归于李春；单孔敞肩式石拱，有利过水；多次修缮，构件保留时代差异；595—605与598—618两种纪年",
+        "locator": "2024年报道：建造年代及设计者"
+      }
+    ]
+  },
+  {
+    "eventId": "event-heir",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "581立储，600废立，604结局",
+      "people": "杨勇、杨广、独孤皇后、杨素",
+      "background": "储位与宫廷评价",
+      "course": "调查后废勇、立广",
+      "outcome": "原太子囚禁，继位后赐死",
+      "evidence": "杨勇传为事后史籍、私人动机需谨慎"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "帝后为什么逐渐不满",
+        "claim": "帝后对原太子不满的具体私人原因",
+        "disposition": "insufficient",
+        "reason": "隋书杨勇传载后期控告、申冤；不能独立确认所有关于私生活的叙事。",
+        "sources": []
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "600年废立的过程",
+        "claim": "杨勇遭废，晋王广入东宫",
+        "disposition": "verified",
+        "reason": "杨勇列传明确废黜、移内史省并囚于东宫、立晋王广；已有文献足以确认废立事实。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷45",
+            "title": "隋书卷45",
+            "locator": "杨勇传废黜、册立晋王一段"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷03",
+            "title": "隋书卷3",
+            "locator": "炀帝纪及太子勇废段"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "从废太子到604年继位",
+        "claim": "杨广继位后杨勇被赐死",
+        "disposition": "verified",
+        "reason": "卷45杨勇传记仁寿宫事变后伪诏赐死；弑父及病榻内幕为有立场叙述，不作确证。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷45",
+            "title": "隋书卷45",
+            "locator": "杨勇传高祖崩后赐庶人死"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷02",
+        "disposition": "insufficient",
+        "reason": "卷02检得伐陈诏及开皇八年相关段，本轮尚未定位开皇二十年废立条。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷45",
+        "disposition": "verified",
+        "reason": "杨勇遭废，晋王广入东宫；杨广继位后杨勇被赐死",
+        "locator": "杨勇传废黜、册立晋王一段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-yang-succession",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "604仁寿宫继位，605改元大业",
+      "people": "杨广、杨勇、杨谅、杨素",
+      "background": "继承争议、宗室资源",
+      "course": "继位、赐死旧储、平并州",
+      "outcome": "东都工程及远征为后续政治",
+      "evidence": "帝纪与列传可证交接；死亡原因有争议"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "仁寿宫中的皇位交接",
+        "claim": "文帝仁寿四年去世，杨广于仁寿宫即位",
+        "disposition": "verified",
+        "reason": "炀帝纪四年七月明载高祖崩及即位。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷03",
+            "title": "隋书卷3",
+            "locator": "仁寿四年七月"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "仁寿宫中的皇位交接",
+        "claim": "文帝病榻间冲突与死因",
+        "disposition": "disputed",
+        "reason": "杨勇传有冲突、暴崩及秘不发丧叙述，炀帝纪仅明确崩与即位；不能以单传坐实弑父。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷45",
+            "title": "隋书卷45",
+            "locator": "杨勇传高祖寝疾于仁寿宫段"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷03",
+            "title": "隋书卷3",
+            "locator": "仁寿四年七月"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "原太子的政治结局",
+        "claim": "杨勇获赐死",
+        "disposition": "verified",
+        "reason": "杨勇传明确赐庶人死，追封房陵王。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷45",
+            "title": "隋书卷45",
+            "locator": "杨勇传末段"
+          }
+        ]
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "并州为何发动反抗",
+        "claim": "杨谅在并州起兵，杨素奉命平定",
+        "disposition": "verified",
+        "reason": "炀帝纪八月奉梓宫前后记汉王谅举兵及杨素平定。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷03",
+            "title": "隋书卷3",
+            "locator": "仁寿四年八月"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷03",
+        "disposition": "verified",
+        "reason": "文帝仁寿四年去世，杨广于仁寿宫即位；文帝病榻间冲突与死因；杨谅在并州起兵，杨素奉命平定",
+        "locator": "仁寿四年七月"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷45",
+        "disposition": "verified",
+        "reason": "文帝病榻间冲突与死因；杨勇获赐死",
+        "locator": "杨勇传高祖寝疾于仁寿宫段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-east-capital",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "605营东京，606基本完成需复核",
+      "people": "杨广、杨素、杨达、宇文恺",
+      "background": "伊洛与东部通道",
+      "course": "征役、建城、人口迁移",
+      "outcome": "隋唐洛阳为长期中心",
+      "evidence": "本纪、城建PDF；PDF正文未取得"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "为何从关中向东方布局",
+        "claim": "隋朝经营东方政治中心的目的",
+        "disposition": "verified",
+        "reason": "炀帝纪建东京诏说明在伊洛建城、设官分职。不能由此证明全部经济政策。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷03",
+            "title": "隋书卷3",
+            "locator": "大业元年建东京诏"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "工程如何展开",
+        "claim": "605年杨素、杨达、宇文恺建东京",
+        "disposition": "verified",
+        "reason": "炀帝纪大业元年三月丁未明载三人及东京营造。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷03",
+            "title": "隋书卷3",
+            "locator": "大业元年三月丁未"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "人口迁移怎样改变城市",
+        "claim": "迁豫州郭下居民实东都",
+        "disposition": "verified",
+        "reason": "同一诏条明载迁豫州居民，未给出商户全部数量。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/隋書/卷03",
+            "title": "隋书卷3",
+            "locator": "大业元年三月丁未"
+          }
+        ]
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "两京职责怎样形成",
+        "claim": "606年前后东都基本建成及宫城布局",
+        "disposition": "insufficient",
+        "reason": "洛阳政府PDF无法抽出正文、未定位第123页；需考古报告和日期对照。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷03",
+        "disposition": "verified",
+        "reason": "隋朝经营东方政治中心的目的；605年杨素、杨达、宇文恺建东京；迁豫州郭下居民实东都",
+        "locator": "大业元年建东京诏"
+      },
+      {
+        "url": "https://oss.ly.gov.cn/upload-file/files/20241218/4bf4f3e74241441c9b6f9dc5f46ace8f.pdf#page=123",
+        "disposition": "insufficient",
+        "reason": "已查阅页面可访问部分，未定位到对应具体结论的文本/档案；待补足与《隋营建东都洛阳》的具体对应，不能覆盖全文。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-grand-canal",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "584、587、605、608、610各段纪年",
+      "people": "文帝、炀帝",
+      "background": "都城粮运、跨流域交通",
+      "course": "广通渠及通济渠；永济渠、江南河需核对应",
+      "outcome": "唐代继承，后世线形不同",
+      "evidence": "书摘与郑州遗址报告可证部分路线"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "统一南北后为何需要水运",
+        "claim": "584广通渠、587山阳渎先行开凿",
+        "disposition": "verified",
+        "reason": "全民阅读网刊《大地中国》书摘明确两段时间及目的。",
+        "sources": [
+          {
+            "url": "https://www.nationalreading.gov.cn/tshzx/202405/t20240517_848523.html",
+            "title": "大地中国·隋炀帝与大运河",
+            "locator": "书摘运河的出现段"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "605年连接黄淮江",
+        "claim": "605年通济渠连接洛黄淮，古河道证实水源工程",
+        "disposition": "verified",
+        "reason": "该书摘详列洛水黄河引水通淮路径；郑州文物局实地勘查报告见地下河床、河堤和人工引水。",
+        "sources": [
+          {
+            "url": "https://www.nationalreading.gov.cn/tshzx/202405/t20240517_848523.html",
+            "title": "大地中国·隋炀帝与大运河",
+            "locator": "通济渠605年路线"
+          },
+          {
+            "url": "https://wwj.zhengzhou.gov.cn/country/3176770.jhtml",
+            "title": "郑州市文物局·中国大运河通济渠郑州段",
+            "locator": "通济渠惠济桥段考古勘探"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "608年为何开永济渠",
+        "claim": "永济渠608年连黄河、沁水及涿郡，610整江南河",
+        "disposition": "insufficient",
+        "reason": "已读本纪建东京条及书摘通济渠段，未定位两段日期及全部旧河道；不能用郑州单点遗迹证明全线路。",
+        "sources": []
+      },
+      {
+        "id": "ts-4",
+        "sectionTitle": "建设与运输怎样消耗人力",
+        "claim": "运河建设及征役对生计的影响",
+        "disposition": "insufficient",
+        "reason": "工程路线证据不直接证实地区劳役损耗程度，需徭役和区域经济史资料。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷03",
+        "disposition": "verified",
+        "reason": "沿用原有具体核证，非本轮新增：朝廷开始营建东京、征发河南诸郡民众开通济渠，沟通谷洛、黄河与淮河。",
+        "locator": "大业元年三月"
+      },
+      {
+        "url": "https://www.nationalreading.gov.cn/tshzx/202405/t20240517_848523.html",
+        "disposition": "verified",
+        "reason": "584广通渠、587山阳渎先行开凿；605年通济渠连接洛黄淮，古河道证实水源工程",
+        "locator": "书摘运河的出现段"
+      },
+      {
+        "url": "https://wwj.zhengzhou.gov.cn/country/3176770.jhtml",
+        "disposition": "verified",
+        "reason": "605年通济渠连接洛黄淮，古河道证实水源工程",
+        "locator": "通济渠惠济桥段考古勘探"
+      }
+    ]
+  }
+]

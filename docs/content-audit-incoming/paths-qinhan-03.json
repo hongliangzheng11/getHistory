@@ -1,0 +1,736 @@
+[
+  {
+    "eventId": "event-me-shu-governance",
+    "links": [
+      {
+        "eventId": "event-baidi-reunion",
+        "relation": "background",
+        "note": "刘备在永安病重时召诸葛亮托以后事，后者辅佐刘禅处理政务。",
+        "claimRefs": [
+          {
+            "eventId": "event-baidi-reunion",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-shu-governance",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-northern-expeditions",
+        "relation": "context",
+        "note": "诸葛亮辅佐刘禅的执政活动与北伐同时属于蜀汉中期历史，应分开观察国内行政和对外军事。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-shu-governance",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-northern-expeditions",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-northern-expeditions",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-wu-capital",
+    "links": [
+      {
+        "eventId": "event-sun-jiangdong",
+        "relation": "background",
+        "note": "孙策经营江东、孙权接掌在先，孙权后称帝、迁都建业；从地方军政向独立皇朝的变化需分阶段理解。",
+        "claimRefs": [
+          {
+            "eventId": "event-sun-jiangdong",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-me-wu-capital",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-wu-capital",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-three-kingdoms-start",
+        "relation": "context",
+        "note": "曹丕受禅、刘备称汉中王及孙权后称帝说明三政权政治名分变化并不在同一年完成。",
+        "claimRefs": [
+          {
+            "eventId": "event-three-kingdoms-start",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-three-kingdoms-start",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-me-wu-capital",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-gaopingling",
+    "links": [
+      {
+        "eventId": "event-huainan-rebellions",
+        "relation": "sequence",
+        "note": "249年司马懿政变在先，随后王凌等淮南政治冲突接连出现；具体反对者动因不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-gaopingling",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-huainan-rebellions",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-huainan-rebellions",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-huainan-rebellions",
+            "claimId": "qh-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-cao-mao",
+        "relation": "sequence",
+        "note": "司马懿控制曹爽之前后的政变与曹髦后来被杀，显示曹魏最高权力关系在多年中相继变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-gaopingling",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-cao-mao",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-shu-fall",
+    "links": [
+      {
+        "eventId": "event-shu-late-rule",
+        "relation": "context",
+        "note": "蒋琬、费祎等主持蜀汉政务及汉中防务在前；263年魏攻蜀、刘禅请降，不能把亡国只归因于某次守备政策。",
+        "claimRefs": [
+          {
+            "eventId": "event-shu-late-rule",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-shu-late-rule",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-shu-fall",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-jin-founded",
+        "relation": "sequence",
+        "note": "蜀汉于263年结束，魏末司马氏后来受禅建立晋朝；两次政治变动需分别记忆。",
+        "claimRefs": [
+          {
+            "eventId": "event-shu-fall",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-jin-founded",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-jin-founded",
+    "links": [
+      {
+        "eventId": "event-cao-mao",
+        "relation": "background",
+        "note": "曹髦遇害后群臣迎立曹奂，曹魏最后一帝的继承安排在司马炎受禅之前。",
+        "claimRefs": [
+          {
+            "eventId": "event-cao-mao",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-cao-mao",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-jin-founded",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-jin-unification",
+        "relation": "sequence",
+        "note": "晋受禅只是魏晋更替，孙吴仍在；之后晋取得孙皓归降才结束三方政治分立。",
+        "claimRefs": [
+          {
+            "eventId": "event-jin-founded",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-jin-unification",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-jin-unification",
+    "links": [
+      {
+        "eventId": "event-xiling",
+        "relation": "context",
+        "note": "西陵此前就是吴晋争夺的重要区域，后来的晋灭吴又取得西陵江陵；前后发生在不同阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-xiling",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-jin-unification",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-me-jin-land",
+        "relation": "sequence",
+        "note": "孙皓归降及晋接收吴图籍在前，西晋土地户调制度是统一后经济和行政治理的学习节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-jin-unification",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-jin-unification",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-me-jin-land",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-jin-land",
+    "links": [
+      {
+        "eventId": "event-jin-unification",
+        "relation": "background",
+        "note": "晋接收吴地户口图籍及官吏安排后，户调、占田和课田等制度是观察统一后标准化治理的入口。",
+        "claimRefs": [
+          {
+            "eventId": "event-jin-unification",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-me-jin-land",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-jin-land",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-northern-wei-land",
+        "relation": "context",
+        "note": "西晋占田课田按身份设额度，北魏后来的均田规定露田授受及归田；不能将两个制度的土地额度互相套用。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-jin-land",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-me-jin-land",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-northern-wei-land",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-yongjia",
+    "links": [
+      {
+        "eventId": "event-eight-princes",
+        "relation": "background",
+        "note": "西晋前期宗室政变与军政冲突形成中央政治危机背景；洛阳陷落是后来不同政权冲突所造成的事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-eight-princes",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-eight-princes",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-yongjia",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-eastern-jin",
+        "relation": "sequence",
+        "note": "洛阳陷落后，司马邺在长安即位，后来在建康由司马睿重建晋廷，显示南北政治中心的连续转移。",
+        "claimRefs": [
+          {
+            "eventId": "event-yongjia",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-eastern-jin",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-eastern-jin",
+    "links": [
+      {
+        "eventId": "event-yongjia",
+        "relation": "background",
+        "note": "西晋在洛阳陷落后先建立长安朝廷，后来司马睿受群臣推举为晋王并在建康备百官，这是另一政治中心的重建。",
+        "claimRefs": [
+          {
+            "eventId": "event-yongjia",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-yongjia",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-eastern-jin",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-me-zu-ti",
+        "relation": "context",
+        "note": "司马睿在江南建立官署，其后任祖逖为豫州刺史参与北方地方治理；中央重建与对外活动可相互联系。",
+        "claimRefs": [
+          {
+            "eventId": "event-eastern-jin",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-zu-ti",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-former-qin-unified",
+    "links": [
+      {
+        "eventId": "event-sixteen-beginnings",
+        "relation": "context",
+        "note": "前秦之前北方和西南已发生多政权并立；苻坚任用王猛并征燕时，面对的是另一轮地区政治整合。",
+        "claimRefs": [
+          {
+            "eventId": "event-sixteen-beginnings",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-sixteen-beginnings",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-former-qin-unified",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-former-qin-unified",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-fei-river",
+        "relation": "sequence",
+        "note": "苻坚前秦的北方扩张在先，随后与东晋发生淝水之战；军事胜负与国家长期整合不等同。",
+        "claimRefs": [
+          {
+            "eventId": "event-former-qin-unified",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-fei-river",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-fei-river",
+    "links": [
+      {
+        "eventId": "event-former-qin-unified",
+        "relation": "background",
+        "note": "前秦此前由苻坚任用王猛进行地方治理和北方征燕，淝水则是其后对东晋的军事行动。",
+        "claimRefs": [
+          {
+            "eventId": "event-former-qin-unified",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-former-qin-unified",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-fei-river",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-north-unified",
+        "relation": "sequence",
+        "note": "淝水之战秦军败退；后来拓跋珪建政，数十年后北魏平北凉。这是北方政权更替的长期序列，并非一战直接统一北方。",
+        "claimRefs": [
+          {
+            "eventId": "event-fei-river",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-north-unified",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-north-unified",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-north-unified",
+    "links": [
+      {
+        "eventId": "event-fei-river",
+        "relation": "background",
+        "note": "前秦败于淝水后北方局势继续变化；拓跋珪建政、拓跋焘后平北凉须分开理解。",
+        "claimRefs": [
+          {
+            "eventId": "event-fei-river",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-north-unified",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-north-unified",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-liu-song",
+        "relation": "context",
+        "note": "439年北魏平北凉时，南方刘宋已由刘裕建立多年，不能将北方统一误解为全国统一。",
+        "claimRefs": [
+          {
+            "eventId": "event-north-unified",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-liu-song",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-liu-song",
+    "links": [
+      {
+        "eventId": "event-eastern-jin",
+        "relation": "background",
+        "note": "司马睿在建康重建晋廷，后来刘裕接受东晋帝位、改国号宋仍以建康为政治中心。",
+        "claimRefs": [
+          {
+            "eventId": "event-eastern-jin",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-liu-song",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-north-unified",
+        "relation": "context",
+        "note": "刘宋于420年建立，北魏直到439年才平北凉；南北政权的时间线在这一阶段并行。",
+        "claimRefs": [
+          {
+            "eventId": "event-liu-song",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-north-unified",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-northern-wei-land",
+    "links": [
+      {
+        "eventId": "event-me-north-threeheads",
+        "relation": "sequence",
+        "note": "太和九年制定授田制度，次年李冲提出三长组织；土地授受与人口、基层组织是前后相连的制度节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-northern-wei-land",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-north-threeheads",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-north-threeheads",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-me-jin-land",
+        "relation": "context",
+        "note": "西晋占田课田与北魏均田均处理土地、身份和国家治理，但占田额度不能与北魏实际授受规则等同。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-jin-land",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-northern-wei-land",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-northern-wei-land",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-north-threeheads",
+    "links": [
+      {
+        "eventId": "event-northern-wei-land",
+        "relation": "background",
+        "note": "均田诏先规定人口与土地授受，三长制度随后设置基层组织以管理户口和赋役，连读两项制度有助理解其衔接。",
+        "claimRefs": [
+          {
+            "eventId": "event-northern-wei-land",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-north-threeheads",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-north-threeheads",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-luoyang-move",
+        "relation": "context",
+        "note": "均田、三长发生于北魏迁洛之前，后续都城及改姓属于不同政策阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-north-threeheads",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-luoyang-move",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-luoyang-move",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-luoyang-move",
+    "links": [
+      {
+        "eventId": "event-northern-wei-land",
+        "relation": "background",
+        "note": "北魏均田在太和九年先作土地制度调整；迁都政策到太和十七年才确定。",
+        "claimRefs": [
+          {
+            "eventId": "event-northern-wei-land",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-luoyang-move",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-luoyang-move",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-me-north-threeheads",
+        "relation": "background",
+        "note": "太和十年李冲建议设三长是较早的基层治理政策，迁都洛阳则重新组织政治中心，二者不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-north-threeheads",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-luoyang-move",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-luoyang-move",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-zhou-system",
+    "links": [
+      {
+        "eventId": "event-six-towns",
+        "relation": "background",
+        "note": "东魏与西魏分别形成后，宇文泰主导西魏朝政，并逐步改制；建六官是在此后形成的制度安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-six-towns",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-six-towns",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-me-zhou-system",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-zhou-system",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-north-qi-zhou",
+        "relation": "context",
+        "note": "西魏恭帝三年正式行周礼、建六官，随后北周建立；北周又在数十年后终结北齐政权。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-zhou-system",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-north-qi-zhou",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-north-qi-zhou",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-houjing",
+    "links": [
+      {
+        "eventId": "event-southern-succession",
+        "relation": "background",
+        "note": "北方将领侯景参与的梁末危机发生在萧衍先前夺取南齐中央政治权力、建立梁政权之后，是南朝更替的后续阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-southern-succession",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-houjing",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-north-qi-zhou",
+        "relation": "context",
+        "note": "陈霸先于557年即帝位，同一阶段北周继承西魏政治组织；南北政权分别发生变化，不能混同为一朝更替。",
+        "claimRefs": [
+          {
+            "eventId": "event-houjing",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-north-qi-zhou",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,4 +1,5 @@
 import type { ClassicalBlock, Passage } from './shiji';
+import springClassicalReadings from './spring/classicalReadings.json';
 
 // 锚点沿用底本字形。原文从整段读取，避免转写时丢掉异体字和夹注。
 const readings: Partial<Record<number, Omit<Passage, 'original' | 'source'>[]>> = {
@@ -182,8 +183,15 @@ const readings: Partial<Record<number, Omit<Passage, 'original' | 'source'>[]>> 
   ],
 };
 
+// These additions must not shift any previously persisted translation ordinal.
+export function isP2SpringReading(volume: number, anchor: string): boolean {
+  return springClassicalReadings.some(row => row.volume === volume && row.anchor === anchor);
+}
+
 export function bookPassages(volume: number, blocks: ClassicalBlock[]): Passage[] {
-  return (readings[volume] ?? []).map((reading) => {
+  const added = springClassicalReadings.filter(row => row.volume === volume);
+  const selected: Omit<Passage, 'original' | 'source'>[] = [...(readings[volume] ?? []), ...added.map(({ anchor, heading, itemIds, translation, note }) => ({anchor, heading, itemIds, translation, note}))];
+  return selected.map((reading) => {
     const matches = blocks.filter(b => b.type === 'paragraph' && b.text.startsWith(reading.anchor));
     if (matches.length !== 1) {
       throw new Error(`《史记》卷${volume}选段“${reading.anchor}”匹配到 ${matches.length} 段`);

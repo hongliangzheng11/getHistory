@@ -1,0 +1,712 @@
+[
+  {
+    "a": "li-guochang",
+    "b": "li-keyong",
+    "reviewedAt": "2026-12-28",
+    "claim": "李克用是李国昌（朱邪赤心）第三子，父子曾因唐廷讨伐一同出奔，后李克用重新获朝廷任用。",
+    "reason": "旧五代史武皇纪记载家世及父子政治经历。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊五代史/卷25",
+        "title": "《旧五代史》卷25《武皇纪上》",
+        "locator": "世系开篇",
+        "quote": "烈考國昌，本名赤心，唐朔州刺史"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊五代史/卷25",
+        "title": "《旧五代史》卷25《武皇纪上》",
+        "locator": "广明元年",
+        "quote": "予父子為賊臣讒間，報國無由"
+      }
+    ],
+    "forwardLabel": "第三子，后晋王",
+    "reverseLabel": "父亲，原名朱邪赤心",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "wang-xianzhi",
+    "b": "shang-junchang",
+    "reviewedAt": "2026-12-28",
+    "claim": "王仙芝遣尚君长等向杨复光请降；宋威声称擒获，杨复光称其实际归降，朝廷未能辨明。",
+    "reason": "新唐书与通鉴支持派遣，尚君长最后被杀的经过有不同奏报。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷225下",
+        "title": "《新唐书》卷225下《黄巢传》",
+        "locator": "乾符四年",
+        "quote": "仙芝乃遣蔡溫球、楚彥威、尚君長來降"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷253",
+        "title": "《资治通鉴》卷253",
+        "locator": "乾符四年十一月",
+        "quote": "仙芝遣尚君長等請降於復光"
+      }
+    ],
+    "forwardLabel": "奉命与唐接洽的将领",
+    "reverseLabel": "遣其接洽唐廷的起事首领",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "huang-chao",
+    "b": "shang-rang",
+    "reviewedAt": "2026-12-28",
+    "claim": "王仙芝败后，尚让率其余部归黄巢，推立黄巢为首领；后来尚让又率部降唐方。",
+    "reason": "新唐书记加入及拥立，通鉴记后期降时溥。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷225下",
+        "title": "《新唐书》卷225下《黄巢传》",
+        "locator": "王仙芝败后",
+        "quote": "君長弟讓率仙芝潰黨歸巢"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷255",
+        "title": "《资治通鉴》卷255",
+        "locator": "中和四年五月",
+        "quote": "尚讓帥其眾降時溥"
+      }
+    ],
+    "forwardLabel": "曾拥立并追随的将领，后降唐",
+    "reverseLabel": "所拥立的起事首领",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "gao-pian",
+    "b": "zhang-lin-late",
+    "reviewedAt": "2026-12-28",
+    "claim": "高骈统领淮南军期间派张璘等攻击黄巢，初期获胜，后形势逆转。",
+    "reason": "通鉴明确任遣。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷253",
+        "title": "《资治通鉴》卷253",
+        "locator": "乾符六年",
+        "quote": "淮南節度使高駢遣其將張璘等擊黃巢屢捷"
+      }
+    ],
+    "forwardLabel": "受命讨黄巢的部将",
+    "reverseLabel": "任其出征的主帅",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-xuan",
+    "b": "tian-lingzi",
+    "reviewedAt": "2026-12-28",
+    "claim": "田令孜是僖宗朝掌权宦官，曾挟僖宗出走并随至山南。",
+    "reason": "旧唐书本传与通鉴记录政治影响和随驾。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷184",
+        "title": "《旧唐书》卷184《田令孜传》",
+        "locator": "僖宗末年",
+        "quote": "從幸梁州，求為西川監軍"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷256",
+        "title": "《资治通鉴》卷256",
+        "locator": "光启元年",
+        "quote": "令孜奉天子自開遠門出幸鳳翔"
+      }
+    ],
+    "forwardLabel": "掌权宦官，曾随驾出奔",
+    "reverseLabel": "受田令孜控制的皇帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "huang-chao",
+    "b": "zhao-chou",
+    "reviewedAt": "2026-12-28",
+    "claim": "黄巢与秦宗权合军围攻陈州，赵犨负责守城抵抗。",
+    "reason": "通鉴记陈州战事双方及前因。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷255",
+        "title": "《资治通鉴》卷255",
+        "locator": "中和三年六月",
+        "quote": "與秦宗權合兵圍陳州"
+      }
+    ],
+    "forwardLabel": "陈州守将，军事对手",
+    "reverseLabel": "围攻陈州的起事首领",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-keyong",
+    "b": "wang-chongrong",
+    "reviewedAt": "2026-12-28",
+    "claim": "王重荣与田令孜冲突时向李克用求援，李克用率军来援，二人形成军事联合。",
+    "reason": "通鉴明确请求、响应。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷256",
+        "title": "《资治通鉴》卷256",
+        "locator": "光启元年",
+        "quote": "王重榮求救於李克用"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷256",
+        "title": "《资治通鉴》卷256",
+        "locator": "光启元年十一月",
+        "quote": "克用引兵赴之"
+      }
+    ],
+    "forwardLabel": "向李克用求援的河中节度使",
+    "reverseLabel": "率军来援的河东节度使",
+    "category": "政治联盟",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-ye",
+    "b": "liu-jishu",
+    "reviewedAt": "2026-12-28",
+    "claim": "刘季述等发动宫廷废立，囚禁唐昭宗，后被讨灭。",
+    "reason": "通鉴描述拥立、幽禁及复位，刘季述为直接政治对手。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷262",
+        "title": "《资治通鉴》卷262",
+        "locator": "光化三年",
+        "quote": "季述一宦豎耳，乃敢囚廢天子"
+      }
+    ],
+    "forwardLabel": "发动废立的宦官",
+    "reverseLabel": "被其幽禁废黜的唐昭宗",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-ye",
+    "b": "sun-dezhao",
+    "reviewedAt": "2026-12-28",
+    "claim": "神策军指挥使孙德昭与崔胤联络，诛王仲先并迎唐昭宗解除幽禁，获得封赏。",
+    "reason": "通鉴明载昭宗破扉而出，孙德昭因功获任。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷262",
+        "title": "《资治通鉴》卷262",
+        "locator": "天复元年正月",
+        "quote": "孫德昭擒斬之，馳詣少陽院"
+      }
+    ],
+    "forwardLabel": "参与昭宗复位的军官",
+    "reverseLabel": "获迎复位的唐昭宗",
+    "category": "政治联盟",
+    "disposition": "verified"
+  },
+  {
+    "a": "zhu-wen",
+    "b": "jiang-xuanhui",
+    "reviewedAt": "2026-12-28",
+    "claim": "蒋玄晖曾是朱温亲吏，被遣至京师参与谋划，后参与禅代事务，最终遭朱温处置。",
+    "reason": "通鉴记早期遣使与后来遭猜疑。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷262",
+        "title": "《资治通鉴》卷262",
+        "locator": "光化三年十二月",
+        "quote": "又遣親吏蔣玄暉如京師"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷265",
+        "title": "《资治通鉴》卷265",
+        "locator": "天祐二年十二月",
+        "quote": "全忠信之，乙未，收玄暉"
+      }
+    ],
+    "forwardLabel": "亲吏，参与控制朝廷，后遭清除",
+    "reverseLabel": "曾委派蒋玄晖、后处置他的朱温",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "zhu-wen",
+    "b": "li-zhen-late",
+    "reviewedAt": "2026-12-28",
+    "claim": "李振是朱温幕僚，参与对唐昭宗的政治谋划，并主张排除朝臣，获朱温采纳。",
+    "reason": "通鉴具体记载派遣及意见。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷265",
+        "title": "《资治通鉴》卷265",
+        "locator": "天祐元年",
+        "quote": "乃遣判官李振至洛陽"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷265",
+        "title": "《资治通鉴》卷265",
+        "locator": "天祐二年",
+        "quote": "李振亦言於朱全忠曰"
+      }
+    ],
+    "forwardLabel": "亲信幕僚，参与朝臣清洗",
+    "reverseLabel": "任用李振的朱温",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "zhu-wen",
+    "b": "liu-can",
+    "reviewedAt": "2026-12-28",
+    "claim": "柳璨借朱温势力任相，参与贬逐朝臣及代唐准备；后因朱温怀疑而失势。",
+    "reason": "通鉴明确相互利用及后来猜疑。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷265",
+        "title": "《资治通鉴》卷265",
+        "locator": "天祐二年",
+        "quote": "柳璨恃朱全忠之勢，姿為威福"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷265",
+        "title": "《资治通鉴》卷265",
+        "locator": "议加九锡",
+        "quote": "柳璨、蔣玄暉等議加朱全忠九錫"
+      }
+    ],
+    "forwardLabel": "依赖朱温的唐朝宰相",
+    "reverseLabel": "支持柳璨并筹划代唐的权臣",
+    "category": "政治联盟",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-longji",
+    "b": "gao-lishi",
+    "reviewedAt": "2026-12-28",
+    "claim": "高力士长期侍奉唐玄宗、参与内廷事务，安史之乱时随驾成都。",
+    "reason": "本传直接记录长期关系与入蜀。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷184",
+        "title": "《旧唐书》卷184《高力士传》",
+        "locator": "唐玄宗幸蜀",
+        "quote": "力士從幸成都"
+      }
+    ],
+    "forwardLabel": "内廷近臣，随驾入蜀",
+    "reverseLabel": "长期侍奉的唐玄宗",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "gao-xianzhi",
+    "b": "feng-changqing",
+    "reviewedAt": "2026-12-28",
+    "claim": "封常清主动求见并成为高仙芝傔从，后因才干获任用；安史之乱时二人先后领军应对。",
+    "reason": "本传以人物对话、任官印证关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷104",
+        "title": "《旧唐书》卷104《封常清传》",
+        "locator": "早年",
+        "quote": "仙芝不得已，補為傔"
+      }
+    ],
+    "forwardLabel": "早年傔从，后为军中将领",
+    "reverseLabel": "早期招纳任用封常清的将领",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-heng",
+    "b": "li-tan",
+    "reviewedAt": "2026-12-28",
+    "claim": "李倓随父唐肃宗北上，肃宗在灵武即位后命其统亲兵。",
+    "reason": "旧唐书本传引文确认随行、任命；父子世系另见列传诸子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/Author:李倓",
+        "title": "《旧唐书》卷116·李倓小传引文",
+        "locator": "灵武即位",
+        "quote": "遂從肅宗北上"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/Author:李倓",
+        "title": "《旧唐书》卷116·李倓小传引文",
+        "locator": "即位后",
+        "quote": "乃更詔倓典親兵"
+      }
+    ],
+    "forwardLabel": "儿子建宁王，随父北上",
+    "reverseLabel": "父亲，唐肃宗",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-heng",
+    "b": "li-fuguo",
+    "reviewedAt": "2026-12-28",
+    "claim": "李辅国曾劝太子李亨北上朔方，随后获得军国事务方面的权力。",
+    "reason": "旧唐书本传记录建议与任用。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷184",
+        "title": "《旧唐书》卷184《李辅国传》",
+        "locator": "玄宗入蜀后",
+        "quote": "輔國獻計太子，請分玄宗麾下兵，北趨朔方"
+      }
+    ],
+    "forwardLabel": "拥立并长期侍奉的内廷近臣",
+    "reverseLabel": "其早期服务并拥立的唐肃宗",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "yan-zhenqing",
+    "b": "yan-gaoqing",
+    "reviewedAt": "2026-12-28",
+    "claim": "颜杲卿是颜真卿的堂兄，两人在安禄山起兵后联络并共同举兵抵抗。",
+    "reason": "颜杲卿、颜真卿本传互证亲属和合作。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷187下",
+        "title": "《旧唐书》卷187下《颜杲卿传》",
+        "locator": "联络起事",
+        "quote": "時從弟真卿為平原太守"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷128",
+        "title": "《旧唐书》卷128《颜真卿传》",
+        "locator": "从父兄",
+        "quote": "真卿從父兄常山太守杲卿"
+      }
+    ],
+    "forwardLabel": "堂兄，常山太守",
+    "reverseLabel": "堂弟，平原太守",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "zhang-xun",
+    "b": "xu-yuan",
+    "reviewedAt": "2026-12-28",
+    "claim": "张巡与许远共同守睢阳，城破后二人均被叛军俘获。",
+    "reason": "张巡本传直接记录两人共同遭遇。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷187下",
+        "title": "《旧唐书》卷187下《张巡传》",
+        "locator": "至德二年十月",
+        "quote": "巡與姚摐、南霽雲、許遠，皆為賊所執"
+      }
+    ],
+    "forwardLabel": "共同守睢阳的太守",
+    "reverseLabel": "共同守睢阳的将领",
+    "category": "同僚",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-yu",
+    "b": "huihe-yehu",
+    "reviewedAt": "2026-12-28",
+    "claim": "李豫为广平王时，与援唐回纥叶护约为兄弟，合作收复两京。",
+    "reason": "代宗纪与回纥传互证结盟，不是血缘兄弟。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷11",
+        "title": "《旧唐书》卷11《代宗纪》",
+        "locator": "至德二载",
+        "quote": "回紇葉護王子率兵入助"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷195",
+        "title": "《旧唐书》卷195《回纥传》",
+        "locator": "迎叶护",
+        "quote": "約為兄弟"
+      }
+    ],
+    "forwardLabel": "援唐结盟的回纥王子",
+    "reverseLabel": "与其结盟的广平王",
+    "category": "政治联盟",
+    "disposition": "verified"
+  },
+  {
+    "a": "guoziyi",
+    "b": "pugu-huaien",
+    "reviewedAt": "2026-12-28",
+    "claim": "仆固怀恩早期随郭子仪参与讨安史叛军；后怀恩与唐廷发生冲突，郭子仪奉命抵御。",
+    "reason": "仆固怀恩传分别记录早期从属和后期对抗，关系不能恒定为盟友。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷121",
+        "title": "《旧唐书》卷121《仆固怀恩传》",
+        "locator": "安史之乱初",
+        "quote": "從郭子儀討高秀巖於雲中"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷121",
+        "title": "《旧唐书》卷121《仆固怀恩传》",
+        "locator": "广德、永泰间",
+        "quote": "寇奉天、醴泉，郭子儀拒之而退"
+      }
+    ],
+    "forwardLabel": "早期部将，后成为唐军对手",
+    "reverseLabel": "早期主帅，后负责抵御的唐将",
+    "category": "政治交往",
+    "disposition": "verified"
+  },
+  {
+    "a": "pugu-huaien",
+    "b": "moyu-khan",
+    "reviewedAt": "2026-12-28",
+    "claim": "回纥登里可汗（牟羽可汗）娶仆固怀恩女为可敦，仆固怀恩与其会见并促成援唐讨史朝义。",
+    "reason": "仆固怀恩传明确亲属及实际军事外交往来。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷121",
+        "title": "《旧唐书》卷121《仆固怀恩传》",
+        "locator": "代宗即位后",
+        "quote": "登裏立，以懷恩女為可敦"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷121",
+        "title": "《旧唐书》卷121《仆固怀恩传》",
+        "locator": "太原会见",
+        "quote": "懷恩與回紇可汗相見於太原"
+      }
+    ],
+    "forwardLabel": "女婿，回纥可汗，曾合作援唐",
+    "reverseLabel": "岳父，曾促成援唐的将领",
+    "category": "婚姻·宫廷",
+    "disposition": "verified"
+  },
+  {
+    "a": "tian-chengsi",
+    "b": "tian-yue",
+    "reviewedAt": "2026-12-28",
+    "claim": "田悦是田承嗣侄子，后承接魏博军政。",
+    "reason": "旧唐书卷141传目直接列为侄悦。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷141",
+        "title": "《旧唐书》卷141《田承嗣传》",
+        "locator": "传目及田悦附传",
+        "quote": "田承嗣姪悅"
+      }
+    ],
+    "forwardLabel": "侄子，后继魏博",
+    "reverseLabel": "叔父，魏博节度使",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-baochen",
+    "b": "li-weiyue",
+    "reviewedAt": "2026-12-28",
+    "claim": "李惟岳为李宝臣之子；宝臣死后谋继父权，但朝廷未同意。",
+    "reason": "王武俊传明确父子及袭位背景。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷142",
+        "title": "《旧唐书》卷142《王武俊传》",
+        "locator": "李宝臣死后",
+        "quote": "寶臣死，其子惟嶽謀襲父位"
+      }
+    ],
+    "forwardLabel": "儿子，谋继成德",
+    "reverseLabel": "父亲，成德节度使",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-weiyue",
+    "b": "wang-wujun",
+    "reviewedAt": "2026-12-28",
+    "claim": "王武俊原属李氏成德军，后兵变杀李惟岳，获朝廷授职。",
+    "reason": "田悦附传记直接结果，王武俊传详述变故。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷141",
+        "title": "《旧唐书》卷141《田悦传》",
+        "locator": "建中三年",
+        "quote": "王武俊殺李惟岳"
+      }
+    ],
+    "forwardLabel": "兵变杀害李惟岳的将领",
+    "reverseLabel": "遭王武俊兵变杀害的节度留后",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-kuo",
+    "b": "li-sheng",
+    "reviewedAt": "2026-12-28",
+    "claim": "李晟在唐德宗出居山南期间组织反攻，最终恢复京师。",
+    "reason": "严震本传与李怀光传均记李晟恢复京师；不据此推断德宗和他每一项军事安排的细节。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷117",
+        "title": "《旧唐书》卷117《严震传》",
+        "locator": "兴元元年",
+        "quote": "李晟方圖收復"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷121",
+        "title": "《旧唐书》卷121《李怀光传》",
+        "locator": "京师恢复",
+        "quote": "李晟既收復京師"
+      }
+    ],
+    "forwardLabel": "恢复京师的将领",
+    "reverseLabel": "李晟奉命效忠的唐德宗",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-kuo",
+    "b": "li-huaiguang",
+    "reviewedAt": "2026-12-28",
+    "claim": "李怀光曾率军解唐德宗奉天之围，后因政治冲突而反叛，德宗出奔梁州。",
+    "reason": "李怀光本传明确两个阶段。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷121",
+        "title": "《旧唐书》卷121《李怀光传》",
+        "locator": "建中四年",
+        "quote": "懷光率軍奔命"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷121",
+        "title": "《旧唐书》卷121《李怀光传》",
+        "locator": "兴元元年",
+        "quote": "吾今與朱泚連和，車駕當須引避"
+      }
+    ],
+    "forwardLabel": "先救驾后反叛的将领",
+    "reverseLabel": "先获其救援后与之对立的皇帝",
+    "category": "政治交往",
+    "disposition": "verified"
+  },
+  {
+    "a": "zhu-ci",
+    "b": "zhu-tao",
+    "reviewedAt": "2026-12-28",
+    "claim": "朱滔为朱泚弟，曾助其主幽州军务；朱泚称帝后立朱滔为皇太弟。",
+    "reason": "旧唐书朱滔传直接记载兄弟与政治安排。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷143",
+        "title": "《旧唐书》卷143《朱滔传》",
+        "locator": "世系",
+        "quote": "朱滔，賊泚之弟也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷143",
+        "title": "《旧唐书》卷143《朱滔传》",
+        "locator": "朱泚称帝后",
+        "quote": "立滔為皇太弟"
+      }
+    ],
+    "forwardLabel": "弟弟，幽州军阀",
+    "reverseLabel": "兄长，泾原兵变后称帝",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "zhu-ci",
+    "b": "yao-lingyan",
+    "reviewedAt": "2026-12-28",
+    "claim": "泾原兵变后，姚令言率军迎朱泚，参与其夺权。",
+    "reason": "本传明确迎立行动。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷127",
+        "title": "《旧唐书》卷127《姚令言传》",
+        "locator": "建中四年",
+        "quote": "乃請令言率騎迎泚於晉昌里"
+      }
+    ],
+    "forwardLabel": "参与拥立的泾原军将领",
+    "reverseLabel": "被迎立的朱泚",
+    "category": "政治联盟",
+    "disposition": "verified"
+  },
+  {
+    "a": "zhu-ci",
+    "b": "duan-xiushi",
+    "reviewedAt": "2026-12-28",
+    "claim": "段秀实反对朱泚称帝，持笏击打朱泚，后被杀害。",
+    "reason": "全唐文小传记录当事关系及结果，本传另有详载。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/全唐文/卷0378",
+        "title": "《全唐文》卷378·段秀实",
+        "locator": "段秀实小传",
+        "quote": "秀實以笏擊泚，中顙流血，遂被害"
+      }
+    ],
+    "forwardLabel": "反对朱泚称帝的唐臣",
+    "reverseLabel": "段秀实反对的叛乱首领",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "wei-gao",
+    "b": "cui-zuoshi",
+    "reviewedAt": "2026-12-28",
+    "claim": "韦皋派巡官崔佐时赴南诏，与异牟寻接洽结盟。",
+    "reason": "旧唐书南诏传记录派遣和行程。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷197",
+        "title": "《旧唐书》卷197《南诏传》",
+        "locator": "贞元年间",
+        "quote": "臯遂命巡官崔佐時至牟尋所都陽苴咩城"
+      }
+    ],
+    "forwardLabel": "受命出使南诏的巡官",
+    "reverseLabel": "派其出使的西川节度使",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "yimouxun",
+    "b": "zheng-hui",
+    "reviewedAt": "2026-12-28",
+    "claim": "郑回为南诏清平官，协助异牟寻调整对唐关系，为唐使崔佐时提供指导。",
+    "reason": "旧唐书南诏传有其官职和交往；通鉴注明郑回先前劝异牟归唐。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷197",
+        "title": "《旧唐书》卷197《南诏传》",
+        "locator": "唐使到访",
+        "quote": "鄭回見佐時，多所指導"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷234",
+        "title": "《资治通鉴》卷234胡三省注",
+        "locator": "贞元十年",
+        "quote": "鄭回勸異牟歸唐事見二百三十二卷三年"
+      }
+    ],
+    "forwardLabel": "建议恢复唐关系的清平官",
+    "reverseLabel": "郑回辅佐的南诏王",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "yimouxun",
+    "b": "yuan-zi",
+    "reviewedAt": "2026-12-28",
+    "claim": "袁滋奉唐廷命持节册封异牟寻、赐南诏印。",
+    "reason": "南诏传明确使者与册封对象。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷197",
+        "title": "《旧唐书》卷197《南诏传》",
+        "locator": "贞元十年",
+        "quote": "袁滋持節冊南詔，仍賜牟尋印"
+      }
+    ],
+    "forwardLabel": "奉命册封的唐使",
+    "reverseLabel": "受册封的南诏王",
+    "category": "政治交往",
+    "disposition": "verified"
+  }
+]

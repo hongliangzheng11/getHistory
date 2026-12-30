@@ -2,17 +2,18 @@ import { guides, themes, eras, selectionLabel } from '../../data/readingGuides';
 import { UNITS, unitHref } from '../../data/units';
 import { useAppRouter as useRouter } from '../../navigation';
 import React, { useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import {
   AppScreen,
   Card,
   FavoriteButton,
   PageHeading,
-  SearchAction,
   SectionHeading,
   Tag,
   useColors,
 } from '../../components/AppUI';
+import { art, Artwork, Meter, ModuleTitle, topicCovers } from '../../components/ModuleUI';
+import { readingResume, recentReadingResume } from '../../data/readingResume';
 import { serif } from '../../components/Ink';
 import { useApp } from '../../context/AppContext';
 import { tableRowCount } from '../../data/tables';
@@ -21,7 +22,15 @@ import { CHAPTERS, CHAPTER_CATEGORIES } from '../../data/shiji';
 export default function ChaptersScreen() {
   const router = useRouter();
   const colors = useColors();
-  const { readItems, positions, adjustedPositions, fontScale } = useApp();
+  const wide = useWindowDimensions().width >= 960;
+  const app = useApp();
+  const { readItems, positions, adjustedPositions, fontScale } = app;
+  const previous = recentReadingResume(app,id=>CHAPTERS.some(ch=>ch.id===id));
+  const book = CHAPTERS.find(ch=>ch.id===previous?.id) ?? CHAPTERS.find(ch=>!readItems.includes(ch.id)) ?? CHAPTERS[0];
+  const resume = readingResume(app,book.id);
+  const length = tableRowCount(Number(book.number)) || book.classicalBlocks.length;
+  const completed = resume.read ? length : resume.valid ? Math.min(positions[book.id]+1, length) : 0;
+  const [showCatalog, setShowCatalog] = useState(false);
   const [category, setCategory] = useState<string>('全部');
   const [mode, setMode] = useState('原书目录');
   const byEra = mode === '按时代';
@@ -40,28 +49,70 @@ export default function ChaptersScreen() {
       return unit.chapters.includes(chapter.id)||(selected<5&&era===selected+1);
     });
   return (
-    <AppScreen>
-      <PageHeading eyebrow="《史记》130 卷 · 历代专题" title="读史" action={<SearchAction />} />
+    <AppScreen wide>
+      <PageHeading title="研读"/>
+      <View style={{flexDirection:wide ? "row" : "column", gap:wide ? 24 : 12}}>
+      <View style={wide && {width:380}}>
+      <Card style={{flexDirection:"row",alignItems:"center",gap:12}} onPress={()=>router.push({pathname:"/detail/[id]",params:resume.params})}>
+        <Artwork source={art.book} style={{width:58,height:76}}/>
+        <View style={{flex:1,minWidth:0,gap:4}}>
+          <Text style={{color:colors.muted,fontSize:12}}>继续研读</Text>
+          <ModuleTitle title={book.title}/>
+          <View style={{flexDirection:"row",alignItems:"center",gap:8}}><Meter value={completed} total={length}/>
+            <Text style={{color:colors.accent,fontWeight:"700"}}>{resume.valid?"继续阅读":resume.read?"重新阅读":"开始阅读"}　›</Text>
+          </View>
+        </View>
+      </Card>
+      <View style={{flexDirection:"row",gap:6,marginVertical:9}}>
+        {[
+          {label:"全部专题",open:()=>router.push("/topics")},
+          {label:"文明演进",open:()=>router.push("/evolution")},
+          {label:"史实故事",open:()=>router.push("/stories")},
+        ].map(({label,open})=>
+          <Pressable key={label} accessibilityRole="button" onPress={open}
+            style={{flex:1,minHeight:44,justifyContent:"center",alignItems:"center",backgroundColor:colors.paper,borderColor:colors.line,borderWidth:1,borderRadius:8}}>
+            <Text style={{color:colors.green,fontWeight:"700",fontSize:13}}>{label}</Text>
+            <Text accessible={false} style={{color:colors.accent,position:"absolute",right:4}}>›</Text>
+          </Pressable>)}
+      </View>
+      <View style={{flexDirection:'row',gap:12}}>
+        {UNITS.filter(u=>u.id==='spring'||u.id==='tang').map(u=><View key={u.id} style={{flex:1}}>
+          <Card style={{padding:0,overflow:'hidden'}} onPress={()=>router.push(unitHref(u.id))}>
+            <Artwork source={topicCovers[u.id]} cover style={{width:'100%',height:58}}/>
+            <View style={{padding:9,gap:5}}>
+              <Text style={{fontFamily:serif,color:colors.ink,fontWeight:'700',fontSize:17}}>{u.title}</Text>
+              <View style={{flexDirection:'row',alignItems:'center',gap:8}}>
+                <Text style={{color:colors.accent}}>{u.eventIds.filter(id=>readItems.includes(id)).length}/{u.eventIds.length}</Text>
+                <Meter value={u.eventIds.filter(id=>readItems.includes(id)).length} total={u.eventIds.length}/>
+              </View>
+            </View>
+          </Card>
+        </View>)}
+      </View>
+      </View>
+      <View style={wide && {flex:1,minWidth:0}}>
+      <SectionHeading title="《史记》篇目" note={"全书 " + CHAPTERS.length + " 卷"}/>
       <View style={styles.categories}>
         {['原书目录','按时代','按主题'].map(label=><Pressable key={label} accessibilityRole="button" accessibilityState={{ selected: mode===label }} onPress={()=>{
+          setShowCatalog(true);
           setMode(label);
           setCategory(label==='原书目录'?'全部':label==='按时代'?UNITS[0].title:themes[0]);
-        }} style={[styles.modeTab, {backgroundColor:mode===label?colors.ink:'transparent'}]}>
+        }} style={[styles.modeTab, {backgroundColor:mode===label?colors.accent:'transparent'}]}>
           <Text style={{textAlign:'center',fontWeight:'700',color:mode===label?colors.paper:colors.ink}}>{label}</Text>
         </Pressable>)}
       </View>
-      <View style={styles.categories}>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{flexGrow:0}} contentContainerStyle={styles.filterRow}>
         {filters.map((item) => (
           <Pressable
             key={item}
             accessibilityRole="button"
             accessibilityState={{ selected: category === item }}
-            onPress={() => setCategory(item)}
+            onPress={() => {setCategory(item); setShowCatalog(true);}}
             style={[
               styles.category,
               {
-                backgroundColor: category === item ? colors.ink : colors.paper,
-                borderColor: category === item ? colors.ink : colors.line,
+                backgroundColor: category === item ? colors.accent : colors.paper,
+                borderColor: category === item ? colors.accent : colors.line,
               },
             ]}
           >
@@ -70,7 +121,7 @@ export default function ChaptersScreen() {
             </Text>
           </Pressable>
         ))}
-      </View>
+      </ScrollView>
       {unit && <Card style={styles.chapterCard}>
         <Text style={{color:colors.accent}}>{unit.range}</Text>
         <Text style={{color:colors.ink,lineHeight:25,marginVertical:8}}>{unit.question}</Text>
@@ -79,11 +130,15 @@ export default function ChaptersScreen() {
           <Text style={{color:colors.ink,paddingVertical:13}}>从「{stage.title}」首件事读起　›</Text>
         </Pressable>)}
       </Card>}
-      {!!visibleChapters.length && <SectionHeading title="《史记》篇目" note={visibleChapters.length+' 卷'} />}
+
+      {visibleChapters.length > 6 && <Pressable onPress={()=>setShowCatalog(!showCatalog)} style={{minHeight:44,justifyContent:'center'}}>
+        <Text style={{color:colors.accent}}>{showCatalog?'收起目录':'展开全部 '+visibleChapters.length+' 卷'}</Text>
+      </Pressable>}
       {!!visibleChapters.length && <Card style={styles.list}>
-        {visibleChapters.map((chapter, index) => {
+        {visibleChapters.slice(0,showCatalog ? undefined : 6).map((chapter, index) => {
           const read = readItems.includes(chapter.id);
           const started = positions[chapter.id] !== undefined;
+          const params = { id: chapter.id, ...(read ? { block: "0" } : started ? { original: "1" } : {}) };
           const rowCount = tableRowCount(Number(chapter.number));
           const progress = positions[chapter.id];
           const coverage = (rowCount ? '读表示范 · ' : '导读 · ') + selectionLabel(chapter);
@@ -92,7 +147,7 @@ export default function ChaptersScreen() {
               <View style={styles.chapterTop}>
                 <Pressable
                   accessibilityRole="button"
-                  onPress={() => router.push({ pathname: '/detail/[id]', params: { id: chapter.id } })}
+                  onPress={() => router.push({ pathname: '/detail/[id]', params })}
                   style={({ pressed }) => [styles.chapterLink, { opacity: pressed ? 0.8 : 1 }]}
                 >
                   <View style={[styles.chapterNumberBox, { backgroundColor: colors.accentSoft, borderColor: colors.line }]}>
@@ -106,47 +161,27 @@ export default function ChaptersScreen() {
                       </Text>
                     </View>
                     <Text style={[styles.chapterTitle, { color: colors.ink }]}>{chapter.title}</Text>
-                    <Text style={[styles.chapterSummary,{color:colors.muted,fontSize:14*fontScale,lineHeight:22*fontScale}]}>{chapter.summary}</Text>
+                    <Text numberOfLines={1} style={[styles.chapterSummary,{color:colors.muted,fontSize:14*fontScale,lineHeight:22*fontScale}]}>{chapter.summary}</Text>
+                    <Text style={[styles.chapterFootText, { color: read ? colors.green : colors.muted }]}>
+                      {read ? "已读完" : progress !== undefined ? "已读至第 " + (progress + 1) + (rowCount ? " 行" : " 节")
+                        : adjustedPositions.includes(chapter.id) ? "原位置已失效 · 重新选择" : coverage}
+                    </Text>
                   </View>
                 </Pressable>
                 <FavoriteButton id={chapter.id} size={18} />
               </View>
-              <Pressable
-                accessibilityRole="button"
-                onPress={() =>
-                  router.push({
-                    pathname: '/detail/[id]',
-                    params: { id: chapter.id, ...(read ? { block: '0' } : started ? { original: '1' } : {}) },
-                  })
-                }
-                style={[styles.chapterBottom, { borderTopColor: colors.line }]}
-              >
-                <Text style={[styles.chapterFootText, { color: read ? colors.green : colors.muted }]}>
-                  {read
-                    ? '已读完'
-                    : progress !== undefined
-                      ? '已读至第 ' + (progress + 1) + (rowCount ? ' 行' : ' 节')
-                      : adjustedPositions.includes(chapter.id) ? '原位置已失效 · 重新选择' : coverage}
-                </Text>
-                <Text style={[styles.arrow, { color: colors.accent }]}>
-                  {read ? '重新阅读' : started ? '继续阅读' : rowCount ? '学读此表' : '开始阅读'}　›
-                </Text>
-              </Pressable>
             </View>
           );
         })}
       </Card>}
+      </View>
+      </View>
     </AppScreen>
   );
 }
 
 const styles = StyleSheet.create({
-  intro: { borderRadius: 18, padding: 16 },
-  introLabel: { fontSize: 12, fontWeight: '700', letterSpacing: 1 },
-  introText: { fontSize: 17, fontWeight: '700', marginTop: 9 },
-  introNote: { fontSize: 12, lineHeight: 18, marginTop: 7 },
-  sourceCard: { borderWidth: 1, borderRadius: 16, padding: 14, gap: 8 },
-  sourceTitle: { fontSize: 13, fontWeight: '700' },
+  filterRow: {flexDirection:'row', gap:7, paddingBottom:8},
   categories: { flexDirection: 'row', flexWrap: 'wrap', gap: 7, marginTop: -4, marginBottom: 13 },
   category: {
     borderWidth: 1,
@@ -158,10 +193,9 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   categoryText: { fontSize: 12, fontWeight: '600' },
-  modeTabs: { flexDirection: 'row', padding: 3, borderRadius: 25, marginBottom: 14 },
-  modeTab: { flex: 1, minHeight: 44, justifyContent: 'center', borderRadius: 22, paddingHorizontal: 5 },
+  modeTab: { flex: 1, minHeight: 44, justifyContent: 'center', borderRadius: 22 },
   list: { padding: 0, gap: 0, borderRadius: 16, overflow: 'hidden' },
-  chapterRow: { paddingHorizontal: 13, paddingTop: 14, paddingBottom: 4 },
+  chapterRow: { paddingHorizontal: 13, paddingTop: 14, paddingBottom: 11 },
   chapterCard: { padding: 13, borderRadius: 13 },
   chapterTop: { flexDirection: 'row', alignItems: 'flex-start', gap: 5 },
   chapterLink: { flex: 1, flexDirection: 'row', alignItems: 'flex-start', gap: 11 },
@@ -179,17 +213,5 @@ const styles = StyleSheet.create({
   readTime: { fontSize: 13 },
   chapterTitle: { fontFamily: serif, fontSize: 19, fontWeight: '700', lineHeight: 27, marginTop: 6 },
   chapterSummary: { fontSize: 13, lineHeight: 21, marginTop: 4 },
-  chapterBottom: {
-    marginTop: 13,
-    minHeight: 44,
-    paddingTop: 8,
-    borderTopWidth: 1,
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    gap: 6,
-  },
   chapterFootText: { fontSize: 13, flex: 1 },
-  arrow: { fontSize: 13, fontWeight: '700' },
-  citationText: { fontSize: 12, lineHeight: 19 },
 });

@@ -183,7 +183,7 @@ export const stories2: Story[] = [
   [
     'poets',
     '744年',
-    '李白与杜甫在洛阳相遇',
+    '李白杜甫相识与梁宋交游',
     'li-bai du-fu gao-shi',
     'x7 t190下',
     '李白离开长安后与杜甫相识，两人又和高适同游梁宋。',

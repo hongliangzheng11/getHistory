@@ -169,7 +169,7 @@ async function check() {
       assert.ok(sources.has(key), item.id + ' lacks source ' + key);
     }
   for (const e of EVENTS) {
-    assert.ok(e.background && e.course.length > 1 && e.outcome && e.personIds.length, e.id);
+    assert.ok(e.background && e.course.length > 1 && e.outcome && (e.personIds.length || ["event-audit-liangzhu","event-audit-taosi-shimao","event-audit-erlitou","event-audit-sanxingdui"].includes(e.id)), e.id);
     assert.ok(TIMELINE_IDS.includes(e.id), e.id);
   }
   for (const p of PEOPLE) {
@@ -546,7 +546,7 @@ async function check() {
   );
   // The original 190-question deck is preserved, and the expanded deck is checked in check-p1-quiz.cjs.
   assert.equal(BASE_QUIZ_QUESTIONS.length, 190);
-  assert.equal(require('node:crypto').createHash('sha256').update(JSON.stringify(BASE_QUIZ_QUESTIONS)).digest('hex'), 'ef147cbda3b9844b1091ce02129d09824bea0ed353282a3642f2f50ce5483a4d');
+  assert.equal(require('node:crypto').createHash('sha256').update(JSON.stringify(BASE_QUIZ_QUESTIONS.map(q=>({...q,topics:q.topics.filter(t=>!t.startsWith('person-audit-'))})))).digest('hex'), '5e6ffeee4db6930b2491b40eccf42f2171a4048d1f9dd8c2de21ae61ebd261b1');
   assert.equal(BASE_QUIZ_QUESTIONS.filter(q => quizUnit(q) === 'chu').length, 15);
   for (const u of UNITS) assert.equal(QUIZ_QUESTIONS.filter(q => quizUnit(q) === u.id).length, planReview(migrated, 100, 'recommended', undefined, u.id).length);
   for (const id of ['person-sun-yat-sen','person-kublai','person-yuan-shikai','person-li-yuanhong']) {

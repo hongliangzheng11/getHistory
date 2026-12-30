@@ -1,0 +1,223 @@
+[
+  {
+    "a": "qinshihuang",
+    "b": "meng-tian",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "蒙恬受秦始皇任用为将，统一之后奉命经营北方。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签，内置原典锚点唯一匹配。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷088",
+        "title": "《史记》卷88 · 蒙恬列传",
+        "locator": "始皇二十六年后段",
+        "chapterId": "shiji-088",
+        "anchor": "乃使蒙恬將三十萬眾北逐戎狄"
+      }
+    ],
+    "forwardLabel": "受命经营北方的蒙恬",
+    "reverseLabel": "任其为将的秦始皇"
+  },
+  {
+    "a": "qinshihuang",
+    "b": "wang-jian",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "王翦事秦始皇并受命攻赵、燕、楚。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签，内置原典锚点唯一匹配。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷073",
+        "title": "《史记》卷73 · 白起王翦列传",
+        "locator": "王翦段",
+        "chapterId": "shiji-073",
+        "anchor": "少而好兵，事秦始皇"
+      }
+    ],
+    "forwardLabel": "受秦王政任用的王翦",
+    "reverseLabel": "任其为将的秦始皇"
+  },
+  {
+    "a": "qinshihuang",
+    "b": "wang-ben",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "秦任王贲先后攻楚、魏。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签，内置原典锚点唯一匹配。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷073",
+        "title": "《史记》卷73 · 白起王翦列传",
+        "locator": "王翦段",
+        "chapterId": "shiji-073",
+        "anchor": "秦使翦子王賁擊荊"
+      }
+    ],
+    "forwardLabel": "受秦王政任用的王贲",
+    "reverseLabel": "任其为将的秦始皇"
+  },
+  {
+    "a": "caocao",
+    "b": "cao-zhi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "《三国志》载曹操曾令诸子在铜雀台作赋，曹植参与并受其赏识；曹植是曹操的儿子。",
+    "reason": "父子身份和实际交往均有正文依据；不据此将继承人之争归于单一原因。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷19",
+        "title": "《三国志》卷19曹植传",
+        "locator": "陈思王植首段、铜雀台作赋"
+      }
+    ],
+    "forwardLabel": "儿子曹植",
+    "reverseLabel": "父亲曹操"
+  },
+  {
+    "a": "caocao",
+    "b": "xu-huang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "徐晃原随杨奉，曹操讨杨奉时徐晃归附曹操，曹操授兵并拜其为裨将军。",
+    "reason": "正文明确归附和授官，不误称徐晃本人战败被俘。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷17",
+        "title": "《三国志》卷17徐晃传",
+        "locator": "徐晃传首段及太祖授晃兵段"
+      }
+    ],
+    "forwardLabel": "归附后受任将领的徐晃",
+    "reverseLabel": "授兵任将的曹操"
+  },
+  {
+    "a": "li-shimin",
+    "b": "wu-zetian",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "本纪记武氏十四岁时因太宗召入宫，立为才人；太宗去世后曾出宫为尼。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷6",
+        "title": "《旧唐书》卷6 则天皇后本纪",
+        "locator": "首段 · 入宫为才人"
+      }
+    ],
+    "forwardLabel": "曾任才人的武氏",
+    "reverseLabel": "曾召武氏入宫的唐太宗",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "liubei",
+    "b": "lvmeng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙权遣吕蒙攻取荆州三郡，刘备亲赴公安并派关羽争夺，后孙刘议和划分辖地。",
+    "reason": "《吕蒙传》明确双方军事集团的争端及议和，不称刘备与吕蒙本人直接单挑或私怨。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+        "title": "《三国志》卷54吕蒙传",
+        "locator": "刘备镇荆州及以湘水划界段"
+      }
+    ],
+    "forwardLabel": "奉孙权命争荆州的吕蒙",
+    "reverseLabel": "率部争荆州的刘备"
+  },
+  {
+    "a": "meng-tian",
+    "b": "fu-su",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "扶苏奉命监上郡兵，蒙恬为将。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签，内置原典锚点唯一匹配。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷087",
+        "title": "《史记》卷87 · 李斯列传",
+        "locator": "始皇三十七年巡游段",
+        "chapterId": "shiji-087",
+        "anchor": "上使監兵上郡，蒙恬為將"
+      }
+    ],
+    "forwardLabel": "奉命监军的扶苏",
+    "reverseLabel": "受扶苏监军的蒙恬"
+  },
+  {
+    "a": "wang-jian",
+    "b": "wang-ben",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "原典明确称王贲为王翦之子。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷073",
+        "title": "《史记》卷73 · 白起王翦列传",
+        "locator": "王翦段"
+      }
+    ],
+    "forwardLabel": "儿子",
+    "reverseLabel": "父亲",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "suqin",
+    "b": "yan-zhaowang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "disputed",
+    "claim": "马王堆出土《战国纵横家书》中多篇苏秦向燕王奏陈的记载，研究者据此提出苏秦曾为燕昭王开展对齐外交；与传世文本所记年代、人物归属存在异说。",
+    "reason": "实际学术研究对齐燕活动和章篇年代有不同判断；以出土文献和传世文献对照，不确定具体年份或将传统合纵故事当作定论。",
+    "sources": [
+      {
+        "url": "https://wwj.beijing.gov.cn/bjww/resource/cms/article/362762/515610/2018071114331575842.pdf#page=19",
+        "title": "《文博》2016年第2期",
+        "locator": "苏秦与燕昭王、燕国学术文化段"
+      },
+      {
+        "url": "https://www.nopss.gov.cn/n1/2019/0805/c219470-31275405.html",
+        "title": "全国哲学社会科学工作办公室·二重证据视野下的《史记》文本研究",
+        "locator": "苏秦、苏代、苏厉及《战国纵横家书》辨析"
+      }
+    ],
+    "forwardLabel": "出土帛书研究中的燕昭王（年代有争议）",
+    "reverseLabel": "为燕开展外交的苏秦（年代有争议）"
+  },
+  {
+    "a": "mengchang",
+    "b": "qi-minwang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "《孟尝君列传》记田文归齐后任齐相；齐湣王曾因传闻怀疑其反谋，后重新召其归，后来田文又离齐入魏。",
+    "reason": "正文可核任用及冲突的先后；不据后起故事断言所有宫廷细节。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷075",
+        "title": "《史记》卷75孟尝君列传",
+        "locator": "归齐以为齐相、田甲劫湣王、灭宋后如魏段"
+      }
+    ],
+    "forwardLabel": "曾任用并一度怀疑孟尝君的齐湣王",
+    "reverseLabel": "曾任齐相并后离齐的孟尝君"
+  },
+  {
+    "a": "zhu-fu-yan",
+    "b": "wudi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "主父偃上书后被皇帝召见并授郎中，此后多次迁职。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签，内置原典锚点唯一匹配。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷112",
+        "title": "《史记》卷112 · 平津侯主父列传",
+        "locator": "主父偃段",
+        "chapterId": "shiji-112",
+        "anchor": "拜主父偃、徐樂、嚴安為郎中"
+      }
+    ],
+    "forwardLabel": "召见任用主父偃的汉武帝",
+    "reverseLabel": "进献奏策的主父偃"
+  }
+]

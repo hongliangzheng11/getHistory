@@ -6,17 +6,46 @@ import React, { useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Card, useColors } from '../components/AppUI';
+import { InkLandscape, PaperTexture, paperElevation } from '../components/PaperArt';
 import { Icon, serif } from '../components/Ink';
 import { useApp, useLocalDay } from '../context/AppContext';
-import { dayLabel, localDay, scopedReview, nextReviewRound, ROUND_SIZE, type QuizMode } from '../context/learning';
+import { dayLabel, localDay, scopedReview, nextReviewRound, ROUND_SIZE, type QuizMode, type LearningState } from '../context/learning';
 import { StorageNotice } from '../context/StorageNotice';
 import { isRelatedQuestion, type QuizQuestion } from '../data/quiz';
 import { CHAPTERS, findLibraryItem } from '../data/shiji';
 import { eventArticles } from '../data/eventArticles';
+import { eventContractById } from '../data/eventContract';
+import { practiceFor, type ConnectionQuestion } from '../data/connectionPractice';
+import { articleAuditFor, readerSourceTitle } from '../data/contentAudit';
+import { OriginalFold } from '../components/OriginalFold';
+import { TopicAtlas } from '../components/TopicAtlas';
+import { SequenceExercise } from '../components/SequenceExercise';
+import { topicFrames } from '../data/topics/atlas';
 
 const TITLES = { recommended: '轻量回顾', mistakes: '错题再练', due: '到期复习' };
 const optionLetter = (i: number) => String.fromCharCode(65 + i);
+function prepareRound(list: QuizQuestion[], quiz: LearningState['quiz']) {
+  return list.slice(0, ROUND_SIZE).map(q => {
+    // Freeze both the options and their explanations until the round ends.
+    const initial = q.skill ? Array.from(q.id).reduce((sum, char) => (sum * 31 + char.charCodeAt(0)) % 3, 0) : 0;
+    const shift = ((quiz[q.id]?.attempts ?? 0) + initial) % 3;
+    if (!shift) return q;
+    const rotate = (items: QuizQuestion['options']): QuizQuestion['options'] =>
+      [items[shift], items[(shift + 1) % 3], items[(shift + 2) % 3]];
+    return { ...q, options: q.map ? q.options : rotate(q.options), map: q.map && { ...q.map, places: rotate(q.map.places) }, answer: ((q.answer + 3 - shift) % 3) as QuizQuestion['answer'],
+      optionExplanations: q.optionExplanations && rotate(q.optionExplanations) };
+  });
+}
+const STUDY_KINDS={chronology:'时间理解题',cause:'因果关系题',person:'人物关系题',institution:'制度理解题',evidence:'史料辨析题'};
 const QUESTION_KINDS = { fact: '历史知识题', cause: '因果关系题', person: '人物联系题', evidence: '史料辨析题', order: '时间排序题' };
+
+function MapExercise({ question, selected, choose }: { question: QuizQuestion; selected?: number; choose: (i: number) => void }) {
+  const map = question.map!;
+  const unit = UNITS.find(u => u.id === map.topic)!;
+  const frame = topicFrames[map.topic].find(f => f.date === map.date)!;
+  const spots = map.places.map(name => frame.spots.find(([p]) => name === p)!);
+  return <TopicAtlas unit={unit} preview={{ ...frame, spots }} exercise={{ labels: question.options, selected, choose }}/>;
+}
 
 function SourceLink({ question }: { question: QuizQuestion }) {
   const router = useRouter();
@@ -36,6 +65,15 @@ function SourceLink({ question }: { question: QuizQuestion }) {
         >
           <Text style={[s.sourceText, { color: colors.green }]}>回看事件{answerSection>=0?" · 定位小节":"全文"} · {event.title}　›</Text>
         </Pressable>
+        {eventContractById.get(event.id)?.time.range && <Pressable accessibilityRole="link" onPress={()=>router.push({pathname:'/history',params:{id:event.id}})} style={s.source}>
+          <Text style={[s.sourceText,{color:colors.accent}]}>在时间轴定位本题史事　›</Text>
+        </Pressable>}
+        {!!(question as ConnectionQuestion).claimRefs?.length && <OriginalFold title="查看题目依据" fontScale={1}>{(question as ConnectionQuestion).claimRefs?.map(ref => {
+          const claim = articleAuditFor(ref.eventId)?.claims.find(c => c.id === ref.claimId);
+          const source = claim?.sources[0];
+          if (!source) return null;
+          return <Text key={ref.eventId+'/'+ref.claimId} style={{color:colors.muted,fontSize:12,lineHeight:19}}>{readerSourceTitle(source.title)} · {source.locator}</Text>;
+        })}</OriginalFold>}
         {question.sourceEventIds?.filter(id => id !== event.id).map(id => {
           const source = findLibraryItem(id);
           return source?.type === 'event' ? (
@@ -71,8 +109,8 @@ function Action({ label, onPress, secondary }: { label: string; onPress: () => v
       style={({ pressed }) => [
         s.button,
         {
-          borderColor: secondary ? colors.line : colors.ink,
-          backgroundColor: secondary ? colors.paper : colors.ink,
+          borderColor: secondary ? colors.line : colors.accent,
+          backgroundColor: secondary ? colors.paper : colors.accent,
           opacity: pressed ? 0.8 : 1,
         },
       ]}
@@ -87,6 +125,7 @@ export default function ReviewScreen() {
   const params = useLocalSearchParams<{
     mode?: string;
     relatedId?: string;
+    practice?: string;
     topic?: string;
     chapter?: string;
   }>();
@@ -99,9 +138,15 @@ export default function ReviewScreen() {
   const initialMode = params.mode === 'mistakes' || params.mode === 'due' ? params.mode : 'recommended';
   // 固定本轮题目，作答或跳回原文更新学习记录时，题目不会在用户眼前重新排序。
   const [mode, setMode] = useState<QuizMode>(initialMode);
-  const [questions, setQuestions] = useState(() =>
-    scopedReview(app, today, initialMode, params.relatedId, unit?.id, section?.ids).questions.slice(0, ROUND_SIZE),
-  );
+  const skillRoutes: Record<string,ConnectionQuestion['skill']> = {
+    date:'时间定位', sequence:'时间排序', concurrent:'同期判断', cause:'因果分析', map:'地图定位',
+  };
+  const requestedSkill = params.practice ? skillRoutes[params.practice] : undefined;
+  const explicitPractice = params.practice === 'connections' || !!requestedSkill;
+  const connections = explicitPractice ? practiceFor(params.relatedId ?? '').filter(q => !requestedSkill || q.skill === requestedSkill) : [];
+  const [questions, setQuestions] = useState(() => prepareRound(
+    explicitPractice ? connections : scopedReview(app, today, initialMode, params.relatedId, unit?.id, section?.ids).questions,
+    app.quiz));
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<number[]>([]);
   const locked = useRef(false);
@@ -110,7 +155,7 @@ export default function ReviewScreen() {
   const relatedPerson = params.relatedId ? findLibraryItem(params.relatedId) : undefined;
   const personNames = relatedPerson?.type === 'person' ? [relatedPerson.name, ...(relatedPerson.aliases ?? [])] : [];
   const questionText = question ? [question.question, ...question.options, question.explanation].join(' ') : '';
-  const kindLabel = question?.kind ? QUESTION_KINDS[question.kind] : '单选题';
+  const kindLabel = question?.skill ?? (question?.studyKind ? STUDY_KINDS[question.studyKind] : question?.kind ? QUESTION_KINDS[question.kind] : '单选题');
   const relevantLabel = params.relatedId && question
     ? !isRelatedQuestion(question, params.relatedId) ? '拓展题 · ' + kindLabel
       : personNames.length && !personNames.some(name => questionText.includes(name)) ? '关联事件题 · ' + kindLabel : kindLabel
@@ -124,7 +169,7 @@ export default function ReviewScreen() {
   const due = scope('due').questions;
   const mistakes = scope('mistakes').questions;
   const recommendedScope = scope('recommended').scope;
-  const scopeLabel = recommendedScope === 'stage' ? '暂无本篇专项练习，以下为同阶段复习题。'
+  const scopeLabel = explicitPractice ? requestedSkill ? '本轮仅练习'+requestedSkill+'，答题记录会进入正常间隔复习。' : '本轮练习时间与历史关联。' : recommendedScope === 'stage' ? '暂无本篇专项练习，以下为同阶段复习题。'
     : recommendedScope === 'period' ? '暂无本篇专项练习，以下为同一时期的拓展练习。'
     : params.relatedId && !unit ? '按关联人物或史事选题，可能涉及多个专题。' : undefined;
   const nextDue = Math.min(...questions.map((q) => app.quiz[q.id]?.due ?? Infinity));
@@ -152,8 +197,8 @@ export default function ReviewScreen() {
   };
 
   const start = (kind: QuizMode, subset?: QuizQuestion[]) => {
-    const list = subset ?? scopedReview(app, localDay(), kind, params.relatedId, unit?.id, section?.ids).questions;
-    setQuestions(list.slice(0, ROUND_SIZE));
+    const list = subset ?? (explicitPractice ? connections : scopedReview(app, localDay(), kind, params.relatedId, unit?.id, section?.ids).questions);
+    setQuestions(prepareRound(list, app.quiz));
     setMode(kind);
     setIndex(0);
     setAnswers([]);
@@ -165,14 +210,16 @@ export default function ReviewScreen() {
     : mode === 'mistakes' && mistakes.length > wrong.length
       ? 'mistakes'
       : 'recommended';
-  const nextGroup = nextReviewRound(scope(nextMode).questions, questions);
-  const nextLabel = nextGroup.repeated ? '再练本组' : nextMode === 'due' ? '继续复习到期题' : nextMode === 'mistakes' ? '继续练习其他错题' : '换一组';
+  const nextGroup = nextReviewRound(explicitPractice ? connections : scope(nextMode).questions, questions);
+  const nextLabel = nextGroup.repeated ? '再练本组' : explicitPractice ? '继续关联练习' : nextMode === 'due' ? '继续复习到期题' : nextMode === 'mistakes' ? '继续练习其他错题' : '换一组';
   return (
     <SafeAreaView
       edges={['top', 'bottom', 'left', 'right']}
       style={[s.safe, { backgroundColor: colors.background }]}
     >
+      <PaperTexture dark={app.darkMode}/>
       <View style={s.header}>
+        <InkLandscape colors={colors} subtle sun style={{height:95,bottom:-8}}/>
         <Pressable
           accessibilityRole="button"
           accessibilityLabel="返回"
@@ -181,7 +228,7 @@ export default function ReviewScreen() {
         >
           <Icon name="back" color={colors.ink} />
         </Pressable>
-        <Text style={[s.headerTitle, { color: colors.ink }]}>{TITLES[mode]}</Text>
+        <Text style={[s.headerTitle, { color: colors.ink }]}>{explicitPractice ? requestedSkill ?? '时间与关联' : TITLES[mode]}</Text>
         <Text style={[s.counter, { color: colors.accent }]}>
           {finished ? '回顾' : index + 1 + ' / ' + questions.length}
         </Text>
@@ -219,7 +266,7 @@ export default function ReviewScreen() {
             {wrong.map((q) => (
               <Card key={q.id} style={s.wrongCard}>
                 <Text style={[s.body, { color: colors.ink }]}>{q.question}</Text>
-                <Text style={[s.explanation, { color: colors.green, fontSize: 15 * app.fontScale, lineHeight: 24 * app.fontScale }]}>正确答案　{q.options[q.answer]}</Text>
+                <Text style={[s.explanation, { color: colors.green, fontSize: 15 * app.fontScale, lineHeight: 24 * app.fontScale }]}>正确答案　{q.options[q.answer]}{q.map ? ' · ' + q.map.places[q.answer] : ''}</Text>
                 <SourceLink question={q} />
               </Card>
             ))}
@@ -230,6 +277,10 @@ export default function ReviewScreen() {
               />
             ) : null}
             {!!nextGroup.questions.length && <Action label={nextLabel} onPress={() => start(nextMode, nextGroup.questions)} secondary={wrong.length > 0} />}
+            {params.relatedId && practiceFor(params.relatedId).length > 0 && <Action
+              label={connections.length ? '回顾本篇知识' : '练习时间与关联'}
+              onPress={() => router.push({ pathname: '/review', params: { relatedId: params.relatedId!, ...(connections.length ? {} : { practice: 'connections' }) } })}
+              secondary/>}
             <Action label="结束回顾" onPress={back} secondary />
             <Text style={[s.caption, { color: colors.muted }]}>
               答对后按 1、3、7、14、30
@@ -259,10 +310,13 @@ export default function ReviewScreen() {
               ))}
             </View>
             <Text style={[s.eyebrow, { color: colors.accent }]}>{title} · {relevantLabel}</Text>
-            <Text accessibilityRole="header" style={[s.title, { color: colors.ink }]}>
-              {question.question}
+            <Text accessibilityRole="header" style={[s.title, { color: colors.ink,fontSize:22*app.fontScale,lineHeight:34*app.fontScale }]}>
+              {question.skill === '时间排序' ? '按起始年份排列史事' : question.question}
             </Text>
-            <View style={s.options}>
+            {question.map && <MapExercise question={question} selected={selected} choose={choose}/>}
+            {question.skill === '时间排序' ?
+              <SequenceExercise key={question.id + ':' + ((app.quiz[question.id]?.attempts ?? 0) - Number(answered))} question={question} answered={answered} choose={choose}/> :
+              <View style={s.options}>
               {question.options.map((option, i) => {
                 const correct = answered && i === question.answer;
                 const wrongPick = selected === i && !correct;
@@ -283,19 +337,20 @@ export default function ReviewScreen() {
                             ? colors.accentSoft
                             : colors.paper,
                         borderColor: correct || wrongPick ? tone : pressed ? colors.gold : colors.line,
+                        borderWidth:correct||wrongPick?2:1,
                         opacity: pressed ? 0.8 : 1,
                       },
                     ]}
                   >
-                    <Text style={[s.letter, { color: tone }]}>{optionLetter(i)}</Text>
-                    <Text style={[s.body, s.flex, { color: colors.ink, fontSize: 16 * app.fontScale, lineHeight: 25 * app.fontScale }]}>{option}</Text>
+                    <View style={[s.letterBadge,{backgroundColor:correct?colors.greenSoft:wrongPick?colors.accentSoft:colors.paperAlt,borderColor:correct||wrongPick?tone:colors.line}]}><Text style={[s.letter,{color:correct||wrongPick?tone:colors.ink}]}>{optionLetter(i)}</Text></View>
+                    <Text style={[s.body, s.flex, { color: colors.ink, fontSize: 16 * app.fontScale, lineHeight: 25 * app.fontScale }]}>{option}{answered && question.map ? ' · ' + question.map.places[i] : ''}</Text>
                     {correct || wrongPick ? (
                       <Text style={[s.letter, { color: tone }]}>{correct ? '✓' : '×'}</Text>
                     ) : null}
                   </Pressable>
                 );
               })}
-            </View>
+            </View>}
             {answered ? (
               <View style={s.feedback} onLayout={() => scroll.current?.scrollToEnd({ animated: true })}>
                 <Card style={s.wrongCard}>
@@ -306,9 +361,13 @@ export default function ReviewScreen() {
                       { color: selected === question.answer ? colors.green : colors.accent },
                     ]}
                   >
-                    {selected === question.answer ? '答对了' : '正确答案是 ' + optionLetter(question.answer)}
+                    {selected === question.answer ? '答对了' : question.skill === '时间排序' ? '再看看各篇纪年' : '正确答案是 ' + optionLetter(question.answer) + (question.map ? ' · ' + question.map.places[question.answer] : '')}
                   </Text>
                   <Text style={[s.explanation, { color: colors.ink, fontSize: 15 * app.fontScale, lineHeight: 24 * app.fontScale }]}>{question.explanation}</Text>
+                  {question.optionExplanations&&<View testID="quiz-option-explanations" style={{gap:6,marginTop:9}}>
+                    <Text style={{color:colors.ink,fontSize:14*app.fontScale,fontWeight:'700'}}>选项解析</Text>
+                    {question.optionExplanations.map((text,i)=><Text key={i} style={{color:i===question.answer?colors.green:colors.muted,fontSize:13*app.fontScale,lineHeight:21*app.fontScale}}>{optionLetter(i)} · {text}</Text>)}
+                  </View>}
                   <SourceLink question={question} />
                 </Card>
               </View>
@@ -317,7 +376,7 @@ export default function ReviewScreen() {
         )}
       </ScrollView>
       {!finished && answered ? (
-        <View style={[s.footer, { borderTopColor: colors.line }]}>
+        <View style={[s.footer, { borderTopColor: colors.line,backgroundColor:colors.paper }]}>
           <Text style={[s.hint, { color: colors.muted }]}>本轮答对 {score} 题</Text>
           <Action label={index === questions.length - 1 ? '查看结果' : '下一题'} onPress={next} />
         </View>
@@ -338,10 +397,10 @@ const s = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  headerTitle: { flex: 1, fontFamily: serif, fontSize: 19, fontWeight: '700', textAlign: 'center' },
+  headerTitle: { flex: 1, fontFamily: serif, fontSize: 21, fontWeight: '700', textAlign: 'center' },
   counter: {
     minWidth: 46,
-    fontSize: 14,
+    fontSize: 15,
     fontWeight: '600',
     textAlign: 'center',
     fontVariant: ['tabular-nums'],
@@ -360,8 +419,9 @@ const s = StyleSheet.create({
   },
   options: { gap: 11 },
   option: {
-    minHeight: 62,
-    borderRadius: 15,
+    minHeight: 66,
+    ...paperElevation,
+    borderRadius: 14,
     borderWidth: 1,
     paddingHorizontal: 17,
     paddingVertical: 14,
@@ -369,7 +429,8 @@ const s = StyleSheet.create({
     alignItems: 'center',
     gap: 13,
   },
-  letter: { fontSize: 16, fontWeight: '700' },
+  letterBadge:{width:34,height:34,borderRadius:17,borderWidth:1,alignItems:'center',justifyContent:'center'},
+  letter: { fontFamily:serif,fontSize: 17, fontWeight: '700' },
   body: { fontSize: 16, lineHeight: 25 },
   feedback: { marginTop: 15 },
   verdict: { fontSize: 15, fontWeight: '700', lineHeight: 22 },
@@ -389,14 +450,14 @@ const s = StyleSheet.create({
     minHeight: 48,
     paddingHorizontal: 24,
     paddingVertical: 10,
-    borderRadius: 14,
+    borderRadius: 24,
     borderWidth: 1,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  buttonText: { fontSize: 15, lineHeight: 23, fontWeight: '700', textAlign: 'center' },
+  buttonText: { fontFamily:serif,fontSize: 16, lineHeight: 23, fontWeight: '700', textAlign: 'center' },
   result: { gap: 12, paddingVertical: 8 },
-  summary: { alignItems: 'center', paddingVertical: 25, paddingHorizontal: 15, borderRadius: 13, borderWidth: 1, gap: 8 },
+  summary: { ...paperElevation,alignItems: 'center', paddingVertical: 25, paddingHorizontal: 15, borderRadius: 13, borderWidth: 1, gap: 8 },
   score: { fontFamily: serif, fontSize: 38, fontWeight: '700', fontVariant: ['tabular-nums'] },
   wrongCard: { paddingBottom: 5 },
   caption: { fontSize: 13, lineHeight: 22, paddingHorizontal: 4 },

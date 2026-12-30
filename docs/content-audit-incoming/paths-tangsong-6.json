@@ -1,0 +1,387 @@
+[
+  {
+    "eventId": "event-zhang-reform",
+    "links": [
+      {
+        "eventId": "event-hongwu-government",
+        "relation": "context",
+        "note": "洪武官制建立六部和地方三司等结构，张居正的考成法则在此类行政机构内调整执行期限和官员追责。",
+        "claimRefs": [
+          {
+            "eventId": "event-zhang-reform",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-hongwu-government",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-wokou",
+        "relation": "context",
+        "note": "戚继光整军与张居正考成法分别体现军队组织和行政执行改革；军费与治理不能只从一场战斗理解。",
+        "claimRefs": [
+          {
+            "eventId": "event-zhang-reform",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-wokou",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-later-jin",
+    "links": [
+      {
+        "eventId": "event-qing-name",
+        "relation": "sequence",
+        "note": "1619年后金在萨尔浒获胜，后来皇太极继承汗位并于1636年建号大清；军事转折与政权改号要区分。",
+        "claimRefs": [
+          {
+            "eventId": "event-later-jin",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-qing-name",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qing-enters-beijing",
+        "relation": "sequence",
+        "note": "萨尔浒之战发生于明与后金对峙阶段；1644年李自成入京、清军入关是后来不同政治局势。",
+        "claimRefs": [
+          {
+            "eventId": "event-later-jin",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-qing-enters-beijing",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-qing-name",
+    "links": [
+      {
+        "eventId": "event-later-jin",
+        "relation": "background",
+        "note": "努尔哈赤时期萨尔浒战事显示后金与明朝的对峙，皇太极在既有后金基础上另行确立大清国号。",
+        "claimRefs": [
+          {
+            "eventId": "event-qing-name",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-later-jin",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qing-enters-beijing",
+        "relation": "sequence",
+        "note": "1636年大清建号后，1644年发生明帝自尽、多尔衮率军入关等变动；两个建政与控制北京的节点不可混同。",
+        "claimRefs": [
+          {
+            "eventId": "event-qing-name",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-qing-enters-beijing",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-qing-enters-beijing",
+    "links": [
+      {
+        "eventId": "event-qing-name",
+        "relation": "background",
+        "note": "皇太极1636年定大清国号，1644年由后来的多尔衮率军入关；清建号与进入北京并非同一年。",
+        "claimRefs": [
+          {
+            "eventId": "event-qing-enters-beijing",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-qing-name",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-southern-ming",
+        "relation": "consequence",
+        "note": "北京失陷后消息传至南京，明朝在南方的官员和军事力量议推福王。南明建立直接承接北方中枢崩溃后的政治局势。",
+        "claimRefs": [
+          {
+            "eventId": "event-qing-enters-beijing",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-southern-ming",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-southern-ming",
+    "links": [
+      {
+        "eventId": "event-qing-enters-beijing",
+        "relation": "background",
+        "note": "大顺入北京、崇祯帝去世后，南京原有的明朝官僚和军政力量讨论拥立福王，形成新的政治中心。",
+        "claimRefs": [
+          {
+            "eventId": "event-southern-ming",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-qing-enters-beijing",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-three-feudatories",
+        "relation": "sequence",
+        "note": "南明多处政治中心先后遭清军攻取，清初南方继续面临重兵藩镇的治理问题；1673年撤藩争议属于后来阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-southern-ming",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-three-feudatories",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-three-feudatories",
+    "links": [
+      {
+        "eventId": "event-southern-ming",
+        "relation": "background",
+        "note": "清初南方战事持续，随后吴三桂等在云贵、福建和广东掌握大军。南明结束与收回藩王权力并非同一次事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-three-feudatories",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-southern-ming",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-taiwan-prefecture",
+        "relation": "sequence",
+        "note": "撤藩战争结束前后清廷转向东南海疆；1684年设置台湾府是之后的行政节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-three-feudatories",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-taiwan-prefecture",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-taiwan-prefecture",
+    "links": [
+      {
+        "eventId": "event-three-feudatories",
+        "relation": "sequence",
+        "note": "1670年代撤藩争议所涉及的是南方军镇；1683—1684年海峡局势与台湾府县设置，是后续不同地区的政治安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-taiwan-prefecture",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-three-feudatories",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qing-frontier",
+        "relation": "context",
+        "note": "台湾设置府县与雅克萨、准噶尔等边疆事件可对照，理解清在沿海和东北、西部采用的不同治理事务。",
+        "claimRefs": [
+          {
+            "eventId": "event-taiwan-prefecture",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-qing-frontier",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-canton-trade",
+    "links": [
+      {
+        "eventId": "event-me-song-shibo",
+        "relation": "context",
+        "note": "宋代市舶司与清代广州海关通商政策相隔数百年，均涉及通商管理但规则不同，不应把宋代市舶制度视为清代一口通商。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-canton-trade",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-me-song-shibo",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-embassy",
+        "relation": "context",
+        "note": "1757年广州一口通商政策是后来马戛尔尼来华期间的外贸制度背景；接见发生于1793年热河。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-canton-trade",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-embassy",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-embassy",
+    "links": [
+      {
+        "eventId": "event-ae-canton-trade",
+        "relation": "background",
+        "note": "乾隆时期广州通商制度已经存在，马戛尔尼使团来华、1793年热河觐见发生在这一贸易政策背景下。",
+        "claimRefs": [
+          {
+            "eventId": "event-embassy",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-ae-canton-trade",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-daoguang-silver",
+        "relation": "sequence",
+        "note": "1793年使团觐见与1830年代禁烟政策争论相距数十年，可认识不同的清英交涉阶段，不将战争归因一次会见。",
+        "claimRefs": [
+          {
+            "eventId": "event-embassy",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-audit-daoguang-silver",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-qing-jiaqing",
+    "links": [
+      {
+        "eventId": "event-qing-reform",
+        "relation": "context",
+        "note": "较早的耗羡归公和养廉银调整，与嘉庆白莲教战争军需开支及侵扣军饷案可以对读，区分财税制度目标和官员实际执行。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-qing-jiaqing",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-qing-reform",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-daoguang-silver",
+        "relation": "sequence",
+        "note": "嘉庆初年军事财政压力与后来道光时期银钱、禁烟争论分别发生于相邻统治时期，不能概括为直接单一因果。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-qing-jiaqing",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-audit-daoguang-silver",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-daoguang-silver",
+    "links": [
+      {
+        "eventId": "event-audit-qing-jiaqing",
+        "relation": "background",
+        "note": "嘉庆初军需开支和监管个案是清代后期财政问题的一段前史；道光时期又围绕白银外流及禁烟政策出现新的争论。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-daoguang-silver",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-audit-qing-jiaqing",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-canton-trade",
+        "relation": "context",
+        "note": "1757年广州通商政策与1838年林则徐赴粤禁烟是不同的贸易和管制问题，不能把一口通商等同禁烟。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-daoguang-silver",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-ae-canton-trade",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  }
+]

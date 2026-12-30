@@ -7,6 +7,7 @@ import type { Event, Person } from '../shiji';
 import type { Tie } from '../units';
 import type { TimelineEra } from '../timeline';
 import { portraits } from './portraits';
+import { personBiographyEvidence } from './biographyEvidence';
 
 const existing: Record<string, string> = {
   周平王: 'zhouping',
@@ -104,6 +105,8 @@ export function withSpringPeople(base: Person[]): Person[] {
       old = previous.get(id);
     const works = byYear.filter((e) => e.cast.includes(p.name));
     const first = works[0];
+    const previousBiography = portraits[p.name] ?? old?.biography;
+    const reviewedBiography = personBiographyEvidence(id);
     return {
       id,
       type: 'person',
@@ -115,7 +118,7 @@ export function withSpringPeople(base: Person[]): Person[] {
       summary: p.brief,
       readingNote: '相关记载见《' + first.reference + '》。年次按事件标注。',
       ...old,
-      biography: portraits[p.name] ?? old?.biography ?? [],
+      biography: previousBiography?.length ? previousBiography : reviewedBiography ? [reviewedBiography.claim] : [],
       aliases: uniq([...p.aliases, ...(old?.aliases ?? [])]),
       eventIds: uniq([...works.map((e) => e.id), ...(old?.eventIds ?? [])]),
       chapterIds: uniq([...(old?.chapterIds ?? []), ...works.map((e) => volumeId(e.volume))]),

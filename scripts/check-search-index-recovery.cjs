@@ -13,7 +13,15 @@ require.extensions['.db']=(m,f)=>{m.exports=f;};
 const nativePath=require.resolve('../src/data/searchIndex.ts'), searchPath=require.resolve('../src/data/search.ts');
 const web=require('../src/data/searchIndex.web.ts');
 const dbPath=path.resolve(__dirname,'../assets/library.db');
-let mode='ok', clock=0, stats, deferred, raceCalls=0;
+let mode='ok', clock=0, stats, deferred, raceCalls=0, lateAsset, lateDb, lateQuery;
+let shortenDeadlines=false;
+const originalSetTimeout=global.setTimeout, observedTimeouts=[];
+// Use short actual timers only for injected permanent waits, preserving the production budget assertion.
+global.setTimeout=(fn,delay,...args)=>{
+  if(shortenDeadlines && (delay===4000 || delay===2000)){observedTimeouts.push(delay);delay=80;}
+  return originalSetTimeout(fn,delay,...args);
+};
+const pending=()=>new Promise(()=>{});
 const handles=new Set(), originalLoad=Module._load;
 const clockDescriptor=Object.getOwnPropertyDescriptor(performance,'now');
 Object.defineProperty(performance,'now',{configurable:true,value:()=>clock});
@@ -26,7 +34,7 @@ function openMock(){
   const sqlite=new DatabaseSync(dbPath,{readOnly:true});
   let closed=false;
   const handle={sqlite,
-    async execAsync(sql){assert.equal(sql,'PRAGMA query_only = ON');sqlite.exec(sql);},
+    async execAsync(sql){assert.equal(sql,'PRAGMA query_only = ON');if(mode==='verify-pending')return pending();sqlite.exec(sql);},
     async getFirstAsync(sql){
       assert.equal(sql,'PRAGMA user_version');
       return mode==='schema'?{user_version:999}:sqlite.prepare(sql).get();
@@ -40,6 +48,8 @@ function openMock(){
       }
       stats.queries++;
       if(mode==='sql')throw new Error('synthetic query failure');
+      if(mode==='sql-pending')return pending();
+      if(mode==='sql-late'){const rows=sqlite.prepare(sql).all(...params);return new Promise(resolve=>{lateQuery=()=>resolve(rows);});}
       if(mode==='race'){
         raceCalls++;
         if(raceCalls===1){
@@ -58,14 +68,14 @@ function openMock(){
   handles.add(handle); return handle;
 }
 const mocks={
-  'expo-asset':{Asset:{async loadAsync(asset){stats.asset++;assert.equal(asset,dbPath);if(mode==='open')throw new Error('synthetic local asset unavailable');return [{localUri:dbPath}];}}},
+  'expo-asset':{Asset:{async loadAsync(asset){stats.asset++;assert.equal(asset,dbPath);if(mode==='open')throw new Error('synthetic local asset unavailable');if(mode==='asset-pending')return pending();if(mode==='asset-late')return new Promise(resolve=>{lateAsset=()=>resolve([{localUri:dbPath}]);});return [{localUri:dbPath}];}}},
   'expo-file-system':{File:class {constructor(file){assert.equal(file,dbPath);}async bytes(){stats.bytes++;return new Uint8Array(fs.readFileSync(dbPath));}}},
-  'expo-sqlite':{async deserializeDatabaseAsync(bytes){assert(bytes.length>0);return openMock();}},
+  'expo-sqlite':{async deserializeDatabaseAsync(bytes){assert(bytes.length>0);if(mode==='db-pending'){stats.open++;return pending();}if(mode==='db-late'){const handle=openMock();return new Promise(resolve=>{lateDb=()=>resolve(handle);});}return openMock();}},
 };
 Module._load=function(name,parent,isMain){return Object.hasOwn(mocks,name)?mocks[name]:originalLoad.call(this,name,parent,isMain);};
 function cleanup(){for(const h of handles){h.sqlite.close();handles.delete(h);}}
 function reset(next='ok'){
-  cleanup();mode=next;clock=0;stats=counters();deferred=undefined;raceCalls=0;logs.length=0;
+  cleanup();mode=next;clock=0;stats=counters();deferred=undefined;raceCalls=0;lateAsset=lateDb=lateQuery=undefined;shortenDeadlines=false;observedTimeouts.length=0;logs.length=0;
   delete require.cache[searchPath];delete require.cache[nativePath];
   const native=require(nativePath),search=require(searchPath);
   assert.equal(native.searchIndexStatus(),'idle');
@@ -159,7 +169,7 @@ const yieldTurn=()=>new Promise(resolve=>setImmediate(resolve));
   ({native,search}=reset());await expectSame(search,expected,textQueries[0]);
   mode='race';raceCalls=0;
   const old=native.candidateChapters(textQueries[0]);
-  while(!deferred)await yieldTurn();
+  for(let i=0;!deferred && i<100;i++)await yieldTurn();assert(deferred,'old SQL query reached the injected wait');
   assert.equal(await native.candidateChapters(textQueries[1]),null);
   assert.equal(native.searchIndexStatus(),'fallback');await yieldTurn();assert.equal(stats.close,1);
   const stale=deferred;mode='ok';native.requestSearchIndexRetry();
@@ -171,15 +181,75 @@ const yieldTurn=()=>new Promise(resolve=>setImmediate(resolve));
   // Likewise a late successful old query does not clear a real newer failure.
   mode='race';raceCalls=0;deferred=undefined;
   const oldSuccess=native.candidateChapters(textQueries[0]);
-  while(!deferred)await yieldTurn();
+  for(let i=0;!deferred && i<100;i++)await yieldTurn();assert(deferred,'old SQL query reached the injected wait');
   const staleSuccess=deferred;
   assert.equal(await native.candidateChapters(textQueries[1]),null);
   staleSuccess.resolve();assert(Array.isArray(await oldSuccess));
   assert.equal(native.searchIndexStatus(),'fallback');await yieldTurn();assert.equal(stats.close,2);
   assert.equal(stats.asset,2);
 
-  info('Search recovery passed: real read-only SQLite and chapter signature/SQL parity with JS; 10 sequential + 10 concurrent failed queries each opened once; 30–300s bounded retry; explicit recovery single-flight; schema/signature/deserialization/SQL faults; stale-handle races and unchanged year search. Web resolver intentional JS/no failure status.');
+  // Open timer must cover asset loading, deserialization, and verification,
+  // even when the native promise never resolves or rejects. Concurrent text
+  // queries wait on one attempt; year lookup bypasses it and remains correct.
+  for(const failure of ['asset-pending','db-pending','verify-pending']){
+    ({native,search}=reset(failure));shortenDeadlines=true;
+    assert.equal(native.SEARCH_INDEX_OPEN_TIMEOUT_MS,4000);
+    assert.equal(native.SEARCH_INDEX_QUERY_TIMEOUT_MS,2000);
+    const waits=textQueries.slice(0,3).map(q=>expectSame(search,expected,q));
+    await expectSame(search,expected,'1023');
+    await Promise.all(waits);
+    await yieldTurn();
+    assert.deepEqual(observedTimeouts,[4000]);
+    assert.equal(stats.asset,1);assert.equal(native.searchIndexStatus(),'fallback');
+    assert.equal(stats.close,failure==='verify-pending'?1:0);
+    assert.equal(handles.size,0);
+    for(const q of textQueries)await expectSame(search,expected,q);
+    assert.equal(stats.asset,1);
+    shortenDeadlines=false;mode='ok';native.requestSearchIndexRetry();
+    await Promise.all(textQueries.slice(0,3).map(q=>expectSame(search,expected,q)));
+    assert.equal(native.searchIndexStatus(),'sqlite');assert.equal(stats.asset,2);
+    assert.equal(handles.size,1);
+  }
+
+  // An expired asset that eventually resolves must not start bytes or a DB.
+  ({native,search}=reset('asset-late'));shortenDeadlines=true;
+  await expectSame(search,expected,textQueries[0]);assert(lateAsset);
+  assert.equal(stats.bytes,0);assert.equal(stats.open,0);
+  shortenDeadlines=false;mode='ok';native.requestSearchIndexRetry();
+  await expectSame(search,expected,textQueries[1]);
+  lateAsset();await yieldTurn();assert.equal(stats.bytes,1);assert.equal(stats.open,1);
+  assert.equal(native.searchIndexStatus(),'sqlite');assert.equal(handles.size,1);
+
+  // A timed-out deserialize that eventually supplies a DB still belongs to
+  // the expired attempt. Close precisely that handle, never the new one.
+  ({native,search}=reset('db-late'));shortenDeadlines=true;
+  await expectSame(search,expected,textQueries[0]);assert(lateDb);
+  assert.equal(stats.open,1);assert.equal(stats.signatures,0);assert.equal(stats.close,0);
+  shortenDeadlines=false;mode='ok';native.requestSearchIndexRetry();
+  await expectSame(search,expected,textQueries[1]);
+  assert.equal(handles.size,2);lateDb();await yieldTurn();
+  assert.equal(stats.close,1);assert.equal(handles.size,1);assert.equal(stats.signatures,1);
+  assert.equal(native.searchIndexStatus(),'sqlite');
+
+  // A hung SQL query is bounded independently of the healthy open and close
+  // runs once, then retry can recover. A late old SQL completion cannot change
+  // the newer attempt or its results.
+  for(const failure of ['sql-pending','sql-late']){
+    ({native,search}=reset());await expectSame(search,expected,textQueries[0]);
+    mode=failure;shortenDeadlines=true;
+    await expectSame(search,expected,textQueries[1]);await yieldTurn();
+    assert.deepEqual(observedTimeouts,[2000]);
+    assert.equal(native.searchIndexStatus(),'fallback');assert.equal(stats.close,1);
+    assert.equal(handles.size,0);
+    shortenDeadlines=false;mode='ok';native.requestSearchIndexRetry();
+    await expectSame(search,expected,textQueries[2]);
+    if(failure==='sql-late'){assert(lateQuery);lateQuery();await yieldTurn();}
+    assert.equal(native.searchIndexStatus(),'sqlite');assert.equal(handles.size,1);
+    assert.equal(stats.close,1);
+  }
+
+  info('Search recovery passed: real read-only SQLite and chapter signature/SQL parity with JS; 10 sequential + 10 concurrent failed queries each opened once; 30–300s bounded retry; explicit recovery single-flight; schema/signature/deserialization/SQL faults; stale-handle races and unchanged year search. Permanent native asset/deserialize/verification/SQL waits bounded; late handle closed exactly once; retry and year results verified. Web resolver intentional JS/no failure status.');
 })().catch(e=>{console.error(e);process.exitCode=1;}).finally(()=>{
-  cleanup();Module._load=originalLoad;console.info=info;
+  cleanup();Module._load=originalLoad;console.info=info;global.setTimeout=originalSetTimeout;
   if(clockDescriptor)Object.defineProperty(performance,'now',clockDescriptor);else delete performance.now;
 });

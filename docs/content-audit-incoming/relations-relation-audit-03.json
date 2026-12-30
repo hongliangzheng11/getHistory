@@ -1,0 +1,828 @@
+[
+  {
+    "a": "chen-gong",
+    "b": "lv-bu",
+    "reviewedAt": "2026-12-28",
+    "claim": "陈宫与张邈等迎吕布入兖州，后为吕布谋划；下邳败后两人被俘。",
+    "reason": "《荀彧传》正文载迎吕布，《陈宫》裴注引《典略》载为吕布画策及共俘事。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷10",
+        "title": "《三国志》卷10《荀彧传》",
+        "locator": "兴平元年兖州反曹段",
+        "quote": "會張邈、陳宮以兖州反，潛迎呂布"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷07",
+        "title": "《三国志》卷07《陈宫传》",
+        "locator": "裴注引典略",
+        "quote": "乃從呂布，爲布畫策"
+      }
+    ],
+    "forwardLabel": "接受其谋划却多不采纳的吕布",
+    "reverseLabel": "迎入兖州、后来为谋士的陈宫",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "lv-bu",
+    "b": "dongzhuo",
+    "reviewedAt": "2026-12-28",
+    "claim": "吕布杀丁原归董卓，董卓任其骑都尉并誓为父子；双方失和后吕布与王允等谋诛董卓。",
+    "reason": "《吕布传》正文明载从属和誓父子；这是政治性结亲，不是生物学父子。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷07",
+        "title": "《三国志》卷07《吕布传》",
+        "locator": "归董卓段",
+        "quote": "卓以布為騎都尉，甚愛信之，誓為父子"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《董卓传》",
+        "locator": "初平三年四月",
+        "quote": "卓將呂布共謀誅卓"
+      }
+    ],
+    "forwardLabel": "曾任用并誓为父子的董卓，后被诛",
+    "reverseLabel": "曾为亲信，后参与诛卓的吕布",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "lv-bu",
+    "b": "caocao",
+    "reviewedAt": "2026-12-28",
+    "claim": "曹操攻吕布于徐州，下邳陷后吕布被俘处死。",
+    "reason": "《献帝纪》记曹操击吕布于徐州及斩之，《三国志》裴注另明载下邳败后与陈宫同被执。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷9",
+        "title": "《后汉书》卷9《献帝纪》",
+        "locator": "建安三年十二月",
+        "quote": "曹操擊呂布於徐州，斬之"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷07",
+        "title": "《三国志》卷07《陈宫传》",
+        "locator": "裴注引典略",
+        "quote": "下邳敗，軍士執布及宮"
+      }
+    ],
+    "forwardLabel": "攻破下邳的曹操",
+    "reverseLabel": "败于下邳并被处死",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "yuanshao",
+    "b": "yuan-tan",
+    "reviewedAt": "2026-12-28",
+    "claim": "袁绍派长子袁谭赴青州，袁谭先为都督。",
+    "reason": "《袁绍传》明载父子及外放青州；不能将袁谭初任青州都督误写为初任刺史。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《袁绍传》",
+        "locator": "沮授田丰段",
+        "quote": "出長子譚爲青州"
+      }
+    ],
+    "forwardLabel": "长子袁谭，派驻青州",
+    "reverseLabel": "父亲袁绍，派其赴青州",
+    "category": "血缘"
+  },
+  {
+    "a": "yuanshao",
+    "b": "yuan-shang",
+    "reviewedAt": "2026-12-28",
+    "claim": "袁绍偏爱少子袁尚，欲立为后而未公开定夺，袁绍死后審配等奉袁尚继位。",
+    "reason": "《袁绍传》明载少子和继位过程。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《袁绍传》",
+        "locator": "子谭熙尚段",
+        "quote": "紹愛少子尚，皃美，欲以爲後而未顯"
+      }
+    ],
+    "forwardLabel": "少子袁尚，后掌邺城",
+    "reverseLabel": "父亲袁绍，曾有意立其为后",
+    "category": "血缘"
+  },
+  {
+    "a": "yuan-tan",
+    "b": "yuan-shang",
+    "reviewedAt": "2026-12-28",
+    "claim": "袁谭、袁尚为兄弟，袁绍死后继承权争执；曹操一度退军后两人相攻，袁谭败而向曹操请救。",
+    "reason": "《袁绍传》子谭熙尚段直接载兄弟身份及交战。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《袁绍传》",
+        "locator": "子谭熙尚继位争执段",
+        "quote": "譚、尚遂舉兵相攻"
+      }
+    ],
+    "forwardLabel": "弟弟袁尚，攻袁谭",
+    "reverseLabel": "兄长袁谭，失败向曹操求援",
+    "category": "血缘"
+  },
+  {
+    "a": "guo-jia",
+    "b": "caocao",
+    "reviewedAt": "2026-12-28",
+    "claim": "郭嘉建议曹操暂缓攻打袁谭、袁尚，促其内部争斗后再击，曹操接受并转南向荆州。",
+    "reason": "《郭嘉传》明确战略建议与采纳。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷14",
+        "title": "《三国志》卷14《郭嘉传》",
+        "locator": "袁氏兄弟内争段",
+        "quote": "急之則相持，緩之而後爭心生"
+      }
+    ],
+    "forwardLabel": "采纳缓攻计的曹操",
+    "reverseLabel": "献策等待袁氏内争的郭嘉",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "liu-biao",
+    "b": "liu-qi",
+    "reviewedAt": "2026-12-28",
+    "claim": "刘表长子刘琦被派为江夏太守，刘表临终时琦求见受蔡瑁等阻止。",
+    "reason": "《刘表传》正文及裴注典论明载其父子及出任江夏。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《刘表传》",
+        "locator": "少子琮段",
+        "quote": "乃出長子琦爲江夏太守"
+      }
+    ],
+    "forwardLabel": "长子刘琦，出任江夏太守",
+    "reverseLabel": "父亲刘表",
+    "category": "血缘"
+  },
+  {
+    "a": "liu-biao",
+    "b": "liu-cong",
+    "reviewedAt": "2026-12-28",
+    "claim": "刘表偏爱少子刘琮并欲立为后，刘表死后琮继位，后归降曹操。",
+    "reason": "《刘表传》明载父子关系与继承。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《刘表传》",
+        "locator": "少子琮段",
+        "quote": "表及妻愛少子琮，欲以爲後"
+      }
+    ],
+    "forwardLabel": "少子刘琮，继掌荆州",
+    "reverseLabel": "父亲刘表",
+    "category": "血缘"
+  },
+  {
+    "a": "liu-qi",
+    "b": "liu-cong",
+    "reviewedAt": "2026-12-28",
+    "claim": "刘琦为刘表长子，刘琮为少子；父死前后双方产生继承冲突，琦留江夏，琮继位后举州降曹操。",
+    "reason": "《刘表传》同段明确兄弟关系和政治分歧。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《刘表传》",
+        "locator": "少子琮段",
+        "quote": "琦與琮遂爲讎隙"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《刘表传》",
+        "locator": "曹操军至襄阳段",
+        "quote": "琮舉州降"
+      }
+    ],
+    "forwardLabel": "弟弟刘琮，后来降曹",
+    "reverseLabel": "兄长刘琦，驻江夏",
+    "category": "血缘"
+  },
+  {
+    "a": "liu-biao",
+    "b": "liubei",
+    "reviewedAt": "2026-12-28",
+    "claim": "刘备败于曹操后赴荆州，刘表出郊迎接并增加其兵力，令其屯守新野，后来对其力量有所防备。",
+    "reason": "《先主传》直接记刘表接纳安置与疑心。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "title": "《三国志》卷32《先主传》",
+        "locator": "建安六年后屯新野段",
+        "quote": "表自郊迎，以上賓禮待之，益其兵，使屯新野"
+      }
+    ],
+    "forwardLabel": "曾依附并屯新野的刘备",
+    "reverseLabel": "接纳其并令屯新野的刘表",
+    "category": "政治交往"
+  },
+  {
+    "a": "liu-qi",
+    "b": "zhugeliang",
+    "reviewedAt": "2026-12-28",
+    "claim": "刘琦向诸葛亮问自保方法，诸葛亮以申生、重耳的经历举例，刘琦遂计划外任江夏。",
+    "reason": "《诸葛亮传》直接记高楼对话及出任江夏。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+        "title": "《三国志》卷35《诸葛亮传》",
+        "locator": "刘琦询计段",
+        "quote": "君不見申生在內而危，重耳在外而安乎"
+      }
+    ],
+    "forwardLabel": "以晋公子史事劝其出外的诸葛亮",
+    "reverseLabel": "向其问计自保的刘琦",
+    "category": "政治交往"
+  },
+  {
+    "a": "pang-tong",
+    "b": "liubei",
+    "reviewedAt": "2026-12-28",
+    "claim": "庞统获刘备重用，任军师中郎将；随刘备入益州并提出进取方案。",
+    "reason": "《庞统传》明载职务与入蜀献策。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷37",
+        "title": "《三国志》卷37《庞统传》",
+        "locator": "任军师中郎将段",
+        "quote": "遂與亮併為軍師中郎將"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷37",
+        "title": "《三国志》卷37《庞统传》",
+        "locator": "涪会刘璋段",
+        "quote": "統復說曰"
+      }
+    ],
+    "forwardLabel": "任其为军师中郎将的刘备",
+    "reverseLabel": "入蜀献策的庞统",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "zhuge-jin",
+    "b": "zhugeliang",
+    "reviewedAt": "2026-12-28",
+    "claim": "诸葛瑾仕吴、诸葛亮仕蜀，二人为兄弟；诸葛瑾使蜀时兄弟在公会相见，退后不私见。",
+    "reason": "《诸葛瑾传》明称诸葛亮为其弟，并记实际公事互动。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷52",
+        "title": "《三国志》卷52《诸葛瑾传》",
+        "locator": "建安二十年出使段",
+        "quote": "與其弟亮俱公會相見，退無私面"
+      }
+    ],
+    "forwardLabel": "弟弟诸葛亮，辅佐刘备",
+    "reverseLabel": "兄长诸葛瑾，效力孙权",
+    "category": "血缘"
+  },
+  {
+    "a": "zhuge-jin",
+    "b": "sunquan",
+    "reviewedAt": "2026-12-28",
+    "claim": "孙权任诸葛瑾为长史、中司马；建安二十年派其赴蜀通好刘备。",
+    "reason": "《诸葛瑾传》明确任职、派遣和多次进谏。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷52",
+        "title": "《三国志》卷52《诸葛瑾传》",
+        "locator": "建安二十年段",
+        "quote": "權遣瑾使蜀通好劉備"
+      }
+    ],
+    "forwardLabel": "遣其赴蜀通好的孙权",
+    "reverseLabel": "受命使蜀、曾任长史的诸葛瑾",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "lu-su",
+    "b": "guanyu",
+    "reviewedAt": "2026-12-28",
+    "claim": "孙权与刘备争三郡时，鲁肃在益阳与关羽相拒，邀其会谈，就土地归还等问题交涉。",
+    "reason": "《鲁肃传》明载会晤和争论；‘单刀会’正文是双方驻兵后诸将单刀会谈，并非后世演义的单人赴会情节。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+        "title": "《三国志》卷54《鲁肃传》",
+        "locator": "益阳会谈段",
+        "quote": "肅邀羽相見"
+      }
+    ],
+    "forwardLabel": "应邀议三郡的关羽",
+    "reverseLabel": "邀其会谈的鲁肃",
+    "category": "政治交往"
+  },
+  {
+    "a": "he-jin",
+    "b": "he-taihou",
+    "reviewedAt": "2026-12-28",
+    "claim": "何进为灵帝何皇后异母兄，灵帝死后何进计划诛宦官，何太后对尽诛一事犹豫，后受外兵压力部分罢宦官。",
+    "reason": "《后汉书·何进传》直接记异母女弟、政见与后续。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+        "title": "《后汉书》卷69《何进传》",
+        "locator": "篇首",
+        "quote": "異母女弟選入掖庭為貴人"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+        "title": "《后汉书》卷69《何进传》",
+        "locator": "召外兵施压后",
+        "quote": "太后猶不從"
+      }
+    ],
+    "forwardLabel": "异母妹妹何太后，反对尽诛宦官",
+    "reverseLabel": "异母兄何进，谋诛宦官",
+    "category": "血缘"
+  },
+  {
+    "a": "he-jin",
+    "b": "dongzhuo",
+    "reviewedAt": "2026-12-28",
+    "claim": "何进听袁绍等召外军的计划，召董卓屯关中上林苑，意在借外兵迫使太后同意诛宦官。",
+    "reason": "《何进传》明确召援；何进被杀后董卓方进一步进京，不把召援与亲手迎董卓入洛阳混同。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+        "title": "《后汉书》卷69《何进传》",
+        "locator": "召外将段",
+        "quote": "遂西召前將軍董卓屯關中上林苑"
+      }
+    ],
+    "forwardLabel": "奉召带兵驻屯的董卓",
+    "reverseLabel": "召董卓外兵施压的何进",
+    "category": "政治交往"
+  },
+  {
+    "a": "he-jin",
+    "b": "yuanshao",
+    "reviewedAt": "2026-12-28",
+    "claim": "袁绍等为何进谋划召集四方豪杰向京城进兵，以威胁何太后；何进采纳。",
+    "reason": "《何进传》明确建议与采纳及之后催促董卓。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+        "title": "《后汉书》卷69《何进传》",
+        "locator": "召外军段",
+        "quote": "紹等又為畫策，多召四方猛將及諸豪傑"
+      }
+    ],
+    "forwardLabel": "建议召外兵的袁绍",
+    "reverseLabel": "采纳袁绍建议的何进",
+    "category": "政治交往"
+  },
+  {
+    "a": "yuan-shu",
+    "b": "yuanshao",
+    "reviewedAt": "2026-12-28",
+    "claim": "《三国志》称袁术为袁绍从弟；两人后来分据地区，政治上结交相反势力，关系破裂。",
+    "reason": "《袁术传》明载称谓与反目；本条不用有争议的生父、过继细节推断具体同母关系。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《袁术传》",
+        "locator": "篇首",
+        "quote": "司空逢子，紹之從弟也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《袁术传》",
+        "locator": "与袁绍有隙段",
+        "quote": "其兄弟攜貳，舍近交遠如此"
+      }
+    ],
+    "forwardLabel": "传统史书记为从兄，后有政治冲突",
+    "reverseLabel": "传统史书记为从弟，后有政治冲突",
+    "category": "血缘"
+  },
+  {
+    "a": "wang-yun",
+    "b": "dongzhuo",
+    "reviewedAt": "2026-12-28",
+    "claim": "司徒王允、尚书仆射士孙瑞、吕布共同谋划诛杀董卓；行动由吕布等执行。",
+    "reason": "《董卓传》明载合谋及行刺者；并非王允亲手杀卓。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《董卓传》",
+        "locator": "初平三年四月",
+        "quote": "司徒王允、尚書僕射士孫瑞、卓將呂布共謀誅卓"
+      }
+    ],
+    "forwardLabel": "被其谋划诛除的董卓",
+    "reverseLabel": "参与谋诛董卓的王允",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "dong-cheng",
+    "b": "hanxiandi",
+    "reviewedAt": "2026-12-28",
+    "claim": "献帝兴平二年自长安东归时，董承以安集将军身份随其他将领护送车驾。",
+    "reason": "《后汉书·献帝纪》明确身份与护驾，非单纯共同出现。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷9",
+        "title": "《后汉书》卷9《献帝纪》",
+        "locator": "兴平二年七月",
+        "quote": "董承爲安集將軍，並侍送乘輿"
+      }
+    ],
+    "forwardLabel": "由其等护送东归的献帝",
+    "reverseLabel": "随车驾东归的安集将军",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "dong-zhao",
+    "b": "xun-yu",
+    "reviewedAt": "2026-12-28",
+    "claim": "董昭等提出曹操进爵国公、备九锡，私下咨询荀彧；荀彧明确反对。",
+    "reason": "《荀彧传》明确两人对进爵的直接政治交涉；不把分歧写作长期私人仇敌。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷10",
+        "title": "《三国志》卷10《荀彧传》",
+        "locator": "建安十七年进爵议",
+        "quote": "董昭等謂太祖宜進爵國公，九錫備物"
+      }
+    ],
+    "forwardLabel": "反对进爵国公的荀彧",
+    "reverseLabel": "提出进爵国公并咨询的董昭",
+    "category": "政治交往"
+  },
+  {
+    "a": "xun-yu",
+    "b": "caocao",
+    "reviewedAt": "2026-12-28",
+    "claim": "荀彧建议曹操奉迎汉献帝、安都许县，其后任侍中、守尚书令，曹操出兵在外常同荀彧商议军国事务。",
+    "reason": "《荀彧传》明载迎帝后任职及咨询，亦记晚年进爵意见分歧。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷10",
+        "title": "《三国志》卷10《荀彧传》",
+        "locator": "迎献帝都许段",
+        "quote": "太祖遂至洛陽，奉迎天子都許"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷10",
+        "title": "《三国志》卷10《荀彧传》",
+        "locator": "军国咨询段",
+        "quote": "軍國事皆與彧籌焉"
+      }
+    ],
+    "forwardLabel": "倚重荀彧军国谋略的曹操",
+    "reverseLabel": "献策迎帝、主持后方的荀彧",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "zao-zhi",
+    "b": "ren-jun",
+    "reviewedAt": "2026-12-28",
+    "claim": "枣祗提出设置屯田，任峻以典农中郎将身份组织百姓在许下屯田。",
+    "reason": "《任峻传》明确军国粮食制度由枣祗始建、任峻推成；不是两人曾直接会面或同任一处的证据。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷16",
+        "title": "《三国志》卷16《任峻传》",
+        "locator": "屯田建设段",
+        "quote": "军国之饶，起於枣祗而成於峻"
+      }
+    ],
+    "forwardLabel": "负责许下屯田实施者任峻",
+    "reverseLabel": "首先建置屯田者枣祗",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "caocao",
+    "b": "yuanshao",
+    "reviewedAt": "2026-12-28",
+    "claim": "曹操与袁绍对峙官渡，曹操袭击袁军运粮部队，袁绍军溃散渡河退走。",
+    "reason": "《袁绍传》对双方直接交战和结果记录清楚，不使用未经核定兵力数字。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《袁绍传》",
+        "locator": "官渡之战尾声",
+        "quote": "紹衆大潰，紹與譚單騎退渡河"
+      }
+    ],
+    "forwardLabel": "官渡战败而退的袁绍",
+    "reverseLabel": "官渡取胜的曹操",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "xun-you",
+    "b": "caocao",
+    "reviewedAt": "2026-12-28",
+    "claim": "荀攸从曹操救白马，筹策斩颜良；曹操随后用荀攸计袭击袁军。",
+    "reason": "《荀攸传》明确白马献策及继续进谋。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷10",
+        "title": "《三国志》卷10《荀攸传》",
+        "locator": "救白马段",
+        "quote": "後從救劉延於白馬，攸畫策斬顏良"
+      }
+    ],
+    "forwardLabel": "采纳解白马之计的曹操",
+    "reverseLabel": "献策解白马之围的荀攸",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "xu-you",
+    "b": "caocao",
+    "reviewedAt": "2026-12-28",
+    "claim": "官渡对峙时许攸来降曹操，报告袁军粮运由淳于瓊等负责可击，曹操采纳后袭破其军。",
+    "reason": "《荀攸传》明确许攸献策、曹操决策，不混同同名的荀攸。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷10",
+        "title": "《三国志》卷10《荀攸传》",
+        "locator": "许攸来降段",
+        "quote": "會許攸來降，言紹遣淳于瓊等將萬餘兵迎運糧"
+      }
+    ],
+    "forwardLabel": "采纳袭粮建议的曹操",
+    "reverseLabel": "自袁营转投并献策的许攸",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "xu-you",
+    "b": "yuanshao",
+    "reviewedAt": "2026-12-28",
+    "claim": "许攸原在袁绍军中任谋主，官渡期间转投曹操并告知运粮情报。",
+    "reason": "《袁绍传》列许攸为谋主，《荀攸传》明确来降及报告情报。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《袁绍传》",
+        "locator": "将攻许段",
+        "quote": "田豐、荀諶、許攸爲謀主"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷10",
+        "title": "《三国志》卷10《荀攸传》",
+        "locator": "官渡许攸来降",
+        "quote": "會許攸來降"
+      }
+    ],
+    "forwardLabel": "原先效力、后来背离的袁绍",
+    "reverseLabel": "原谋主，后转投曹操",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "ju-shou",
+    "b": "yuanshao",
+    "reviewedAt": "2026-12-28",
+    "claim": "官渡相持时沮授建议袁绍利用北方物资优势，持久消耗曹军；袁绍不采纳。",
+    "reason": "《袁绍传》明确沮授进言与袁绍拒绝。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《袁绍传》",
+        "locator": "官渡相持段",
+        "quote": "宜徐持久，曠以日月"
+      }
+    ],
+    "forwardLabel": "拒绝持久建议的袁绍",
+    "reverseLabel": "主张缓战消耗的沮授",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "tian-feng",
+    "b": "yuanshao",
+    "reviewedAt": "2026-12-28",
+    "claim": "田丰建议袁绍与曹操持久相持，袁绍拒绝并囚其；官渡败后袁绍杀田丰。",
+    "reason": "《袁绍传》直接记进谏、囚系与死。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《袁绍传》",
+        "locator": "田丰持久建议段",
+        "quote": "豐懇諫，紹怒甚，以爲沮衆，械繫之"
+      }
+    ],
+    "forwardLabel": "囚禁并杀死田丰的袁绍",
+    "reverseLabel": "进谏遭囚、后被杀的田丰",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "liubei",
+    "b": "zhao-yun",
+    "reviewedAt": "2026-12-28",
+    "claim": "当阳长坂刘备被曹军追击南走，赵云护持其幼子刘禅与甘夫人脱险，随后迁牙门将军。",
+    "reason": "《赵云传》正文明确救护身份及地点，不据此扩展演义中个人战斗细节。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "title": "《三国志》卷36《赵云传》",
+        "locator": "当阳长坂段",
+        "quote": "雲身抱弱子，即後主也"
+      }
+    ],
+    "forwardLabel": "长坂救护其家属的赵云",
+    "reverseLabel": "其追随的蜀主刘备",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "zhao-yun",
+    "b": "liushan",
+    "reviewedAt": "2026-12-28",
+    "claim": "当阳长坂赵云护持幼年刘禅及甘夫人脱险。",
+    "reason": "《赵云传》明确弱子即后主。赵云对其他战斗细节不属于本条核证。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "title": "《三国志》卷36《赵云传》",
+        "locator": "当阳长坂段",
+        "quote": "雲身抱弱子，即後主也"
+      }
+    ],
+    "forwardLabel": "幼时被赵云救护的刘禅",
+    "reverseLabel": "长坂救护自己的赵云",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "sunquan",
+    "b": "lu-su",
+    "reviewedAt": "2026-12-28",
+    "claim": "刘表去世后鲁肃请命去荆州观察局势，在途中接触刘备并传达孙权意旨；鲁肃支持孙权拒曹。",
+    "reason": "《吴主传》直接记请命、会见与抗曹方针。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+        "title": "《三国志》卷47《吴主传》",
+        "locator": "建安十三年刘表死段",
+        "quote": "魯肅乞奉命弔表二子，且以觀變"
+      }
+    ],
+    "forwardLabel": "请命使荆州、主张联刘拒曹的鲁肃",
+    "reverseLabel": "授权其赴荆州的孙权",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "zhouyu",
+    "b": "huang-gai",
+    "reviewedAt": "2026-12-28",
+    "claim": "赤壁对峙时周瑜部将黄盖建议利用曹军船舰连接之机以火攻破敌。",
+    "reason": "《周瑜传》明确黄盖提出方案并实施，不能从演义苦肉计反推史实。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+        "title": "《三国志》卷54《周瑜传》",
+        "locator": "赤壁对峙段",
+        "quote": "瑜部將黃蓋曰"
+      }
+    ],
+    "forwardLabel": "建策以火攻曹军的部将黄盖",
+    "reverseLabel": "率军抗曹的周瑜",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "caocao",
+    "b": "liubei",
+    "reviewedAt": "2026-12-28",
+    "claim": "刘备曾依曹操并共同击吕布，曹操表其为左将军；之后刘备据下邳杀徐州刺史、与袁绍联合，成为曹操敌对势力。",
+    "reason": "《先主传》明确从属时期和反目过程。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "title": "《三国志》卷32《先主传》",
+        "locator": "击吕布后段",
+        "quote": "表先主為左將軍"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "title": "《三国志》卷32《先主传》",
+        "locator": "据下邳反曹段",
+        "quote": "先主乃殺徐州刺史車冑"
+      }
+    ],
+    "forwardLabel": "曾归附，后反抗的刘备",
+    "reverseLabel": "曾接受并表任其为左将军的曹操",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "liubei",
+    "b": "sunquan",
+    "reviewedAt": "2026-12-28",
+    "claim": "建安十三年孙权与刘备合作抗曹；孙权后来袭取荆州、关羽遇害，刘备继而东征吴。",
+    "reason": "《吴主传》与《先主传》直接记赤壁联盟和关羽事件后反目。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+        "title": "《三国志》卷47《吴主传》",
+        "locator": "赤壁联合段",
+        "quote": "與備俱進，遇於赤壁"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "title": "《三国志》卷32《先主传》",
+        "locator": "章武元年伐吴段",
+        "quote": "先主忿孫權之襲關羽"
+      }
+    ],
+    "forwardLabel": "曾结盟抗曹、后成为敌对的孙权",
+    "reverseLabel": "曾结盟抗曹、后东征的刘备",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "liubei",
+    "b": "liushan",
+    "reviewedAt": "2026-12-28",
+    "claim": "刘禅为刘备之子，刘备为汉中王时立其为太子，称帝后为皇太子，刘备去世后刘禅继位。",
+    "reason": "《后主传》明确父子和继承。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷33",
+        "title": "《三国志》卷33《后主传》",
+        "locator": "篇首",
+        "quote": "後主諱禪，字公嗣，先主子也"
+      }
+    ],
+    "forwardLabel": "儿子刘禅，后继位",
+    "reverseLabel": "父亲刘备，立其为太子",
+    "category": "血缘"
+  },
+  {
+    "a": "sunquan",
+    "b": "zhouyu",
+    "reviewedAt": "2026-12-28",
+    "claim": "孙权在赤壁战前决定联合刘备抗曹，任周瑜与程普率军对敌。",
+    "reason": "《周瑜传》《吴主传》明确领军委任。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+        "title": "《三国志》卷54《周瑜传》",
+        "locator": "赤壁前段",
+        "quote": "權遂遣瑜及程普等與備並力逆曹公"
+      }
+    ],
+    "forwardLabel": "受命领军抗曹的周瑜",
+    "reverseLabel": "委其领军抗曹的孙权",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "zhugeliang",
+    "b": "simayi",
+    "reviewedAt": "2026-12-28",
+    "claim": "诸葛亮再出祁山时，司马懿受命督诸魏将赴西方拒蜀，双方在上邽等处相遇。",
+    "reason": "《诸葛亮传》裴注所引《汉晋春秋》记录直接军事对峙，详细战果多源有异，本条只核定对抗关系。",
+    "disposition": "verified",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+        "title": "《三国志》卷35《诸葛亮传》",
+        "locator": "建兴九年裴注引汉晋春秋",
+        "quote": "與宣王遇於上邽之東"
+      }
+    ],
+    "forwardLabel": "北伐时率魏军拒蜀的司马懿",
+    "reverseLabel": "北伐祁山的诸葛亮",
+    "category": "敌对·竞争"
+  }
+]

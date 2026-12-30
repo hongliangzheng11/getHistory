@@ -1,0 +1,398 @@
+[
+  {
+    "a": "yang-guang",
+    "b": "he-ruobi",
+    "reviewedAt": "2026-12-28",
+    "claim": "平陈时杨广尚为晋王，受隋文帝命任行军元帅，贺若弼受其总体节制出吴州。",
+    "reason": "高祖纪列出诸路总管均受晋王节度；不把全面指挥等同亲自到前线。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷02",
+        "title": "《隋书》卷02《高祖纪下》",
+        "locator": "开皇八年十月",
+        "quote": "新義公韓擒虎出廬江，襄邑公賀若弼出吳州"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷02",
+        "title": "《隋书》卷02《高祖纪下》",
+        "locator": "诸路伐陈",
+        "quote": "皆受晉王節度"
+      }
+    ],
+    "forwardLabel": "平陈时受节制的将领",
+    "reverseLabel": "平陈时的晋王、行军元帅",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "yang-guang",
+    "b": "han-qinhu",
+    "reviewedAt": "2026-12-28",
+    "claim": "平陈时杨广为晋王行军元帅，韩擒虎从庐江方向出兵，受晋王总体节制。",
+    "reason": "高祖纪明确统属；韩擒虎功劳由前线直接取得，不归杨广亲自统兵。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷02",
+        "title": "《隋书》卷02《高祖纪下》",
+        "locator": "开皇八年十月",
+        "quote": "新義公韓擒虎出廬江，襄邑公賀若弼出吳州"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷02",
+        "title": "《隋书》卷02《高祖纪下》",
+        "locator": "诸路伐陈",
+        "quote": "皆受晉王節度"
+      }
+    ],
+    "forwardLabel": "平陈时受节制的将领",
+    "reverseLabel": "平陈时的晋王、行军元帅",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "yang-guang",
+    "b": "yang-su",
+    "reviewedAt": "2026-12-28",
+    "claim": "隋炀帝营建东都时，命尚书令杨素出任营作大监。",
+    "reason": "隋书食货志明确任命及工程背景。",
+    "sources": [
+      {
+        "url": "https://www.shidianguji.com/zh/book/NGJ8924119990125431003/chapter/1lq37vbm5l6aj",
+        "title": "《隋书》卷24《食货志》",
+        "locator": "炀帝营建东都",
+        "quote": "始建東都，以尚書令楊素爲營作大監"
+      }
+    ],
+    "forwardLabel": "东都营作大监",
+    "reverseLabel": "命其营建东都的隋炀帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "yang-guang",
+    "b": "yuwenkai",
+    "reviewedAt": "2026-12-28",
+    "claim": "炀帝即位后营建东都洛阳，任宇文恺为营东都副监，后迁将作大匠。",
+    "reason": "宇文恺传有具体任命。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷68",
+        "title": "《隋书》卷68《宇文恺传》",
+        "locator": "东都建设",
+        "quote": "煬帝即位，遷都洛陽，以愷為營東都副監"
+      }
+    ],
+    "forwardLabel": "营东都副监",
+    "reverseLabel": "任命其营建东都的皇帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "yang-guang",
+    "b": "yuwenshu",
+    "reviewedAt": "2026-12-28",
+    "claim": "杨广为晋王时就重用宇文述，后宇文述受任将军，奉命参与远征高丽。",
+    "reason": "宇文述传说明关系形成早于即位，并记出征。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書_(四庫全書本)/卷61",
+        "title": "《隋书》卷61《宇文述传》",
+        "locator": "征高丽",
+        "quote": "及征髙麗述為扶餘道軍將"
+      }
+    ],
+    "forwardLabel": "受重用、征高丽的将领",
+    "reverseLabel": "委任其出征的隋炀帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "yang-su",
+    "b": "yang-xuangan",
+    "reviewedAt": "2026-12-28",
+    "claim": "杨玄感为杨素之子并承袭楚国公。",
+    "reason": "杨玄感传明确父子及承爵。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷70",
+        "title": "《隋书》卷70《杨玄感传》",
+        "locator": "世系",
+        "quote": "楊玄感，司徒素之子也"
+      }
+    ],
+    "forwardLabel": "儿子，继承楚国公",
+    "reverseLabel": "父亲",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "yang-xuangan",
+    "b": "li-mi",
+    "reviewedAt": "2026-12-28",
+    "claim": "李密与杨玄感结交；杨玄感起兵后召李密参与决策，李密提出三种方案。",
+    "reason": "李密传详细记召见及献策。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷70",
+        "title": "《隋书》卷70《李密传》",
+        "locator": "黎阳起兵前",
+        "quote": "及楊玄感在黎陽，有逆謀，陰遣家僮至京師召密"
+      }
+    ],
+    "forwardLabel": "起兵谋士",
+    "reverseLabel": "召集李密的起兵首领",
+    "category": "政治联盟",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-mi",
+    "b": "zhai-rang",
+    "reviewedAt": "2026-12-28",
+    "claim": "李密投奔瓦岗集团后与翟让合作，后因权力冲突，安排杀害翟让。",
+    "reason": "隋书李密传有直接合作及内斗记录。",
+    "sources": [
+      {
+        "url": "https://ctext.org/wiki.pl?chapter=438857&if=en",
+        "title": "《隋书》卷70《李密传》",
+        "locator": "权力争夺及杀翟让",
+        "quote": "翟讓所部王儒信勸讓為大冢宰，總統衆務，以奪密權"
+      },
+      {
+        "url": "https://ctext.org/wiki.pl?chapter=438857&if=en",
+        "title": "《隋书》卷70《李密传》",
+        "locator": "事后控制其军",
+        "quote": "告以殺讓之意"
+      }
+    ],
+    "forwardLabel": "早期合作者，后来被李密杀害",
+    "reverseLabel": "早期合作者，后来杀翟让",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-mi",
+    "b": "wang-shichong",
+    "reviewedAt": "2026-12-28",
+    "claim": "李密与王世充先后多次交战，最终在偃师附近战败，转而归唐。",
+    "reason": "李密传直接记双方交战；初期胜败不能仅写成单次战役。",
+    "sources": [
+      {
+        "url": "https://pinguji.cn/bookContent/47aa5011e6614c79aaf3249768935bd3_379e110a7ee8480295ef83aac263cbb6.html",
+        "title": "《隋书》卷70《李密传》",
+        "locator": "偃师之战",
+        "quote": "世充夜潛濟師，詰朝而陣，密方覺之，狼狽出戰，於是敗績"
+      }
+    ],
+    "forwardLabel": "击败瓦岗军的军事对手",
+    "reverseLabel": "战败后归唐的军事对手",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "yuwenshu",
+    "b": "yuwen-huaji",
+    "reviewedAt": "2026-12-28",
+    "claim": "宇文化及是宇文述之子。",
+    "reason": "隋书宇文化及传明确父子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷85",
+        "title": "《隋书》卷85《宇文化及传》",
+        "locator": "世系",
+        "quote": "宇文化及，左翊衞大將軍述之子也"
+      }
+    ],
+    "forwardLabel": "儿子",
+    "reverseLabel": "父亲",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "yang-guang",
+    "b": "yuwen-huaji",
+    "reviewedAt": "2026-12-28",
+    "claim": "宇文化及早年为炀帝近臣，后被江都兵变集团推为主，参与杀害炀帝。",
+    "reason": "恭帝纪及宇文化及传明确从亲信到政变；不宣称其亲自动手。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷85",
+        "title": "《隋书》卷85《宇文化及传》",
+        "locator": "早年任职",
+        "quote": "煬帝為太子時，常領千牛"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書_(四庫全書本)/卷05",
+        "title": "《隋书》卷5《恭帝纪》",
+        "locator": "义宁二年三月",
+        "quote": "右屯衛將軍宇文化及殺太上皇於江都宫"
+      }
+    ],
+    "forwardLabel": "参与江都兵变的近臣",
+    "reverseLabel": "兵变中遇害的皇帝",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "yang-guang",
+    "b": "yang-you",
+    "reviewedAt": "2026-12-28",
+    "claim": "杨侑为元德太子杨昭之子，而杨昭是炀帝长子，故杨侑是杨广孙子。",
+    "reason": "两篇隋书世系交叉证明。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷05",
+        "title": "《隋书》卷05《恭帝纪》",
+        "locator": "世系",
+        "quote": "恭皇帝諱侑，元德太子之子也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷59",
+        "title": "《隋书》卷59《元德太子传》",
+        "locator": "世系",
+        "quote": "元德太子昭，煬帝長子也"
+      }
+    ],
+    "forwardLabel": "孙子，隋恭帝",
+    "reverseLabel": "祖父，隋炀帝",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "yang-guang",
+    "b": "yang-tong",
+    "reviewedAt": "2026-12-28",
+    "claim": "杨侗为杨昭之子、杨广之孙；曾代炀帝留守东都，炀帝遇害后被立。",
+    "reason": "元德太子传明确世系和留守。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷59",
+        "title": "《隋书》卷59《元德太子传》",
+        "locator": "世系",
+        "quote": "元德太子昭，煬帝長子也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷59",
+        "title": "《隋书》卷59《元德太子传附越王侗》",
+        "locator": "子嗣",
+        "quote": "小劉良娣生越王侗"
+      }
+    ],
+    "forwardLabel": "孙子，皇泰主",
+    "reverseLabel": "祖父，隋炀帝",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "yang-tong",
+    "b": "yang-you",
+    "reviewedAt": "2026-12-28",
+    "claim": "杨侗与杨侑同为元德太子杨昭所生，母亲分别为小刘良娣与韦妃，属于异母兄弟。",
+    "reason": "隋书明确父亲与不同生母；杨侗生年不详，本轮不用推定排行。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷59",
+        "title": "《隋书》卷59《元德太子传》",
+        "locator": "子嗣",
+        "quote": "有子三人，韋妃生恭皇帝，大劉良娣生燕王倓，小劉良娣生越王侗"
+      }
+    ],
+    "forwardLabel": "异母兄弟，隋恭帝",
+    "reverseLabel": "异母兄弟，皇泰主",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "yang-tong",
+    "b": "wang-shichong",
+    "reviewedAt": "2026-12-28",
+    "claim": "王世充先为杨侗辅政的七贵之一，后迫其禅位并称郑帝，杨侗遭杀害。",
+    "reason": "隋书越王侗传与通鉴纪事本末记载权力转移及结局。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷59",
+        "title": "《隋书》卷59《越王侗传》",
+        "locator": "皇泰年间",
+        "quote": "王世充亦納言、左翊衛大將軍、攝吏部尚書"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/通鑑紀事本末/第二十六卷",
+        "title": "《通鉴纪事本末》卷26",
+        "locator": "皇泰主禅位",
+        "quote": "王世充稱皇泰主命，禪位於鄭"
+      }
+    ],
+    "forwardLabel": "早期辅政后夺权的王世充",
+    "reverseLabel": "先被辅佐、后被夺位的皇泰主",
+    "category": "政治交往",
+    "disposition": "verified"
+  },
+  {
+    "a": "yuwen-huaji",
+    "b": "yang-hao",
+    "reviewedAt": "2026-12-28",
+    "claim": "江都兵变后宇文化及拥立杨浩为帝，后又杀杨浩，自称许帝。",
+    "reason": "恭帝纪与宇文化及本传记录拥立和杀害。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書_(四庫全書本)/卷05",
+        "title": "《隋书》卷5《恭帝纪》",
+        "locator": "义宁二年三月",
+        "quote": "化及立秦王浩為帝自稱大丞相"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷85",
+        "title": "《隋书》卷85《宇文化及传》",
+        "locator": "魏县称帝",
+        "quote": "於是鴆殺浩"
+      }
+    ],
+    "forwardLabel": "被拥立后遭杀害的秦王杨浩",
+    "reverseLabel": "拥立又杀害他的宇文化及",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "liyuan",
+    "b": "pei-ji",
+    "reviewedAt": "2026-12-28",
+    "claim": "李渊留守太原时与裴寂有旧交，裴寂后参与起兵筹划并提供军需。",
+    "reason": "裴寂本传明确交情及起兵后的作用。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷57",
+        "title": "《旧唐书》卷57《裴寂传》",
+        "locator": "太原旧交",
+        "quote": "高祖留守太原，與寂有舊"
+      }
+    ],
+    "forwardLabel": "晋阳旧友，参与起兵",
+    "reverseLabel": "其早期友人、后唐高祖",
+    "category": "政治联盟",
+    "disposition": "verified"
+  },
+  {
+    "a": "liyuan",
+    "b": "yang-you",
+    "reviewedAt": "2026-12-28",
+    "claim": "李渊率军入长安后拥立杨侑为帝，后来杨侑禅位给李渊。",
+    "reason": "隋恭帝本纪明确实际执政权与禅位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷05",
+        "title": "《隋书》卷05《恭帝纪》",
+        "locator": "义宁元年",
+        "quote": "軍國機務，事無大小，文武設官，位無貴賤，憲章賞罰，咸歸相府"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書_(四庫全書本)/卷05",
+        "title": "《隋书》卷5《恭帝纪》",
+        "locator": "义宁二年五月",
+        "quote": "是日上遜位於大唐"
+      }
+    ],
+    "forwardLabel": "曾拥立、后受禅的幼主",
+    "reverseLabel": "先拥立杨侑、后接受禅位的李渊",
+    "category": "政治交往",
+    "disposition": "verified"
+  }
+]

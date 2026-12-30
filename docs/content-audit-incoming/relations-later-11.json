@@ -1,0 +1,338 @@
+[
+  {
+    "a": "zeng-guofan",
+    "b": "li-hongzhang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李鸿章曾随曾国藩研习经世之学、入其军中，后来获荐并受命募集淮军。",
+    "reason": "明确从学、军中任职及荐用，具有师友与政治提携双重关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷411",
+        "title": "清史稿/卷411",
+        "locator": "李鸿章传，篇首及同治元年"
+      }
+    ],
+    "forwardLabel": "门生、获荐组建淮军",
+    "reverseLabel": "师友、提携者"
+  },
+  {
+    "a": "zeng-guofan",
+    "b": "yung-wing",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "曾国藩委派容闳赴海外购置机器，容闳随后又向其倡议附设技术教育。",
+    "reason": "本人回忆明确委任及后来的技术教育建议，属直接史料，但自述视角需保留。",
+    "sources": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/54635/pg54635-images.html",
+        "title": "容闳自传 My Life in China and America",
+        "locator": "容闳自传 My Life in China and America, My Interviews with Tsang Kwoh Fan; My Mission to America to Buy Machinery"
+      }
+    ],
+    "forwardLabel": "奉委采购机器并提出教育建议者",
+    "reverseLabel": "委派容闳采购的督臣"
+  },
+  {
+    "a": "zuo-zongtang",
+    "b": "shen-baozhen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "左宗棠创议在福州马尾设船厂，调任后奏荐沈葆桢接手，后者负责船政建设。",
+    "reason": "明确创议、荐任及建设交接。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷413",
+        "title": "清史稿/卷413",
+        "locator": "沈葆桢传，船政段"
+      }
+    ],
+    "forwardLabel": "被推荐主持福建船政",
+    "reverseLabel": "提出船政并推荐接任的督臣"
+  },
+  {
+    "a": "li-hongzhang",
+    "b": "tang-ting-shu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李鸿章委派唐廷枢筹办开平矿务局，唐廷枢此前主持轮船招商局。",
+    "reason": "高校研究介绍明确李委派唐创办，属洋务行政和经营管理关系。",
+    "sources": [
+      {
+        "url": "https://economics.nankai.edu.cn/2026/0416/c16005a593147/page.htm",
+        "title": "南开大学经济学院：晚清的大企业实践",
+        "locator": "南开大学经济学院，晚清的大企业实践，开平矿务局研究介绍"
+      }
+    ],
+    "forwardLabel": "受委办矿务的企业经营者",
+    "reverseLabel": "委派筹办矿务的北洋大臣"
+  },
+  {
+    "a": "li-hongzhang",
+    "b": "sheng-xuanhuai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李鸿章信任盛宣怀，将铁路、电报事务交其办理；盛宣怀还参与轮船招商局等洋务企业。",
+    "reason": "明确支持、授权、经营事务。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷471",
+        "title": "清史稿/卷471",
+        "locator": "盛宣怀传，篇首"
+      }
+    ],
+    "forwardLabel": "受委办理电报铁路的洋务官员",
+    "reverseLabel": "委派洋务事务的北洋大臣"
+  },
+  {
+    "a": "zhang-zhidong",
+    "b": "liu-kunyi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张之洞与刘坤一在庚子事变之后合奏变法三疏，提出包括教育、法律和行政改革在内的建议。",
+    "reason": "直接记载会奏及改革领域，非仅两人同为督抚。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷437",
+        "title": "清史稿/卷437",
+        "locator": "张之洞传，光绪二十七年"
+      }
+    ],
+    "forwardLabel": "共同提出新政建议的两江总督",
+    "reverseLabel": "共同提出新政建议的湖广总督"
+  },
+  {
+    "a": "zuo-zongtang",
+    "b": "yakub-beg",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "左宗棠主张恢复新疆清廷控制，反对允许阿古柏在当地独立称藩，并受命督军。",
+    "reason": "原史以帕夏指阿古柏，明确政治与军事对立。不称左亲自交战。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷412",
+        "title": "清史稿/卷412",
+        "locator": "左宗棠传，光绪元年至三年，帕夏段"
+      }
+    ],
+    "forwardLabel": "在新疆建立统治的敌对领袖",
+    "reverseLabel": "主张恢复清廷控制的督臣"
+  },
+  {
+    "a": "zuo-zongtang",
+    "b": "liu-jintang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "左宗棠督办新疆军务，刘锦棠作为主要将领参与收复行动，后继任督办。",
+    "reason": "直接指明指挥与后继关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷412",
+        "title": "清史稿/卷412",
+        "locator": "左宗棠传，光绪二年至六年"
+      }
+    ],
+    "forwardLabel": "主要前线将领、后继任者",
+    "reverseLabel": "督办新疆军务的主帅"
+  },
+  {
+    "a": "zuo-zongtang",
+    "b": "jin-shun-qing",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "左宗棠被授钦差大臣督军，金顺为副，参与新疆军务。",
+    "reason": "明记副职，非泛泛同战。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷412",
+        "title": "清史稿/卷412",
+        "locator": "左宗棠传，光绪元年"
+      }
+    ],
+    "forwardLabel": "协办新疆军务的副将",
+    "reverseLabel": "督办新疆军务的钦差"
+  },
+  {
+    "a": "chonghou",
+    "b": "zeng-jize",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "崇厚先与俄方议约，曾纪泽受命改议；曾纪泽还向清廷建议释放受处分的崇厚。",
+    "reason": "明确同一外交事务前后交接，并有曾为崇厚请释的直接记载。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷153",
+        "title": "清史稿/卷153",
+        "locator": "邦交志，俄罗斯，光绪六年议约"
+      }
+    ],
+    "forwardLabel": "接手重新议约的外交使臣",
+    "reverseLabel": "前任议约使臣"
+  },
+  {
+    "a": "zeng-jize",
+    "b": "zeng-guofan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "曾纪泽为曾国藩之子，曾国藩去世后曾纪泽袭爵。",
+    "reason": "明确父子及袭爵。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷405",
+        "title": "清史稿/卷405",
+        "locator": "曾国藩传，篇末"
+      }
+    ],
+    "forwardLabel": "父亲、前任爵位承有者",
+    "reverseLabel": "儿子、袭爵者"
+  },
+  {
+    "a": "liu-yongfu",
+    "b": "feng-zicai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "insufficient",
+    "claim": "刘永福与冯子材分别参与中法战争相关的越南和广西边境战事。",
+    "reason": "能核证共同历史背景，但未见两人直接协同、指挥或通信证据，不能由同一战争推出直接关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷527",
+        "title": "清史稿/卷527",
+        "locator": "越南传，中法战争及议和"
+      }
+    ]
+  },
+  {
+    "a": "liu-mingchuan",
+    "b": "tang-jingsong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "刘铭传为台湾设省后的首任巡抚，唐景崧为较后的巡抚，中间尚有邵友濂继任。",
+    "reason": "本传明确任职次序；非直接继任，但同一职官制度关联有明文。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷463",
+        "title": "清史稿/卷463",
+        "locator": "唐景崧传，台湾巡抚沿革"
+      }
+    ],
+    "forwardLabel": "后任台湾巡抚",
+    "reverseLabel": "首任台湾巡抚"
+  },
+  {
+    "a": "tang-jingsong",
+    "b": "qiu-fengjia",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "甲午战后割台议起，丘逢甲提议台湾自主，唐景崧随后被推为台湾民主国总统。",
+    "reason": "明确提议与领导人推举过程，未将不同政治角色混同。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷463",
+        "title": "清史稿/卷463",
+        "locator": "唐景崧传，割台议起段"
+      }
+    ],
+    "forwardLabel": "建议自主的丘逢甲",
+    "reverseLabel": "被推举的台湾民主国总统"
+  },
+  {
+    "a": "tang-jingsong",
+    "b": "liu-yongfu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "唐景崧与刘永福曾在越南合作抗法，后来共同参与台湾防务；唐离台后刘在台南继续抵抗，但不受总统印绶。",
+    "reason": "两传相互印证合作、分歧及延续抵抗，不误称刘正式继任总统。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷463",
+        "title": "清史稿/卷463",
+        "locator": "唐景崧传、刘永福传"
+      }
+    ],
+    "forwardLabel": "曾共事、后继续抵抗的刘永福",
+    "reverseLabel": "曾共事、先离台的唐景崧"
+  },
+  {
+    "a": "li-hongzhang",
+    "b": "ding-ruchang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李鸿章负责北洋海军相关事务，支持北洋海军提督丁汝昌所拟章程并曾为其请准立功自赎。",
+    "reason": "有上奏章程及处置的直接记录。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷462",
+        "title": "清史稿/卷462",
+        "locator": "丁汝昌传，光绪二十年"
+      }
+    ],
+    "forwardLabel": "北洋海军提督",
+    "reverseLabel": "办理北洋海军事务的督臣"
+  },
+  {
+    "a": "ding-ruchang",
+    "b": "deng-shichang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "邓世昌在丁汝昌所统北洋海军任将领；邓死后，丁拟订有关军纪奖惩的章程。",
+    "reason": "明确同一指挥系统及邓死后丁的措施。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷462",
+        "title": "清史稿/卷462",
+        "locator": "丁汝昌传，光绪二十年"
+      }
+    ],
+    "forwardLabel": "所属海军将领",
+    "reverseLabel": "北洋海军提督"
+  },
+  {
+    "a": "ding-ruchang",
+    "b": "liu-buchan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "刘步蟾任北洋海军右翼总兵，丁汝昌为提督，二人在指挥关系中曾存在意见分歧。",
+    "reason": "明确提督与部属关系，史书评语属于后来的评价，不直接认定战败原因。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷460",
+        "title": "清史稿/卷460",
+        "locator": "刘步蟾传"
+      }
+    ],
+    "forwardLabel": "右翼总兵",
+    "reverseLabel": "北洋海军提督"
+  },
+  {
+    "a": "zuo-baogui",
+    "b": "deng-shichang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "insufficient",
+    "claim": "左宝贵与邓世昌均为甲午战争清方将领，分别参与陆上和海上战事。",
+    "reason": "确认同一战争中的独立历史身份，但现有来源未见双方直接接触、协作或指挥关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷158",
+        "title": "清史稿/卷158",
+        "locator": "邦交志，日本，甲午战争"
+      }
+    ]
+  },
+  {
+    "a": "li-hongzhang",
+    "b": "ito-hirobumi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李鸿章与伊藤博文分别代表清廷和日本参加马关议约。",
+    "reason": "明确双方全权代表及共同交涉，属于外交谈判对手。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷158",
+        "title": "清史稿/卷158",
+        "locator": "邦交志，日本，光绪二十一年"
+      }
+    ],
+    "forwardLabel": "日本全权议约代表",
+    "reverseLabel": "清廷全权议约代表"
+  }
+]

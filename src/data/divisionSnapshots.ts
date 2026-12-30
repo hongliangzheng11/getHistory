@@ -2,6 +2,7 @@ export type RegimeSnapshot = {
   year: string;
   note: string;
   lanes: [region: string, name: string, context: string, event: string][];
+  evidence?: {title:string;locator:string;url:string}[];
 };
 
 // Snapshots after the named year's main changes; the labels refer to major regimes.
@@ -36,8 +37,8 @@ export const divisionSnapshots: RegimeSnapshot[] = [
     "lanes": [
       [
         "北方",
-        "汉赵 · 平阳及关中",
-        "汉国内部动荡，刘曜后来改国号为赵。石勒在东部经营。",
+        "汉 · 平阳及关中",
+        "汉国内部动荡，刘曜次年（319）改国号为赵。石勒在东部经营。",
         "sixteen-beginnings"
       ],
       [
@@ -79,7 +80,7 @@ export const divisionSnapshots: RegimeSnapshot[] = [
       [
         "北方",
         "前秦 · 战败后",
-        "苻坚撤回，原附属军事力量陆续建立后燕、后秦等。",
+        "苻坚撤回；从次年起，原附属军事力量陆续建立后燕、后秦等。",
         "fei-river"
       ],
       [
@@ -97,7 +98,7 @@ export const divisionSnapshots: RegimeSnapshot[] = [
       [
         "北方",
         "北魏 · 平城",
-        "拓跋焘取姑臧，北凉归降。",
+        "拓跋焘取姑臧，北凉都城陷落，北方主要区域归北魏；部分残余力量继续活动。",
         "north-unified"
       ],
       [
@@ -139,7 +140,7 @@ export const divisionSnapshots: RegimeSnapshot[] = [
       [
         "北方东部",
         "北齐 · 邺",
-        "高氏于550年代东魏。",
+        "高氏于550年取代东魏。",
         "north-qi-zhou"
       ],
       [

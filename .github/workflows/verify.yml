@@ -1,0 +1,89 @@
+name: Guanshi verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  data-and-web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      CI: '1'
+      EXPO_OFFLINE: '1'
+      EXPO_NO_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24.21.0'
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Verify committed SQLite, portrait manifest, content and code
+        run: |
+          node scripts/check-p2-library.cjs
+          node scripts/check-person-portraits.cjs
+          npm run verify
+          git diff --exit-code -- assets/library.db src/data/personPortraitManifest.ts package-lock.json
+      - name: Install isolated browser tooling
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk
+          npm install --prefix "$RUNNER_TEMP/guanshi-playwright" --no-save playwright-core@1.66.1
+          node "$RUNNER_TEMP/guanshi-playwright/node_modules/playwright-core/cli.js" install --with-deps chromium
+          echo "GUANSHI_PLAYWRIGHT_MODULE=$RUNNER_TEMP/guanshi-playwright/node_modules/playwright-core" >> "$GITHUB_ENV"
+      - name: Offline browser regressions
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GUANSHI_WEB_URL=http://localhost:8150
+          export EXPO_PUBLIC_GUANSHI_TEST_BACKUP_UI=0
+          node node_modules/expo/bin/cli start --web --offline --port 8150 > "$RUNNER_TEMP/guanshi-preview.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true; tail -n 80 "$RUNNER_TEMP/guanshi-preview.log"' EXIT
+          for attempt in $(seq 1 90); do
+            if curl -fsS --max-time 5 "$GUANSHI_WEB_URL" >/dev/null; then break; fi
+            if ! kill -0 "$server" 2>/dev/null; then exit 1; fi
+            sleep 2
+          done
+          curl -fsS --max-time 10 "$GUANSHI_WEB_URL" >/dev/null
+          npm run test:all:web
+      - name: Hidden backup recovery integration (development only)
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GUANSHI_WEB_URL=http://localhost:8151
+          export EXPO_PUBLIC_GUANSHI_TEST_BACKUP_UI=1
+          export GUANSHI_TEST_BACKUP_UI=1
+          node node_modules/expo/bin/cli start --web --offline --port 8151 > "$RUNNER_TEMP/guanshi-backup-preview.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true; tail -n 80 "$RUNNER_TEMP/guanshi-backup-preview.log"' EXIT
+          for attempt in $(seq 1 90); do
+            if curl -fsS --max-time 5 "$GUANSHI_WEB_URL" >/dev/null; then break; fi
+            if ! kill -0 "$server" 2>/dev/null; then exit 1; fi
+            sleep 2
+          done
+          curl -fsS --max-time 10 "$GUANSHI_WEB_URL" >/dev/null
+          node scripts/check-learning-backup-web.cjs
+
+  android-policy:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Release policy and commit provenance (synthetic, no signing)
+        shell: pwsh
+        run: |
+          ./scripts/check-android-release-policy.ps1
+          ./scripts/check-build-provenance.ps1

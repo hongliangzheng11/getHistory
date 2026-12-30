@@ -13,6 +13,8 @@ function safeRoute(node) {
     const pathname = node.properties.find(p => ts.isPropertyAssignment(p) && p.name.getText() === 'pathname');
     return pathname && safeRoute(pathname.initializer);
   }
+  // A conditional destination is safe only when both branches are independently internal.
+  if (ts.isConditionalExpression(node)) return safeRoute(node.whenTrue) && safeRoute(node.whenFalse);
   if (ts.isCallExpression(node)) {
     return ['unitHref','toItem','review'].includes(node.expression.getText());
   }
@@ -51,5 +53,9 @@ function walkDir(dir) {
     visit(source);
   }
 }
+const expr = text => ts.createSourceFile('check.ts',text,ts.ScriptTarget.Latest,true).statements[0].expression;
+assert(safeRoute(expr("condition ? '/detail' : unitHref(id)")));
+assert(!safeRoute(expr("condition ? '/detail' : 'https://example.org'")));
+assert(!safeRoute(expr("condition ? '//example.org' : '/detail'")));
 walkDir(root);
 console.log('Offline-only navigation checked:',files,'files,',routes,'internal route sites.');

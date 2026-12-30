@@ -32,8 +32,8 @@ const {lookup}=require('../src/data/search.ts');
   const index=(period,id)=>periods.find(p=>p.id===period).events.findIndex(e=>e.id===id);
   assert.ok(index('shang','event-ae-shang-wuding')<index('shang','event-shang-end'));
   assert.ok(index('song-liao-xia-jin','event-me-song-jiaozi')<index('song-liao-xia-jin','event-yashan'));
-  assert.equal(chronologicalPath.length,470);
-  assert.equal(new Set(chronologicalPath.map(x=>x.event.id)).size,470);
+  assert.equal(chronologicalPath.length,482);
+  assert.equal(new Set(chronologicalPath.map(x=>x.event.id)).size,482);
   const pathIndex=id=>chronologicalPath.findIndex(x=>x.event.id===id);
   assert.ok(pathIndex('event-me-liao-administration')<pathIndex('event-song-founding'),'Liao before Song');
   // Independently verify the historical order against the bundled original month table,
@@ -66,5 +66,5 @@ const {lookup}=require('../src/data/search.ts');
     if(n.previous){assert.equal(historicalGranularity(n.previous.id),'major');assert.ok(chronologicalPath.findIndex(c=>c.event.id===n.previous.id)<i);}
     if(n.next){assert.equal(historicalGranularity(n.next.id),'major');assert.ok(chronologicalPath.findIndex(c=>c.event.id===n.next.id)>i);}
   }
-  console.log('P1 date and chronology checks passed: 58 editorial dates, 19 sorted periods, 470 unique chronology entries, year matches and exclusions.');
+  console.log('P1 date and chronology checks passed: 58 editorial dates, 19 sorted periods, 482 unique chronology entries, year matches and exclusions.');
 })().catch(error=>{console.error(error);process.exitCode=1;});

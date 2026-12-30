@@ -1,24 +1,41 @@
-import React, { ReactNode } from 'react';
+import React, { createContext, useContext, ReactNode } from 'react';
 import { AppLink as Link } from '../navigation';
-import { Pressable, ScrollView, StyleSheet, Text, TextInput, View, ViewStyle } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, TextInput, View, ViewStyle, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Icon, serif } from './Ink';
 import { useApp } from '../context/AppContext';
 import { AppColors, darkColors, lightColors } from '../theme';
+import { PaperTexture, InkLandscape } from './PaperArt';
 
-export function useColors(): AppColors {
-  return useApp().darkMode ? darkColors : lightColors;
+const readingColors: AppColors = {
+  ...lightColors, background: '#FAF7EE', paper: '#FFFCF4', paperAlt: '#F2EADB',
+  ink: '#2D3029', muted: '#5F594F', line: '#D8CBB7',
+  accent: '#713C2F', accentSoft: '#F2E4D8', green: '#465B46', greenSoft: '#EEEEE2',
+};
+const ReadingTheme = createContext(false);
+
+export function ReadingThemeProvider({ children }: { children: ReactNode }) {
+  return <ReadingTheme.Provider value>{children}</ReadingTheme.Provider>;
 }
 
-export function AppScreen({ children, scrollRef }: { children: ReactNode; scrollRef?: React.Ref<React.ComponentRef<typeof ScrollView>> }) {
+export function useColors(): AppColors {
+  const reading = useContext(ReadingTheme);
+  return useApp().darkMode ? darkColors : reading ? readingColors : lightColors;
+}
+
+export function AppScreen({ children, scrollRef, landscape=false, wide=false }: { wide?: boolean; children: ReactNode; scrollRef?: React.Ref<React.ComponentRef<typeof ScrollView>>; landscape?:boolean }) {
   const colors = useColors();
+  const {darkMode}=useApp();
+  const {width}=useWindowDimensions();
   return (
     <SafeAreaView edges={['top']} style={[styles.safe, { backgroundColor: colors.background }]}>
+      <PaperTexture dark={darkMode}/>
+      {landscape && <InkLandscape colors={colors} style={{height:156,opacity:darkMode?.09:.28}}/>}
       <ScrollView
         ref={scrollRef}
         style={styles.pageScroll}
         keyboardShouldPersistTaps="handled"
-        contentContainerStyle={[styles.pageContent, { backgroundColor: colors.background }]}
+        contentContainerStyle={[styles.pageContent, wide && width >= 960 && { maxWidth: 1200 }]}
       >
         {children}
       </ScrollView>
@@ -32,7 +49,7 @@ export function PageHeading({
   subtitle,
   action,
 }: {
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   subtitle?: string;
   action?: ReactNode;
@@ -42,7 +59,7 @@ export function PageHeading({
     <View style={styles.headingWrap}>
       <View style={styles.headingLine}>
         <View style={styles.headingText}>
-          <Text style={[styles.eyebrow, { color: colors.accent }]}>{eyebrow}</Text>
+          {eyebrow && <Text style={[styles.eyebrow, { color: colors.muted }]}>{eyebrow}</Text>}
           <Text style={[styles.pageTitle, { color: colors.ink }]}>{title}</Text>
         </View>
         {action}
@@ -56,7 +73,7 @@ export function SectionHeading({ title, note }: { title: string; note?: string }
   const colors = useColors();
   return (
     <View style={styles.sectionHeading}>
-      <Text style={[styles.sectionTitle, { color: colors.ink }]}>{title}</Text>
+      <View style={styles.sectionTitleRow}><Text style={[styles.sectionTitle,{color:colors.ink}]}>{title}</Text></View>
       {note ? <Text style={[styles.sectionNote, { color: colors.muted }]}>{note}</Text> : null}
     </View>
   );
@@ -71,7 +88,6 @@ export function SearchAction() {
         accessibilityLabel="搜索人物、事件、篇目"
         style={StyleSheet.flatten([
           styles.searchButton,
-          { backgroundColor: colors.paper, borderColor: colors.line },
         ])}
       >
         <Icon name="search" color={colors.ink} />
@@ -80,7 +96,7 @@ export function SearchAction() {
   );
 }
 
-export function Pill({ label, active, onPress }: { label: string; active?: boolean; onPress: () => void }) {
+export function Pill({ label, active, onPress, compact = false }: { label: string; active?: boolean; onPress: () => void; compact?: boolean }) {
   const colors = useColors();
   return (
     <Pressable
@@ -89,9 +105,10 @@ export function Pill({ label, active, onPress }: { label: string; active?: boole
       onPress={onPress}
       style={({ pressed }) => [
         styles.pill,
+        compact && {paddingHorizontal:8,marginRight:2,minWidth:44},
         {
-          backgroundColor: active ? colors.ink : colors.paper,
-          borderColor: active ? colors.ink : colors.line,
+          backgroundColor: active ? colors.accent : colors.paper,
+          borderColor: active ? colors.accent : colors.line,
           opacity: pressed ? 0.75 : 1,
         },
       ]}
@@ -222,19 +239,29 @@ export function SearchField({
   placeholder = '搜索人物、事件或篇目',
   autoFocus = false,
   onClear,
+  onSubmit,
+  maxLength,
+  action,
+  label = '搜索人物、事件或篇目',
 }: {
   value: string;
   onChangeText: (value: string) => void;
   placeholder?: string;
   autoFocus?: boolean;
   onClear?: () => void;
+  onSubmit?: () => void;
+  maxLength?: number;
+  action?: ReactNode;
+  label?: string;
 }) {
   const colors = useColors();
   return (
     <View style={[styles.searchField, { backgroundColor: colors.paper, borderColor: colors.line }]}>
-      <Text style={[styles.searchGlyph, { color: colors.accent }]}>⌕</Text>
+      <Icon name="search" color={colors.muted} size={19}/>
       <TextInput
-        accessibilityLabel="搜索人物、事件或篇目"
+        accessibilityLabel={label}
+        onSubmitEditing={onSubmit}
+        maxLength={maxLength}
         autoCapitalize="none"
         autoCorrect={false}
         autoFocus={autoFocus}
@@ -256,6 +283,7 @@ export function SearchField({
           <Text style={[styles.clearGlyph, { color: colors.muted }]}>×</Text>
         </Pressable>
       ) : null}
+      {action}
     </View>
   );
 }
@@ -269,14 +297,14 @@ const styles = StyleSheet.create({
     alignSelf: 'center',
     flexGrow: 1,
     paddingHorizontal: 18,
-    paddingTop: 17,
+    paddingTop: 13,
     paddingBottom: 112,
   },
-  headingWrap: { marginBottom: 20 },
-  headingLine: { flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between', gap: 12 },
+  headingWrap: { marginBottom: 14 },
+  headingLine: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12 },
   headingText: { flex: 1 },
-  eyebrow: { fontSize: 12, fontWeight: '600', letterSpacing: 1.7, marginBottom: 7 },
-  pageTitle: { fontFamily: serif, fontSize: 28, fontWeight: '700', letterSpacing: 0.5, lineHeight: 40 },
+  eyebrow: { fontSize: 12, fontWeight: '600', letterSpacing: 0.8, marginBottom: 5 },
+  pageTitle: { fontFamily: serif, fontSize: 28, fontWeight: '700', letterSpacing: 1, lineHeight: 42 },
   subtitle: { fontSize: 14, lineHeight: 22, marginTop: 9, maxWidth: 430 },
   sectionHeading: {
     flexDirection: 'row',
@@ -284,29 +312,24 @@ const styles = StyleSheet.create({
     flexWrap: 'wrap',
     gap:8,
     justifyContent: 'space-between',
-    marginTop: 28,
+    marginTop: 21,
     marginBottom: 14,
   },
-  sectionTitle: { fontFamily: serif, fontSize: 20, fontWeight: '700', letterSpacing: 0.4 },
+  sectionTitleRow: { flexDirection:'row',alignItems:'center',gap:9,flexShrink:1 },
+
+  sectionTitle: { fontFamily: serif, fontSize: 19, fontWeight: '700', letterSpacing: 0.4,flexShrink:1 },
   sectionNote: { fontSize: 12 },
   searchButton: {
     width: 46,
     height: 46,
-    borderRadius: 12,
-    borderWidth: 1,
     alignItems: 'center',
     justifyContent: 'center',
-    shadowColor: '#302c24',
-    shadowOpacity: 0.03,
-    shadowRadius: 9,
-    shadowOffset: { width: 0, height: 3 },
-    elevation: 1,
   },
-  searchGlyph: { fontSize: 29, lineHeight: 34, marginTop: -4 },
   pill: {
     minHeight: 44,
     justifyContent: 'center',
-    borderWidth: 1,
+    alignItems: "center",
+    borderWidth: StyleSheet.hairlineWidth,
     paddingHorizontal: 13,
     paddingVertical: 9,
     borderRadius: 99,
@@ -355,7 +378,7 @@ const styles = StyleSheet.create({
   illustrationTitle: { fontSize: 20, fontWeight: '700', lineHeight: 27 },
   illustrationTitleCompact: { fontSize: 16, lineHeight: 22 },
   illustrationCaption: { fontSize: 11, marginTop: 7 },
-  card: { borderWidth: 1, borderRadius: 13, padding: 16 },
+  card: { borderWidth: StyleSheet.hairlineWidth, borderRadius: 8, padding: 16 },
   inlineLink: {
     minHeight: 44,
     borderRadius: 12,
@@ -367,9 +390,9 @@ const styles = StyleSheet.create({
   inlineLinkText: { fontSize: 13, fontWeight: '600' },
   inlineArrow: { fontSize: 15, fontWeight: '700' },
   searchField: {
-    minHeight: 49,
+    minHeight: 46,
     borderWidth: 1,
-    borderRadius: 12,
+    borderRadius: 8,
     flexDirection: 'row',
     alignItems: 'center',
     paddingHorizontal: 13,

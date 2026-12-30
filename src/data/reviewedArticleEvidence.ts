@@ -1,8 +1,12 @@
+import { thirdReviewedArticleEvidence } from './reviewedArticleEvidenceThird';
+import { auditReviewedArticleEvidence } from './reviewedArticleEvidenceAudit';
+import { rootReviewedArticleEvidence } from './reviewedArticleEvidenceAuditRoot';
 import { secondReviewedArticleEvidence } from './reviewedArticleEvidenceSecond';
 import { shijiEvidence as s, textualEvidence as t, institutionEvidence as i, type EvidenceRecord } from './evidence';
 type ReviewedEntry = { match: string; evidence: EvidenceRecord; additional?: boolean };
 export const reviewedArticleEvidence: Record<string, ReviewedEntry[]> = {
   ...secondReviewedArticleEvidence,
+  ...thirdReviewedArticleEvidence,
   'zz-republic': [{match:'/卷004', evidence:s(4,'周本纪','共和执政段','《周本纪》叙述厉王出奔、周召二公共行政及共和十四年；不据此排除共伯和执政的其他说法。','共和',true)}],
   'eastward-move': [
     {match:'/卷004', evidence:s(4,'周本纪','周平王段','诸侯共立宜臼，平王东迁洛邑以避戎寇。','平王立，東遷于雒邑')},
@@ -22,3 +26,11 @@ export const reviewedArticleEvidence: Record<string, ReviewedEntry[]> = {
   'me-song-jiaozi': [{match:'/卷181', evidence:t('《宋史》卷181 食货下三','会子 · 首段','蜀地铁钱沉重，民间富户经营交子，后因兑付纠纷，仁宗采纳设交子务、禁止私造的建议。')}],
   'ae-siku': [{match:'https://www.dpm.org.cn/ancient/mingqing/163991.html', additional:true, evidence:i('《钦定四库全书简明目录》','故宫博物院 · 馆藏资料介绍（乾隆四十七年成书）','藏品说明、四库全书释义','故宫藏品资料记1773年开四库全书馆；简明目录于1782年汇成，分经、史、子、集四部。不能仅据目录推算被毁书数量。')}],
 };
+
+// Preserve the original reviewed source's order; only add the newly consulted sources.
+for(const [slug,entries] of [...Object.entries(rootReviewedArticleEvidence),...Object.entries(auditReviewedArticleEvidence)]) {
+  // The new Wei uniform-field record is a more precise recheck of the very same source.
+  const old=reviewedArticleEvidence[slug]??[];
+  const prior=slug==='northern-wei-land' ? old.filter(row=>!entries.some(entry=>entry.match===row.match)) : old;
+  reviewedArticleEvidence[slug]=[...prior,...entries];
+}

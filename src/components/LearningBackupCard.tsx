@@ -12,6 +12,10 @@ function Stats({label,state}:{label:string;state:LearningState}) {
     <Text style={{color:c.ink,fontWeight:'700'}}>{label}</Text>
     <Text style={{color:c.muted,lineHeight:22}}>收藏 {n.favorites} · 已读 {n.read} · 浏览 {n.recent}</Text>
     <Text style={{color:c.muted,lineHeight:22}}>阅读位置 {n.positions} · 答题记录 {n.quiz}</Text>
+    {(state.notes || state.timelines) && <Text style={{color:c.muted,lineHeight:22}}>个人笔记 {Object.keys(state.notes ?? {}).length} · 自建时间轴 {Object.keys(state.timelines ?? {}).length}</Text>}
+    {state.plan && <Text style={{color:c.muted,lineHeight:22}}>学习计划 {state.plan.duration} 天 · {state.plan.ids.length} 篇</Text>}
+    {state.recall && <Text style={{color:c.muted,lineHeight:22}}>间隔回忆记录 {Object.keys(state.recall).length} 条</Text>}
+    {state.pilot && <Text style={{color:c.muted,lineHeight:22}}>学习测评 {Object.keys(state.pilot).length} 个专题</Text>}
   </View>;
 }
 
@@ -96,6 +100,9 @@ export function LearningBackupCard() {
         {preview.source==='file' && <View style={styles.options}>
           <Pressable accessibilityRole="radio" accessibilityState={{checked:mode==='merge',disabled}} disabled={disabled} onPress={()=>setMode('merge')} style={[styles.option,{borderColor:mode==='merge'?c.green:c.line}]}>
             <Text style={{color:c.ink,fontWeight:'700'}}>合并（推荐）</Text>
+            <Text style={{color:c.muted,lineHeight:21}}>同名时间轴合并史事，内容不同的同一处笔记保留两份文字。</Text>
+            <Text style={{color:c.muted,lineHeight:21}}>已有学习计划时保留本机计划，间隔回忆记录取最近一次。</Text>
+            <Text style={{color:c.muted,lineHeight:21}}>测评记录一致时补齐后续轮次，冲突时保留本机进度。</Text>
             <Text style={{color:c.muted,lineHeight:21}}>收藏、已读与浏览去重合并；相同阅读位置保留本机记录；答题按最新作答日、同日较多次数取单个记录，不重复累加；设置保留本机。</Text>
           </Pressable>
           <Pressable accessibilityRole="radio" accessibilityState={{checked:mode==='replace',disabled}} disabled={disabled} onPress={()=>setMode('replace')} style={[styles.option,{borderColor:mode==='replace'?c.accent:c.line}]}>

@@ -40,12 +40,12 @@ export function useAppRouter() {
     const state = navigation.getRootState();
     return appStack(state);
   }
-  function push(href: Href, dismissTo = false) {
+  function push(href: Href, dismissTo = false, preserveProfile = false) {
     const result = resolveDestination(ExpoLink.resolveHref(href));
     if (!result) return;
     const routes = snapshot();
     const current = routes[routes.length - 1];
-    const plan = planNavigation(routes, result);
+    const plan = planNavigation(routes, result, preserveProfile);
     if (plan.action === 'stay' || !guarded(current?.key ?? 'initial')) return;
     if (plan.action === 'tab') {
       if (current?.name === '(tabs)') router.navigate(href);
@@ -67,7 +67,7 @@ export function useAppRouter() {
 
 // Keep Expo's real href, accessibility and modified web click behavior.
 // Every ordinary activation routes through the same live stack policy.
-export function AppLink({ onPress, href, dismissTo, push, replace, ...props }: LinkProps) {
+export function AppLink({ onPress, href, dismissTo, push, replace, preserveProfile, ...props }: LinkProps & { preserveProfile?: boolean }) {
   const router = useAppRouter();
   // Explicit legacy push/replace flags are intentionally superseded by policy.
   void push; void replace;
@@ -79,6 +79,6 @@ export function AppLink({ onPress, href, dismissTo, push, replace, ...props }: L
       ((event.button != null && event.button !== 0) || event.metaKey || event.altKey || event.ctrlKey || event.shiftKey ||
         (props.target && props.target !== '_self'))) return;
     event.preventDefault();
-    router.push(href, dismissTo);
+    router.push(href, dismissTo, preserveProfile);
   }} />;
 }

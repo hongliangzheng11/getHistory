@@ -1,0 +1,502 @@
+[
+  {
+    "eventId": "event-han-huo-regency",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "前87、前74、前68等",
+      "people": "霍光、昭帝、刘贺、刘询",
+      "background": "武帝末储位危机",
+      "course": "辅政、废立",
+      "outcome": "皇权重新组织",
+      "evidence": "霍光传有明显废立方叙述，罪名不作独立实证"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "皇位为何两次更替",
+        "claim": "昭帝无嗣，霍光等迎昌邑王贺继位，后请皇太后废黜",
+        "disposition": "verified",
+        "reason": "霍光传元平元年叙事确载迎立与议废。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷068",
+            "title": "《汉书·霍光金日磾传》",
+            "locator": "元平元年，网页第138—140行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "昭帝与政策调整",
+        "claim": "昭帝时议盐铁，并罢酒榷",
+        "disposition": "verified",
+        "reason": "昭帝纪载二月问民疾苦及赞语。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷007",
+            "title": "《汉书·昭帝纪》",
+            "locator": "始元六年、篇末赞，网页第202、275行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "皇位为何两次更替",
+        "claim": "刘贺具体罪状与废立动机",
+        "disposition": "insufficient",
+        "reason": "霍光传为废立方留下官方材料，不能独证实际行为或独立政治动机。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷068",
+            "title": "《汉书·霍光金日磾传》",
+            "locator": "元平元年，网页第139—140行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷007",
+        "disposition": "verified",
+        "reason": "昭帝时议盐铁，并罢酒榷",
+        "locator": "始元六年、篇末赞，网页第202、275行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷008",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“霍光辅政与昭宣之际的皇位更替”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷063",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“霍光辅政与昭宣之际的皇位更替”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷068",
+        "disposition": "verified",
+        "reason": "昭帝无嗣，霍光等迎昌邑王贺继位，后请皇太后废黜；刘贺具体罪状与废立动机",
+        "locator": "元平元年，网页第138—140行"
+      }
+    ]
+  },
+  {
+    "eventId": "event-han-salt-iron",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "昭帝始元六年前81",
+      "people": "昭帝、霍光、桑弘羊、贤良文学",
+      "background": "武帝财政政策余波",
+      "course": "问民疾苦、议官营",
+      "outcome": "罢酒榷而盐铁继续",
+      "evidence": "昭帝纪确记会议与罢榷；论辩各章尚需精确二次定位"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "为什么财政需要重新讨论",
+        "claim": "武帝时期盐铁均输平准为中央财政策",
+        "disposition": "verified",
+        "reason": "平准书记桑弘羊主持盐铁、均输平准等。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷030",
+            "title": "《史记·平准书》",
+            "locator": "卷30，内置原文第19段",
+            "quote": "於是以東郭咸陽、孔僅為大農丞，領鹽鐵事；桑弘羊以計算用事，侍中。咸陽，齊之大煮鹽，孔僅，南陽大冶，皆致生累千金",
+            "chapterId": "shiji-030",
+            "anchor": "於是以東郭咸陽、孔僅為大農丞，領鹽鐵事；"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷030",
+            "title": "《史记·平准书》",
+            "locator": "卷30，内置原文第48段",
+            "quote": "其明年，元封元年，卜式貶秩為太子太傅。而桑弘羊為治粟都尉，領大農，盡代僅筦天下鹽鐵。弘羊以諸官各自市，相與爭，",
+            "chapterId": "shiji-030",
+            "anchor": "其明年，元封元年，卜式貶秩為太子太傅。而"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "朝廷召集了哪些人",
+        "claim": "昭帝始元六年召举荐贤良文学咨询民间疾苦",
+        "disposition": "verified",
+        "reason": "昭帝纪载有司问郡国所举贤良文学。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷007",
+            "title": "《汉书·昭帝纪》",
+            "locator": "始元六年二月，网页第202行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "会议真正改变了什么",
+        "claim": "会议后罢榷酤，而未明确称盐铁全面废除",
+        "disposition": "verified",
+        "reason": "昭帝纪篇末赞记议盐铁而罢榷酤；勿将议罢与实际执行混为一谈。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷007",
+            "title": "《汉书·昭帝纪》",
+            "locator": "赞，网页第275行"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "官营派怎样论证",
+        "claim": "桑弘羊一方论边费、贤良文学论民生的具体各章论证",
+        "disposition": "insufficient",
+        "reason": "此次只定位昭帝纪，不足以确认每项《盐铁论》辩论归属和语句。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷007",
+        "disposition": "verified",
+        "reason": "昭帝始元六年召举荐贤良文学咨询民间疾苦；会议后罢榷酤，而未明确称盐铁全面废除",
+        "locator": "始元六年二月，网页第202行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷024下",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“盐铁会议：国家财政与百姓生计的争论”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷066",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“盐铁会议：国家财政与百姓生计的争论”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷068",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“盐铁会议：国家财政与百姓生计的争论”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hant/鹽鐵論",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“盐铁会议：国家财政与百姓生计的争论”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://ccj.pku.edu.cn/article/info?id=271016226",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“盐铁会议：国家财政与百姓生计的争论”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-han-protectorate",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "前60年通行换算",
+      "people": "郑吉、日逐王",
+      "background": "汉使及西域屯田",
+      "course": "兼南北道、设都护",
+      "outcome": "形成更集中的西域事务",
+      "evidence": "郑吉传可核建置与治所，具体遗址需考古"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "郑吉怎样进入西域事务",
+        "claim": "郑吉破车师、接降日逐王",
+        "disposition": "verified",
+        "reason": "郑吉传记破车师、降日逐。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷070",
+            "title": "《汉书·郑吉传》",
+            "locator": "网页第160—161行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "前60年的关键转折",
+        "claim": "郑吉兼护南北道称都护，乌垒城为治所",
+        "disposition": "verified",
+        "reason": "本传记都护始置自郑吉，治乌垒城。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷070",
+            "title": "《汉书·郑吉传》",
+            "locator": "网页第160—161行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "前60年的关键转折",
+        "claim": "乌垒现代遗址仍需考古辨认",
+        "disposition": "insufficient",
+        "reason": "原典只有古地名，本轮未查考古报告，不能核实精确今址。",
+        "sources": []
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "与匈奴关系怎样变化",
+        "claim": "呼韩邪后来向汉廷结亲",
+        "disposition": "verified",
+        "reason": "匈奴传竟宁元年载呼韩邪复朝。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷094下",
+            "title": "《汉书·匈奴传下》",
+            "locator": "竟宁元年，网页第150行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷008",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西域都护的设置与汉代西域关系”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷070",
+        "disposition": "verified",
+        "reason": "郑吉破车师、接降日逐王；郑吉兼护南北道称都护，乌垒城为治所",
+        "locator": "网页第160—161行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷094上",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西域都护的设置与汉代西域关系”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷096上",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西域都护的设置与汉代西域关系”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://www.xjbz.gov.cn/xjbz/jrbz/202506/9b23d371aa4f4286ba760299ac2bddc1.shtml",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西域都护的设置与汉代西域关系”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://www.nopss.gov.cn/n/2013/0529/c352106-21653718.html",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西域都护的设置与汉代西域关系”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-shiqu",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "甘露三年通行前51；原纪年精确还须定位",
+      "people": "施雠、梁丘临、宣帝",
+      "background": "多家经学传统",
+      "course": "石渠讨论",
+      "outcome": "官方经典教育延伸",
+      "evidence": "儒林传具体学者明确，宣帝纪本次未命中"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "石渠阁的文献记载",
+        "claim": "甘露年间施雠参与石渠阁五经讨论",
+        "disposition": "verified",
+        "reason": "儒林传记施雠与诸儒杂论同异。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷088",
+            "title": "《汉书·儒林传》",
+            "locator": "施雠，网页第176行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "不同经学传授传统",
+        "claim": "梁丘临亦参与石渠相关活动，士人学派传承有别",
+        "disposition": "verified",
+        "reason": "儒林传梁丘贺传附梁丘临，记奉使问诸儒。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷088",
+            "title": "《汉书·儒林传》",
+            "locator": "梁丘贺，网页第185行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "石渠阁的文献记载",
+        "claim": "石渠讨论精确始于甘露三年",
+        "disposition": "insufficient",
+        "reason": "此次宣帝纪检索未定位具体纪年；儒林传只能确认甘露中。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷088",
+        "disposition": "verified",
+        "reason": "甘露年间施雠参与石渠阁五经讨论；梁丘临亦参与石渠相关活动，士人学派传承有别",
+        "locator": "施雠，网页第176行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷008",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“石渠阁议经与西汉官方学术”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-zhaojun-heqin",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "竟宁元年前33",
+      "people": "呼韩邪、王昭君、元帝",
+      "background": "匈奴内部关系与外交",
+      "course": "入朝和亲、边备讨论",
+      "outcome": "王室后续继承与联姻",
+      "evidence": "匈奴传给出多阶段材料；画像故事为文化演绎"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "竟宁元年的结亲",
+        "claim": "呼韩邪入朝自愿为汉婿，元帝赐王昭君",
+        "disposition": "verified",
+        "reason": "匈奴传竟宁元年直接载。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷094下",
+            "title": "《汉书·匈奴传下》",
+            "locator": "竟宁元年，网页第150行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "外交承诺与边防选择",
+        "claim": "呼韩邪提出罢边备，汉臣侯应反对",
+        "disposition": "verified",
+        "reason": "同段有建议及反对意见。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷094下",
+            "title": "《汉书·匈奴传下》",
+            "locator": "竟宁元年，网页第150行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "王昭君的后续生活",
+        "claim": "昭君与呼韩邪有子，呼韩邪死后再嫁复株絫单于并生二女",
+        "disposition": "verified",
+        "reason": "匈奴传分段载后续家庭关系。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷094下",
+            "title": "《汉书·匈奴传下》",
+            "locator": "网页第154、159行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷094下",
+        "disposition": "verified",
+        "reason": "呼韩邪入朝自愿为汉婿，元帝赐王昭君；呼韩邪提出罢边备，汉臣侯应反对；昭君与呼韩邪有子，呼韩邪死后再嫁复株絫单于并生二女",
+        "locator": "竟宁元年，网页第150行"
+      }
+    ]
+  },
+  {
+    "eventId": "event-xin-dynasty",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "9新朝、23灭亡；具体改制逐年",
+      "people": "王莽、刘玄、刘秀",
+      "background": "外戚执政与复古政策",
+      "course": "货币、土地、政局",
+      "outcome": "新朝灭亡",
+      "evidence": "王莽传具体诏令可核，原因需不同证据综合"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "改革试图解决哪些问题",
+        "claim": "王莽以新朝政治正统和古制为政策论证",
+        "disposition": "verified",
+        "reason": "王莽中传所录诏述天命与新朝礼制。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷099中",
+            "title": "《汉书·王莽传中》",
+            "locator": "网页第143—150行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "改制为何难以落实",
+        "claim": "货币制度改变，废刀钱另铸小钱并行",
+        "disposition": "verified",
+        "reason": "王莽传中记废刀钱、作小钱与大钱并行。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷099中",
+            "title": "《汉书·王莽传中》",
+            "locator": "网页第150行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "新朝怎样灭亡",
+        "claim": "长安陷落，王莽死于宫城",
+        "disposition": "verified",
+        "reason": "王莽传下记入城及王莽最后结局。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷099下",
+            "title": "《汉书·王莽传下》",
+            "locator": "网页第258—259行"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "灾荒如何推动反抗",
+        "claim": "黄河改道、灾荒等与具体起事因果",
+        "disposition": "insufficient",
+        "reason": "本轮未定位灾异纪年与起兵原文，不能量化其相对作用。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷098",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“王莽代汉、改制与新朝灭亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷099上",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“王莽代汉、改制与新朝灭亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷099中",
+        "disposition": "verified",
+        "reason": "王莽以新朝政治正统和古制为政策论证；货币制度改变，废刀钱另铸小钱并行",
+        "locator": "网页第143—150行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷099下",
+        "disposition": "verified",
+        "reason": "长安陷落，王莽死于宫城",
+        "locator": "网页第258—259行"
+      }
+    ]
+  }
+]

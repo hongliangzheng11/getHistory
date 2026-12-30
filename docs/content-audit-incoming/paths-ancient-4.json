@@ -1,0 +1,597 @@
+[
+  {
+    "eventId": "event-sp-jinf",
+    "links": [
+      {
+        "eventId": "event-three-jins",
+        "relation": "background",
+        "note": "三家列侯时晋公室仍有残余土地，最终分晋发生在后来。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-jinf",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-three-jins",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-tian",
+        "relation": "context",
+        "note": "晋君失位与田和列侯是旧政治权力退出的不同形式，不能混为同一种制度程序。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-jinf",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-tian",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-shang-yang",
+    "links": [
+      {
+        "eventId": "event-ws-qin-relocate",
+        "relation": "sequence",
+        "note": "商鞅首轮改革之后秦迁咸阳并调整县制、土地制度，这是改革的后续阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-shang-yang",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-qin-relocate",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-wuqi-chu",
+        "relation": "context",
+        "note": "商鞅连坐、军功等制度与吴起楚国冗官、公族资源整顿属于不同措施，可比较改革对象。",
+        "claimRefs": [
+          {
+            "eventId": "event-shang-yang",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-wuqi-chu",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-qin-relocate",
+    "links": [
+      {
+        "eventId": "event-shang-yang",
+        "relation": "background",
+        "note": "迁咸阳和县制整顿属于商鞅改革进一步实施的制度环境。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-qin-relocate",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-shang-yang",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-qin-title",
+        "relation": "sequence",
+        "note": "孝公时期迁都在前，惠文君称王与改元在后，秦政治组织和名号变化是不同线索。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-qin-relocate",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-qin-title",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-maling",
+    "links": [
+      {
+        "eventId": "event-ws-guiling",
+        "relation": "sequence",
+        "note": "桂陵为齐救赵背景，马陵为齐援韩背景，两场战争年代、参战情况应区别。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-maling",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-guiling",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qi-wei-wars",
+        "relation": "context",
+        "note": "齐魏战争总览同时收录桂陵、马陵，独立条目用于明确各自的外交起因。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-maling",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-qi-wei-wars",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-xuzhou-kings",
+    "links": [
+      {
+        "eventId": "event-ws-maling",
+        "relation": "sequence",
+        "note": "齐魏马陵战争在前，徐州相王属于后来的名号外交；相王中魏君称法存在纪年异文。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-xuzhou-kings",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-maling",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-qin-title",
+        "relation": "sequence",
+        "note": "徐州相王之后秦亦称王，列国王号变动并不同步；相王魏君称法仍有史料异同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-xuzhou-kings",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-qin-title",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-qin-title",
+    "links": [
+      {
+        "eventId": "event-ws-xuzhou-kings",
+        "relation": "sequence",
+        "note": "齐魏相王与秦惠文君称王是相继的王号变化，不能视为统一政权或共同册命。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-qin-title",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-xuzhou-kings",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-qin-relocate",
+        "relation": "context",
+        "note": "秦迁都县制属于国家组织变化，称王改元属于政治名号变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-qin-title",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-qin-relocate",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-qin-bashu",
+    "links": [
+      {
+        "eventId": "event-ws-dujiangyan",
+        "relation": "sequence",
+        "note": "秦取得蜀地在前，蜀守李冰水利治理在后，有助理解政权扩张与后续开发。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-bashu",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-dujiangyan",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-danyang",
+        "relation": "context",
+        "note": "秦取蜀与秦楚丹阳战争是两项扩张节点，涉及不同地区及政权。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-bashu",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-danyang",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-yan-dynastic",
+    "links": [
+      {
+        "eventId": "event-ws-yan-qi-invasion",
+        "relation": "sequence",
+        "note": "燕内乱与齐干预之后经过多年政权重建和外交调整，才发生多国联合伐齐。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-yan-dynastic",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-yan-qi-invasion",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-song-falls",
+        "relation": "context",
+        "note": "燕因内乱受齐干预及齐灭宋，分别体现齐与其他诸侯的政治关系。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-yan-dynastic",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-song-falls",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-zhao-hufu",
+    "links": [
+      {
+        "eventId": "event-shang-yang",
+        "relation": "context",
+        "note": "赵胡服骑射与秦制度改革都是对政治军事环境的回应，政策重点不完全相同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-zhao-hufu",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-shang-yang",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-wuqi-chu",
+        "relation": "context",
+        "note": "赵应对边地环境与楚整顿公族资源是不同改革方向。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-zhao-hufu",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-wuqi-chu",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-song-falls",
+    "links": [
+      {
+        "eventId": "event-ws-yan-qi-invasion",
+        "relation": "sequence",
+        "note": "齐灭宋后两年，诸侯联合伐齐；宋亡与齐国危机为先后两个节点，不能认作单一原因。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-song-falls",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-yan-qi-invasion",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-yan-dynastic",
+        "relation": "context",
+        "note": "齐在不同阶段干预燕内政、联合伐宋，需分清各国政治利益和时间。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-song-falls",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-yan-dynastic",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-yan-qi-invasion",
+    "links": [
+      {
+        "eventId": "event-ws-song-falls",
+        "relation": "background",
+        "note": "齐吞并宋后列国实力关系变化，是多国联合伐齐的背景之一。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-yan-qi-invasion",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-song-falls",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-tian-dan-restores",
+        "relation": "sequence",
+        "note": "临淄失守后莒即墨仍未归燕，数年后田单组织反攻并迎齐襄王。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-yan-qi-invasion",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-tian-dan-restores",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-tian-dan-restores",
+    "links": [
+      {
+        "eventId": "event-ws-yan-qi-invasion",
+        "relation": "background",
+        "note": "前284年燕军占领大量齐地但莒、即墨仍守，是齐国日后恢复能依托的地方力量背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-tian-dan-restores",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-yan-qi-invasion",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-yan-qi-war",
+        "relation": "context",
+        "note": "战争总览呈现从联合伐齐到恢复齐地的长期过程，本篇专讲恢复阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-tian-dan-restores",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-yan-qi-war",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-ying-falls",
+    "links": [
+      {
+        "eventId": "event-ws-chu-huai-detained",
+        "relation": "background",
+        "note": "楚怀王被扣秦并经历继承危机早于郢都失守，反映多年秦楚压力累积而非同一次事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-ying-falls",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-chu-huai-detained",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-danyang",
+        "relation": "sequence",
+        "note": "丹阳战争发生前312年，秦取郢发生前278年，楚国失地并非一次完成。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-ying-falls",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-danyang",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-changping",
+    "links": [
+      {
+        "eventId": "event-story-pingyuan",
+        "relation": "sequence",
+        "note": "赵国长平战败之后秦围邯郸，赵胜赴楚求援是后续外交行动。",
+        "claimRefs": [
+          {
+            "eventId": "event-changping",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-story-pingyuan",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-story-xinling",
+        "relation": "sequence",
+        "note": "长平战败后赵仍保留国都，魏信陵君与楚援军参与后来的邯郸解围。",
+        "claimRefs": [
+          {
+            "eventId": "event-changping",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-story-xinling",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-zhou-ends",
+    "links": [
+      {
+        "eventId": "event-three-jins",
+        "relation": "background",
+        "note": "周王曾册命韩赵魏，随后王畿和王室力量持续变化至周亡；封命与王室终结相隔多年。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-zhou-ends",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-three-jins",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-qin-title",
+        "relation": "context",
+        "note": "秦称王与旧周王室政治终结是名号及实权两个阶段，不能等同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-zhou-ends",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-qin-title",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-dujiangyan",
+    "links": [
+      {
+        "eventId": "event-qin-bashu",
+        "relation": "background",
+        "note": "秦并蜀后建立地方治理条件，李冰任蜀守治水是后续开发的历史背景；不等同征服直接产生工程。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-dujiangyan",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-qin-bashu",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-zhengguo",
+        "relation": "context",
+        "note": "都江堰服务成都平原，郑国渠服务关中；相同国家水利活动但地形、时间不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-dujiangyan",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-zhengguo",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-zhengguo",
+    "links": [
+      {
+        "eventId": "event-ws-dujiangyan",
+        "relation": "context",
+        "note": "关中郑国渠和成都平原都江堰是不同区域、时期的水利工程，能比较农业基础建设。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-zhengguo",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-dujiangyan",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qin-bashu",
+        "relation": "context",
+        "note": "秦取得蜀地与关中治水是不同资源建设路径，不能把国家扩张归结为一个工程。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-zhengguo",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-qin-bashu",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,766 @@
+[
+  {
+    "eventId": "event-han-huo-regency",
+    "links": [
+      {
+        "eventId": "event-ae-han-wugu",
+        "relation": "sequence",
+        "note": "武帝晚年太子案件之后，昭帝继位，昭帝无嗣去世后霍光等迎立、废黜昌邑王。两段储位问题不可合并成一事。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-wugu",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-han-huo-regency",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-han-salt-iron",
+        "relation": "context",
+        "note": "霍光辅政时期昭帝朝讨论民间疾苦、议盐铁并罢酒榷，区别政权继承与财政政策。",
+        "claimRefs": [
+          {
+            "eventId": "event-han-huo-regency",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-han-salt-iron",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-han-salt-iron",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-han-protectorate",
+    "links": [
+      {
+        "eventId": "event-western-envoy",
+        "relation": "background",
+        "note": "张骞早期出使曾联络西方政权、分派副使；后续郑吉兼护南北道标志西汉西域事务组织化的下一阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-western-envoy",
+            "claimId": "qh-5"
+          },
+          {
+            "eventId": "event-han-protectorate",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ban-chao",
+        "relation": "context",
+        "note": "西汉郑吉都护治乌垒，与东汉班超治龟兹它乾城的时间、治所和政治条件均不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-han-protectorate",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ban-chao",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-xin-dynasty",
+    "links": [
+      {
+        "eventId": "event-eastern-han",
+        "relation": "sequence",
+        "note": "新朝长安陷落和王莽死亡在先；刘秀随后称帝并逐步结束地方割据，不能把新朝灭亡的年份当成东汉重新统一完成的年份。",
+        "claimRefs": [
+          {
+            "eventId": "event-xin-dynasty",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-eastern-han",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-eastern-han",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-han-founded",
+        "relation": "context",
+        "note": "刘邦建立汉帝国与王莽代汉是两次政权建立，后者以复古与新朝正统论证其政策，与汉初郡国安排可对照。",
+        "claimRefs": [
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-xin-dynasty",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-eastern-han",
+    "links": [
+      {
+        "eventId": "event-xin-dynasty",
+        "relation": "background",
+        "note": "王莽死后新朝政权终结；刘秀称帝及随后成都战事是其后政治秩序重建的不同阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-xin-dynasty",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-eastern-han",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-eastern-han",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-han-dutian",
+        "relation": "sequence",
+        "note": "东汉统一后继续整理户籍土地；建武十五年核查垦田和户口不是称帝当年的命令。",
+        "claimRefs": [
+          {
+            "eventId": "event-eastern-han",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-ae-han-dutian",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-dutian",
+    "links": [
+      {
+        "eventId": "event-eastern-han",
+        "relation": "background",
+        "note": "东汉重新统一后开始恢复行政，度田诏明确要求检核垦田和户口，是这一治理阶段的具体措施。",
+        "claimRefs": [
+          {
+            "eventId": "event-eastern-han",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-ae-han-dutian",
+            "claimId": "qh-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-northern-wei-land",
+        "relation": "context",
+        "note": "光武度田以核查土地户籍为重点，北魏均田另规定授受土地额度；二者不能同作平均分地政策。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-dutian",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-northern-wei-land",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-xiongnu-split",
+    "links": [
+      {
+        "eventId": "event-zhaojun-heqin",
+        "relation": "context",
+        "note": "西汉呼韩邪与48年南匈奴比承袭的呼韩邪号并非同一人，可跨时期比较两次与汉朝的政治交往。",
+        "claimRefs": [
+          {
+            "eventId": "event-zhaojun-heqin",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-ae-han-xiongnu-split",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-ae-han-xiongnu-split",
+            "claimId": "qh-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ban-chao",
+        "relation": "context",
+        "note": "东汉南匈奴关系重组和西域都护恢复分别是北方、绿洲地区的边疆治理节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-xiongnu-split",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ban-chao",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-history",
+    "links": [
+      {
+        "eventId": "event-paper",
+        "relation": "context",
+        "note": "《汉书》编纂与蔡伦改进书写材料说明东汉知识发展既有史学组织也有材料技术；不可倒推蔡伦改进是班固编书的前提。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-history",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-ae-han-history",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-paper",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-han-zhangheng",
+        "relation": "context",
+        "note": "班固获召入校书机构和张衡仪器记载，反映东汉不同领域的知识活动。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-history",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-zhangheng",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-paper",
+    "links": [
+      {
+        "eventId": "event-ae-han-history",
+        "relation": "context",
+        "note": "班固继父编史与蔡伦改进造纸是东汉两类知识史节点：文本编纂和书写材料。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-history",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-paper",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-han-zhangheng",
+        "relation": "context",
+        "note": "造纸技术改进和张衡的仪器活动分别展示书写与自然观测的探索，避免把东汉史只读成政权事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-paper",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-zhangheng",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-zhangheng",
+    "links": [
+      {
+        "eventId": "event-paper",
+        "relation": "context",
+        "note": "蔡伦改进书写材料、张衡制作仪器是东汉技术史的不同方向；后者依赖传世张衡传，不代表现存实物已证其结构。",
+        "claimRefs": [
+          {
+            "eventId": "event-paper",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-zhangheng",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-han-history",
+        "relation": "context",
+        "note": "史家编纂与自然观测都保留知识记录，但班固、张衡的活动性质不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-history",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-zhangheng",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-partisan-ban",
+    "links": [
+      {
+        "eventId": "event-eastern-han-court",
+        "relation": "background",
+        "note": "东汉朝中外戚、宦官先后介入政务；桓帝清除梁氏后封宦官为侯，与随后士人遭结党指控构成相邻政治背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-eastern-han-court",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-partisan-ban",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-yellow-turban",
+        "relation": "context",
+        "note": "黄巾爆发后皇甫嵩建议解除党禁，灵帝采纳；这属于党锢政策的后续变化，不表明党锢单独造成起义。",
+        "claimRefs": [
+          {
+            "eventId": "event-partisan-ban",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-yellow-turban",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-yellow-turban",
+    "links": [
+      {
+        "eventId": "event-partisan-ban",
+        "relation": "context",
+        "note": "黄巾爆发后朝廷任命皇甫嵩等应对，皇甫嵩又建议解除党禁，两条时间线在184年发生明确交集。",
+        "claimRefs": [
+          {
+            "eventId": "event-yellow-turban",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-partisan-ban",
+            "claimId": "qh-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-dongzhuo-crisis",
+        "relation": "sequence",
+        "note": "184年黄巾主要领袖败亡，189年发生董卓入京及中央军政控制争议；二者相隔数年，不简化为直接因果。",
+        "claimRefs": [
+          {
+            "eventId": "event-yellow-turban",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-dongzhuo-crisis",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-dongzhuo-crisis",
+    "links": [
+      {
+        "eventId": "event-yellow-turban",
+        "relation": "background",
+        "note": "黄巾起义与此前大规模朝廷应对构成东汉后期政治危机的时间背景，董卓入京则直接涉及宫廷继承与军队归属。",
+        "claimRefs": [
+          {
+            "eventId": "event-yellow-turban",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-dongzhuo-crisis",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-emperor-xu",
+        "relation": "sequence",
+        "note": "董卓进入洛阳并控制朝廷之后，献帝后来在内乱中还洛阳并迁许；可沿朝廷所在与掌权者变化连续阅读。",
+        "claimRefs": [
+          {
+            "eventId": "event-dongzhuo-crisis",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-emperor-xu",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-emperor-xu",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-emperor-xu",
+    "links": [
+      {
+        "eventId": "event-dongzhuo-crisis",
+        "relation": "background",
+        "note": "董卓曾接收中央军队并议废立，献帝后来返回残破洛阳；迁许体现朝廷政治中心再度变动。",
+        "claimRefs": [
+          {
+            "eventId": "event-dongzhuo-crisis",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-emperor-xu",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-emperor-xu",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-xu-tuntian",
+        "relation": "context",
+        "note": "朝廷迁许与许下组织屯田发生在建安初，前者重建政治机构，后者面对军粮生产和供给。",
+        "claimRefs": [
+          {
+            "eventId": "event-emperor-xu",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-emperor-xu",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-xu-tuntian",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-xu-tuntian",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-xu-tuntian",
+    "links": [
+      {
+        "eventId": "event-emperor-xu",
+        "relation": "context",
+        "note": "迁许后朝廷重建政务秩序，屯田则为地方生产与军粮筹措提供制度方案，二者是建安初不同工作。",
+        "claimRefs": [
+          {
+            "eventId": "event-emperor-xu",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-xu-tuntian",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-xu-tuntian",
+            "claimId": "qh-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-guandu",
+        "relation": "context",
+        "note": "屯田与军粮保障相关，官渡时期又面临大规模两军相持；不能由此推认屯田独自决定官渡胜负。",
+        "claimRefs": [
+          {
+            "eventId": "event-xu-tuntian",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-guandu",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-red-cliffs",
+    "links": [
+      {
+        "eventId": "event-jingzhou-succession",
+        "relation": "background",
+        "note": "曹操南征时刘表死、刘琮降，刘备后与鲁肃会合并遣诸葛亮赴孙权，这些是孙刘合作的直接前置过程。",
+        "claimRefs": [
+          {
+            "eventId": "event-jingzhou-succession",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-red-cliffs",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-red-cliffs",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-yizhou",
+        "relation": "sequence",
+        "note": "刘备参与赤壁合作后，数年后应邀入益州并取得成都；三方势力的地区发展应分阶段阅读。",
+        "claimRefs": [
+          {
+            "eventId": "event-red-cliffs",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-yizhou",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-yizhou",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-yizhou",
+    "links": [
+      {
+        "eventId": "event-hanzhong",
+        "relation": "context",
+        "note": "刘璋先因曹操可能攻张鲁而邀刘备入益州；汉中随后归曹，益州与汉中成为连贯的政治地理问题。",
+        "claimRefs": [
+          {
+            "eventId": "event-yizhou",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-hanzhong",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-xiangshui",
+        "relation": "context",
+        "note": "刘备取得益州后孙权要求荆州，随后吕蒙夺三郡并最终重新议和，史书明确把已得益州列为孙权请求的前置。",
+        "claimRefs": [
+          {
+            "eventId": "event-yizhou",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-xiangshui",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-xiangshui",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-hanzhong",
+    "links": [
+      {
+        "eventId": "event-yizhou",
+        "relation": "background",
+        "note": "刘备此前取得益州，之后曹操平汉中，使益州与北部汉中出现新的政治关系；称汉中王是后续节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-yizhou",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-hanzhong",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-hanzhong",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-three-kingdoms-start",
+        "relation": "sequence",
+        "note": "刘备先为汉中王，后来魏蜀吴各自建立；王号与皇帝号并非同一时期或相同政治身份。",
+        "claimRefs": [
+          {
+            "eventId": "event-hanzhong",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-three-kingdoms-start",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-jingzhou",
+    "links": [
+      {
+        "eventId": "event-xiangshui",
+        "relation": "context",
+        "note": "孙刘曾因荆州三郡议和重新分配地域；后来关羽败亡、孙权取得荆州，是两家关系在另一阶段的变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-xiangshui",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-jingzhou",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-yiling",
+        "relation": "context",
+        "note": "孙权取得荆州及关羽败亡在先，刘备后来率军东进；两个节点可连读，但不把所有战争动因仅简化为个人复仇。",
+        "claimRefs": [
+          {
+            "eventId": "event-jingzhou",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-yiling",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-nine-ranks",
+    "links": [
+      {
+        "eventId": "event-three-kingdoms-start",
+        "relation": "context",
+        "note": "曹丕受汉禅建立魏政权，陈群在曹丕时期提出九品官人制度，分别讲政权建立与人才组织。",
+        "claimRefs": [
+          {
+            "eventId": "event-three-kingdoms-start",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-nine-ranks",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-me-jin-land",
+        "relation": "context",
+        "note": "魏代九品官人法属于选官制度，西晋按官品不同给予占田荫庇规定，二者可比较官品在不同制度中的意义。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-nine-ranks",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-jin-land",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-yiling",
+    "links": [
+      {
+        "eventId": "event-jingzhou",
+        "relation": "background",
+        "note": "荆州此前易手，关羽败亡，刘备后来率军东进；陆逊的奏议还强调夷陵对于荆州的地理重要性。",
+        "claimRefs": [
+          {
+            "eventId": "event-jingzhou",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-yiling",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-yiling",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-baidi-reunion",
+        "relation": "sequence",
+        "note": "夷陵战事之后，刘备在永安病重并召诸葛亮托付后事；战争与蜀汉政治继承属于相继节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-yiling",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-baidi-reunion",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  }
+]

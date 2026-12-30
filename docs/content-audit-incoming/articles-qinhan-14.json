@@ -1,0 +1,589 @@
+[
+  {
+    "eventId": "event-jin-founded",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "魏咸熙二年十二月、晋泰始元年，传统265与公历266初",
+      "people": "司马炎、曹奂、司马昭",
+      "background": "司马氏控制魏政",
+      "course": "禅位受禅礼",
+      "outcome": "晋建立",
+      "evidence": "武帝纪直接载受禅，公历换算需历表"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "为什么禅代记在两个公历年份",
+        "claim": "泰始元年十二月司马炎登坛受禅",
+        "disposition": "verified",
+        "reason": "晋武帝纪记设坛受禅、诏书等。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷003",
+            "title": "《晋书·武帝纪》",
+            "locator": "泰始元年十二月，网页第165行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "为什么禅代记在两个公历年份",
+        "claim": "传统265与公历266初为同一日期不同表达",
+        "disposition": "insufficient",
+        "reason": "晋书提供古历，尚未通过历日换算专门资料校验公历精确日。",
+        "sources": []
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "退位的曹奂后来怎样生活",
+        "claim": "晋受禅成为新政权政治名分",
+        "disposition": "verified",
+        "reason": "武帝纪记沿用前代正朔服色建议获准。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷003",
+            "title": "《晋书·武帝纪》",
+            "locator": "网页第191行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷04",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“司马炎代魏建晋”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷001",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“司马炎代魏建晋”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷002",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“司马炎代魏建晋”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷003",
+        "disposition": "verified",
+        "reason": "泰始元年十二月司马炎登坛受禅；晋受禅成为新政权政治名分",
+        "locator": "泰始元年十二月，网页第165行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷034",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“司马炎代魏建晋”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷038",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“司马炎代魏建晋”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷079",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“司马炎代魏建晋”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-xiling",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "吴凤凰元年272",
+      "people": "步阐、陆抗、羊祜",
+      "background": "吴晋长江地区争夺",
+      "course": "步阐归晋与吴军应对",
+      "outcome": "吴恢复控制",
+      "evidence": "陆抗传记事件及上疏，细部不作战术复原"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "步阐为什么不肯到建业",
+        "claim": "西陵督步阐据城并遣使降晋",
+        "disposition": "verified",
+        "reason": "陆抗传凤凰元年直载。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+            "title": "《三国志·陆抗传》",
+            "locator": "网页第190行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "三峡以东为什么有一座关键城池",
+        "claim": "西陵关系孙吴西面防御及荆州安全",
+        "disposition": "verified",
+        "reason": "陆抗后续上疏直接说明西陵地位。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+            "title": "《三国志·陆抗传》",
+            "locator": "网页第202行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "围城怎样结束",
+        "claim": "步阐事后吴方守备资源继续消耗",
+        "disposition": "verified",
+        "reason": "陆抗上疏称自步阐以后益更损耗。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+            "title": "《三国志·陆抗传》",
+            "locator": "网页第202行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷48",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西陵之变与吴晋关系”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+        "disposition": "verified",
+        "reason": "西陵督步阐据城并遣使降晋；西陵关系孙吴西面防御及荆州安全；步阐事后吴方守备资源继续消耗",
+        "locator": "网页第190行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷003",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西陵之变与吴晋关系”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷034",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西陵之变与吴晋关系”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷079",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西陵之变与吴晋关系”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-jin-unification",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "279末至280",
+      "people": "司马炎、王濬、杜预、孙皓",
+      "background": "魏蜀已并、吴仍独立",
+      "course": "晋伐吴",
+      "outcome": "孙皓降、三国分立结束",
+      "evidence": "武帝纪核吴亡及图籍；人口数字是史籍报告"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "江面铁锁为什么没能挡住舰队",
+        "claim": "晋军在280年攻取西陵、江陵等要地",
+        "disposition": "verified",
+        "reason": "武帝纪记二月王濬、杜预等取得各地。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷003",
+            "title": "《晋书·武帝纪》",
+            "locator": "太康元年前后，网页第496行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "王濬和王浑为什么争谁先入建业",
+        "claim": "孙皓向晋军投降",
+        "disposition": "verified",
+        "reason": "武帝纪记三月王濬到建邺、孙皓军门降。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷003",
+            "title": "《晋书·武帝纪》",
+            "locator": "网页第497行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "280年以后谁来治理新取得的地方",
+        "claim": "晋接收吴图籍、沿用原有部分牧守并改变苛政",
+        "disposition": "verified",
+        "reason": "武帝纪记接收图籍及牧守安排；政治评价属于史家。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷003",
+            "title": "《晋书·武帝纪》",
+            "locator": "网页第497行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷48",
+        "disposition": "verified",
+        "reason": "保留上轮已核证的具体结论：王濬接受孙皓归降；孙皓举家迁至晋京邑，获归命侯封号。",
+        "locator": "孙皓传太康元年归降段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷003",
+        "disposition": "verified",
+        "reason": "晋军在280年攻取西陵、江陵等要地；孙皓向晋军投降；晋接收吴图籍、沿用原有部分牧守并改变苛政",
+        "locator": "太康元年前后，网页第496行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷034",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西晋灭吴，三国归一”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷042",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西晋灭吴，三国归一”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷080",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西晋灭吴，三国归一”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷081",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西晋灭吴，三国归一”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-jin-land",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "280后制度整合",
+      "people": "司马炎、丁男丁女、品官",
+      "background": "南北整合、户籍财政",
+      "course": "户调占田课田",
+      "outcome": "税制与等级规定",
+      "evidence": "食货志条款不等于执行统计"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "户籍与缴纳规定",
+        "claim": "丁男为户岁输绢三匹绵三斤，女及次丁男为户减半",
+        "disposition": "verified",
+        "reason": "食货志具体列户调式。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷026",
+            "title": "《晋书·食货志》",
+            "locator": "户调式，网页第149行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "占田与课田的差别",
+        "claim": "男女占田与课田额度不同",
+        "disposition": "verified",
+        "reason": "食货志列占田、课田、次丁规定，不能等同实际授田。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷026",
+            "title": "《晋书·食货志》",
+            "locator": "户调式，网页第149行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "品官制度与等级",
+        "claim": "官品一至九有不同占田额度和荫亲属",
+        "disposition": "verified",
+        "reason": "食货志同段列品级与荫庇，属于制度规定。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷026",
+            "title": "《晋书·食货志》",
+            "locator": "户调式，网页第149行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷026",
+        "disposition": "verified",
+        "reason": "丁男为户岁输绢三匹绵三斤，女及次丁男为户减半；男女占田与课田额度不同；官品一至九有不同占田额度和荫亲属",
+        "locator": "户调式，网页第149行"
+      }
+    ]
+  },
+  {
+    "eventId": "event-eight-princes",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "291至306主要冲突",
+      "people": "贾后、司马亮、司马玮等宗室",
+      "background": "惠帝继承及军政关系",
+      "course": "宫廷政变扩为宗室冲突",
+      "outcome": "中央治理受损",
+      "evidence": "八王各传具体阶段需分读"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "291年宫廷里发生了哪些政变",
+        "claim": "杨骏被诛后司马亮、卫瓘与司马玮发生权力斗争",
+        "disposition": "verified",
+        "reason": "八王列传记贾后与楚王、汝南王之间冲突。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷059",
+            "title": "《晋书·八王列传》",
+            "locator": "网页第154、181行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "291年宫廷里发生了哪些政变",
+        "claim": "贾后借政治处置先后除司马亮、卫瓘、司马玮",
+        "disposition": "verified",
+        "reason": "司马玮传总结贾后疑忌诸王的叙述及其结局。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷059",
+            "title": "《晋书·八王列传·楚王玮》",
+            "locator": "网页第184行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "皇帝从洛阳到长安再到洛阳",
+        "claim": "后期诸王与惠帝转移过程的精确时间",
+        "disposition": "insufficient",
+        "reason": "本轮只定位前期八王传段落，后期年月须各纪传逐项复查。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷003",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“八王之乱与西晋政治危机”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷004",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“八王之乱与西晋政治危机”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷031",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“八王之乱与西晋政治危机”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷059",
+        "disposition": "verified",
+        "reason": "杨骏被诛后司马亮、卫瓘与司马玮发生权力斗争；贾后借政治处置先后除司马亮、卫瓘、司马玮",
+        "locator": "网页第154、181行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷082",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“八王之乱与西晋政治危机”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷083",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“八王之乱与西晋政治危机”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷084",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“八王之乱与西晋政治危机”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷085",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“八王之乱与西晋政治危机”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷086",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“八王之乱与西晋政治危机”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-guoxiang",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "西晋，成篇日期不详",
+      "people": "郭象、向秀",
+      "background": "魏晋思想与庄子注释传统",
+      "course": "郭象注释形成",
+      "outcome": "文本传承与争议",
+      "evidence": "晋书对归属有单方指控，须结合注本研究"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "向秀关联的争议",
+        "claim": "晋书称郭象采用向秀注，部分篇目另补订",
+        "disposition": "verified",
+        "reason": "郭象传明确有此史家说法，不能据此定所有篇目作者。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷050",
+            "title": "《晋书·郭象传》",
+            "locator": "网页第181行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "向秀关联的争议",
+        "claim": "郭象、向秀著作归属不宜仅依晋书道德判断",
+        "disposition": "disputed",
+        "reason": "此处史料为后世传记的批评性叙事，现代文本层累具体证据仍待补。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷050",
+            "title": "《晋书·郭象传》",
+            "locator": "网页第181行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "名教与自然的讨论",
+        "claim": "郭象注中名教与自然的具体论点",
+        "disposition": "insufficient",
+        "reason": "需逐篇定位注文本，本轮只核归属争议。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷050",
+        "disposition": "verified",
+        "reason": "晋书称郭象采用向秀注，部分篇目另补订；郭象、向秀著作归属不宜仅依晋书道德判断",
+        "locator": "网页第181行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/莊子",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“郭象《庄子注》与玄学传承”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sixteen-beginnings",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "304常用十六国起始",
+      "people": "刘渊、李雄、李特、李流",
+      "background": "西晋末迁徙与地方政治",
+      "course": "汉王、成都王",
+      "outcome": "政权并立",
+      "evidence": "晋书载记核两支力量，后续各国名号需分年核对"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "刘渊为何选择汉作为国号",
+        "claim": "刘渊于永兴元年称汉王",
+        "disposition": "verified",
+        "reason": "刘元海载记记以汉为国号并即王位。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷101",
+            "title": "《晋书·刘元海载记》",
+            "locator": "永兴元年，网页第149行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "为什么先有流民和内迁部众",
+        "claim": "地方流人被催迁，聚于李特",
+        "disposition": "verified",
+        "reason": "李特载记记录召还流人和由此聚集的情况。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷120",
+            "title": "《晋书·李特载记》",
+            "locator": "网页第140行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "李雄如何在益州建立另一政权",
+        "claim": "李流病重后诸将共立李雄为主",
+        "disposition": "verified",
+        "reason": "李流附传记其劝诸将共立前军李雄。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷120",
+            "title": "《晋书·李特载记附李流》",
+            "locator": "网页第162行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷101",
+        "disposition": "verified",
+        "reason": "刘渊于永兴元年称汉王",
+        "locator": "永兴元年，网页第149行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷102",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉赵与成汉建立，十六国开端”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷103",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉赵与成汉建立，十六国开端”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷104",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉赵与成汉建立，十六国开端”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷105",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉赵与成汉建立，十六国开端”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷120",
+        "disposition": "verified",
+        "reason": "地方流人被催迁，聚于李特；李流病重后诸将共立李雄为主",
+        "locator": "网页第140行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷085",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉赵与成汉建立，十六国开端”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷094",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉赵与成汉建立，十六国开端”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  }
+]

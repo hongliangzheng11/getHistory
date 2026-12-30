@@ -1,0 +1,269 @@
+[
+  {
+    "eventId": "event-zhou-gong",
+    "sectionTitle": "为什么摄政会引起疑虑",
+    "studyKind": "institution",
+    "question": "为什么周公摄政会在周初引发管叔、蔡叔等人的疑虑？",
+    "options": [
+      "周公已经正式继承王位，成王转为诸侯",
+      "武王死后周公只负责洛邑营建，并未掌管中央政务，诸王族因此要求他摄政",
+      "成王年幼，周公代为处理朝政，与其他王族的权力关系需要重新协调"
+    ],
+    "answer": 2,
+    "explanation": "武王崩后成王年幼，周公摄政及东方治理安排引发管蔡猜疑；《鲁周公世家》记其与武庚反周。",
+    "optionExplanations": [
+      "摄政与继承天子名号不同，成王仍是周王。",
+      "周公已在成王年幼时处理军政；洛邑建设是另一个治理阶段，不是疑虑产生的主要原因。",
+      "武王崩后成王年幼，周公摄政及东方治理安排引发管蔡猜疑；《鲁周公世家》记其与武庚反周。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-zhou-gong",
+        "claimId": "regency"
+      }
+    ]
+  },
+  {
+    "eventId": "event-zz-yu-ding",
+    "sectionTitle": "关键联系",
+    "studyKind": "institution",
+    "question": "大盂鼎铭文的训命和赏赐同时出现，最能帮助理解什么？",
+    "options": [
+      "王室以册命确认职责，并以资源赏赐支持服事关系",
+      "王室授权贵族在地方自行完成土地交换，而不再涉及其职责",
+      "所有周代封国均在同一日设立"
+    ],
+    "answer": 0,
+    "explanation": "鼎铭同载盂的职责和车马、人员等赏赐，表明职责与资源授予相联。",
+    "optionExplanations": [
+      "鼎铭同载盂的职责和车马、人员等赏赐，表明职责与资源授予相联。",
+      "大盂鼎关注王命训诰与资源授予，贵族土地交换更适合从卫盉等不同来源观察。",
+      "单件鼎铭仅记录具体一次训命，不能推断所有封国设立时间。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-zz-yu-ding",
+        "claimId": "resources"
+      }
+    ]
+  },
+  {
+    "eventId": "event-zz-zhao-south",
+    "sectionTitle": "历史辨析",
+    "studyKind": "evidence",
+    "question": "研究昭王南征，哪种结论与现有史料证据最相符？",
+    "options": [
+      "《周本纪》已经完整记录南征的路线与死因",
+      "《周本纪》记南巡未返，金文可证南方活动，细节仍需辨析",
+      "后世南方国家的疆域可直接套用为昭王南征时的边界"
+    ],
+    "answer": 1,
+    "explanation": "简短的南巡未返记载与金文活动线索可互相参照，但不能补全未载细节。",
+    "optionExplanations": [
+      "《周本纪》的记载很简短，不足以重建具体路线和死因。",
+      "简短的南巡未返记载与金文活动线索可互相参照，但不能补全未载细节。",
+      "不同年代的政治地理不能直接等同。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-zz-zhao-south",
+        "claimId": "no-return"
+      },
+      {
+        "eventId": "event-zz-zhao-south",
+        "claimId": "bronze-south"
+      }
+    ]
+  },
+  {
+    "eventId": "event-zz-lvxing",
+    "sectionTitle": "史料边界",
+    "studyKind": "evidence",
+    "question": "把《吕刑》用于研究西周刑罚制度时，哪一种方法最恰当？",
+    "options": [
+      "将篇中规范理解为全西周各地实际执行记录",
+      "对读穆王甫侯叙事与《吕刑》罚审观念，区分规范和实践",
+      "将其视为战国秦法的直接原本，从中还原后世所有法律"
+    ],
+    "answer": 1,
+    "explanation": "两种文献分别提供历史叙事和刑罚论述，应结合时代背景及传抄问题解读。",
+    "optionExplanations": [
+      "传世文告说明规范观念，不足以证明地方统一实施。",
+      "两种文献分别提供历史叙事和刑罚论述，应结合时代背景及传抄问题解读。",
+      "跨时代制度可能有比较价值，但没有证据证明直接继承所有规条。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-zz-lvxing",
+        "claimId": "fu-hou"
+      },
+      {
+        "eventId": "event-zz-lvxing",
+        "claimId": "trial"
+      }
+    ],
+    "sourceSectionNote": "实际史料边界段明确将周本纪与吕刑对读、区分政策与实践；事件发展与关键联系论断支持相关文本。"
+  },
+  {
+    "eventId": "event-zz-land",
+    "sectionTitle": "史料边界",
+    "studyKind": "institution",
+    "question": "比较大盂鼎和卫盉，哪项最能反映两件铭文的制度信息区别？",
+    "options": [
+      "两者都是贵族土地买卖契约，可证明统一土地价格",
+      "两者都是周王亲自授田的记录，制度信息完全相同",
+      "大盂鼎侧重王命授予职责与资源，卫盉侧重贵族土地交换安排"
+    ],
+    "answer": 2,
+    "explanation": "两类铭文呈现资源分配的不同实际场景，不能将一类简单概括为另一类。",
+    "optionExplanations": [
+      "大盂鼎的核心是册命，且单件铭文不能证明统一地价。",
+      "卫盉涉及交换条件和相关人员，不同于王命训授。",
+      "两类铭文呈现资源分配的不同实际场景，不能将一类简单概括为另一类。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-zz-land",
+        "claimId": "transfer"
+      },
+      {
+        "eventId": "event-zz-land",
+        "claimId": "comparison"
+      }
+    ],
+    "sourceSectionNote": "实际史料边界段明确对读卫盉与大盂鼎、区分王命册授及贵族土地交换；事件发展与关键联系论断支持该比较。"
+  },
+  {
+    "eventId": "event-zz-li-crisis",
+    "sectionTitle": "历史影响",
+    "studyKind": "chronology",
+    "question": "下列哪一项正确区分周厉王出奔和西周灭亡？",
+    "options": [
+      "厉王出奔后共和、宣王继位；西周至幽王时期结束",
+      "厉王出奔后周朝立即灭亡，平王随即东迁",
+      "宣王先结束西周，厉王出奔和共和都发生在东迁之后"
+    ],
+    "answer": 0,
+    "explanation": "《周本纪》记厉王出奔彘，王室通过其他行政安排维持，后来太子静继位。",
+    "optionExplanations": [
+      "《周本纪》记厉王出奔彘，王室通过其他行政安排维持，后来太子静继位。",
+      "厉王出奔并不等于周王朝结束；幽王危机与平王东迁属后世另一阶段。",
+      "宣王在西周末期继位，并非东周时期的周王。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-zz-li-crisis",
+        "claimId": "rebellion"
+      }
+    ],
+    "sourceSectionNote": "实际历史影响段明确厉王出奔不等于王朝终止、太子静继位；事件发展论断提供危机叙事依据。"
+  },
+  {
+    "eventId": "event-zz-you-succession",
+    "sectionTitle": "关键联系",
+    "studyKind": "cause",
+    "question": "为什么幽王改变太子安排会扩大为诸侯政治危机？",
+    "options": [
+      "太子被废后，申国及其他诸侯的既有政治利益会自然消失",
+      "太子身份只是家庭内部称呼，与王位和诸侯支持无关",
+      "新的继承安排影响原太子与申国的政治联系，申侯等力量转而对抗王室"
+    ],
+    "answer": 2,
+    "explanation": "《周本纪》将幽王废宜臼、改立伯服与申侯等攻幽王联系起来。",
+    "optionExplanations": [
+      "废立改变官位和政治预期，却不使原有亲缘和地方力量消失。",
+      "太子身份涉及王位继承及支持者的政治地位，并非仅家庭称呼。",
+      "《周本纪》将幽王废宜臼、改立伯服与申侯等攻幽王联系起来。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-zz-you-succession",
+        "claimId": "succession"
+      },
+      {
+        "eventId": "event-zz-you-succession",
+        "claimId": "coalition"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-zhengdong",
+    "sectionTitle": "桓公与武公之间有一次断裂",
+    "studyKind": "evidence",
+    "question": "据现有史料，怎样理解郑国向东方发展的过程最恰当？",
+    "options": [
+      "郑桓公已完全取得东方领国，郑武公只改变了国名",
+      "《郑世家》记桓公东徙，武公后续经营；迁徙细节仍待核对。",
+      "郑武公先完成东迁，郑桓公之后才向太史伯咨询"
+    ],
+    "answer": 1,
+    "explanation": "《郑世家》记桓公迁民雒东；此后郑武公接续经营。筹划不等于已完全控制东方，具体迁徙细节仍不足以独立确认。",
+    "optionExplanations": [
+      "安置资源不等于已取得全部城邑的政治支配权。",
+      "《郑世家》记桓公迁民雒东；此后郑武公接续经营。筹划不等于已完全控制东方，具体迁徙细节仍不足以独立确认。",
+      "太史伯与郑桓公的有关记述在郑武公接续之前。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-zhengdong",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-zhengdong",
+        "claimId": "scope-boundary"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-jinwenhou",
+    "sectionTitle": "王命怎样表述关系",
+    "studyKind": "evidence",
+    "question": "《文侯之命》的史料价值更接近哪一种？",
+    "options": [
+      "提供王对晋文侯的礼仪训告、责任期待和赏赐线索，不能直接推出全部护送过程",
+      "记录武王分封晋国的原始命书，可以直接确定晋的全部初始封地",
+      "提供平王东迁所有军事人员和交通路线的精确清单"
+    ],
+    "answer": 0,
+    "explanation": "这是王的训告文献，可用于理解政治关系。实际护送事实仍须其他史料对照。",
+    "optionExplanations": [
+      "这是王的训告文献，可用于理解政治关系。实际护送事实仍须其他史料对照。",
+      "《文侯之命》是周王向晋文侯的训告，与更早唐叔虞受封不同，且不提供全部初始疆域。",
+      "训告没有记录准确军事人员与行军路线，无法据此还原。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-jinwenhou",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-jinwenhou",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-qinwen",
+    "sectionTitle": "为什么还要保留周室的位置",
+    "studyKind": "institution",
+    "question": "秦文公经营岐西时，为何不能说秦襄公受封即获得全部岐山周边土地？",
+    "options": [
+      "秦襄公根本没有取得诸侯名分",
+      "秦文公继续营邑、收周遗民，所得土地到岐，岐东献周",
+      "秦文公把土地全部交还周王，从未经营西部"
+    ],
+    "answer": 1,
+    "explanation": "《秦本纪》写文公收周遗民、得地至岐并将岐东献周，说明地方经营尚在进行。",
+    "optionExplanations": [
+      "襄公已经获得封授，问题在名分与实际领地支配出现时间差。",
+      "《秦本纪》写文公收周遗民、得地至岐并将岐东献周，说明地方经营尚在进行。",
+      "岐东献周不是放弃全部西部领地；秦确在逐步经营岐西。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-qinwen",
+        "claimId": "claim-1"
+      }
+    ]
+  }
+]

@@ -1,0 +1,962 @@
+[
+  {
+    "eventId": "event-sp-cao",
+    "sectionTitle": "《晋世家》如何组织离齐情节",
+    "studyKind": "person",
+    "question": "重耳经过曹国时，君主与臣下的态度有何不同？",
+    "options": [
+      "曹共公热情接待，僖负羁拒绝接触",
+      "曹共公不礼遇重耳，僖负羁私下馈食",
+      "二人同意立即派军护送重耳返晋"
+    ],
+    "answer": 1,
+    "explanation": "《晋世家》区分曹共公与僖负羁的行为，显示同一国的君臣也能有不同判断。",
+    "optionExplanations": [
+      "曹共公的态度正是不礼，不能与臣下馈食互换。",
+      "《晋世家》区分曹共公与僖负羁的行为，显示同一国的君臣也能有不同判断。",
+      "曹国并未以这种方式决定晋国继承。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-cao",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-chuqin",
+    "sectionTitle": "楚成王问报答的政治背景",
+    "studyKind": "evidence",
+    "question": "《左传》记载重耳对楚成王的承诺，哪一种理解最准确？",
+    "options": [
+      "楚若进攻秦国，重耳必须出兵相助",
+      "重耳承诺即位后将晋国土地永久交给楚",
+      "若未来晋楚在中原交兵，晋先退三舍"
+    ],
+    "answer": 2,
+    "explanation": "承诺以未来中原相遇为条件，不是无条件效忠楚国。",
+    "optionExplanations": [
+      "传文的约定对象是晋楚关系，并未承诺对秦作战。",
+      "退三舍不是永久割让土地的条款。",
+      "承诺以未来中原相遇为条件，不是无条件效忠楚国。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-chuqin",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-xiang",
+    "sectionTitle": "先使周王复位，后谈酬功",
+    "studyKind": "cause",
+    "question": "晋文公迎周襄王复位，晋国获得了怎样的政治收益？",
+    "options": [
+      "王室认可与河内土地，扩大晋在中原的影响",
+      "周襄王将天子名号直接让给晋文公",
+      "晋国仅取得一次私人宴请，无土地变化"
+    ],
+    "answer": 0,
+    "explanation": "《周本纪》记晋纳王、诛叔带，并获河内地，勤王兼有名分与实际利益。",
+    "optionExplanations": [
+      "《周本纪》记晋纳王、诛叔带，并获河内地，勤王兼有名分与实际利益。",
+      "周襄王恢复的是自己的王位，不是禅让。",
+      "王室赏赐的土地是具体政治收益，并非仅礼遇。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-xiang",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-songwei",
+    "sectionTitle": "被庐整顿代表什么",
+    "studyKind": "institution",
+    "question": "楚围宋、宋向晋告急之后，晋国内发生了哪项重要军政调整？",
+    "options": [
+      "废除晋的军队，把安全完全交给秦国",
+      "建立三军，为介入诸侯争端准备军政力量",
+      "撤销宋的君位，将其直接设为晋县"
+    ],
+    "answer": 1,
+    "explanation": "《晋世家》把宋告急、晋方针对曹卫的议论与作三军联系起来。",
+    "optionExplanations": [
+      "晋是在组织力量而非彻底撤军。",
+      "《晋世家》把宋告急、晋方针对曹卫的议论与作三军联系起来。",
+      "救宋并不意味着吞并宋国。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-songwei",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-jiantu",
+    "sectionTitle": "诸侯与盟和王命各起一层作用",
+    "studyKind": "institution",
+    "question": "践土之盟中周王册命晋文公为侯伯，意味着什么？",
+    "options": [
+      "周王将所有诸侯领地改为晋国直接管辖",
+      "晋文公正式取代周王称天子",
+      "晋文公获得周王认可的诸侯领导名位"
+    ],
+    "answer": 2,
+    "explanation": "侯伯是周王认可的政治角色，要与诸侯共同盟约及实际实力结合。",
+    "optionExplanations": [
+      "册命没有取消各诸侯国自身统治。",
+      "晋文公仍是受王室册命的诸侯。",
+      "侯伯是周王认可的政治角色，要与诸侯共同盟约及实际实力结合。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-jiantu",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-heyang",
+    "sectionTitle": "传文如何解释经文",
+    "studyKind": "evidence",
+    "question": "《春秋》写天王狩于河阳，《左传》却解释晋侯召王。这种差别主要让人看到什么？",
+    "options": [
+      "实际政治主动权与传统君臣名分并不完全一致",
+      "两书记的是两个相隔数十年的不同王朝",
+      "天王在河阳正式授予晋侯天子名号"
+    ],
+    "answer": 0,
+    "explanation": "传文解释晋侯召王不合礼，因此经文采用王狩的记法，显示书法与权力的张力。",
+    "optionExplanations": [
+      "传文解释晋侯召王不合礼，因此经文采用王狩的记法，显示书法与权力的张力。",
+      "两处文本讨论的是同一政治行程及其记法。",
+      "召王与册命天子均非同一概念。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-heyang",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-zhu",
+    "sectionTitle": "同一联军的收益不均",
+    "studyKind": "cause",
+    "question": "烛之武说秦晋合围郑时，为什么认为灭郑未必有利于秦？",
+    "options": [
+      "秦已经直接管理郑国，所以不能再承认郑君",
+      "秦隔着晋国，郑地被吞并更可能增强邻国晋",
+      "晋郑间没有任何地缘关系，秦才是最近邻邦"
+    ],
+    "answer": 1,
+    "explanation": "《左传》保留烛之武对灭郑利害的论述，指出两盟友的收益并不相等。",
+    "optionExplanations": [
+      "秦没有在此事之前就直接统治郑国。",
+      "《左传》保留烛之武对灭郑利害的论述，指出两盟友的收益并不相等。",
+      "秦与郑之间隔着晋，是说辞的关键。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-zhu",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-jian",
+    "sectionTitle": "蹇叔以距离质疑机会",
+    "studyKind": "cause",
+    "question": "蹇叔反对秦穆公远征郑国时，其议论针对的主要问题是什么？",
+    "options": [
+      "郑国已被秦君依法直接继承，毋须出兵",
+      "晋秦关系从此完全没有任何利益冲突",
+      "远距离行动及复杂诸侯关系带来的风险"
+    ],
+    "answer": 2,
+    "explanation": "史书记载蹇叔劝阻远袭，正文把距离与政治风险作为主线，而非把结果倒写成必然。",
+    "optionExplanations": [
+      "郑仍是独立诸侯，并非秦国已有领地。",
+      "秦晋并未消除分歧，后续关系反而恶化。",
+      "史书记载蹇叔劝阻远袭，正文把距离与政治风险作为主线，而非把结果倒写成必然。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-jian",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-xian",
+    "sectionTitle": "弦高行动的两侧对象",
+    "studyKind": "person",
+    "question": "弦高为什么能在郑国面对秦军危机时发挥作用？",
+    "options": [
+      "商旅行程让他遇到秦军，并促成郑国及时得知消息",
+      "他是秦国国君，有权直接撤销所有军令",
+      "他已继任郑君，独掌诸侯间外交"
+    ],
+    "answer": 0,
+    "explanation": "《左传》记郑商弦高赴周途中遇秦军，其行动是郑方应对危机的一环。",
+    "optionExplanations": [
+      "《左传》记郑商弦高赴周途中遇秦军，其行动是郑方应对危机的一环。",
+      "弦高是郑商，不是秦君。",
+      "他没有郑君身份，商旅与消息渠道才是重点。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-xian",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-shangchen",
+    "sectionTitle": "储位从议论转为公开冲突",
+    "studyKind": "cause",
+    "question": "楚成王与商臣的冲突体现什么政治问题？",
+    "options": [
+      "商臣与成王本无继承关系，只是外国使臣",
+      "改立太子的意向引发储位冲突，最终商臣继位",
+      "楚国此前已设立固定和平改立程序，此事正是正常交接"
+    ],
+    "answer": 1,
+    "explanation": "史书将商臣得知改立意向与继位相连，说明储君和君父之间缺乏和平解决争议的条件。",
+    "optionExplanations": [
+      "商臣原是楚储君，不是外国人。",
+      "史书将商臣得知改立意向与继位相连，说明储君和君父之间缺乏和平解决争议的条件。",
+      "传世记载的是公开冲突，不是平稳交接。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-shangchen",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-yong",
+    "sectionTitle": "饥荒怎样成为诸国的机会",
+    "studyKind": "cause",
+    "question": "楚饥而庸叛的事例说明了什么？",
+    "options": [
+      "庸自始就是楚腹地县邑，从未形成独立政治力量",
+      "楚地饥荒证明周边集团都坚定支持楚国",
+      "灾荒可能削弱中心政权动员，使周边力量重新选择归附"
+    ],
+    "answer": 2,
+    "explanation": "《左传》把楚饥和庸率群蛮叛楚并记，体现资源状况与政治关系相互影响。",
+    "optionExplanations": [
+      "庸是可与楚对抗的政治实体，不能等同于普通楚县。",
+      "周围力量立场并不一致，庸的反叛即是例证。",
+      "《左传》把楚饥和庸率群蛮叛楚并记，体现资源状况与政治关系相互影响。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-yong",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-dun",
+    "sectionTitle": "董狐强调赵盾何等责任",
+    "studyKind": "evidence",
+    "question": "为什么董狐把赵盾记作弑君者，却不能因此说赵盾就是直接行凶者？",
+    "options": [
+      "董狐针对正卿未出境、返而不讨凶手追究政治责任",
+      "《左传》明说赵盾亲自动手，赵穿只负记录责任",
+      "董狐把赵穿与赵盾视作同一人的两个名字"
+    ],
+    "answer": 0,
+    "explanation": "《左传》叙述赵穿直接行动，同时解释董狐为何追责赵盾，两种责任不同。",
+    "optionExplanations": [
+      "《左传》叙述赵穿直接行动，同时解释董狐为何追责赵盾，两种责任不同。",
+      "直接行动者与政治责任承担者恰好应分开。",
+      "二人是不同人物，不能因同姓混同。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-dun",
+        "claimId": "claim-2"
+      },
+      {
+        "eventId": "event-sp-dun",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-ding",
+    "sectionTitle": "从器物意象转向政治秩序",
+    "studyKind": "institution",
+    "question": "王孙满回答楚庄王问鼎时，强调的是什么？",
+    "options": [
+      "九鼎的实际重量决定了谁可以无条件称王",
+      "统治正统与德行、天命有关，并非仅凭鼎的重量",
+      "楚王只要询问九鼎便已获得周王室的统治权"
+    ],
+    "answer": 1,
+    "explanation": "史料记王孙满将问题从器物转向德与天命，拒绝据鼎之轻重决定正统。",
+    "optionExplanations": [
+      "称重不是王孙满认可的王位判定标准。",
+      "史料记王孙满将问题从器物转向德与天命，拒绝据鼎之轻重决定正统。",
+      "询问未构成夺取九鼎或王权。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-ding",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-ruo",
+    "sectionTitle": "政变失败不等于一族完全消失",
+    "studyKind": "cause",
+    "question": "若敖氏之乱失败，对楚国政治意味着什么？",
+    "options": [
+      "楚国从此不存在任何贵族政治与宗族关系",
+      "若敖氏获胜，永久取代楚王室",
+      "楚王重整执政力量，强大家族的权势受挫"
+    ],
+    "answer": 2,
+    "explanation": "若敖氏与王权对抗失败，楚王取得重新安排执政力量的机会。",
+    "optionExplanations": [
+      "一族受挫不代表整个贵族制度消失。",
+      "胜者是楚王而非若敖氏。",
+      "若敖氏与王权对抗失败，楚王取得重新安排执政力量的机会。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-ruo",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-chen",
+    "sectionTitle": "县陈与复国是两次选择",
+    "studyKind": "cause",
+    "question": "楚庄王讨伐陈国之后为何又恢复陈国？",
+    "options": [
+      "申叔时指出惩处罪者与夺取其国家不应混为一谈",
+      "陈国此前已经无条件并入楚国且从未有国君",
+      "楚国没有进入陈国，只举行了一次普通会见"
+    ],
+    "answer": 0,
+    "explanation": "申叔时劝说促成楚复立陈君，体现讨乱目的与兼并行为的界线。",
+    "optionExplanations": [
+      "申叔时劝说促成楚复立陈君，体现讨乱目的与兼并行为的界线。",
+      "史书恰恰记载楚面临是否把陈改县的选择。",
+      "楚实际出兵讨乱，并非仅礼节访问。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-chen",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-songchu",
+    "sectionTitle": "城下之盟何以关系后续地位",
+    "studyKind": "cause",
+    "question": "围宋危机最后如何缓和？",
+    "options": [
+      "华元直接成为楚国新君，宋国随即改属楚",
+      "华元与子反交涉，最终形成议和而非灭国",
+      "晋国已接管宋都，宋楚无需继续交涉"
+    ],
+    "answer": 1,
+    "explanation": "传文记华元与楚方交涉，最终议和，宋保住都城。",
+    "optionExplanations": [
+      "华元是宋臣，并未继任楚王。",
+      "传文记华元与楚方交涉，最终议和，宋保住都城。",
+      "晋未实际接管宋都，交涉仍是解围关键。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-songchu",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-an",
+    "sectionTitle": "保住君主不等于齐获胜",
+    "studyKind": "cause",
+    "question": "为什么齐顷公在鞌之战脱险，不等于齐国赢得战争？",
+    "options": [
+      "齐君未被俘即表示晋军必须无条件服从齐",
+      "君主逃脱意味着齐国已不存在可代表国家的政治主体",
+      "战场结果与君主脱险不同，齐仍须遣使议和"
+    ],
+    "answer": 2,
+    "explanation": "传文记齐侯脱险，正文又区分晋方优势及后续外交，不能将君主安全替换为战果。",
+    "optionExplanations": [
+      "齐顷公脱险并未逆转晋方优势。",
+      "君主仍在，齐反而保有交涉代表。",
+      "传文记齐侯脱险，正文又区分晋方优势及后续外交，不能将君主安全替换为战果。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-an",
+        "claimId": "claim-2"
+      },
+      {
+        "eventId": "event-sp-an",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-zhaoGu",
+    "sectionTitle": "《赵世家》的另一个版本",
+    "studyKind": "evidence",
+    "question": "读赵武复立与赵氏孤儿故事，怎样处理《左传》《史记》的差别？",
+    "options": [
+      "分别呈现不同人物与年代，不拼成一条无矛盾的年表",
+      "以《赵世家》的救孤情节替换《左传》全部叙事",
+      "两种叙述的所有人物和年代均完全相同"
+    ],
+    "answer": 0,
+    "explanation": "两书保存不同叙述，屠岸贾与程婴等情节宜作为有争议的文学历史传统理解。",
+    "optionExplanations": [
+      "两书保存不同叙述，屠岸贾与程婴等情节宜作为有争议的文学历史传统理解。",
+      "史记故事不能自动消除另一文本的记载。",
+      "人物和年代不合正是需区分的原因。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-zhaoGu",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-zhaoGu",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-first",
+    "sectionTitle": "晋楚的大夫缘何能相见",
+    "studyKind": "person",
+    "question": "华元为何能促成晋楚第一次议和？",
+    "options": [
+      "他是晋楚共同君主，可以单方面替双方签约",
+      "他与两方大夫均有往来，宋国也有缓解夹层战争的需求",
+      "他已吞并晋楚，只需宣布取消两国战争"
+    ],
+    "answer": 1,
+    "explanation": "《左传》《宋世家》记华元与晋楚大夫交好并促成议和，个人关系为跨国交涉提供条件。",
+    "optionExplanations": [
+      "华元是宋臣，不能代替两国作决定。",
+      "《左传》《宋世家》记华元与晋楚大夫交好并促成议和，个人关系为跨国交涉提供条件。",
+      "宋仍是夹在晋楚之间的诸侯国。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-first",
+        "claimId": "claim-2"
+      },
+      {
+        "eventId": "event-sp-first",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-yanling",
+    "sectionTitle": "初盟何以仍挡不住争郑",
+    "studyKind": "cause",
+    "question": "晋楚初盟后再发生鄢陵之战，反映了什么问题？",
+    "options": [
+      "初盟已经让郑国并入晋国，楚方因此无须处理郑事",
+      "鄢陵战役发生在初盟之前，不能体现其局限",
+      "议和承诺未化解双方争夺郑国的具体矛盾"
+    ],
+    "answer": 2,
+    "explanation": "史料核证晋楚在鄢陵交战，正文说明郑国归附争议持续存在，既有盟约未能解决。",
+    "optionExplanations": [
+      "郑仍是诸侯国，其归附正是竞争焦点。",
+      "鄢陵是初盟之后的再战。",
+      "史料核证晋楚在鄢陵交战，正文说明郑国归附争议持续存在，既有盟约未能解决。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-yanling",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-xiaoYu",
+    "sectionTitle": "礼物及魏绛答谢有另一层争论",
+    "studyKind": "person",
+    "question": "萧鱼之会后，谁借晋悼公分赐礼物的机会提出居安思危？",
+    "options": [
+      "魏绛",
+      "华元",
+      "赵盾"
+    ],
+    "answer": 0,
+    "explanation": "《左传》记魏绛劝晋侯居安思危，警示会盟成果仍需维护。",
+    "optionExplanations": [
+      "《左传》记魏绛劝晋侯居安思危，警示会盟成果仍需维护。",
+      "华元主要与宋调停晋楚有关，不是此次受赏进言者。",
+      "赵盾是更早时期的晋卿，与这次进言并非一人。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-xiaoYu",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-jizha",
+    "sectionTitle": "季札从声音谈到政治",
+    "studyKind": "institution",
+    "question": "季札在鲁国观周乐这一记载，为什么有助于理解吴与中原的关系？",
+    "options": [
+      "季札已成为鲁国国君，故能自行制定周礼",
+      "吴使参与诸侯聘问，并通过礼乐与其他邦国交流",
+      "吴在此次观乐后正式兼并鲁国"
+    ],
+    "answer": 1,
+    "explanation": "《左传》记吴使季札聘鲁并观周乐，显示外交活动和礼乐文化互有关联。",
+    "optionExplanations": [
+      "季札的身份是吴公子、使者，不是鲁君。",
+      "《左传》记吴使季札聘鲁并观周乐，显示外交活动和礼乐文化互有关联。",
+      "观乐和聘问并非兼并行为。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-jizha",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-jizha",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-dou",
+    "sectionTitle": "家量与公量不是同样大小",
+    "studyKind": "institution",
+    "question": "田氏的借粮方式如何帮助它获得齐人支持？",
+    "options": [
+      "用小量借出、大量收回，以增加借粮者还粮负担",
+      "废除所有量器，将齐国公室一概排除在农产交换之外",
+      "用较大的家量借出，较小的公量收回，使借粮者受益"
+    ],
+    "answer": 2,
+    "explanation": "《左传》昭公三年及《史记》均保留量器差异与得民心的线索。",
+    "optionExplanations": [
+      "收多贷少与原文记载相反。",
+      "原文是分别使用量器，并不是废除量器。",
+      "《左传》昭公三年及《史记》均保留量器差异与得民心的线索。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-dou",
+        "claimId": "claim-2"
+      },
+      {
+        "eventId": "event-sp-dou",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-luangao",
+    "sectionTitle": "让利与积累势力可以同时",
+    "studyKind": "cause",
+    "question": "田、鲍逐栾、高后，田氏的财产处理显示怎样的政治判断？",
+    "options": [
+      "把所得交给公室，并以接济等方式缓和对自身的戒备",
+      "立即把齐君废黜，自称得到周王册封的诸侯",
+      "因未取得任何财产，只能把自家领地割给栾、高"
+    ],
+    "answer": 0,
+    "explanation": "核证记录田氏把所得邑与财物交公室；让利可与实际实力的积累同时发生。",
+    "optionExplanations": [
+      "核证记录田氏把所得邑与财物交公室；让利可与实际实力的积累同时发生。",
+      "田氏正式代齐仍在后来，不能提前到此次争斗。",
+      "栾高出奔、田氏有所得，不能称为没有获利。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-luangao",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-wuXu",
+    "sectionTitle": "兄弟两种选择而非一个决定",
+    "studyKind": "person",
+    "question": "伍奢遭祸时，伍尚与伍员的选择有什么区别？",
+    "options": [
+      "伍员归赴父难，伍尚最终成为吴国大臣",
+      "伍尚归赴父难，伍员选择离开以保存自身",
+      "两兄弟都留在楚朝，继续共同主持军政"
+    ],
+    "answer": 1,
+    "explanation": "史料记两兄弟选择不同，此后伍员辗转奔吴。",
+    "optionExplanations": [
+      "两人行动、结局被倒置。",
+      "史料记两兄弟选择不同，此后伍员辗转奔吴。",
+      "伍员出奔，不能说两人一路留任。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-wuXu",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-zhao",
+    "sectionTitle": "国君外出未立即更换纪年",
+    "studyKind": "institution",
+    "question": "鲁昭公出奔后鲁仍用昭公纪年，这说明什么？",
+    "options": [
+      "昭公实际一直在鲁国内主政，未曾出奔",
+      "鲁国已经正式并入齐国，改用齐君纪年",
+      "君主的名义地位与国内实际政治控制能暂时分离"
+    ],
+    "answer": 2,
+    "explanation": "核证昭公确实出奔齐国，正文说明三桓实际掌权而鲁仍用昭公纪年。",
+    "optionExplanations": [
+      "昭公离开鲁国是明确记事。",
+      "鲁国未因国君出奔而被齐兼并。",
+      "核证昭公确实出奔齐国，正文说明三桓实际掌权而鲁仍用昭公纪年。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-zhao",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-zhuan",
+    "sectionTitle": "政变成功不能说明原来无争议",
+    "studyKind": "institution",
+    "question": "王僚遇害以后，吴国王位发生什么变化？",
+    "options": [
+      "公子光取得王位，是为阖闾，但此前的继承争议不能被抹去",
+      "季札因此成为吴王，公子光继续为普通公子",
+      "王僚仍在位，阖闾只是他重新使用的谥号"
+    ],
+    "answer": 0,
+    "explanation": "史料核证王僚被杀、公子光自立，正文区分夺位成功与继承正当性。",
+    "optionExplanations": [
+      "史料核证王僚被杀、公子光自立，正文区分夺位成功与继承正当性。",
+      "季札辞让，并非此次即位者。",
+      "阖闾与王僚为不同人物。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-zhuan",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-shen",
+    "sectionTitle": "秦出援同时要计算本国代价",
+    "studyKind": "cause",
+    "question": "申包胥赴秦求援的事例，哪一项是可核证的政治结果？",
+    "options": [
+      "申包胥即位成为秦君，由他直接控制秦楚两国",
+      "秦国派援军帮助楚国，不能据此把所有情感叙事细节视作确证",
+      "秦拒绝一切援助，楚只凭自己的力量恢复"
+    ],
+    "answer": 1,
+    "explanation": "秦向楚派援军有史料核查支持；哭庭细节须按传世叙事阅读。",
+    "optionExplanations": [
+      "申包胥是楚臣，未继承秦君。",
+      "秦向楚派援军有史料核查支持；哭庭细节须按传世叙事阅读。",
+      "秦实际出援，不应从故事差异否定援助这一事实。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-shen",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-fuchu",
+    "sectionTitle": "吴退与楚复是不同一方行动",
+    "studyKind": "cause",
+    "question": "吴军退出楚地，楚昭王得以回郢，为什么不能只理解为秦援的单独结果？",
+    "options": [
+      "楚昭王在吴军进入郢前已经永久弃位，无法复国",
+      "夫概在楚建立新国，其争位与吴国内部完全无关",
+      "吴国内部又出现夫概争位等压力，楚复国与吴退兵是多方因素的结果"
+    ],
+    "answer": 2,
+    "explanation": "核证夫概乘吴王滞楚回国自立及楚昭王复入郢，说明内外政治变化同时影响结局。",
+    "optionExplanations": [
+      "昭王并未永久弃位，后来回到郢。",
+      "夫概所争的是吴国王位。",
+      "核证夫概乘吴王滞楚回国自立及楚昭王复入郢，说明内外政治变化同时影响结局。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-fuchu",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-fuchu",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-jiagu",
+    "sectionTitle": "相礼是谁的职责",
+    "studyKind": "person",
+    "question": "夹谷会盟中，孔子是以何种身份参与外交事务？",
+    "options": [
+      "相礼，帮助鲁方处理礼仪及交涉",
+      "鲁国国君，代替鲁定公直接举行会盟",
+      "齐国国君，代表齐方决定归还土地"
+    ],
+    "answer": 0,
+    "explanation": "传世史料核证孔子摄相事，属于会盟中的礼仪及政务职责。",
+    "optionExplanations": [
+      "传世史料核证孔子摄相事，属于会盟中的礼仪及政务职责。",
+      "鲁君是鲁定公，孔子不是国君。",
+      "齐君是齐景公，孔子代表鲁方。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-jiagu",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-sandu",
+    "sectionTitle": "堕三都为何不等于拆鲁国国都",
+    "studyKind": "evidence",
+    "question": "读堕三都的年代时，应怎样理解《左传》与《孔子世家》的记载？",
+    "options": [
+      "两个底本都把它记录在鲁定公十三年，完全没有差别",
+      "《左传》记定公十二年，孔子世家另记十三年，宜保留不同纪年",
+      "只要把堕三都理解成拆除整个鲁国国都，就不必辨别纪年"
+    ],
+    "answer": 1,
+    "explanation": "《左传》为定公十二年，同时保留《孔子世家》十三年的异文。",
+    "optionExplanations": [
+      "两种纪年并不相同。",
+      "《左传》为定公十二年，同时保留《孔子世家》十三年的异文。",
+      "三都是三家属邑，也不是鲁国国都；年代仍需辨析。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-sandu",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-sandu",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-zuili",
+    "sectionTitle": "夫差即位接续的是何种压力",
+    "studyKind": "chronology",
+    "question": "槜李之战及其后的政治变化，正确顺序是什么？",
+    "options": [
+      "夫差先继位，再把阖闾立为吴王迎战越",
+      "越被消灭，阖闾才放弃王位让给夫差",
+      "阖闾受伤后死，夫差继位并继续与越竞争"
+    ],
+    "answer": 2,
+    "explanation": "史料记越胜吴、阖闾伤后死；夫差继位使吴越对抗继续。",
+    "optionExplanations": [
+      "夫差接续阖闾之位，并非相反。",
+      "槜李越胜，越尚未被消灭。",
+      "史料记越胜吴、阖闾伤后死；夫差继位使吴越对抗继续。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-zuili",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-zuili",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-changdan",
+    "sectionTitle": "文种、范蠡和国王各有作用",
+    "studyKind": "institution",
+    "question": "勾践恢复越国的过程中，文种的责任应怎样理解？",
+    "options": [
+      "文种承担国政工作，越的恢复依靠长期经营而不只是典故",
+      "文种取代勾践即位，成为恢复时期的新越王",
+      "范蠡与文种并未参与任何政治事务，恢复全凭尝胆"
+    ],
+    "answer": 0,
+    "explanation": "《越世家》称勾践将国政交文种，具体治理需与史书的自警故事区分。",
+    "optionExplanations": [
+      "《越世家》称勾践将国政交文种，具体治理需与史书的自警故事区分。",
+      "文种是越臣而非继位国君。",
+      "文种有国政职责，不能把制度建设简化为个人故事。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-changdan",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-fanlu",
+    "sectionTitle": "战功如何成为用人话题",
+    "studyKind": "person",
+    "question": "孔子返鲁之前，冉求如何成为连接孔子与鲁国朝政的人物？",
+    "options": [
+      "冉求担任齐国国君，命令鲁君将孔子召回",
+      "冉求为季氏任职，并把自己的军事本领归于孔子，促成迎归",
+      "冉求在返鲁后才成为孔子老师，因此先前无从举荐"
+    ],
+    "answer": 1,
+    "explanation": "《孔子世家》叙述冉求答季康子并涉及孔子，随后季氏遣礼迎归。",
+    "optionExplanations": [
+      "冉求是孔子弟子、季氏任职者，不是齐君。",
+      "《孔子世家》叙述冉求答季康子并涉及孔子，随后季氏遣礼迎归。",
+      "师生关系已在此前形成，并非返鲁后颠倒成立。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-fanlu",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-fanlu",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-ailing",
+    "sectionTitle": "北方成绩和本土风险两种指标",
+    "studyKind": "cause",
+    "question": "艾陵之战获胜但伍子胥被杀，反映吴廷怎样的战略分歧？",
+    "options": [
+      "吴已经统一齐越，所以此时不存在任何对外风险",
+      "伍子胥是齐国国君，被杀表示吴永久统治齐国",
+      "争取北方诸侯声望与警惕近邻越国是不同政治优先项"
+    ],
+    "answer": 2,
+    "explanation": "核证同年吴胜齐及杀伍子胥；正文解释北上与关注近邻越的政治分歧。",
+    "optionExplanations": [
+      "越仍在恢复，北方胜利并未消除本土风险。",
+      "伍子胥是吴臣，不是齐国国君。",
+      "核证同年吴胜齐及杀伍子胥；正文解释北上与关注近邻越的政治分歧。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-ailing",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-ailing",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-kongend",
+    "sectionTitle": "弟子守丧与政治身份的差别",
+    "studyKind": "evidence",
+    "question": "《孔子世家》记孔子身后弟子守丧，可以支持哪一项理解？",
+    "options": [
+      "后学对老师的重视与传承，不等于孔子生前已经掌握鲁政",
+      "孔子此前已成为鲁国国君，弟子守丧等同王位继承",
+      "《论语》所有篇章在葬礼当天由孔子亲自定稿"
+    ],
+    "answer": 0,
+    "explanation": "《孔子世家》记服丧与子贡守墓；这些传世记事反映尊师传承，并不证明曾主政。",
+    "optionExplanations": [
+      "《孔子世家》记服丧与子贡守墓；这些传世记事反映尊师传承，并不证明曾主政。",
+      "守丧与国君身份是不同概念。",
+      "弟子传述与多代整理不能等同孔子本人统一定稿。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-kongend",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-liwu",
+    "sectionTitle": "战场取胜与消灭对方国家不同",
+    "studyKind": "chronology",
+    "question": "笠泽之战与吴国灭亡是什么关系？",
+    "options": [
+      "吴国在笠泽之前已经灭亡，因此战事只是晋楚争端",
+      "笠泽越胜是吴越力量变化的一步，吴国仍持续数年才灭亡",
+      "笠泽战后越国立即丧失独立，成为吴国领地"
+    ],
+    "answer": 1,
+    "explanation": "《左传》核证笠泽交战与吴师败退，正文明确不能等同于吴最终覆亡。",
+    "optionExplanations": [
+      "笠泽时吴、越都在，并非晋楚战事。",
+      "《左传》核证笠泽交战与吴师败退，正文明确不能等同于吴最终覆亡。",
+      "胜方为越；越国并未因该战被吞并。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-liwu",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-liwu",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-fanli",
+    "sectionTitle": "范蠡经商的叙事属于什么材料",
+    "studyKind": "evidence",
+    "question": "关于范蠡离越后的经历，哪一项有《货殖列传》记载支持？",
+    "options": [
+      "他从未离越，终身在勾践身边掌握朝政",
+      "他离越后立即继承吴国王位，恢复吴国",
+      "他离越经齐至陶，后来经营财富"
+    ],
+    "answer": 2,
+    "explanation": "《货殖列传》记范蠡离越、经齐至陶，和越臣文种的结局是两条不同人物线。",
+    "optionExplanations": [
+      "离越迁居是史书记载的一部分。",
+      "范蠡经商经历不代表他成为吴君。",
+      "《货殖列传》记范蠡离越、经齐至陶，和越臣文种的结局是两条不同人物线。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-fanli",
+        "claimId": "claim-2"
+      }
+    ]
+  }
+]

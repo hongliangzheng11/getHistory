@@ -22,36 +22,45 @@ export function chapterSignature(chapter: Chapter) {
 
 // Load the read-only snapshot only on the first search. The web resolver uses
 // searchIndex.web.ts instead, so no database or SQLite WASM is bundled there.
-async function openLibrary() {
+async function openLibrary(attempt: Attempt): Promise<Library> {
   const { Asset } = await import('expo-asset');
   const { File } = await import('expo-file-system');
   const { deserializeDatabaseAsync } = await import('expo-sqlite');
+  assertActive(attempt);
   const [{ localUri }] = await Asset.loadAsync(require('../../assets/library.db'));
+  assertActive(attempt);
   if (!localUri) throw new Error('Cannot resolve the bundled library');
-  const db = await deserializeDatabaseAsync(await new File(localUri).bytes());
-  try {
-    await db.execAsync('PRAGMA query_only = ON');
-    const schema = await db.getFirstAsync<{ user_version: number }>('PRAGMA user_version');
-    if (schema?.user_version !== 1) throw new Error('Incompatible search schema');
-    const versions = await db.getAllAsync<{ id: string; signature: string }>(
-      'SELECT id, signature FROM chapters',
-    );
-    const signatures = new Map(versions.map((row) => [row.id, row.signature]));
-    if (signatures.size !== CHAPTERS.length) throw new Error('Chapter count changed');
-    let start = Date.now();
-    for (const chapter of CHAPTERS) {
-      if (signatures.get(chapter.id) !== chapterSignature(chapter)) throw new Error('Stale chapter index');
-      if (Date.now() - start > 8) {
-        await new Promise((resolve) => setTimeout(resolve, 0));
-        start = Date.now();
-      }
-    }
-    return db;
-  } catch (error) {
-    // Preserve the original verification failure if closing also fails.
-    try { await db.closeAsync(); } catch { /* already unusable */ }
-    throw error;
+  const bytes = await new File(localUri).bytes();
+  assertActive(attempt);
+  const db = await deserializeDatabaseAsync(bytes);
+  // A native promise may resolve after the caller's deadline. In that case this
+  // attempt still owns its late handle, but must never use or publish it.
+  attempt.db = db;
+  if (attempt.invalidated) {
+    closeAttempt(attempt);
+    assertActive(attempt);
   }
+  await db.execAsync('PRAGMA query_only = ON');
+  assertActive(attempt);
+  const schema = await db.getFirstAsync<{ user_version: number }>('PRAGMA user_version');
+  assertActive(attempt);
+  if (schema?.user_version !== 1) throw new Error('Incompatible search schema');
+  const versions = await db.getAllAsync<{ id: string; signature: string }>(
+    'SELECT id, signature FROM chapters',
+  );
+  assertActive(attempt);
+  const signatures = new Map(versions.map((row) => [row.id, row.signature]));
+  if (signatures.size !== CHAPTERS.length) throw new Error('Chapter count changed');
+  let start = Date.now();
+  for (const chapter of CHAPTERS) {
+    if (signatures.get(chapter.id) !== chapterSignature(chapter)) throw new Error('Stale chapter index');
+    if (Date.now() - start > 8) {
+      await new Promise((resolve) => setTimeout(resolve, 0));
+      assertActive(attempt);
+      start = Date.now();
+    }
+  }
+  return db;
 }
 
 // The glyph index restricts the volumes first. Then instr checks the complete
@@ -73,12 +82,40 @@ export function chapterLookup(term: string) {
 }
 
 type IndexStatus = 'idle' | 'opening' | 'sqlite' | 'fallback';
-type Library = Awaited<ReturnType<typeof openLibrary>>;
-type Attempt = { promise: Promise<Library> };
+type Library = import('expo-sqlite').SQLiteDatabase;
+type Attempt = { promise: Promise<Library>; invalidated: boolean; closed: boolean; db?: Library };
 
 // Session-local only: native assets are already bundled, so do not perform
 // another expensive open/signature verification on every keystroke after a
 // failed open. One shared attempt also covers concurrent searches.
+// Bound the complete open, including native asset and verification waits, and
+// each individual SQL query. A timer cannot cancel an Expo native promise;
+// invalidation prevents late work from being reused or leaking a new handle.
+export const SEARCH_INDEX_OPEN_TIMEOUT_MS = 4_000;
+export const SEARCH_INDEX_QUERY_TIMEOUT_MS = 2_000;
+
+function withDeadline<T>(operation: Promise<T>, timeoutMs: number): Promise<T> {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error('Local search index timed out')), timeoutMs);
+    operation.then(
+      (value) => { clearTimeout(timer); resolve(value); },
+      (error) => { clearTimeout(timer); reject(error); },
+    );
+  });
+}
+
+function assertActive(attempt: Attempt) {
+  if (attempt.invalidated) throw new Error('Local search index attempt expired');
+}
+
+function closeAttempt(attempt: Attempt) {
+  const db = attempt.db;
+  if (!db || attempt.closed) return;
+  attempt.closed = true;
+  // Closing is best-effort and must not hold up fallback or another attempt.
+  void Promise.resolve().then(() => db.closeAsync()).catch(() => {});
+}
+
 const INITIAL_RETRY_MS = 30_000;
 const MAX_RETRY_MS = 5 * 60_000;
 let library: Attempt | undefined;
@@ -99,6 +136,8 @@ function reportPath(path: "sqlite" | "js-fallback") {
 // Count one failure per handle (opening or querying), not per caller.
 function failAttempt(attempt: Attempt) {
   if (library !== attempt) return false;
+  attempt.invalidated = true;
+  closeAttempt(attempt);
   library = undefined;
   status = 'fallback';
   failures = Math.min(failures + 1, 5);
@@ -110,10 +149,14 @@ function failAttempt(attempt: Attempt) {
 function currentAttempt() {
   if (library) return library;
   if (now() < retryAfter) return undefined;
-  const attempt: Attempt = { promise: openLibrary() };
+  const attempt: Attempt = {
+    promise: Promise.resolve().then(() => openLibrary(attempt)),
+    invalidated: false,
+    closed: false,
+  };
   library = attempt;
   status = 'opening';
-  attempt.promise = attempt.promise.catch(error => {
+  attempt.promise = withDeadline(attempt.promise, SEARCH_INDEX_OPEN_TIMEOUT_MS).catch(error => {
     failAttempt(attempt);
     throw error;
   });
@@ -144,7 +187,7 @@ export async function candidateChapters(query: string): Promise<string[] | null>
   }
   try {
     const { sql, params } = chapterLookup(term);
-    const rows = await db.getAllAsync<{ id: string }>(sql, params);
+    const rows = await withDeadline(db.getAllAsync<{ id: string }>(sql, params), SEARCH_INDEX_QUERY_TIMEOUT_MS);
     if (library === attempt) {
       status = 'sqlite';
       failures = 0;
@@ -153,11 +196,7 @@ export async function candidateChapters(query: string): Promise<string[] | null>
     }
     return rows.map((row) => row.id);
   } catch {
-    if (failAttempt(attempt)) {
-      // Release this failed read-only connection once. Other searches using the
-      // old handle may finish or fall back, but never change the new attempt.
-      void Promise.resolve().then(() => db.closeAsync()).catch(() => {});
-    }
+    failAttempt(attempt);
     // A missing optional module, an old bundle or a failed local SQLite query
     // must not suppress matches from the complete JS fallback.
     return null;

@@ -1,12 +1,14 @@
+import { relationAuditFor, auditEvidenceStatus } from './contentAudit';
+import { canonicalPersonId } from './personIdentity';
 import { allTies, type Tie } from "./units";
 import { EVENTS, PEOPLE } from "./shiji";
 import { reviewedRelationEvidence, reviewedTies } from "./reviewedRelations";
+import { rootRelationEvidence } from "./reviewedRelationsAuditRoot";
 import { type EvidenceRecord } from "./evidence";
 
 // Explicit relationships are separate from participation in a shared event.
 export type VerifiedRelation = [...Tie, string, string];
-export const verifiedRelations: VerifiedRelation[] = [
-  ...reviewedTies,
+const legacyVerifiedRelations: VerifiedRelation[] = [
   [
     "guanyu",
     "zhang-fei",
@@ -53,7 +55,7 @@ export const verifiedRelations: VerifiedRelation[] = [
     "樊城交战；史载二人素相亲爱",
     "奉曹操之命救樊城，与关羽交战",
     "敌对·竞争",
-    "《三国志》卷17《徐晃传》"
+    "《三国志》卷36《关羽传》裴注引《蜀记》"
   ],
   [
     "guanyu",
@@ -202,6 +204,8 @@ export const verifiedRelations: VerifiedRelation[] = [
 ];
 
 export const relationPair = (a: string, b: string) => [a, b].sort().join('/');
+// New claim-specific audit replaces only the duplicate legacy source label; no existing relation is removed.
+export const verifiedRelations: VerifiedRelation[] = [...reviewedTies,...legacyVerifiedRelations.filter(([a,b])=>!rootRelationEvidence[relationPair(a,b)])];
 const verifiedByPair = new Map(verifiedRelations.map(row => [relationPair(row[0], row[1]), row]));
 const known = new Set(PEOPLE.map(p => p.id));
 const legendary = new Set(PEOPLE.filter(p=>/上古传说|^夏$/.test(p.era ?? '')).map(p=>p.id.slice(7)));
@@ -216,13 +220,16 @@ export function relationCategory(label: string) {
   if (/同僚|同随|共事|同事|同征/.test(label)) return '同僚';
   return '其他史事关联';
 }
+// Audited legacy labels describe the current subject rather than the displayed target.
+const targetRelativeReversedPairs = new Set([["sp-90d1-5e84-516c","sp-5171-53d4-6bb5"],["sp-90d1-5e84-516c","sp-6b66-59dc"],["sp-90d1-5e84-516c","sp-90d1-6b66-516c"],["sp-5b8b-8944-516c","sp-76ee-5937"],["confucius","sp-5b50-8def"],["confucius","sp-5b50-8d21"],["confucius","sp-5189-6c42"],["confucius","sp-989c-56de"],["wuzixu","sp-4f0d-5962"],["wuzixu","sp-4f0d-5c1a"],["sp-9616-95fe","sp-592b-5dee"],["sp-7530-4e5e","sp-7530-5e38"],["tian-rong","tian-heng"],["jingdi","wendi"],["jingdi","wudi"],["caocao","caopi"]].map(([a,b])=>relationPair(a,b)));
 export function personRelationRows(subject: string, ties?: Tie[]) {
-  const key = subject.replace(/^person-/, '');
+  const key = canonicalPersonId(subject).replace(/^person-/, '');
   const primary = ties ? Array.from(new Map(ties.map(t=>[relationPair(t[0],t[1]),t])).values()) : directRelations;
   const rows = primary.flatMap(([a,b,fwd,rev]) => {
     const related = a===key ? b : b===key ? a : undefined;
     if(!related || related===key || !known.has('person-'+related)) return [];
-    const label = a===key ? fwd : rev;
+    const reversed = targetRelativeReversedPairs.has(relationPair(a,b));
+    const label = reversed ? (a===key ? rev : fwd) : (a===key ? fwd : rev);
     const evidence = verifiedByPair.get(relationPair(a,b));
     const verified = evidence && ((evidence[0]===a && evidence[2]===fwd && evidence[3]===rev) || (evidence[0]===b && evidence[3]===fwd && evidence[2]===rev));
     const caveat = /传说|演义|相传|争议|推测|存疑|未详/.test(label);
@@ -243,9 +250,36 @@ export function personRelationRows(subject: string, ties?: Tie[]) {
 }
 // Show the explicit existing event cast, never infer personal ties from attendance.
 export function sharedEvents(subject: string) {
+  subject = canonicalPersonId(subject);
   return EVENTS.flatMap(event => {
     if (!event.personIds.includes(subject)) return [];
     const people = Array.from(new Set(event.personIds)).filter(id => id !== subject && known.has(id));
     return people.length ? [{ eventId:event.id, title:event.title, people }] : [];
+  });
+}
+
+// Preserve raw and previously reviewed tuples for migration and legacy tests.
+// Apply separately recorded audit facts at the display / export boundary.
+export function auditedPersonRelationRows(subject:string,ties?:Tie[]) {
+  const current=canonicalPersonId(subject).replace(/^person-/,'');
+  return personRelationRows(subject,ties).map(row=>{
+    const other=row.id.replace(/^person-/,'');
+    const audit=relationAuditFor(current,other);
+    if(!audit)return {...row,audit:undefined};
+    if(audit.retainPriorEvidence)return {...row,audit};
+    const status=auditEvidenceStatus(audit.disposition);
+    const primary=audit.sources[0];
+    const checked=status.startsWith('本轮核对');
+    const evidence:EvidenceRecord={
+      ...row.evidence,
+      title:primary?.title??row.evidence.title,
+      locator:primary?.locator??row.evidence.locator,
+      claim:audit.claim,
+      status,
+      reviewedAt:checked?(audit.priorEvidenceOnly?row.evidence.reviewedAt:audit.reviewedAt):undefined,
+      chapterId:primary?.chapterId,
+      anchor:primary?.anchor,
+    };
+    return {...row,label:(audit.a===current?audit.forwardLabel:audit.reverseLabel)??row.label,category:audit.category??row.category,evidence,source:primary?.title??row.source,audit};
   });
 }

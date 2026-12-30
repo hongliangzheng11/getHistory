@@ -1,0 +1,628 @@
+[
+  {
+    "a": "wang-shuwen",
+    "b": "wei-zhiyi",
+    "reviewedAt": "2026-12-28",
+    "claim": "王叔文推荐韦执谊出任宰相，两人参与顺宗朝政务，后来发生分歧。",
+    "reason": "本传直接记载推荐;通鉴记录后期分歧。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷135",
+        "title": "《旧唐书》卷135《王叔文传》",
+        "locator": "顺宗即位后",
+        "quote": "叔文與吏部郎中韋執誼相善，請用為宰相"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷236",
+        "title": "《资治通鉴》卷236",
+        "locator": "永贞元年王叔文母丧",
+        "quote": "韋執誼益不用其語"
+      }
+    ],
+    "forwardLabel": "受荐宰相，后来分歧",
+    "reverseLabel": "举荐者、早期政治合作者",
+    "category": "政治联盟",
+    "disposition": "verified"
+  },
+  {
+    "a": "wang-shuwen",
+    "b": "han-tai",
+    "reviewedAt": "2026-12-28",
+    "claim": "韩泰参加王叔文的永贞政务，并被任为范希朝行军司马，计划调整禁军指挥权。",
+    "reason": "通鉴列明任官和王叔文计划。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷236",
+        "title": "《资治通鉴》卷236",
+        "locator": "永贞元年五月",
+        "quote": "甲戌，以度支郎中韓泰為其行軍司馬"
+      }
+    ],
+    "forwardLabel": "军权调整参与者",
+    "reverseLabel": "参与推动军权调整的政治人物",
+    "category": "政治联盟",
+    "disposition": "verified"
+  },
+  {
+    "a": "wang-shuwen",
+    "b": "ju-wenzhen",
+    "reviewedAt": "2026-12-28",
+    "claim": "俱文珍反对王叔文掌权，推动其失去翰林职务，并请顺宗令太子监国。",
+    "reason": "通鉴具体记载两项冲突。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷236",
+        "title": "《资治通鉴》卷236",
+        "locator": "永贞元年",
+        "quote": "俱文珍等惡其專權，削去翰林之職"
+      }
+    ],
+    "forwardLabel": "反对王叔文的内廷宦官",
+    "reverseLabel": "其政治对手，永贞政务谋划者",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-song",
+    "b": "fan-xichao",
+    "reviewedAt": "2026-12-28",
+    "claim": "顺宗朝命范希朝为神策军相关行营节度使，王叔文借其统军调整禁军权属，但未成功。",
+    "reason": "通鉴明确任命及军权调整背景，不能说顺宗亲自主持全部策划。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷236",
+        "title": "《资治通鉴》卷236",
+        "locator": "永贞元年五月",
+        "quote": "以右金吾大將軍范希朝為左、右神策京西諸城鎮行營節度使"
+      }
+    ],
+    "forwardLabel": "受命统军的范希朝",
+    "reverseLabel": "任命其统军的顺宗朝君主",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-chun",
+    "b": "du-huangshang",
+    "reviewedAt": "2026-12-28",
+    "claim": "杜黄裳为宪宗初年宰相，主张讨伐西川刘辟，宪宗采纳。",
+    "reason": "杜黄裳本传记载决策及君臣互动。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書_(四庫全書本)/卷147",
+        "title": "《旧唐书》卷147《杜黄裳传》",
+        "locator": "刘辟事件",
+        "quote": "唯黃裳堅請討除憲宗從之"
+      }
+    ],
+    "forwardLabel": "支持平西川的宰相",
+    "reverseLabel": "采纳建议的皇帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "du-huangshang",
+    "b": "gao-chongwen",
+    "reviewedAt": "2026-12-28",
+    "claim": "杜黄裳推荐高崇文主持讨伐刘辟，并获朝廷采纳。",
+    "reason": "高崇文本传明确推荐。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷151",
+        "title": "《旧唐书》卷151《高崇文传》",
+        "locator": "永贞元年冬",
+        "quote": "宰臣杜黃裳以為獨任崇文，可以成功"
+      }
+    ],
+    "forwardLabel": "被推荐的统军将领",
+    "reverseLabel": "推荐其出兵西川的宰相",
+    "category": "政治交往",
+    "disposition": "verified"
+  },
+  {
+    "a": "yuan-zhen",
+    "b": "li-shen",
+    "reviewedAt": "2026-12-28",
+    "claim": "李绅先赠元稹新题乐府二十首，元稹选取其中当时社会问题较紧迫的十二题奉和。",
+    "reason": "元稹诗序是当事人自述，明确唱和方向。",
+    "sources": [
+      {
+        "url": "https://www.shidianguji.com/zh/book/SK2275/chapter/1m133i34yu0ij",
+        "title": "《元氏长庆集·和李校书新题乐府十二首》",
+        "locator": "诗序",
+        "quote": "予友李公垂，貺予樂府新題二十首"
+      }
+    ],
+    "forwardLabel": "赠新题乐府的诗友",
+    "reverseLabel": "选十二题奉和的诗友",
+    "category": "其他史事关联",
+    "disposition": "verified"
+  },
+  {
+    "a": "wu-shaoyang",
+    "b": "wu-yuanji",
+    "reviewedAt": "2026-12-28",
+    "claim": "吴元济是吴少阳长子，少阳死后掌军。",
+    "reason": "本传明确父子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷145",
+        "title": "《旧唐书》卷145《吴元济传》",
+        "locator": "世系",
+        "quote": "吳元濟，少陽長子也"
+      }
+    ],
+    "forwardLabel": "长子",
+    "reverseLabel": "父亲",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-chun",
+    "b": "wu-yuanheng",
+    "reviewedAt": "2026-12-28",
+    "claim": "武元衡在宪宗元和二年拜宰相；后来在淮西军事政策争议中遇刺。",
+    "reason": "武元衡本传记录任官；不把刺杀原因简单归于单一私人恩怨。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷158",
+        "title": "《旧唐书》卷158《武元衡传》",
+        "locator": "元和二年",
+        "quote": "拜門下侍郎、平章事"
+      }
+    ],
+    "forwardLabel": "元和朝宰相",
+    "reverseLabel": "任用武元衡的皇帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "pei-du",
+    "b": "li-guangyan",
+    "reviewedAt": "2026-12-28",
+    "claim": "裴度主持平淮西军政，李光颜等协同作战；裴度遇险时李光颜、田布击退来敌。",
+    "reason": "宪宗本纪明确共同事件，不仅是同朝任官。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷15",
+        "title": "《旧唐书》卷15《宪宗纪下》",
+        "locator": "元和十二年十月",
+        "quote": "李光顏，田布扼其歸路，大敗之"
+      }
+    ],
+    "forwardLabel": "协同平淮西的将领",
+    "reverseLabel": "主持淮西军政的宰相",
+    "category": "同僚",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-su",
+    "b": "li-you-huaixi",
+    "reviewedAt": "2026-12-28",
+    "claim": "李祐原是蔡州将领，被李愬俘获后获得宽释、信任和任用，并参与平淮西。",
+    "reason": "李祐本传明确原来敌对、后获重用。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷161",
+        "title": "《旧唐书》卷161《李祐传》",
+        "locator": "被李愬俘获后",
+        "quote": "愬知祐有膽略，釋其死，厚遇之"
+      }
+    ],
+    "forwardLabel": "由敌方转投并获重用的将领",
+    "reverseLabel": "宽释、任用李祐的将领",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shidao",
+    "b": "liu-wu-tang",
+    "reviewedAt": "2026-12-28",
+    "claim": "刘悟原为淄青军将领，元和末反李师道，发兵擒杀李师道，归附朝廷。",
+    "reason": "本传记载军变与朝廷任命。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷161",
+        "title": "《旧唐书》卷161《刘悟传》",
+        "locator": "元和十四年",
+        "quote": "不數刻，擒師道並男二人，並斬其首以獻"
+      }
+    ],
+    "forwardLabel": "反叛并杀李师道的原部将",
+    "reverseLabel": "原上司，兵变中遇害",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "zhang-hongjing",
+    "b": "zhu-kerong",
+    "reviewedAt": "2026-12-28",
+    "claim": "朱克融参加幽州兵变并囚禁朝廷所任主帅张弘靖，后取得当地节度权。",
+    "reason": "刘悟、张弘靖本传交叉记载事变。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷161",
+        "title": "《旧唐书》卷161《刘悟传》",
+        "locator": "长庆元年",
+        "quote": "幽州大將硃克融叛，囚其帥張弘靖"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷129",
+        "title": "《旧唐书》卷129《张弘靖传》",
+        "locator": "幽州兵变",
+        "quote": "囚弘靖於薊門館"
+      }
+    ],
+    "forwardLabel": "兵变并囚禁张弘靖的将领",
+    "reverseLabel": "兵变中被囚禁的主帅",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "tian-hongzheng",
+    "b": "tian-bu",
+    "reviewedAt": "2026-12-28",
+    "claim": "田布是魏博节度使田弘正之子，少年曾劝父亲归朝，后掌亲兵。",
+    "reason": "旧唐书父子合传明确关系及交往。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷141",
+        "title": "《旧唐书》卷141《田弘正附田布传》",
+        "locator": "田布早年",
+        "quote": "密白其父帥其所鎮之衆歸朝"
+      }
+    ],
+    "forwardLabel": "儿子",
+    "reverseLabel": "父亲",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "tian-bu",
+    "b": "shi-xiancheng",
+    "reviewedAt": "2026-12-28",
+    "claim": "史宪诚原为田布牙将，后逼田布行河朔旧事，田布自杀。",
+    "reason": "全唐文田布小传有明确记载。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/全唐文/卷0692",
+        "title": "《全唐文》卷692·田布",
+        "locator": "田布小传",
+        "quote": "牙將史憲誠叛，逼布行河朔舊事"
+      }
+    ],
+    "forwardLabel": "反叛施压的部将",
+    "reverseLabel": "原上司，兵变中自杀",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-heng-mu",
+    "b": "liu-yuanding",
+    "reviewedAt": "2026-12-28",
+    "claim": "唐穆宗同意与吐蕃盟会，任命刘元鼎为西蕃盟会使。",
+    "reason": "吐蕃传明确使职及回报。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷196下",
+        "title": "《旧唐书》卷196下《吐蕃传下》",
+        "locator": "长庆元年",
+        "quote": "乃命大理卿、兼御史大夫劉元鼎充西蕃盟會使"
+      }
+    ],
+    "forwardLabel": "奉命赴吐蕃盟会的使者",
+    "reverseLabel": "派遣使者的唐穆宗",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "liu-yuanding",
+    "b": "shang-qixiner",
+    "reviewedAt": "2026-12-28",
+    "claim": "刘元鼎与尚绮心儿分别参与唐蕃盟会，碑记二人所属盟誓官员。",
+    "reason": "唐蕃会盟碑及吐蕃传可证双方盟会身份；没有据此断言私下交往。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/唐蕃會盟碑",
+        "title": "《唐蕃会盟碑》",
+        "locator": "蕃方登坛官名",
+        "quote": "同平章事尚綺心兒"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷196下",
+        "title": "《旧唐书》卷196下《吐蕃传下》",
+        "locator": "长庆元年唐使",
+        "quote": "劉元鼎充西蕃盟會使"
+      }
+    ],
+    "forwardLabel": "吐蕃盟会参与官员",
+    "reverseLabel": "唐朝盟会使者",
+    "category": "政治交往",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-zhan",
+    "b": "liu-keming",
+    "reviewedAt": "2026-12-28",
+    "claim": "刘克明参与敬宗宫廷政变，伙同其他近侍和军将弑君，并伪造遗制。",
+    "reason": "通鉴将苏佐明等弑君与刘克明等矫制区分，不能确称刘克明亲手杀人。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷243",
+        "title": "《资治通鉴》卷243",
+        "locator": "宝历二年十二月",
+        "quote": "蘇佐明等弒上於室內。劉克明等矯稱上旨"
+      }
+    ],
+    "forwardLabel": "参与弑君政变的近侍",
+    "reverseLabel": "政变中被杀的唐敬宗",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "liu-keming",
+    "b": "li-wu-tang",
+    "reviewedAt": "2026-12-28",
+    "claim": "刘克明等伪称敬宗遗命，令绛王李悟暂行军国事；政变失败后李悟遇害。",
+    "reason": "通鉴明确拟拥立安排，未正式成为皇帝。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷243",
+        "title": "《资治通鉴》卷243",
+        "locator": "宝历二年十二月",
+        "quote": "以絳王悟權句當軍國事"
+      }
+    ],
+    "forwardLabel": "被拟拥立的绛王",
+    "reverseLabel": "参与拥立安排的宦官",
+    "category": "政治联盟",
+    "disposition": "verified"
+  },
+  {
+    "a": "wang-shoucheng",
+    "b": "liang-shouqian",
+    "reviewedAt": "2026-12-28",
+    "claim": "王守澄和梁守谦等宦官共同谋划迎江王李涵入宫，平定刘克明等政变。",
+    "reason": "通鉴明确同议与迎立。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷243",
+        "title": "《资治通鉴》卷243",
+        "locator": "宝历二年十二月",
+        "quote": "樞密使王守澄、楊承和、中尉魏從簡、梁守謙定議"
+      }
+    ],
+    "forwardLabel": "同谋迎立文宗的宦官",
+    "reverseLabel": "同谋迎立文宗的宦官",
+    "category": "政治联盟",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-xun",
+    "b": "han-yue",
+    "reviewedAt": "2026-12-28",
+    "claim": "李训与韩约参与甘露之变；韩约先报告所谓甘露，李训随后请皇帝派人查验。",
+    "reason": "通鉴记载相互衔接的政治行动。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷245",
+        "title": "《资治通鉴》卷245",
+        "locator": "太和九年十一月",
+        "quote": "韓約不報平安，奏稱：「左金吾聽事後石榴夜有甘露"
+      }
+    ],
+    "forwardLabel": "参与甘露设局的金吾将领",
+    "reverseLabel": "策划甘露之变的宰相",
+    "category": "政治联盟",
+    "disposition": "verified"
+  },
+  {
+    "a": "qiu-shiliang",
+    "b": "yu-hongzhi",
+    "reviewedAt": "2026-12-28",
+    "claim": "仇士良和鱼弘志同任神策军左右中尉，在甘露之变时一同奉命察看。",
+    "reason": "通鉴原文为鱼志弘，是同一人异写；应补充异名。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷245",
+        "title": "《资治通鉴》卷245",
+        "locator": "太和九年十一月",
+        "quote": "顧左、右中尉仇士良、魚志弘帥諸宦者往視之"
+      }
+    ],
+    "forwardLabel": "同掌神策军的宦官",
+    "reverseLabel": "同掌神策军的宦官",
+    "category": "同僚",
+    "disposition": "verified"
+  },
+  {
+    "a": "wang-ya",
+    "b": "jia-su",
+    "reviewedAt": "2026-12-28",
+    "claim": "王涯与贾餗同任宰相，甘露之变发现情况异常后返回中书，被牵连遇害。",
+    "reason": "通鉴记载同场活动；不由同遭追捕推断参与预谋。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷245",
+        "title": "《资治通鉴》卷245",
+        "locator": "太和九年十一月",
+        "quote": "王涯、賈餗、舒元輿還中書"
+      }
+    ],
+    "forwardLabel": "同任宰相，甘露之变后遇害",
+    "reverseLabel": "同任宰相，甘露之变后遇害",
+    "category": "同僚",
+    "disposition": "verified"
+  },
+  {
+    "a": "jia-su",
+    "b": "shu-yuanyu",
+    "reviewedAt": "2026-12-28",
+    "claim": "贾餗与舒元舆同属文宗朝宰相，在甘露之变后同返中书，均遇害。",
+    "reason": "通鉴明确共同活动，不将二人参与程度等同。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷245",
+        "title": "《资治通鉴》卷245",
+        "locator": "太和九年十一月",
+        "quote": "王涯、賈餗、舒元輿還中書"
+      }
+    ],
+    "forwardLabel": "同朝宰相",
+    "reverseLabel": "同朝宰相",
+    "category": "同僚",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-yan",
+    "b": "zhao-guizhen",
+    "reviewedAt": "2026-12-28",
+    "claim": "武宗命道士赵归真在宫中设道场，并受法箓，赵归真参与宫廷宗教活动。",
+    "reason": "通鉴明载君臣宗教活动。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷246",
+        "title": "《资治通鉴》卷246",
+        "locator": "唐武宗朝",
+        "quote": "上命道士趙歸真於三殿建九天道塲"
+      }
+    ],
+    "forwardLabel": "受命入宫设道场的道士",
+    "reverseLabel": "命其设道场的唐武宗",
+    "category": "政治交往",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-chen",
+    "b": "bai-minzhong",
+    "reviewedAt": "2026-12-28",
+    "claim": "唐宣宗即位后任白敏中为同中书门下平章事。",
+    "reason": "新唐书宣宗纪直接记载任命。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷008",
+        "title": "《新唐书》卷8《宣宗纪》",
+        "locator": "会昌六年",
+        "quote": "翰林學士承旨、兵部侍郎白敏中同中書門下平章事"
+      }
+    ],
+    "forwardLabel": "宣宗朝宰相",
+    "reverseLabel": "任命其为相的皇帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-deyu",
+    "b": "li-zongmin",
+    "reviewedAt": "2026-12-28",
+    "claim": "李德裕、李宗闵在科举争议及任免问题上多次冲突、互相排斥。",
+    "reason": "李宗闵本传记载钱徽案及后来互相倾轧；不将史书的道德判断当事实。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷176",
+        "title": "《旧唐书》卷176《李宗闵传》",
+        "locator": "长庆元年钱徽案后",
+        "quote": "比相嫌惡，因是列為朋黨"
+      }
+    ],
+    "forwardLabel": "长期政治对手",
+    "reverseLabel": "长期政治对手",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "zhang-yichao",
+    "b": "zhang-yitan",
+    "reviewedAt": "2026-12-28",
+    "claim": "张议潭是张议潮的长兄，任沙州刺史，后入朝留居长安，帮助归义军取得朝廷承认。",
+    "reason": "敦煌学研究据归义军文书与家族资料说明兄弟关系，具体留居年份诸研究略有差异，暂不写死。",
+    "sources": [
+      {
+        "url": "https://nhuwebfile.nhu.edu.tw/UploadedFiles/2023/3/bb8342bc-8efa-471c-8c42-09a5d67e4d15.pdf#page=9",
+        "title": "《敦煌学》第25辑",
+        "locator": "张淮深接任归义军政权及其父子的婚姻关系",
+        "quote": "張議潮推翻了吐蕃的統治，以長兄張議潭爲沙州刺史"
+      }
+    ],
+    "forwardLabel": "长兄，沙州官员",
+    "reverseLabel": "弟弟，归义军节度使",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "zhang-yichao",
+    "b": "zhang-huaishen",
+    "reviewedAt": "2026-12-28",
+    "claim": "张淮深为张议潮之侄，由其兄张议潭所生，后来主持归义军政务。",
+    "reason": "敦煌莫高窟156窟供养人题记明确自称侄男；相关论文转录题记并辨析身份。",
+    "sources": [
+      {
+        "url": "https://nhuwebfile.nhu.edu.tw/UploadedFiles/2023/4/2bf08566-6c86-458f-8096-95d321886468.pdf#page=10",
+        "title": "《敦煌学》第34期",
+        "locator": "莫高窟156窟供养人题记",
+        "quote": "姪男銀青光祿大夫檢校大子賓客"
+      }
+    ],
+    "forwardLabel": "侄子，后继归义军政权",
+    "reverseLabel": "叔父，归义军建立者",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "pang-xun",
+    "b": "xu-ji",
+    "reviewedAt": "2026-12-28",
+    "claim": "庞勋起事后命许佶为都虞候，两者共同参与徐州兵变，许佶是其重要将领。",
+    "reason": "通鉴直接记录任官，确认上下级。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷251",
+        "title": "《资治通鉴》卷251",
+        "locator": "咸通九年",
+        "quote": "勛以許佶為都虞候"
+      }
+    ],
+    "forwardLabel": "兵变中受任都虞候的将领",
+    "reverseLabel": "兵变首领、任用许佶者",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "pang-xun",
+    "b": "cui-yanzeng",
+    "reviewedAt": "2026-12-28",
+    "claim": "庞勋军攻占徐州后拘禁崔彦曾。",
+    "reason": "通鉴正文记拘禁，在此前后时间点的考异另有分歧。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷251",
+        "title": "《资治通鉴》卷251",
+        "locator": "咸通九年克徐州",
+        "quote": "賊囚彥曾於大彭館"
+      }
+    ],
+    "forwardLabel": "被起事军俘获的地方节度使",
+    "reverseLabel": "攻占徐州并拘禁崔彦曾的起事首领",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "kang-chengxun",
+    "b": "li-guochang",
+    "reviewedAt": "2026-12-28",
+    "claim": "沙陀将领朱邪赤心（后赐名李国昌）随康承训兵马参与平庞勋。",
+    "reason": "新唐书沙陀传的文字由古今图书集成转引，通鉴也记录战后分别嘉奖；应以正史原篇再比对。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/明倫彙編/氏族典/第568卷",
+        "title": "《古今图书集成》引《唐书·沙陀传》",
+        "locator": "李国昌平庞勋",
+        "quote": "龐勛亂，以突騎三千從康承訓敗之"
+      }
+    ],
+    "forwardLabel": "协战的沙陀将领",
+    "reverseLabel": "平叛军统帅",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  }
+]

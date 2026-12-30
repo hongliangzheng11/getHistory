@@ -1,11 +1,15 @@
 import { AppLink as Link } from '../navigation';
 import { useState } from 'react';
-import { Image, Text, View, Pressable, StyleSheet } from 'react-native';
+import { Text, View, StyleSheet } from 'react-native';
 import { useColors, Pill } from './AppUI';
-import { serif } from './Ink';
+import { OriginalFold } from './OriginalFold';
+import { ReadingFigure } from './ReadingFigure';
 import { findLibraryItem, type Event } from '../data/shiji';
-const plates = [
+export const tangPlates = [
   {
+    id: 'tang-gate',
+    width: 1672,
+    height: 941,
     title: '宫门前的清晨',
     kind: '历史场景',
     image: require('../../assets/suitang/gate.png'),
@@ -15,6 +19,9 @@ const plates = [
     people: ['li-shimin', 'li-jiancheng', 'li-yuanji'],
   },
   {
+    id: 'tang-hall',
+    width: 1672,
+    height: 941,
     title: '含元殿与两翼楼阁',
     kind: '建筑复原示意',
     image: require('../../assets/suitang/hall.png'),
@@ -25,6 +32,9 @@ const plates = [
     people: ['li-zhi', 'li-longji'],
   },
   {
+    id: 'tang-horse',
+    width: 470,
+    height: 624,
     title: '唐三彩马',
     kind: '文物实拍',
     image: require('../../assets/suitang/met-42189.jpg'),
@@ -35,6 +45,9 @@ const plates = [
     people: [],
   },
   {
+    id: 'tang-mirror',
+    width: 529,
+    height: 624,
     title: '海兽葡萄镜',
     kind: '文物实拍',
     image: require('../../assets/suitang/met-49587.jpg'),
@@ -45,6 +58,9 @@ const plates = [
     people: ['yang-yuhuan'],
   },
   {
+    id: 'tang-poets',
+    width: 1672,
+    height: 941,
     title: '洛阳相逢',
     kind: '历史场景',
     image: require('../../assets/suitang/poets.png'),
@@ -54,6 +70,9 @@ const plates = [
     people: ['li-bai', 'du-fu'],
   },
   {
+    id: 'tang-stele',
+    width: 768,
+    height: 1024,
     title: '唐蕃会盟碑',
     kind: '文物实拍',
     image: require('../../assets/suitang/tang-tibetan-stele.jpg'),
@@ -66,6 +85,9 @@ const plates = [
     people: ['ralpacan', 'liu-yuanding'],
   },
   {
+    id: 'tang-mural',
+    width: 1234,
+    height: 624,
     title: '张议潮出行图局部',
     kind: '文物实拍',
     image: require('../../assets/suitang/zhang-yichao-mural.jpg'),
@@ -76,6 +98,9 @@ const plates = [
     people: ['zhang-yichao'],
   },
   {
+    id: 'tang-sutra',
+    width: 1610,
+    height: 969,
     title: '咸通九年金刚经卷首',
     kind: '文物实拍',
     image: require('../../assets/suitang/diamond-sutra.jpg'),
@@ -86,6 +111,9 @@ const plates = [
     people: ['wang-jie'],
   },
   {
+    id: 'tang-colophon',
+    width: 700,
+    height: 515,
     title: '金刚经卷末纪年题记',
     kind: '文物实拍',
     image: require('../../assets/suitang/diamond-colophon.jpg'),
@@ -98,11 +126,11 @@ const plates = [
     people: ['wang-jie'],
   },
 ];
-export const cover = plates[1].image;
+export const cover = tangPlates[1].image;
 export function TangGallery({ itemId }: { itemId?: string }) {
   const c = useColors(),
     [filter, set] = useState('全部');
-  const list = plates.filter((p) =>
+  const list = tangPlates.filter((p) =>
     itemId
       ? itemId.startsWith('event-')
         ? p.events.includes(itemId.slice(6))
@@ -130,59 +158,16 @@ export function TangGallery({ itemId }: { itemId?: string }) {
     </View>
   );
 }
-function Plate({ plate: p, related }: { plate: (typeof plates)[number]; related: boolean }) {
+function Plate({ plate: p, related }: { plate: (typeof tangPlates)[number]; related: boolean }) {
   const c = useColors();
-  const [zoom, toggle] = useState(false);
-  const artifact = p.kind === '文物实拍';
   const event = findLibraryItem('event-' + p.events[0]) as Event;
   return (
-    <View style={{ backgroundColor: c.paper, borderRadius: 14, overflow: 'hidden' }}>
-      <Pressable
-        accessibilityRole="button"
-        accessibilityLabel={(zoom ? '还原' : '放大') + p.title}
-        accessibilityState={{ expanded: zoom }}
-        onPress={() => toggle(!zoom)}
-      >
-        <View
-          style={{
-            width: '100%',
-            backgroundColor: artifact ? '#E8E1D3' : '#342F28',
-            aspectRatio: artifact ? (zoom ? 0.75 : 1.55) : zoom ? 1.1 : 16 / 9,
-          }}
-        >
-          <Image
-            accessibilityLabel={p.title}
-            source={p.image}
-            resizeMode={zoom && !artifact ? 'cover' : 'contain'}
-            style={{ width: '100%', height: '100%' }}
-          />
-        </View>
-        <Text
-          style={{
-            position: 'absolute',
-            right: 8,
-            bottom: 8,
-            color: '#FFF9E9',
-            backgroundColor: '#161E21C9',
-            paddingVertical: 5,
-            paddingHorizontal: 9,
-            fontSize: 11,
-            borderRadius: 8,
-          }}
-        >
-          {zoom ? '还原' : artifact ? '放大' : '看局部'}
-        </Text>
-      </Pressable>
-      <View style={{ padding: 13, gap: 7 }}>
-        <Text style={{ color: artifact ? c.green : c.accent, fontSize: 12, fontWeight: '600' }}>
-          {p.kind}
-        </Text>
-        <Text style={{ fontSize: 18, fontFamily: serif, color: c.ink, fontWeight: '700' }}>{p.title}</Text>
-        <Text style={{ color: c.muted, lineHeight: 21, fontSize: 13 }}>{p.note}</Text>
+    <ReadingFigure id={p.id} figure={{ ...p, description: p.note }} frameStyle={{ aspectRatio: p.kind === '文物实拍' ? 1.55 : 16 / 9 }}>
         <Text style={{ color: c.muted, fontSize: 12 }}>{p.credit}</Text>
-        {p.license && (
-          <Text style={{ color: c.muted, fontSize: 12 }}>{p.license}{p.licenseUrl ? ' · 原图未改动' : ''}</Text>
-        )}
+        {!!p.url && <OriginalFold title="图像出处与授权">
+          <Text selectable style={{ color: c.muted, fontSize: 12, lineHeight: 20 }}>{p.url}</Text>
+          {!!p.license && <Text selectable style={{ color: c.muted, fontSize: 12, lineHeight: 20 }}>{p.license}{p.licenseUrl ? ' · ' + p.licenseUrl : ''}</Text>}
+        </OriginalFold>}
         {related && (
           <Link
             href={{ pathname: '/detail/[id]', params: { id: event.id } }}
@@ -191,8 +176,7 @@ function Plate({ plate: p, related }: { plate: (typeof plates)[number]; related:
             读史事 · {event.title}　›
           </Link>
         )}
-      </View>
-    </View>
+    </ReadingFigure>
   );
 }
 const styles = StyleSheet.create({

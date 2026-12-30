@@ -1,0 +1,724 @@
+[
+  {
+    "a": "li-shimin",
+    "b": "xuanzang",
+    "reviewedAt": "2026-12-28",
+    "claim": "玄奘自西域回国后从事译经，唐太宗亲作《大唐三藏圣教序》支持其译经活动。",
+    "reason": "当事君主作品与后世佛教传记均可追溯；本轮核证明确支持，不推及每项译场具体指令。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/大唐三藏聖教序",
+        "title": "唐太宗《大唐三藏圣教序》",
+        "locator": "赞述玄奘译经",
+        "quote": "爰自所歷之國，揔將三藏要文，凡六百五十七部"
+      },
+      {
+        "url": "https://www.dazangjing.org/read/zh-hant/T2053_006.html",
+        "title": "《大唐大慈恩寺三藏法师传》卷6",
+        "locator": "贞观十九年归国",
+        "quote": "擬送經、像于弘福寺"
+      }
+    ],
+    "forwardLabel": "获支持译经的僧人",
+    "reverseLabel": "支持译经并撰序的皇帝",
+    "category": "政治交往",
+    "disposition": "verified"
+  },
+  {
+    "a": "xuanzang",
+    "b": "bianji",
+    "reviewedAt": "2026-12-28",
+    "claim": "《大唐西域记》卷首署玄奘奉诏译、辩机撰；辩机参与整理玄奘西行见闻。",
+    "reason": "现存传本题署与辩机序明确合作。撰录分工按原文描述，不断言全书逐字口授。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/大唐西域記/01",
+        "title": "《大唐西域记》卷1",
+        "locator": "卷首署名",
+        "quote": "三藏法師玄奘奉詔譯 大總持寺沙門辯機撰"
+      }
+    ],
+    "forwardLabel": "西域记撰录者",
+    "reverseLabel": "西域见闻提供者及奉诏译者",
+    "category": "同僚",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-zhi",
+    "b": "zhangsun-wuji",
+    "reviewedAt": "2026-12-28",
+    "claim": "长孙无忌为唐高宗生母长孙皇后的哥哥，也是高宗舅父，参与高宗被立太子后辅政。",
+    "reason": "高宗纪和无忌本传互证世系及任职。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷65",
+        "title": "《旧唐书》卷65《长孙无忌传》",
+        "locator": "世系",
+        "quote": "文德皇后即其妹也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷4",
+        "title": "《旧唐书》卷4《高宗纪上》",
+        "locator": "高宗即位后",
+        "quote": "詔司徒、揚州都督、趙國公無忌為太尉兼檢校中書令"
+      }
+    ],
+    "forwardLabel": "舅父，朝廷重臣",
+    "reverseLabel": "外甥，受辅政的皇帝",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-zhi",
+    "b": "chu-suiliang",
+    "reviewedAt": "2026-12-28",
+    "claim": "褚遂良受唐太宗顾命，辅佐高宗；高宗欲立武昭仪为后时，褚遂良明确反对。",
+    "reason": "褚遂良传直接记顾命与后来冲突。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷80",
+        "title": "《旧唐书》卷80《褚遂良传》",
+        "locator": "永徽六年废立争议",
+        "quote": "先帝不豫，執陛下手以語臣曰：『我好兒好婦，今將付卿。』"
+      }
+    ],
+    "forwardLabel": "顾命大臣，后反对废后",
+    "reverseLabel": "受顾命辅佐的唐高宗",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-zhi",
+    "b": "li-ji",
+    "reviewedAt": "2026-12-28",
+    "claim": "李勣曾被太宗安排辅佐高宗；高宗即位后任其为大臣，讨论立武后时听取其意见。",
+    "reason": "李勣传及褚遂良传明确任用、参与朝政。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷67",
+        "title": "《旧唐书》卷67《李勣传》",
+        "locator": "高宗即位前",
+        "quote": "汝於李勣無恩，我今將責出之"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷80",
+        "title": "《旧唐书》卷80《褚遂良传》",
+        "locator": "永徽六年",
+        "quote": "勣對曰：「此乃陛下家事，不合問外人。」"
+      }
+    ],
+    "forwardLabel": "获重用的老臣",
+    "reverseLabel": "任用李勣的皇帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-zhi",
+    "b": "wu-zetian",
+    "reviewedAt": "2026-12-28",
+    "claim": "旧核复查：唐高宗永徽六年立武氏为皇后，高宗后期将百司奏报的决断交给武后，时称二圣。",
+    "reason": "保留2026-12-25既有《旧唐书》卷6首段·永徽六年册后及天皇天后定位。本轮再读原文，确认婚姻与政务关系，不将武周称帝提前至此。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷6",
+        "title": "《旧唐书》卷6《则天皇后本纪》",
+        "locator": "永徽六年及天皇天后",
+        "quote": "永徽六年，廢王皇后而立武宸妃為皇后"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷6",
+        "title": "《旧唐书》卷6《则天皇后本纪》",
+        "locator": "高宗后期",
+        "quote": "百司表奏，皆委天后詳決"
+      }
+    ],
+    "forwardLabel": "皇后，参与处理政务",
+    "reverseLabel": "丈夫，委其参与政务的唐高宗",
+    "category": "婚姻·宫廷",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-zhi",
+    "b": "tang-zhong",
+    "reviewedAt": "2026-12-28",
+    "claim": "李显为唐高宗第七子，生母为武则天，后来继位为唐中宗。",
+    "reason": "高宗诸子传与中宗本纪明确世系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷86",
+        "title": "《旧唐书》卷86《高宗诸子传》",
+        "locator": "世系",
+        "quote": "高宗八男：則天順聖皇后生中宗、睿宗及孝敬皇帝弘、章懷太子賢"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷7",
+        "title": "《旧唐书》卷7《中宗纪》",
+        "locator": "世系",
+        "quote": "高宗第七子，母曰則天順聖皇后"
+      }
+    ],
+    "forwardLabel": "第七子，唐中宗",
+    "reverseLabel": "父亲，唐高宗",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-zhi",
+    "b": "li-dan",
+    "reviewedAt": "2026-12-28",
+    "claim": "李旦为唐高宗第八子，后为唐睿宗。",
+    "reason": "睿宗纪明载父子排行。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷7",
+        "title": "《旧唐书》卷7《睿宗纪》",
+        "locator": "开篇世系",
+        "quote": "諱旦，高宗第八子，中宗母弟"
+      }
+    ],
+    "forwardLabel": "第八子，唐睿宗",
+    "reverseLabel": "父亲，唐高宗",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "wu-zetian",
+    "b": "tang-zhong",
+    "reviewedAt": "2026-12-28",
+    "claim": "武则天为李显的生母。高宗去世后李显即位，武后临朝、后废李显，李显又于神龙元年复位。",
+    "reason": "高宗诸子传核明母子，本纪记录政治变化。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷86",
+        "title": "《旧唐书》卷86《高宗诸子传》",
+        "locator": "世系",
+        "quote": "高宗八男：則天順聖皇后生中宗、睿宗及孝敬皇帝弘、章懷太子賢"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷7",
+        "title": "《旧唐书》卷7《中宗纪》",
+        "locator": "首即位",
+        "quote": "皇太后臨朝稱制"
+      }
+    ],
+    "forwardLabel": "儿子，唐中宗",
+    "reverseLabel": "生母，曾临朝并废黜中宗",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "wu-zetian",
+    "b": "li-dan",
+    "reviewedAt": "2026-12-28",
+    "claim": "武则天为李旦生母；废中宗后立李旦为帝，改唐为周后降李旦为皇嗣。",
+    "reason": "高宗诸子传及睿宗纪直接记母子和废立。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷86",
+        "title": "《旧唐书》卷86《高宗诸子传》",
+        "locator": "世系",
+        "quote": "高宗八男：則天順聖皇后生中宗、睿宗及孝敬皇帝弘、章懷太子賢"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷7",
+        "title": "《旧唐书》卷7《睿宗纪》",
+        "locator": "嗣圣元年",
+        "quote": "則天臨朝，廢中宗為廬陵王，立豫王為皇帝"
+      }
+    ],
+    "forwardLabel": "儿子，唐睿宗",
+    "reverseLabel": "生母，曾立之为帝后改立皇嗣",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "wu-zetian",
+    "b": "taiping-princess",
+    "reviewedAt": "2026-12-28",
+    "claim": "太平公主为武则天亲生女，武后颇为宠爱。",
+    "reason": "新唐书专传明确母女。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷083",
+        "title": "《新唐书》卷83《太平公主传》",
+        "locator": "开篇世系",
+        "quote": "太平公主，則天皇后所生，后愛之傾諸女"
+      }
+    ],
+    "forwardLabel": "女儿，太平公主",
+    "reverseLabel": "生母，武则天",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "wu-zetian",
+    "b": "li-longji",
+    "reviewedAt": "2026-12-28",
+    "claim": "李隆基为武则天之子李旦的第三子，故为武则天孙子。",
+    "reason": "高宗诸子传与玄宗本纪逐代核实父系及祖孙名分。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷86",
+        "title": "《旧唐书》卷86《高宗诸子传》",
+        "locator": "世系",
+        "quote": "高宗八男：則天順聖皇后生中宗、睿宗及孝敬皇帝弘、章懷太子賢"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷005",
+        "title": "《新唐书》卷5《玄宗纪》",
+        "locator": "开篇世系",
+        "quote": "諱隆基，睿宗第三子也"
+      }
+    ],
+    "forwardLabel": "孙子，唐玄宗",
+    "reverseLabel": "祖母，武则天",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "wu-zetian",
+    "b": "di-renjie",
+    "reviewedAt": "2026-12-28",
+    "claim": "旧核复查：武则天于天授二年九月任狄仁杰地官侍郎、同凤阁鸾台平章事。",
+    "reason": "保留2026-12-25既有《旧唐书》卷6则天皇后本纪天授二年九月原来源；本轮复核纪与狄仁杰本传均一致。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷6",
+        "title": "《旧唐书》卷6《则天皇后本纪》",
+        "locator": "天授二年九月",
+        "quote": "洛州司馬狄仁傑為地官侍郎、同鳳閣鸞臺平章事"
+      },
+      {
+        "url": "https://ctext.org/wiki.pl?chapter=151144&if=gb",
+        "title": "《旧唐书》卷89《狄仁杰传》",
+        "locator": "天授二年九月丁酉",
+        "quote": "轉地官侍郎、判尚書、同鳳閣鸞臺平章事"
+      }
+    ],
+    "forwardLabel": "获任宰相、参与武周朝政",
+    "reverseLabel": "任命狄仁杰的武则天",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "wu-zetian",
+    "b": "pei-yan",
+    "reviewedAt": "2026-12-28",
+    "claim": "裴炎曾与武则天共同决定废黜唐中宗，后因反对抬升武氏宗族地位、建议归政而与武后冲突，遭处死。",
+    "reason": "裴炎传和则天本纪确认前后变化，不因早期合作忽略后期矛盾。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷87",
+        "title": "《旧唐书》卷87《裴炎传》",
+        "locator": "嗣圣元年",
+        "quote": "炎懼，乃與則天定策廢立"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷6",
+        "title": "《旧唐书》卷6《则天皇后本纪》",
+        "locator": "光宅元年",
+        "quote": "殺內史裴炎"
+      }
+    ],
+    "forwardLabel": "早期废立合作者，后被处死",
+    "reverseLabel": "曾合作、后处死裴炎的武后",
+    "category": "政治交往",
+    "disposition": "verified"
+  },
+  {
+    "a": "di-renjie",
+    "b": "zhang-jianzhi",
+    "reviewedAt": "2026-12-28",
+    "claim": "狄仁杰曾向武则天推荐荆州长史张柬之为宰相人才。",
+    "reason": "狄仁杰传记载具体举荐；张柬之最终任相还有姚崇等后续建议。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書_(四庫全書本)/卷089",
+        "title": "《旧唐书》卷89《狄仁杰传》",
+        "locator": "荐举人才",
+        "quote": "荊州長史張柬之其人雖老真宰相才也"
+      }
+    ],
+    "forwardLabel": "受举荐的政务人才",
+    "reverseLabel": "曾举荐张柬之的狄仁杰",
+    "category": "政治交往",
+    "disposition": "verified"
+  },
+  {
+    "a": "tang-zhong",
+    "b": "zhang-jianzhi",
+    "reviewedAt": "2026-12-28",
+    "claim": "神龙元年张柬之等参与发起政变，迎皇太子李显监国，继而复位。",
+    "reason": "中宗纪直接列张柬之等人及共同政治行动。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷7",
+        "title": "《旧唐书》卷7《中宗纪》",
+        "locator": "神龙元年正月",
+        "quote": "迎皇太子監國，總司庶政"
+      }
+    ],
+    "forwardLabel": "拥立其复位的功臣",
+    "reverseLabel": "被迎复位的唐中宗",
+    "category": "政治联盟",
+    "disposition": "verified"
+  },
+  {
+    "a": "tang-zhong",
+    "b": "li-dan",
+    "reviewedAt": "2026-12-28",
+    "claim": "李显是李旦的同母兄长。",
+    "reason": "睿宗纪直接称中宗母弟，免于只据同朝身份推断。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷7",
+        "title": "《旧唐书》卷7《睿宗纪》",
+        "locator": "世系",
+        "quote": "高宗第八子，中宗母弟"
+      }
+    ],
+    "forwardLabel": "同母弟，唐睿宗",
+    "reverseLabel": "同母兄，唐中宗",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "tang-zhong",
+    "b": "empress-wei",
+    "reviewedAt": "2026-12-28",
+    "claim": "韦氏为李显妻，初为太子妃，曾立为皇后并在李显被废后随其迁居房州。",
+    "reason": "韦皇后传明确夫妻及共同经历；不把史书记载对其私德评价当客观事实。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷51",
+        "title": "《旧唐书》卷51《中宗韦庶人传》",
+        "locator": "中宗初即位",
+        "quote": "嗣聖元年，立為皇后。其年，中宗見廢，后隨從房州"
+      }
+    ],
+    "forwardLabel": "皇后，配偶",
+    "reverseLabel": "皇帝，配偶",
+    "category": "婚姻·宫廷",
+    "disposition": "verified"
+  },
+  {
+    "a": "tang-zhong",
+    "b": "li-chongmao",
+    "reviewedAt": "2026-12-28",
+    "claim": "李重茂是唐中宗儿子，景龙四年中宗去世后曾短暂即位。",
+    "reason": "高宗中宗诸子传明确父系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷86",
+        "title": "《旧唐书》卷86《中宗诸子传》",
+        "locator": "世系",
+        "quote": "中宗四男：章庶人生懿德太子重潤，後宮生庶人重福、節湣太子重俊、殤帝重茂"
+      }
+    ],
+    "forwardLabel": "儿子，唐少帝",
+    "reverseLabel": "父亲，唐中宗",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "empress-wei",
+    "b": "li-chongmao",
+    "reviewedAt": "2026-12-28",
+    "claim": "李重茂为中宗后宫所生，并非韦皇后亲生子；韦皇后与兄韦温决定立其为太子，随后临朝摄政。",
+    "reason": "中宗诸子及韦皇后传明确异母关系和实际临朝。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷86",
+        "title": "《旧唐书》卷86《中宗诸子传》",
+        "locator": "世系",
+        "quote": "後宮生庶人重福、節湣太子重俊、殤帝重茂"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷51",
+        "title": "《旧唐书》卷51《中宗韦庶人传》",
+        "locator": "景龙四年",
+        "quote": "后與兄太子少保溫定策，立溫王重茂為皇太子"
+      }
+    ],
+    "forwardLabel": "被拥立的少帝（非亲生子）",
+    "reverseLabel": "嫡母，拥立后临朝摄政",
+    "category": "婚姻·宫廷",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-dan",
+    "b": "li-longji",
+    "reviewedAt": "2026-12-28",
+    "claim": "李隆基是李旦第三子，后被立为太子继位。",
+    "reason": "玄宗纪明确父子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷005",
+        "title": "《新唐书》卷5《玄宗纪》",
+        "locator": "世系",
+        "quote": "諱隆基，睿宗第三子也"
+      }
+    ],
+    "forwardLabel": "第三子，唐玄宗",
+    "reverseLabel": "父亲，唐睿宗",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-dan",
+    "b": "taiping-princess",
+    "reviewedAt": "2026-12-28",
+    "claim": "唐睿宗与太平公主同为武则天子女，是同母兄妹；神龙元年二人均因诛张氏兄弟获加封。",
+    "reason": "高宗诸子传、太平公主传与中宗纪交叉核查血缘及政治合作。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷86",
+        "title": "《旧唐书》卷86《高宗诸子传》",
+        "locator": "世系",
+        "quote": "高宗八男：則天順聖皇后生中宗、睿宗及孝敬皇帝弘、章懷太子賢"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷083",
+        "title": "《新唐书》卷83《太平公主传》",
+        "locator": "开篇世系",
+        "quote": "太平公主，則天皇后所生，后愛之傾諸女"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷7",
+        "title": "《旧唐书》卷7《中宗纪》",
+        "locator": "神龙元年",
+        "quote": "以并州牧相王旦及太平公主有誅易之兄弟功"
+      }
+    ],
+    "forwardLabel": "同母妹妹，曾参与政务",
+    "reverseLabel": "同母兄长，唐睿宗",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-longji",
+    "b": "taiping-princess",
+    "reviewedAt": "2026-12-28",
+    "claim": "太平公主为李隆基姑母，唐隆政变中与李隆基一方共同参与，后双方争权，先天二年公主被迫赐死。",
+    "reason": "玄宗纪与太平公主传明确先合后争；史料有关谋杀等指控应与结果区分。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷005",
+        "title": "《新唐书》卷5《玄宗纪》",
+        "locator": "唐隆政变",
+        "quote": "玄宗乃與太平公主子薛崇簡"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷083",
+        "title": "《新唐书》卷83《太平公主传》",
+        "locator": "先天二年",
+        "quote": "主聞變，亡入南山，三日不出，賜死於第"
+      }
+    ],
+    "forwardLabel": "姑母，先合作后争权",
+    "reverseLabel": "侄子，先合作后争权",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-longji",
+    "b": "yao-chong",
+    "reviewedAt": "2026-12-28",
+    "claim": "玄宗即位初期任姚元之（姚崇）为兵部尚书、同中书门下三品，成为重要宰相。",
+    "reason": "玄宗本纪明确任官；元之即姚崇。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷8",
+        "title": "《旧唐书》卷8《玄宗纪上》",
+        "locator": "先天二年十月",
+        "quote": "同州刺史、梁國公姚元之為兵部尚書、同中書門下三品"
+      }
+    ],
+    "forwardLabel": "开元初年宰相",
+    "reverseLabel": "任命姚崇的唐玄宗",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-longji",
+    "b": "song-jing",
+    "reviewedAt": "2026-12-28",
+    "claim": "唐玄宗开元四年任宋璟为吏部尚书兼黄门监，接替姚崇等理政。",
+    "reason": "玄宗本纪明确任命，同一段说明旧相退任。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷8",
+        "title": "《旧唐书》卷8《玄宗纪上》",
+        "locator": "开元四年",
+        "quote": "尚書、廣平郡公宋璟為吏部尚書兼黃門監"
+      }
+    ],
+    "forwardLabel": "开元初年宰相",
+    "reverseLabel": "任命宋璟的唐玄宗",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-longji",
+    "b": "zhang-jiuling",
+    "reviewedAt": "2026-12-28",
+    "claim": "玄宗任张九龄为中书侍郎、同中书门下平章事；张九龄在用人等问题多次进谏。",
+    "reason": "张九龄本传有任相与争论。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷99",
+        "title": "《旧唐书》卷99《张九龄传》",
+        "locator": "开元二十一年十二月",
+        "quote": "起復拜中書侍郎、同中書門下平章事"
+      }
+    ],
+    "forwardLabel": "开元朝宰相、曾进谏",
+    "reverseLabel": "任用张九龄的唐玄宗",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-longji",
+    "b": "li-linfu",
+    "reviewedAt": "2026-12-28",
+    "claim": "李林甫受玄宗重用，开元二十三年任相，随后接替张九龄为中书令。",
+    "reason": "李林甫传及玄宗本纪明确授官与替代。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷106",
+        "title": "《旧唐书》卷106《李林甫传》",
+        "locator": "开元二十三年",
+        "quote": "林甫為禮部尚書、同中書門下三品"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷8",
+        "title": "《旧唐书》卷8《玄宗纪上》",
+        "locator": "开元二十四年十一月",
+        "quote": "兵部尚書李林甫兼中書令"
+      }
+    ],
+    "forwardLabel": "长期任相的重臣",
+    "reverseLabel": "任用李林甫的唐玄宗",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-longji",
+    "b": "yuwen-rong",
+    "reviewedAt": "2026-12-28",
+    "claim": "宇文融获唐玄宗委任开展括户及田籍相关事务。",
+    "reason": "本传保存玄宗诏语，可直接核实君臣政策安排。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷105",
+        "title": "《旧唐书》卷105《宇文融传》",
+        "locator": "括户任使",
+        "quote": "乃授其田戶紀綱，兼委之郡縣厘革"
+      }
+    ],
+    "forwardLabel": "受命括户的官员",
+    "reverseLabel": "委任宇文融的皇帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "zhang-jiuling",
+    "b": "li-linfu",
+    "reviewedAt": "2026-12-28",
+    "claim": "张九龄与李林甫在牛仙客任用等问题上意见相反，张九龄后来罢知政事。",
+    "reason": "张九龄传明确争议、玄宗纪记相位变动。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷99",
+        "title": "《旧唐书》卷99《张九龄传》",
+        "locator": "牛仙客任用",
+        "quote": "乃引牛仙客知政事，九齡屢言不可"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷8",
+        "title": "《旧唐书》卷8《玄宗纪上》",
+        "locator": "开元二十四年十一月",
+        "quote": "中書令張九齡為尚書右丞相，並罷知政事"
+      }
+    ],
+    "forwardLabel": "用人及政务意见相左的李林甫",
+    "reverseLabel": "用人及政务意见相左的张九龄",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-linfu",
+    "b": "niu-xianke",
+    "reviewedAt": "2026-12-28",
+    "claim": "李林甫支持牛仙客参政，张九龄曾反对；两人后来同为宰相。",
+    "reason": "张九龄传明确举荐方向，玄宗纪记录任命。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷99",
+        "title": "《旧唐书》卷99《张九龄传》",
+        "locator": "牛仙客任用",
+        "quote": "乃引牛仙客知政事"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷8",
+        "title": "《旧唐书》卷8《玄宗纪上》",
+        "locator": "开元二十四年十一月",
+        "quote": "殿中監牛仙客兵部尚書、同中書門下三品"
+      }
+    ],
+    "forwardLabel": "受支持并同朝任相的牛仙客",
+    "reverseLabel": "支持其参政的李林甫",
+    "category": "政治交往",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-bai",
+    "b": "du-fu",
+    "reviewedAt": "2026-12-28",
+    "claim": "李白与杜甫曾共同游历、送别和诗歌往来；李白有《鲁郡东石门送杜二甫》，杜甫亦多次作诗忆李白。",
+    "reason": "李白本人诗作及杜甫追忆可印证直接交往；本次证据没有明确最初相识地点，标签不强写洛阳。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/全唐詩/卷176",
+        "title": "《全唐诗》卷176李白《鲁郡东石门送杜二甫》",
+        "locator": "送别诗题",
+        "quote": "魯郡東石門送杜二甫"
+      },
+      {
+        "url": "https://ctext.org/text.pl?if=en&node=148738",
+        "title": "《全唐诗》卷222杜甫《遣怀》",
+        "locator": "追忆梁宋游",
+        "quote": "憶與高李輩，論交入酒壚"
+      }
+    ],
+    "forwardLabel": "曾同游、互赠诗作的诗友",
+    "reverseLabel": "曾同游、互赠诗作的诗友",
+    "category": "其他史事关联",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-bai",
+    "b": "gao-shi",
+    "reviewedAt": "2026-12-28",
+    "claim": "杜甫晚年诗作追忆与高适、李白等人在梁宋一带的交游，支持李白与高适有共同游历经历。",
+    "reason": "当事第三人的两首诗记高李同游；“高李”通常释为高适、李白，避免将诗意当作每个具体日期的证明。",
+    "sources": [
+      {
+        "url": "https://ctext.org/quantangshi/222",
+        "title": "《全唐诗》卷222杜甫《昔游》《遣怀》",
+        "locator": "昔游",
+        "quote": "昔者與高李，晚登單父臺"
+      },
+      {
+        "url": "https://ctext.org/text.pl?if=en&node=148738",
+        "title": "《全唐诗》卷222杜甫《遣怀》",
+        "locator": "梁宋交游",
+        "quote": "憶與高李輩，論交入酒壚"
+      }
+    ],
+    "forwardLabel": "梁宋同游的诗友",
+    "reverseLabel": "梁宋同游的诗友",
+    "category": "其他史事关联",
+    "disposition": "verified"
+  }
+]

@@ -1,0 +1,7738 @@
+[
+  {
+    "eventId": "event-ae-canton-trade",
+    "links": [
+      {
+        "eventId": "event-me-song-shibo",
+        "relation": "context",
+        "note": "宋代市舶司与清代广州海关通商政策相隔数百年，均涉及通商管理但规则不同，不应把宋代市舶制度视为清代一口通商。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-canton-trade",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-me-song-shibo",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-embassy",
+        "relation": "context",
+        "note": "1757年广州一口通商政策是后来马戛尔尼来华期间的外贸制度背景；接见发生于1793年热河。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-canton-trade",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-embassy",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-baiden",
+    "links": [
+      {
+        "eventId": "event-zhaojun-heqin",
+        "relation": "context",
+        "note": "高祖白登事件后采用和亲，西汉末呼韩邪单于主动结亲是后来的另一段汉匈关系。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-baiden",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-zhaojun-heqin",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-wen-jing",
+        "relation": "context",
+        "note": "文帝延续和亲但边境仍有冲突，印证和亲不是永久终止双方政治矛盾。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-baiden",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-wen-jing",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-capital",
+    "links": [
+      {
+        "eventId": "event-han-founded",
+        "relation": "background",
+        "note": "刘邦称帝后处理新朝都城选择，史书记刘敬与张良支持入都关中。",
+        "claimRefs": [
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-5"
+          },
+          {
+            "eventId": "event-ae-han-capital",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-entry",
+        "relation": "context",
+        "note": "秦亡时刘邦先入关、萧何接收秦律令图书；汉都迁关中是之后不同阶段的政治中心安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-entry",
+            "claimId": "qh-5"
+          },
+          {
+            "eventId": "event-ae-han-capital",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-capital",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-dutian",
+    "links": [
+      {
+        "eventId": "event-eastern-han",
+        "relation": "background",
+        "note": "东汉重新统一后开始恢复行政，度田诏明确要求检核垦田和户口，是这一治理阶段的具体措施。",
+        "claimRefs": [
+          {
+            "eventId": "event-eastern-han",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-ae-han-dutian",
+            "claimId": "qh-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-northern-wei-land",
+        "relation": "context",
+        "note": "光武度田以核查土地户籍为重点，北魏均田另规定授受土地额度；二者不能同作平均分地政策。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-dutian",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-northern-wei-land",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-history",
+    "links": [
+      {
+        "eventId": "event-paper",
+        "relation": "context",
+        "note": "《汉书》编纂与蔡伦改进书写材料说明东汉知识发展既有史学组织也有材料技术；不可倒推蔡伦改进是班固编书的前提。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-history",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-ae-han-history",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-paper",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-han-zhangheng",
+        "relation": "context",
+        "note": "班固获召入校书机构和张衡仪器记载，反映东汉不同领域的知识活动。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-history",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-zhangheng",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-kings",
+    "links": [
+      {
+        "eventId": "event-han-founded",
+        "relation": "background",
+        "note": "汉帝国初建时分封韩信、彭越等诸侯，后续异姓王地位调整、宗室王国再设是对此前结构的变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-kings",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-ae-han-kings",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-seven-states",
+        "relation": "context",
+        "note": "早期诸侯封授经历变化，后来的七国之乱发生在另一阶段的宗室王国问题之中；可比较不同对象的中央地方关系。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-kings",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-seven-states",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-punishment",
+    "links": [
+      {
+        "eventId": "event-wen-jing",
+        "relation": "context",
+        "note": "文景治理总体包含司法调整；文帝十三年缇萦上书后的除肉刑诏是其中一个可独立核实的制度节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-wen-jing",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-punishment",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-ae-han-punishment",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-qin-law",
+        "relation": "context",
+        "note": "秦简展示此前法律条目，汉文帝改变部分刑罚；对照法律的长期继承和调整，不将两者视为制度断裂。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-qin-law",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-punishment",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-taixue",
+    "links": [
+      {
+        "eventId": "event-ae-han-shiqu",
+        "relation": "context",
+        "note": "博士弟子是进入官方经典教育和仕宦的渠道；石渠阁议经是较晚的经学讨论，不是同一种教育制度。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-taixue",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-ae-han-taixue",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-shiqu",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-wudi",
+        "relation": "context",
+        "note": "太学相关制度与武帝时期国家人才组织相连，可与其对财政和诸侯制度等政策并读。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-taixue",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-wudi",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-wudi",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-wugu",
+    "links": [
+      {
+        "eventId": "event-han-huo-regency",
+        "relation": "context",
+        "note": "太子刘据事件及昭宣时期废立，都是西汉皇位承续的不同危机；不能把具体废立动机直接归于同一案件。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-wugu",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-han-huo-regency",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-wudi",
+        "relation": "context",
+        "note": "武帝长期统治还包含制度和边疆政策；晚年太子事件展示其末期另一个政治问题。",
+        "claimRefs": [
+          {
+            "eventId": "event-wudi",
+            "claimId": "qh-4"
+          },
+          {
+            "eventId": "event-ae-han-wugu",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-xiongnu-split",
+    "links": [
+      {
+        "eventId": "event-zhaojun-heqin",
+        "relation": "context",
+        "note": "西汉呼韩邪与48年南匈奴比承袭的呼韩邪号并非同一人，可跨时期比较两次与汉朝的政治交往。",
+        "claimRefs": [
+          {
+            "eventId": "event-zhaojun-heqin",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-ae-han-xiongnu-split",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-ae-han-xiongnu-split",
+            "claimId": "qh-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ban-chao",
+        "relation": "context",
+        "note": "东汉南匈奴关系重组和西域都护恢复分别是北方、绿洲地区的边疆治理节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-xiongnu-split",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ban-chao",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-zhangheng",
+    "links": [
+      {
+        "eventId": "event-paper",
+        "relation": "context",
+        "note": "蔡伦改进书写材料、张衡制作仪器是东汉技术史的不同方向；后者依赖传世张衡传，不代表现存实物已证其结构。",
+        "claimRefs": [
+          {
+            "eventId": "event-paper",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-zhangheng",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-han-history",
+        "relation": "context",
+        "note": "史家编纂与自然观测都保留知识记录，但班固、张衡的活动性质不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-history",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-zhangheng",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-qin-books",
+    "links": [
+      {
+        "eventId": "event-ae-qin-counties",
+        "relation": "context",
+        "note": "淳于越主张分封、李斯反对，是秦统一后政治制度和典籍管理讨论的共同背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-qin-books",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-ae-qin-counties",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qin-unification",
+        "relation": "background",
+        "note": "先有统一帝国及其制度安排，后出现对部分私学典籍的限制；两者属不同政策阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-unification",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-ae-qin-books",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-qin-counties",
+    "links": [
+      {
+        "eventId": "event-qin-unification",
+        "relation": "background",
+        "note": "秦并六国后需要决定新征服区域的行政组织，始皇称帝与郡县制由此成为统一后的治理议题。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-unification",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-ae-qin-counties",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-han-founded",
+        "relation": "context",
+        "note": "汉初保留郡县却重新分封诸侯王，理解郡县与郡国并行的不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-qin-counties",
+            "claimId": "qh-5"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-qin-law",
+    "links": [
+      {
+        "eventId": "event-ae-qin-standards",
+        "relation": "context",
+        "note": "秦简法律条目和官府计量规定相互补充，展示统一时期基层文书、仓储和标准化如何联系。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-qin-law",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-qin-standards",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-han-founded",
+        "relation": "context",
+        "note": "萧何接收秦律令图书，说明秦代行政材料与汉初制度继承可对读；不等于汉照搬全部秦律。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-qin-law",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-qin-standards",
+    "links": [
+      {
+        "eventId": "event-qin-unification",
+        "relation": "background",
+        "note": "始皇本纪将法度、计量和文字规则的统一置于并六国后的制度安排中。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-unification",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-ae-qin-standards",
+            "claimId": "qh-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-qin-law",
+        "relation": "context",
+        "note": "秦简《工律》《内史杂》有关计量管理，睡虎地法律材料可帮助比较统一政策与基层实际行政。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-qin-standards",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-qin-law",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-renxu-school",
+    "links": [
+      {
+        "eventId": "event-qing-new-policy",
+        "relation": "sequence",
+        "note": "1905年科举停废与1922年壬戌学制分别属于清末和民国教育改革阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-qing-new-policy",
+            "claimId": "root-3"
+          },
+          {
+            "eventId": "event-ae-renxu-school",
+            "claimId": "root-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-vocational",
+        "relation": "context",
+        "note": "职业教育社关注教育与现实劳动、谋生和社会生产；壬戌学制则关注学校结构与地方弹性。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-renxu-school",
+            "claimId": "root-3"
+          },
+          {
+            "eventId": "event-ae-vocational",
+            "claimId": "root-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-renxuan",
+    "links": [
+      {
+        "eventId": "event-ming-capital",
+        "relation": "background",
+        "note": "洪熙宣德继承永乐时期北京政治中心和行政机构的安排；宣德又调整官员与巡抚，不能把两朝政策完全视为复制。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-renxuan",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-ming-capital",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-tumu",
+        "relation": "sequence",
+        "note": "宣德朝结束后英宗继位，至1449年土木堡危机后郕王又即位、英宗被尊太上皇，理解后续皇位与军政变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-renxuan",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-tumu",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-shang-oracle",
+    "links": [
+      {
+        "eventId": "event-ae-shang-fuhao",
+        "relation": "context",
+        "note": "从甲骨王室记录转到妇好墓出土物及身份材料，可比较不同类型考古实证。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-shang-oracle",
+            "claimId": "type"
+          },
+          {
+            "eventId": "event-ae-shang-fuhao",
+            "claimId": "objects"
+          }
+        ]
+      },
+      {
+        "eventId": "event-pan-geng",
+        "relation": "context",
+        "note": "殷墟都城属性是迁殷叙事的重要研究参照，但甲骨本身不证明迁都过程。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-shang-oracle",
+            "claimId": "type"
+          },
+          {
+            "eventId": "event-pan-geng",
+            "claimId": "site"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-shang-wuding",
+    "links": [
+      {
+        "eventId": "event-ae-shang-fuhao",
+        "relation": "context",
+        "note": "妇好墓葬和甲骨提供武丁时代王室成员的具体资料，与傅说故事证据性质不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-shang-wuding",
+            "claimId": "oracle-culture"
+          },
+          {
+            "eventId": "event-ae-shang-fuhao",
+            "claimId": "identity"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-shang-oracle",
+        "relation": "context",
+        "note": "甲骨记录晚商祭祀、农业等事务，为读武丁时期政治与社会提供另一类证据。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-shang-wuding",
+            "claimId": "oracle-culture"
+          },
+          {
+            "eventId": "event-ae-shang-oracle",
+            "claimId": "type"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-un-charter",
+    "links": [
+      {
+        "eventId": "event-victory",
+        "relation": "context",
+        "note": "《联合国宪章》于日本正式投降前签署、战后生效，世界反法西斯战争终结与战后国际制度建设相衔接。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-un-charter",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-victory",
+            "claimId": "root-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-prc-founding",
+        "relation": "sequence",
+        "note": "1945年中国代表签署宪章与1949年中华人民共和国成立是不同历史节点；勿与1971年代表权变更混淆。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-un-charter",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-prc-founding",
+            "claimId": "root-4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-daoguang-silver",
+    "links": [
+      {
+        "eventId": "event-audit-qing-jiaqing",
+        "relation": "background",
+        "note": "嘉庆初军需开支和监管个案是清代后期财政问题的一段前史；道光时期又围绕白银外流及禁烟政策出现新的争论。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-daoguang-silver",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-audit-qing-jiaqing",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-canton-trade",
+        "relation": "context",
+        "note": "1757年广州通商政策与1838年林则徐赴粤禁烟是不同的贸易和管制问题，不能把一口通商等同禁烟。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-daoguang-silver",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-ae-canton-trade",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-erlitou",
+    "links": [
+      {
+        "eventId": "event-xia-lineage",
+        "relation": "context",
+        "note": "二里头与夏王统在时代上可能相关，考古学文化不能自动等同于文献王朝。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-erlitou",
+            "claimId": "era"
+          },
+          {
+            "eventId": "event-xia-lineage",
+            "claimId": "erlitou"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-sanxingdui",
+        "relation": "context",
+        "note": "两地青铜文明可比较不同区域的发展，并无直接王统继承结论。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-erlitou",
+            "claimId": "grid"
+          },
+          {
+            "eventId": "event-audit-sanxingdui",
+            "claimId": "phases"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-gold-yuan",
+    "links": [
+      {
+        "eventId": "event-republic-fabi",
+        "relation": "sequence",
+        "note": "金圆券替换法币，说明战后货币制度变化；1935年改革非1948年通胀的唯一原因。",
+        "claimRefs": [
+          {
+            "eventId": "event-republic-fabi",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-audit-gold-yuan",
+            "claimId": "root-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-civil-war",
+        "relation": "background",
+        "note": "战后财政开支与内战压力加剧货币贬值，金圆券制度的实际结果须与政策目标分开。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-gold-yuan",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-audit-gold-yuan",
+            "claimId": "root-3"
+          },
+          {
+            "eventId": "event-republic-fabi",
+            "claimId": "root-4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-jinggangshan",
+    "links": [
+      {
+        "eventId": "event-audit-nanchang-august",
+        "relation": "background",
+        "note": "南昌起义、八七会议与秋收起义构成前一阶段背景；井冈山创建属于不同的组织实践。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-nanchang-august",
+            "claimId": "root-3"
+          },
+          {
+            "eventId": "event-audit-nanchang-august",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-audit-jinggangshan",
+            "claimId": "root-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-long-march",
+        "relation": "consequence",
+        "note": "根据地建设延伸至赣南闽西，之后反围剿失利使中央红军主力进行战略转移。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-jinggangshan",
+            "claimId": "root-4"
+          },
+          {
+            "eventId": "event-audit-jinggangshan",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-audit-long-march",
+            "claimId": "root-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-liangzhu",
+    "links": [
+      {
+        "eventId": "event-audit-taosi-shimao",
+        "relation": "context",
+        "note": "比较长江下游良渚与黄河流域陶寺、石峁的都邑组织，各自有独立考古证据。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-liangzhu",
+            "claimId": "multiple"
+          },
+          {
+            "eventId": "event-audit-taosi-shimao",
+            "claimId": "district"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-erlitou",
+        "relation": "context",
+        "note": "良渚水利与二里头道路、宫城属于不同地区与阶段的早期文明物证。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-liangzhu",
+            "claimId": "complex"
+          },
+          {
+            "eventId": "event-audit-erlitou",
+            "claimId": "grid"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-long-march",
+    "links": [
+      {
+        "eventId": "event-audit-jinggangshan",
+        "relation": "cause",
+        "note": "根据地发展及其后反围剿压力，导致中央红军主力1934年开始战略转移；各支部队出发时间不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-jinggangshan",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-audit-long-march",
+            "claimId": "root-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-xian-incident",
+        "relation": "sequence",
+        "note": "红军主力会师与西安事变先后发生，1936—1937期间国内政治和抗日联合形势逐步改变。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-long-march",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-audit-long-march",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-xian-incident",
+            "claimId": "root-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-nanchang-august",
+    "links": [
+      {
+        "eventId": "event-northern-campaign",
+        "relation": "cause",
+        "note": "1927年国共合作破裂后，中共转向武装起义和土地革命方针。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-nanchang-august",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-audit-nanchang-august",
+            "claimId": "root-3"
+          },
+          {
+            "eventId": "event-northern-campaign",
+            "claimId": "root-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-jinggangshan",
+        "relation": "consequence",
+        "note": "八七会议后秋收起义及井冈山根据地发展，体现革命方式进一步转向。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-nanchang-august",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-audit-jinggangshan",
+            "claimId": "root-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-qing-jiaqing",
+    "links": [
+      {
+        "eventId": "event-qing-reform",
+        "relation": "context",
+        "note": "较早的耗羡归公和养廉银调整，与嘉庆白莲教战争军需开支及侵扣军饷案可以对读，区分财税制度目标和官员实际执行。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-qing-jiaqing",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-qing-reform",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-daoguang-silver",
+        "relation": "sequence",
+        "note": "嘉庆初年军事财政压力与后来道光时期银钱、禁烟争论分别发生于相邻统治时期，不能概括为直接单一因果。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-qing-jiaqing",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-audit-daoguang-silver",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-sanxingdui",
+    "links": [
+      {
+        "eventId": "event-ae-shang-oracle",
+        "relation": "context",
+        "note": "古蜀祭祀坑遗物和晚商甲骨是同一大历史阶段不同区域的研究材料，不能视作同一政权。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-sanxingdui",
+            "claimId": "phases"
+          },
+          {
+            "eventId": "event-ae-shang-oracle",
+            "claimId": "type"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-erlitou",
+        "relation": "context",
+        "note": "青铜文明的区域差别可通过二里头都邑与古蜀遗址的不同物证逐项理解。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-sanxingdui",
+            "claimId": "objects"
+          },
+          {
+            "eventId": "event-audit-erlitou",
+            "claimId": "grid"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-song-south-economy",
+    "links": [
+      {
+        "eventId": "event-me-song-shibo",
+        "relation": "context",
+        "note": "经济重心南移使漕运对于北宋政治中心运转重要；广州、杭州、明州的市舶机构显示另一条海贸和财政联系。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-song-south-economy",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-me-song-shibo",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-tonghui",
+        "relation": "context",
+        "note": "宋代南方经济与北方政治中心分离的物流问题延续至元；通州到大都原有陆运成本，后以通惠河改善。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-song-south-economy",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-tonghui",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-taosi-shimao",
+    "links": [
+      {
+        "eventId": "event-audit-liangzhu",
+        "relation": "context",
+        "note": "将黄河流域城址和长江下游水利遗存并列，观察文明发展多样性。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-taosi-shimao",
+            "claimId": "walls"
+          },
+          {
+            "eventId": "event-audit-liangzhu",
+            "claimId": "multiple"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-erlitou",
+        "relation": "context",
+        "note": "陶寺、石峁的城址分区与二里头网格布局可以比较，但不能据此推出直接王朝传承。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-taosi-shimao",
+            "claimId": "district"
+          },
+          {
+            "eventId": "event-audit-erlitou",
+            "claimId": "grid"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-tusi",
+    "links": [
+      {
+        "eventId": "event-tonghui",
+        "relation": "context",
+        "note": "土司作为地方世袭治理方式与元朝运粮河等跨区域治理工程不同；二者帮助区分元明清行政体系中的地域差异和国家基础设施。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-tusi",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-tonghui",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qing-reform",
+        "relation": "context",
+        "note": "唐崖土司在雍正十三年改土归流，与雍正时期耗羡归公属于不同治理制度；可并读地方行政和财税整顿。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-tusi",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-qing-reform",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ccp-founded",
+    "links": [
+      {
+        "eventId": "event-may-fourth",
+        "relation": "background",
+        "note": "五四后马克思主义传播、研究组织增长，随后各地共产党早期组织逐步建立。",
+        "claimRefs": [
+          {
+            "eventId": "event-ccp-founded",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-ccp-founded",
+            "claimId": "root-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-first-cooperation",
+        "relation": "consequence",
+        "note": "中共三大决定党员以个人身份加入国民党，1924年国民党一大标志首次国共合作形成。",
+        "claimRefs": [
+          {
+            "eventId": "event-ccp-founded",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-first-cooperation",
+            "claimId": "root-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-changping",
+    "links": [
+      {
+        "eventId": "event-story-pingyuan",
+        "relation": "sequence",
+        "note": "赵国长平战败之后秦围邯郸，赵胜赴楚求援是后续外交行动。",
+        "claimRefs": [
+          {
+            "eventId": "event-changping",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-story-pingyuan",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-story-xinling",
+        "relation": "sequence",
+        "note": "长平战败后赵仍保留国都，魏信陵君与楚援军参与后来的邯郸解围。",
+        "claimRefs": [
+          {
+            "eventId": "event-changping",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-story-xinling",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-chanyuan",
+    "links": [
+      {
+        "eventId": "event-later-jin-liao",
+        "relation": "background",
+        "note": "后晋时期石敬瑭借契丹兵力取得支持，形成宋辽对峙的前代背景；澶渊谈判中辽重新提出关南领土要求。",
+        "claimRefs": [
+          {
+            "eventId": "event-chanyuan",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-later-jin-liao",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-shaoxing",
+        "relation": "context",
+        "note": "澶渊之盟与绍兴和议分别涉及宋辽、宋金，银绢交付数量及边界名分各异，不应混称一种制度。",
+        "claimRefs": [
+          {
+            "eventId": "event-chanyuan",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-shaoxing",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-chen-she",
+    "links": [
+      {
+        "eventId": "event-qin-death",
+        "relation": "background",
+        "note": "陈胜吴广起事发生于二世统治时期，秦廷法令及征役仍严；具体误期处罚适用范围存在争议。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-death",
+            "claimId": "qh-4"
+          },
+          {
+            "eventId": "event-qin-death",
+            "claimId": "qh-5"
+          },
+          {
+            "eventId": "event-chen-she",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-xiangliang",
+        "relation": "sequence",
+        "note": "陈涉起事后，项梁项羽在会稽组织反秦力量，这是史书明载的响应与发展。",
+        "claimRefs": [
+          {
+            "eventId": "event-xiangliang",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-chen-she",
+            "claimId": "qh-5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-chongqing-talks",
+    "links": [
+      {
+        "eventId": "event-victory",
+        "relation": "background",
+        "note": "日本投降后的接收与政治安排为重庆谈判提供背景，而不是抗战胜利当日就完成政治统一。",
+        "claimRefs": [
+          {
+            "eventId": "event-victory",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-chongqing-talks",
+            "claimId": "root-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-civil-war",
+        "relation": "sequence",
+        "note": "双十协定、政协会议及1946年战争扩大先后发生；未解决的分歧需与实际战争进程分开学习。",
+        "claimRefs": [
+          {
+            "eventId": "event-chongqing-talks",
+            "claimId": "root-3"
+          },
+          {
+            "eventId": "event-chongqing-talks",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-civil-war",
+            "claimId": "root-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-chu-partition",
+    "links": [
+      {
+        "eventId": "event-entry",
+        "relation": "background",
+        "note": "刘邦先入关与关中王约在分封前已引发分歧；项羽实际将其改封巴蜀汉中。",
+        "claimRefs": [
+          {
+            "eventId": "event-entry",
+            "claimId": "qh-6"
+          },
+          {
+            "eventId": "event-chu-partition",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sanqin",
+        "relation": "context",
+        "note": "三秦本是此次分封设置的雍、塞、翟王；刘邦后来进兵关中面对的正是这三个政权。",
+        "claimRefs": [
+          {
+            "eventId": "event-chu-partition",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-sanqin",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-constitutional",
+    "links": [
+      {
+        "eventId": "event-qing-new-policy",
+        "relation": "background",
+        "note": "清末新政中的机构、教育与军政调整，与后续立宪考察和改革相衔接。",
+        "claimRefs": [
+          {
+            "eventId": "event-qing-new-policy",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-constitutional",
+            "claimId": "root-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-wuchang-xinhai",
+        "relation": "context",
+        "note": "武昌起义后清廷以十九信条调整君权与国会安排：这是起义冲击下的宪制应对，不等于立宪方案导致了起义。",
+        "claimRefs": [
+          {
+            "eventId": "event-constitutional",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-wuchang-xinhai",
+            "claimId": "root-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-dongzhuo-crisis",
+    "links": [
+      {
+        "eventId": "event-yellow-turban",
+        "relation": "background",
+        "note": "黄巾起义与此前大规模朝廷应对构成东汉后期政治危机的时间背景，董卓入京则直接涉及宫廷继承与军队归属。",
+        "claimRefs": [
+          {
+            "eventId": "event-yellow-turban",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-dongzhuo-crisis",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-emperor-xu",
+        "relation": "sequence",
+        "note": "董卓进入洛阳并控制朝廷之后，献帝后来在内乱中还洛阳并迁许；可沿朝廷所在与掌权者变化连续阅读。",
+        "claimRefs": [
+          {
+            "eventId": "event-dongzhuo-crisis",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-emperor-xu",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-emperor-xu",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-eastern-han",
+    "links": [
+      {
+        "eventId": "event-xin-dynasty",
+        "relation": "background",
+        "note": "王莽死后新朝政权终结；刘秀称帝及随后成都战事是其后政治秩序重建的不同阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-xin-dynasty",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-eastern-han",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-eastern-han",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-han-dutian",
+        "relation": "sequence",
+        "note": "东汉统一后继续整理户籍土地；建武十五年核查垦田和户口不是称帝当年的命令。",
+        "claimRefs": [
+          {
+            "eventId": "event-eastern-han",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-ae-han-dutian",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-eastern-jin",
+    "links": [
+      {
+        "eventId": "event-yongjia",
+        "relation": "background",
+        "note": "西晋在洛阳陷落后先建立长安朝廷，后来司马睿受群臣推举为晋王并在建康备百官，这是另一政治中心的重建。",
+        "claimRefs": [
+          {
+            "eventId": "event-yongjia",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-yongjia",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-eastern-jin",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-me-zu-ti",
+        "relation": "context",
+        "note": "司马睿在江南建立官署，其后任祖逖为豫州刺史参与北方地方治理；中央重建与对外活动可相互联系。",
+        "claimRefs": [
+          {
+            "eventId": "event-eastern-jin",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-zu-ti",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-eastward-move",
+    "links": [
+      {
+        "eventId": "event-western-end",
+        "relation": "background",
+        "note": "幽王之死及王室危机是平王东迁的背景，迁都发生在之后另一节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-eastward-move",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-western-end",
+            "claimId": "east"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-fengqin",
+        "relation": "consequence",
+        "note": "秦襄公护送平王后受封为诸侯，受封与取得实际土地控制权需区分。",
+        "claimRefs": [
+          {
+            "eventId": "event-eastward-move",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-fengqin",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-embassy",
+    "links": [
+      {
+        "eventId": "event-ae-canton-trade",
+        "relation": "background",
+        "note": "乾隆时期广州通商制度已经存在，马戛尔尼使团来华、1793年热河觐见发生在这一贸易政策背景下。",
+        "claimRefs": [
+          {
+            "eventId": "event-embassy",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-ae-canton-trade",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-daoguang-silver",
+        "relation": "sequence",
+        "note": "1793年使团觐见与1830年代禁烟政策争论相距数十年，可认识不同的清英交涉阶段，不将战争归因一次会见。",
+        "claimRefs": [
+          {
+            "eventId": "event-embassy",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-audit-daoguang-silver",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-emperor-xu",
+    "links": [
+      {
+        "eventId": "event-dongzhuo-crisis",
+        "relation": "background",
+        "note": "董卓曾接收中央军队并议废立，献帝后来返回残破洛阳；迁许体现朝廷政治中心再度变动。",
+        "claimRefs": [
+          {
+            "eventId": "event-dongzhuo-crisis",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-emperor-xu",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-emperor-xu",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-xu-tuntian",
+        "relation": "context",
+        "note": "朝廷迁许与许下组织屯田发生在建安初，前者重建政治机构，后者面对军粮生产和供给。",
+        "claimRefs": [
+          {
+            "eventId": "event-emperor-xu",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-emperor-xu",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-xu-tuntian",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-xu-tuntian",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-empress",
+    "links": [
+      {
+        "eventId": "event-gaozong",
+        "relation": "background",
+        "note": "高宗继位后开始永徽政治；655年废王立武时长孙无忌等反对，涉及同一批中枢人物。",
+        "claimRefs": [
+          {
+            "eventId": "event-empress",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-gaozong",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-two-saints",
+        "relation": "sequence",
+        "note": "655年册立武氏为皇后与674年天皇、天后并称是不同阶段，不能把立后等同直接称帝。",
+        "claimRefs": [
+          {
+            "eventId": "event-empress",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-two-saints",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-end-rebellion",
+    "links": [
+      {
+        "eventId": "event-capitals",
+        "relation": "background",
+        "note": "757年第一次收复长安之后燕军尚未消灭，此次762年再复洛阳是战争后期另一个节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-end-rebellion",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-capitals",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-hebei",
+        "relation": "consequence",
+        "note": "叛乱结束之际唐廷任命原燕军将领为成德、相卫、幽州、魏博等地方长官，是河朔地方军政格局形成的具体安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-end-rebellion",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-hebei",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-entry",
+    "links": [
+      {
+        "eventId": "event-xiangliang",
+        "relation": "background",
+        "note": "楚怀王派宋义项羽北援赵、刘邦西入关并设先入关中者为王之约，构成此次行动的直接政治约定。",
+        "claimRefs": [
+          {
+            "eventId": "event-xiangliang",
+            "claimId": "qh-5"
+          },
+          {
+            "eventId": "event-entry",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-hongmen",
+        "relation": "consequence",
+        "note": "刘邦先入关并控制关中后，原先王关中约定成为项刘冲突焦点，鸿门宴处置了这一政治矛盾。",
+        "claimRefs": [
+          {
+            "eventId": "event-entry",
+            "claimId": "qh-6"
+          },
+          {
+            "eventId": "event-hongmen",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-fei-river",
+    "links": [
+      {
+        "eventId": "event-former-qin-unified",
+        "relation": "background",
+        "note": "前秦此前由苻坚任用王猛进行地方治理和北方征燕，淝水则是其后对东晋的军事行动。",
+        "claimRefs": [
+          {
+            "eventId": "event-former-qin-unified",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-former-qin-unified",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-fei-river",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-north-unified",
+        "relation": "sequence",
+        "note": "淝水之战秦军败退；后来拓跋珪建政，数十年后北魏平北凉。这是北方政权更替的长期序列，并非一战直接统一北方。",
+        "claimRefs": [
+          {
+            "eventId": "event-fei-river",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-north-unified",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-north-unified",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-first-cooperation",
+    "links": [
+      {
+        "eventId": "event-ccp-founded",
+        "relation": "background",
+        "note": "从早期组织建设到中共三大合作决策，再到国民党一大，体现政治组织的发展过程。",
+        "claimRefs": [
+          {
+            "eventId": "event-ccp-founded",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-first-cooperation",
+            "claimId": "root-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-northern-campaign",
+        "relation": "consequence",
+        "note": "首次国共合作与广东革命力量提供北伐组织条件；合作后来发生分裂，不把整个过程视为稳定联盟。",
+        "claimRefs": [
+          {
+            "eventId": "event-first-cooperation",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-northern-campaign",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-northern-campaign",
+            "claimId": "root-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-former-qin-unified",
+    "links": [
+      {
+        "eventId": "event-sixteen-beginnings",
+        "relation": "context",
+        "note": "前秦之前北方和西南已发生多政权并立；苻坚任用王猛并征燕时，面对的是另一轮地区政治整合。",
+        "claimRefs": [
+          {
+            "eventId": "event-sixteen-beginnings",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-sixteen-beginnings",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-former-qin-unified",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-former-qin-unified",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-fei-river",
+        "relation": "sequence",
+        "note": "苻坚前秦的北方扩张在先，随后与东晋发生淝水之战；军事胜负与国家长期整合不等同。",
+        "claimRefs": [
+          {
+            "eventId": "event-former-qin-unified",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-fei-river",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-gaixia",
+    "links": [
+      {
+        "eventId": "event-honggou",
+        "relation": "background",
+        "note": "鸿沟议和并未使战争结束；固陵失利后的封地承诺使韩信、彭越随后会兵，与垓下诸侯合军相衔接。",
+        "claimRefs": [
+          {
+            "eventId": "event-honggou",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-honggou",
+            "claimId": "qh-4"
+          },
+          {
+            "eventId": "event-gaixia",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-han-founded",
+        "relation": "sequence",
+        "note": "垓下战争终局之后，诸侯推尊刘邦为帝；军事结束与帝国建立是前后两个节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-gaixia",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-gao-chang",
+    "links": [
+      {
+        "eventId": "event-turk",
+        "relation": "sequence",
+        "note": "630年东突厥汗国瓦解与640年高昌入唐是先后发生的北方、西域政治变化，而非一次战争。",
+        "claimRefs": [
+          {
+            "eventId": "event-gao-chang",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-turk",
+            "claimId": "ts-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-beiting",
+        "relation": "sequence",
+        "note": "高昌旧地建州、浮图城改庭州后，702年北庭都护府设立；由此理解西域管理机构的历时变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-gao-chang",
+            "claimId": "ts-3"
+          },
+          {
+            "eventId": "event-beiting",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-gaopingling",
+    "links": [
+      {
+        "eventId": "event-huainan-rebellions",
+        "relation": "sequence",
+        "note": "249年司马懿政变在先，随后王凌等淮南政治冲突接连出现；具体反对者动因不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-gaopingling",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-huainan-rebellions",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-huainan-rebellions",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-huainan-rebellions",
+            "claimId": "qh-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-cao-mao",
+        "relation": "sequence",
+        "note": "司马懿控制曹爽之前后的政变与曹髦后来被杀，显示曹魏最高权力关系在多年中相继变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-gaopingling",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-cao-mao",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-gaozong",
+    "links": [
+      {
+        "eventId": "event-prince-zhi",
+        "relation": "background",
+        "note": "承乾及魏王泰被黜后，太宗与长孙无忌等计议立晋王李治；649年太宗崩后李治即位。",
+        "claimRefs": [
+          {
+            "eventId": "event-gaozong",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-prince-zhi",
+            "claimId": "ts-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-tang-law",
+        "relation": "sequence",
+        "note": "李治在永徽初继位并继续法制修订，至653年完成律疏。",
+        "claimRefs": [
+          {
+            "eventId": "event-gaozong",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-tang-law",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-grand-canal",
+    "links": [
+      {
+        "eventId": "event-east-capital",
+        "relation": "context",
+        "note": "605年营建东京洛阳与同年通济渠开凿相联系：前者为行政中心，后者连接洛水、黄河、淮水及运输。",
+        "claimRefs": [
+          {
+            "eventId": "event-grand-canal",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-east-capital",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-tonghui",
+        "relation": "context",
+        "note": "隋运河与元通惠河均涉及跨区域运输；对照大都最后一段陆运改为水运的具体工程。",
+        "claimRefs": [
+          {
+            "eventId": "event-grand-canal",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-tonghui",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-han-fief",
+    "links": [
+      {
+        "eventId": "event-seven-states",
+        "relation": "background",
+        "note": "此前削地导致七国冲突；主父偃建言直接拿晁错削地作为风险实例，推恩采用不同手段削弱集中领地。",
+        "claimRefs": [
+          {
+            "eventId": "event-seven-states",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-han-fief",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-han-fief",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-han-kings",
+        "relation": "context",
+        "note": "从早期异姓王改封到后来允许王子继承部分封地，可比较中央在分封制度中采用的不同方式。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-kings",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-han-fief",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-han-founded",
+    "links": [
+      {
+        "eventId": "event-gaixia",
+        "relation": "background",
+        "note": "垓下战事中韩信、彭越等诸侯力量已参与合军，新朝成立时其封授安排成为治理的一部分。",
+        "claimRefs": [
+          {
+            "eventId": "event-gaixia",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-qin-counties",
+        "relation": "context",
+        "note": "汉初保留地方郡县并分封王国，既承接秦制度，也改变了秦郡县独立统辖的安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-qin-counties",
+            "claimId": "qh-5"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-han-huo-regency",
+    "links": [
+      {
+        "eventId": "event-ae-han-wugu",
+        "relation": "sequence",
+        "note": "武帝晚年太子案件之后，昭帝继位，昭帝无嗣去世后霍光等迎立、废黜昌邑王。两段储位问题不可合并成一事。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-wugu",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-han-huo-regency",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-han-salt-iron",
+        "relation": "context",
+        "note": "霍光辅政时期昭帝朝讨论民间疾苦、议盐铁并罢酒榷，区别政权继承与财政政策。",
+        "claimRefs": [
+          {
+            "eventId": "event-han-huo-regency",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-han-salt-iron",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-han-salt-iron",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-han-protectorate",
+    "links": [
+      {
+        "eventId": "event-western-envoy",
+        "relation": "background",
+        "note": "张骞早期出使曾联络西方政权、分派副使；后续郑吉兼护南北道标志西汉西域事务组织化的下一阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-western-envoy",
+            "claimId": "qh-5"
+          },
+          {
+            "eventId": "event-han-protectorate",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ban-chao",
+        "relation": "context",
+        "note": "西汉郑吉都护治乌垒，与东汉班超治龟兹它乾城的时间、治所和政治条件均不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-han-protectorate",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ban-chao",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-hanzhong",
+    "links": [
+      {
+        "eventId": "event-yizhou",
+        "relation": "background",
+        "note": "刘备此前取得益州，之后曹操平汉中，使益州与北部汉中出现新的政治关系；称汉中王是后续节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-yizhou",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-hanzhong",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-hanzhong",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-three-kingdoms-start",
+        "relation": "sequence",
+        "note": "刘备先为汉中王，后来魏蜀吴各自建立；王号与皇帝号并非同一时期或相同政治身份。",
+        "claimRefs": [
+          {
+            "eventId": "event-hanzhong",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-three-kingdoms-start",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-hebei",
+    "links": [
+      {
+        "eventId": "event-end-rebellion",
+        "relation": "background",
+        "note": "第二次收复洛阳后，唐廷接受原燕军将领归附并授官，由此理解河朔三镇的形成，而非将其一律视为独立国家。",
+        "claimRefs": [
+          {
+            "eventId": "event-hebei",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-end-rebellion",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-three-return",
+        "relation": "sequence",
+        "note": "763年前后的河北授官格局与821年幽州、成德军人再次推立地方长官形成跨时期对照。",
+        "claimRefs": [
+          {
+            "eventId": "event-hebei",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-three-return",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-houjing",
+    "links": [
+      {
+        "eventId": "event-southern-succession",
+        "relation": "background",
+        "note": "北方将领侯景参与的梁末危机发生在萧衍先前夺取南齐中央政治权力、建立梁政权之后，是南朝更替的后续阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-southern-succession",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-houjing",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-north-qi-zhou",
+        "relation": "context",
+        "note": "陈霸先于557年即帝位，同一阶段北周继承西魏政治组织；南北政权分别发生变化，不能混同为一朝更替。",
+        "claimRefs": [
+          {
+            "eventId": "event-houjing",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-north-qi-zhou",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-huang-capital",
+    "links": [
+      {
+        "eventId": "event-huang-rise",
+        "relation": "background",
+        "note": "王仙芝败亡后余部归黄巢，是黄巢军扩大并建立大齐政权之前的组织背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-huang-capital",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-huang-rise",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-rivals",
+        "relation": "context",
+        "note": "黄巢在长安建大齐的阶段与随后朱温、李克用在汴州冲突相邻，可理解唐末军事集团竞争。",
+        "claimRefs": [
+          {
+            "eventId": "event-huang-capital",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-rivals",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-huichang",
+    "links": [
+      {
+        "eventId": "event-xuanzong-late",
+        "relation": "sequence",
+        "note": "武宗会昌五年裁撤佛寺、次年武宗去世宣宗即位；应区分宗教政策和皇位及人事更替。",
+        "claimRefs": [
+          {
+            "eventId": "event-huichang",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-xuanzong-late",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-me-zhou-temples",
+        "relation": "context",
+        "note": "唐会昌裁寺与后周显德整顿寺院是两次不同的宗教治理：后者记录有敕额与无敕额寺院的区分。",
+        "claimRefs": [
+          {
+            "eventId": "event-huichang",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-me-zhou-temples",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-jiangdu",
+    "links": [
+      {
+        "eventId": "event-jinyang",
+        "relation": "background",
+        "note": "李渊入长安后已拥立杨侑；江都宇文化及兵变另拥杨浩，须认识各自的政治中心。",
+        "claimRefs": [
+          {
+            "eventId": "event-jiangdu",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-jinyang",
+            "claimId": "ts-4"
+          }
+        ]
+      },
+      {
+        "eventId": "event-tang-founding",
+        "relation": "sequence",
+        "note": "江都炀帝遇害与长安杨侑退位、唐建立是相继发生但地点与权力中心不同的事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-jiangdu",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-tang-founding",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-jin-founded",
+    "links": [
+      {
+        "eventId": "event-cao-mao",
+        "relation": "background",
+        "note": "曹髦遇害后群臣迎立曹奂，曹魏最后一帝的继承安排在司马炎受禅之前。",
+        "claimRefs": [
+          {
+            "eventId": "event-cao-mao",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-cao-mao",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-jin-founded",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-jin-unification",
+        "relation": "sequence",
+        "note": "晋受禅只是魏晋更替，孙吴仍在；之后晋取得孙皓归降才结束三方政治分立。",
+        "claimRefs": [
+          {
+            "eventId": "event-jin-founded",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-jin-unification",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-jin-unification",
+    "links": [
+      {
+        "eventId": "event-xiling",
+        "relation": "context",
+        "note": "西陵此前就是吴晋争夺的重要区域，后来的晋灭吴又取得西陵江陵；前后发生在不同阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-xiling",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-jin-unification",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-me-jin-land",
+        "relation": "sequence",
+        "note": "孙皓归降及晋接收吴图籍在前，西晋土地户调制度是统一后经济和行政治理的学习节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-jin-unification",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-jin-unification",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-me-jin-land",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-jingkang",
+    "links": [
+      {
+        "eventId": "event-jin-liao",
+        "relation": "background",
+        "note": "金朝兴起和辽末政治危机是靖康发生之前的北方局势背景；东京失守则属于后续宋金战争。",
+        "claimRefs": [
+          {
+            "eventId": "event-jingkang",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-jin-liao",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-southern-song",
+        "relation": "sequence",
+        "note": "北宋东京城陷后，1127年赵构在应天府即位改元建炎；由旧中央政权覆亡进入南宋重建。",
+        "claimRefs": [
+          {
+            "eventId": "event-jingkang",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-southern-song",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-jingnan",
+    "links": [
+      {
+        "eventId": "event-ming-founding",
+        "relation": "background",
+        "note": "朱元璋统一前经历地方战争并建立明朝，建文朝宗室争位后朱棣于北平起兵、攻取南京；两者属不同的政权形成及继承问题。",
+        "claimRefs": [
+          {
+            "eventId": "event-jingnan",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-ming-founding",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ming-capital",
+        "relation": "sequence",
+        "note": "1402年燕军入南京后，1403年朱棣改北平为北京并置行政机构；区分战争终结与新政治中心建设。",
+        "claimRefs": [
+          {
+            "eventId": "event-jingnan",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-ming-capital",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-jingzhou",
+    "links": [
+      {
+        "eventId": "event-xiangshui",
+        "relation": "context",
+        "note": "孙刘曾因荆州三郡议和重新分配地域；后来关羽败亡、孙权取得荆州，是两家关系在另一阶段的变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-xiangshui",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-jingzhou",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-yiling",
+        "relation": "context",
+        "note": "孙权取得荆州及关羽败亡在先，刘备后来率军东进；两个节点可连读，但不把所有战争动因仅简化为个人复仇。",
+        "claimRefs": [
+          {
+            "eventId": "event-jingzhou",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-yiling",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-jinwen",
+    "links": [
+      {
+        "eventId": "event-sp-songwei",
+        "relation": "background",
+        "note": "楚围宋、宋赴晋告急，是晋卷入城濮冲突的直接历史背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-jinwen",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-songwei",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-jiantu",
+        "relation": "sequence",
+        "note": "楚军在城濮败后，周王册命晋侯为侯伯是继后的政治确认节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-jinwen",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-jiantu",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-jinyang",
+    "links": [
+      {
+        "eventId": "event-jiangdu",
+        "relation": "context",
+        "note": "晋阳起兵后李渊在大兴拥立杨侑；江都方面的炀帝及其后杨浩是另一个政治中心，不能串成单线。",
+        "claimRefs": [
+          {
+            "eventId": "event-jinyang",
+            "claimId": "ts-4"
+          },
+          {
+            "eventId": "event-jiangdu",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-tang-founding",
+        "relation": "sequence",
+        "note": "617年大兴拥立隋恭帝与618年杨侑退位、李渊称帝相继发生。",
+        "claimRefs": [
+          {
+            "eventId": "event-jinyang",
+            "claimId": "ts-4"
+          },
+          {
+            "eventId": "event-tang-founding",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-kaiyuan",
+    "links": [
+      {
+        "eventId": "event-xiantian",
+        "relation": "background",
+        "note": "713年先天政变改变玄宗朝中枢权力，开元初姚崇等参与治理整顿；不把繁荣完全归因一次政变。",
+        "claimRefs": [
+          {
+            "eventId": "event-kaiyuan",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-xiantian",
+            "claimId": "ts-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-households",
+        "relation": "context",
+        "note": "开元整顿还包括户籍与财政：宇文融针对新附客户实行一定期限的赋调优免，并出现虚报与扰民问题。",
+        "claimRefs": [
+          {
+            "eventId": "event-kaiyuan",
+            "claimId": "ts-3"
+          },
+          {
+            "eventId": "event-households",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-later-jin",
+    "links": [
+      {
+        "eventId": "event-qing-name",
+        "relation": "sequence",
+        "note": "1619年后金在萨尔浒获胜，后来皇太极继承汗位并于1636年建号大清；军事转折与政权改号要区分。",
+        "claimRefs": [
+          {
+            "eventId": "event-later-jin",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-qing-name",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qing-enters-beijing",
+        "relation": "sequence",
+        "note": "萨尔浒之战发生于明与后金对峙阶段；1644年李自成入京、清军入关是后来不同政治局势。",
+        "claimRefs": [
+          {
+            "eventId": "event-later-jin",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-qing-enters-beijing",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-lingwu",
+    "links": [
+      {
+        "eventId": "event-mawei",
+        "relation": "background",
+        "note": "马嵬军变后太子与玄宗分道，随后形成灵武即位及尊玄宗为上皇的战时皇位安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-lingwu",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-mawei",
+            "claimId": "ts-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-capitals",
+        "relation": "sequence",
+        "note": "肃宗在灵武即位后，757年广平王联军收回长安，但叛乱并未结束。",
+        "claimRefs": [
+          {
+            "eventId": "event-lingwu",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-capitals",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-liu-song",
+    "links": [
+      {
+        "eventId": "event-eastern-jin",
+        "relation": "background",
+        "note": "司马睿在建康重建晋廷，后来刘裕接受东晋帝位、改国号宋仍以建康为政治中心。",
+        "claimRefs": [
+          {
+            "eventId": "event-eastern-jin",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-liu-song",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-north-unified",
+        "relation": "context",
+        "note": "刘宋于420年建立，北魏直到439年才平北凉；南北政权的时间线在这一阶段并行。",
+        "claimRefs": [
+          {
+            "eventId": "event-liu-song",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-north-unified",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-luoyang-move",
+    "links": [
+      {
+        "eventId": "event-northern-wei-land",
+        "relation": "background",
+        "note": "北魏均田在太和九年先作土地制度调整；迁都政策到太和十七年才确定。",
+        "claimRefs": [
+          {
+            "eventId": "event-northern-wei-land",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-luoyang-move",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-luoyang-move",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-me-north-threeheads",
+        "relation": "background",
+        "note": "太和十年李冲建议设三长是较早的基层治理政策，迁都洛阳则重新组织政治中心，二者不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-north-threeheads",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-luoyang-move",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-luoyang-move",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-may-fourth",
+    "links": [
+      {
+        "eventId": "event-new-culture",
+        "relation": "background",
+        "note": "五四之前已有新文化与白话文讨论；巴黎和会外交受挫才是当时抗议的直接触发因素。",
+        "claimRefs": [
+          {
+            "eventId": "event-new-culture",
+            "claimId": "root-4"
+          },
+          {
+            "eventId": "event-may-fourth",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-may-fourth",
+            "claimId": "root-5"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ccp-founded",
+        "relation": "consequence",
+        "note": "五四之后思想传播、研究团体和早期政治组织继续发展，成为中共建党的重要背景之一。",
+        "claimRefs": [
+          {
+            "eventId": "event-ccp-founded",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-may-fourth",
+            "claimId": "root-5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-jin-dading",
+    "links": [
+      {
+        "eventId": "event-caishi",
+        "relation": "context",
+        "note": "1161年采石战事与金世宗即位同时发生；一方经历长江防守，另一方改元大定并重新安排官员军政。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-jin-dading",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-caishi",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-shaoxing",
+        "relation": "context",
+        "note": "绍兴和议的财物交付及边界是金世宗即位前既有宋金关系；大定时期的治理需与该背景区别考察。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-jin-dading",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-shaoxing",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-jin-land",
+    "links": [
+      {
+        "eventId": "event-jin-unification",
+        "relation": "background",
+        "note": "晋接收吴地户口图籍及官吏安排后，户调、占田和课田等制度是观察统一后标准化治理的入口。",
+        "claimRefs": [
+          {
+            "eventId": "event-jin-unification",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-me-jin-land",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-jin-land",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-northern-wei-land",
+        "relation": "context",
+        "note": "西晋占田课田按身份设额度，北魏后来的均田规定露田授受及归田；不能将两个制度的土地额度互相套用。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-jin-land",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-me-jin-land",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-northern-wei-land",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-latershu",
+    "links": [
+      {
+        "eventId": "event-later-tang",
+        "relation": "background",
+        "note": "923年后唐称帝、灭梁建立新的中原政权；孟知祥后在西川军政力量基础上与后唐中央产生冲突。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-latershu",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-later-tang",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-song-unification",
+        "relation": "context",
+        "note": "后蜀的地方政治与宋朝统一进程相联系，但蜀地被并入不能仅由孟知祥早期与后唐冲突解释。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-latershu",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-song-unification",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-liao-administration",
+    "links": [
+      {
+        "eventId": "event-later-jin-liao",
+        "relation": "context",
+        "note": "辽政权与后唐、后晋的外交军政关系密切；辽史南北面职掌显示其内部治理不同于中原单一朝廷机构。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-liao-administration",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-later-jin-liao",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-chanyuan",
+        "relation": "context",
+        "note": "辽内部以多样制度治理不同人口，宋辽澶渊之盟则处理对外政治和财物关系，互为理解辽国的不同视角。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-liao-administration",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-chanyuan",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-nantang",
+    "links": [
+      {
+        "eventId": "event-later-zhou",
+        "relation": "context",
+        "note": "南唐代吴建立地方统治，中原后周在此后发展；两者并读可理解五代十国不是中原王朝单线更替。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-nantang",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-later-zhou",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-song-unification",
+        "relation": "context",
+        "note": "南唐自身建国与北宋消灭南方地方政权属于同一地区的不同历史阶段；宋统一还包括吴越纳土与北汉投降。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-nantang",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-song-unification",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-nine-ranks",
+    "links": [
+      {
+        "eventId": "event-three-kingdoms-start",
+        "relation": "context",
+        "note": "曹丕受汉禅建立魏政权，陈群在曹丕时期提出九品官人制度，分别讲政权建立与人才组织。",
+        "claimRefs": [
+          {
+            "eventId": "event-three-kingdoms-start",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-nine-ranks",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-me-jin-land",
+        "relation": "context",
+        "note": "魏代九品官人法属于选官制度，西晋按官品不同给予占田荫庇规定，二者可比较官品在不同制度中的意义。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-nine-ranks",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-jin-land",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-north-threeheads",
+    "links": [
+      {
+        "eventId": "event-northern-wei-land",
+        "relation": "background",
+        "note": "均田诏先规定人口与土地授受，三长制度随后设置基层组织以管理户口和赋役，连读两项制度有助理解其衔接。",
+        "claimRefs": [
+          {
+            "eventId": "event-northern-wei-land",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-north-threeheads",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-north-threeheads",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-luoyang-move",
+        "relation": "context",
+        "note": "均田、三长发生于北魏迁洛之前，后续都城及改姓属于不同政策阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-north-threeheads",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-luoyang-move",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-luoyang-move",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-shu-governance",
+    "links": [
+      {
+        "eventId": "event-baidi-reunion",
+        "relation": "background",
+        "note": "刘备在永安病重时召诸葛亮托以后事，后者辅佐刘禅处理政务。",
+        "claimRefs": [
+          {
+            "eventId": "event-baidi-reunion",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-shu-governance",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-northern-expeditions",
+        "relation": "context",
+        "note": "诸葛亮辅佐刘禅的执政活动与北伐同时属于蜀汉中期历史，应分开观察国内行政和对外军事。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-shu-governance",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-northern-expeditions",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-northern-expeditions",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-song-exam",
+    "links": [
+      {
+        "eventId": "event-qingli",
+        "relation": "context",
+        "note": "973年后殿试成为常制，庆历新政又提出精贡举、择长官等措施，显示宋代取士制度持续调整。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-song-exam",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-qingli",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-yuan-exam",
+        "relation": "context",
+        "note": "宋初殿试的制度化与元仁宗科举诏令可跨朝比较，关注皇帝复试与中央选拔方式的区别。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-song-exam",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-ae-yuan-exam",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-song-jiaozi",
+    "links": [
+      {
+        "eventId": "event-audit-song-south-economy",
+        "relation": "context",
+        "note": "经济重心与区域市场发展可与四川交子的官营化同读，但区域交易与全国统一纸币并非同一问题。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-song-jiaozi",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-audit-song-south-economy",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-me-song-shibo",
+        "relation": "context",
+        "note": "交子发行管理与市舶司贸易管理是两种不同经济制度，可并读了解宋代政府介入交易的方式。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-song-jiaozi",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-me-song-shibo",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-song-shibo",
+    "links": [
+      {
+        "eventId": "event-me-tenkingdom-trade",
+        "relation": "background",
+        "note": "唐末五代南方已有商贸传统，南汉刘氏家族祖先商贾南海；971年宋在广州置市舶司是国家贸易管理的后续节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-song-shibo",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-me-tenkingdom-trade",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-song-south-economy",
+        "relation": "context",
+        "note": "市舶司代表海贸管理，漕运代表国家运输与南方经济联系；二者不等同于宋代整体经济。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-song-shibo",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-audit-song-south-economy",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-wu-capital",
+    "links": [
+      {
+        "eventId": "event-sun-jiangdong",
+        "relation": "background",
+        "note": "孙策经营江东、孙权接掌在先，孙权后称帝、迁都建业；从地方军政向独立皇朝的变化需分阶段理解。",
+        "claimRefs": [
+          {
+            "eventId": "event-sun-jiangdong",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-me-wu-capital",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-wu-capital",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-three-kingdoms-start",
+        "relation": "context",
+        "note": "曹丕受禅、刘备称汉中王及孙权后称帝说明三政权政治名分变化并不在同一年完成。",
+        "claimRefs": [
+          {
+            "eventId": "event-three-kingdoms-start",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-three-kingdoms-start",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-me-wu-capital",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-wuyue",
+    "links": [
+      {
+        "eventId": "event-song-unification",
+        "relation": "context",
+        "note": "吴越纳土是宋统一南方过程中的一个地方政权交接节点；范旻到杭州接收图籍、财库，可区别于战场攻灭。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-wuyue",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-song-unification",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-me-tenkingdom-trade",
+        "relation": "context",
+        "note": "五代南方沿海政权既有地方行政又与商业互动；吴越政治沿革可与南汉地方统治家族商贸背景对照。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-wuyue",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-me-tenkingdom-trade",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-zhou-system",
+    "links": [
+      {
+        "eventId": "event-six-towns",
+        "relation": "background",
+        "note": "东魏与西魏分别形成后，宇文泰主导西魏朝政，并逐步改制；建六官是在此后形成的制度安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-six-towns",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-six-towns",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-me-zhou-system",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-zhou-system",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-north-qi-zhou",
+        "relation": "context",
+        "note": "西魏恭帝三年正式行周礼、建六官，随后北周建立；北周又在数十年后终结北齐政权。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-zhou-system",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-north-qi-zhou",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-north-qi-zhou",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ming-capital",
+    "links": [
+      {
+        "eventId": "event-jingnan",
+        "relation": "background",
+        "note": "靖难之役起自燕王在北平的政治军事基地并发生南京失守；此后成祖改北平为北京，进入新都制度建设。",
+        "claimRefs": [
+          {
+            "eventId": "event-ming-capital",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-jingnan",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-tonghui",
+        "relation": "context",
+        "note": "元大都通惠河与明代定北京为政治中心，都可联系首都与南方财赋交通的制度问题，但工程和政权不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ming-capital",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-tonghui",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ming-founding",
+    "links": [
+      {
+        "eventId": "event-red-turban-yuan",
+        "relation": "background",
+        "note": "1351年刘福通颍州起事及徐寿辉等区域力量扩张，是朱元璋崛起并与陈友谅争夺长江区域之前的元末政治背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-ming-founding",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-red-turban-yuan",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-hongwu-government",
+        "relation": "sequence",
+        "note": "鄱阳湖之战与明朝建立之后，洪武朝还须重建地方机构并调整中书省等中央制度。",
+        "claimRefs": [
+          {
+            "eventId": "event-ming-founding",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-hongwu-government",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-move-luoyang",
+    "links": [
+      {
+        "eventId": "event-court",
+        "relation": "background",
+        "note": "903年昭宗从凤翔返京、朱全忠和崔胤推动宦官处置；904年迁都洛阳，两事可联系观察皇帝所在与军权变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-move-luoyang",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-court",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-tang-end",
+        "relation": "sequence",
+        "note": "904年朱温推动迁洛与907年唐梁王朝更替是相继发生的唐末政治节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-move-luoyang",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-tang-end",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-nanzhao",
+    "links": [
+      {
+        "eventId": "event-tubo-capital",
+        "relation": "context",
+        "note": "763年吐蕃入长安体现西北、关中冲突；794年南诏与唐会盟体现西南外交。两件并读可区分唐蕃关系的不同地理方向。",
+        "claimRefs": [
+          {
+            "eventId": "event-nanzhao",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-tubo-capital",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-treaty",
+        "relation": "sequence",
+        "note": "794年点苍山唐与南诏会盟、821年吐蕃遣使请盟唐朝，分别属于西南与西部不同的外交安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-nanzhao",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-treaty",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-north-unified",
+    "links": [
+      {
+        "eventId": "event-fei-river",
+        "relation": "background",
+        "note": "前秦败于淝水后北方局势继续变化；拓跋珪建政、拓跋焘后平北凉须分开理解。",
+        "claimRefs": [
+          {
+            "eventId": "event-fei-river",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-north-unified",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-north-unified",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-liu-song",
+        "relation": "context",
+        "note": "439年北魏平北凉时，南方刘宋已由刘裕建立多年，不能将北方统一误解为全国统一。",
+        "claimRefs": [
+          {
+            "eventId": "event-north-unified",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-liu-song",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-northern-wei-land",
+    "links": [
+      {
+        "eventId": "event-me-north-threeheads",
+        "relation": "sequence",
+        "note": "太和九年制定授田制度，次年李冲提出三长组织；土地授受与人口、基层组织是前后相连的制度节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-northern-wei-land",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-north-threeheads",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-me-north-threeheads",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-me-jin-land",
+        "relation": "context",
+        "note": "西晋占田课田与北魏均田均处理土地、身份和国家治理，但占田额度不能与北魏实际授受规则等同。",
+        "claimRefs": [
+          {
+            "eventId": "event-me-jin-land",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-northern-wei-land",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-northern-wei-land",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-opium-war",
+    "links": [
+      {
+        "eventId": "event-second-opium",
+        "relation": "sequence",
+        "note": "两次战争之间相隔十余年；从首次通商条约到后来条约权益扩展，可比较清廷在两次战争中的外交处境。",
+        "claimRefs": [
+          {
+            "eventId": "event-opium-war",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-second-opium",
+            "claimId": "root-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-self-strengthening",
+        "relation": "context",
+        "note": "从开港与条约体系转向清末近代企业、军事工业的探索；两者并非单线因果。",
+        "claimRefs": [
+          {
+            "eventId": "event-opium-war",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-self-strengthening",
+            "claimId": "root-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-pan-geng",
+    "links": [
+      {
+        "eventId": "event-ae-shang-oracle",
+        "relation": "context",
+        "note": "迁殷的传世叙事与殷墟甲骨、都城考古相互参照；实物不能直接证实迁徙细节。",
+        "claimRefs": [
+          {
+            "eventId": "event-pan-geng",
+            "claimId": "site"
+          },
+          {
+            "eventId": "event-ae-shang-oracle",
+            "claimId": "type"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-shang-wuding",
+        "relation": "sequence",
+        "note": "盘庚迁殷叙事属于武丁王世之前，可沿商王统理解晚商社会。",
+        "claimRefs": [
+          {
+            "eventId": "event-pan-geng",
+            "claimId": "speech"
+          },
+          {
+            "eventId": "event-ae-shang-wuding",
+            "claimId": "fuyue"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-paper",
+    "links": [
+      {
+        "eventId": "event-ae-han-history",
+        "relation": "context",
+        "note": "班固继父编史与蔡伦改进造纸是东汉两类知识史节点：文本编纂和书写材料。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-history",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-paper",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-han-zhangheng",
+        "relation": "context",
+        "note": "造纸技术改进和张衡的仪器活动分别展示书写与自然观测的探索，避免把东汉史只读成政权事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-paper",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-zhangheng",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-partisan-ban",
+    "links": [
+      {
+        "eventId": "event-eastern-han-court",
+        "relation": "background",
+        "note": "东汉朝中外戚、宦官先后介入政务；桓帝清除梁氏后封宦官为侯，与随后士人遭结党指控构成相邻政治背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-eastern-han-court",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-partisan-ban",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-yellow-turban",
+        "relation": "context",
+        "note": "黄巾爆发后皇甫嵩建议解除党禁，灵帝采纳；这属于党锢政策的后续变化，不表明党锢单独造成起义。",
+        "claimRefs": [
+          {
+            "eventId": "event-partisan-ban",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-yellow-turban",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-prc-founding",
+    "links": [
+      {
+        "eventId": "event-civil-war",
+        "relation": "background",
+        "note": "1949年战事及各地政权变动与新政协筹备并行；新政府成立不是各地接管立即结束。",
+        "claimRefs": [
+          {
+            "eventId": "event-civil-war",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-civil-war",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-prc-founding",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-prc-founding",
+            "claimId": "root-5"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-un-charter",
+        "relation": "context",
+        "note": "1945年中国参加联合国创建与1949年国家政权变化应分开，代表权变更又是另一历史事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-un-charter",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-prc-founding",
+            "claimId": "root-4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-qihuan",
+    "links": [
+      {
+        "eventId": "event-sp-bei",
+        "relation": "sequence",
+        "note": "北杏会是齐桓公初期主持盟会的记录，鄄会则被左传描述为开始称霸。",
+        "claimRefs": [
+          {
+            "eventId": "event-qihuan",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-bei",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-kui",
+        "relation": "sequence",
+        "note": "齐桓公称霸经历多次盟会，葵丘赐胙是后来获王室礼仪承认的节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-qihuan",
+            "claimId": "claim-3"
+          },
+          {
+            "eventId": "event-sp-kui",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-qin-bashu",
+    "links": [
+      {
+        "eventId": "event-ws-dujiangyan",
+        "relation": "sequence",
+        "note": "秦取得蜀地在前，蜀守李冰水利治理在后，有助理解政权扩张与后续开发。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-bashu",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-dujiangyan",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-danyang",
+        "relation": "context",
+        "note": "秦取蜀与秦楚丹阳战争是两项扩张节点，涉及不同地区及政权。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-bashu",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-danyang",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-qin-unification",
+    "links": [
+      {
+        "eventId": "event-ae-qin-counties",
+        "relation": "context",
+        "note": "统一之后秦廷讨论分封与郡县，最终采纳李斯方案，并确定皇帝名号；由兼并王国进入统一帝国制度建设。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-unification",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-ae-qin-counties",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-qin-counties",
+            "claimId": "qh-4"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-qin-standards",
+        "relation": "context",
+        "note": "统一法度、衡石丈尺与书写规范是兼并完成后治理各地的制度安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-unification",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-ae-qin-standards",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-qing-enters-beijing",
+    "links": [
+      {
+        "eventId": "event-qing-name",
+        "relation": "background",
+        "note": "皇太极1636年定大清国号，1644年由后来的多尔衮率军入关；清建号与进入北京并非同一年。",
+        "claimRefs": [
+          {
+            "eventId": "event-qing-enters-beijing",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-qing-name",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-southern-ming",
+        "relation": "consequence",
+        "note": "北京失陷后消息传至南京，明朝在南方的官员和军事力量议推福王。南明建立直接承接北方中枢崩溃后的政治局势。",
+        "claimRefs": [
+          {
+            "eventId": "event-qing-enters-beijing",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-southern-ming",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-qing-name",
+    "links": [
+      {
+        "eventId": "event-later-jin",
+        "relation": "background",
+        "note": "努尔哈赤时期萨尔浒战事显示后金与明朝的对峙，皇太极在既有后金基础上另行确立大清国号。",
+        "claimRefs": [
+          {
+            "eventId": "event-qing-name",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-later-jin",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qing-enters-beijing",
+        "relation": "sequence",
+        "note": "1636年大清建号后，1644年发生明帝自尽、多尔衮率军入关等变动；两个建政与控制北京的节点不可混同。",
+        "claimRefs": [
+          {
+            "eventId": "event-qing-name",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-qing-enters-beijing",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-qingli",
+    "links": [
+      {
+        "eventId": "event-xixia",
+        "relation": "context",
+        "note": "庆历时期宋夏议和与范仲淹奏十条同属中期治理环境；军事外交压力与选官、农桑、武备改革须分别理解。",
+        "claimRefs": [
+          {
+            "eventId": "event-qingli",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-xixia",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-xining",
+        "relation": "sequence",
+        "note": "庆历奏十条先于熙宁变法；范仲淹强调吏治选任，王安石后来从财力与用人出发提出改革。",
+        "claimRefs": [
+          {
+            "eventId": "event-qingli",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-xining",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-railway-protection",
+    "links": [
+      {
+        "eventId": "event-constitutional",
+        "relation": "context",
+        "note": "四川咨议局等参与保路，反映原有新式议政组织与地方铁路权益交织。",
+        "claimRefs": [
+          {
+            "eventId": "event-railway-protection",
+            "claimId": "root-3"
+          },
+          {
+            "eventId": "event-constitutional",
+            "claimId": "root-4"
+          }
+        ]
+      },
+      {
+        "eventId": "event-wuchang-xinhai",
+        "relation": "consequence",
+        "note": "保路争议引发清廷调兵入川，湖北的军政环境随之变化，为武昌起义提供一个重要条件，而非唯一原因。",
+        "claimRefs": [
+          {
+            "eventId": "event-railway-protection",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-wuchang-xinhai",
+            "claimId": "root-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-red-cliffs",
+    "links": [
+      {
+        "eventId": "event-jingzhou-succession",
+        "relation": "background",
+        "note": "曹操南征时刘表死、刘琮降，刘备后与鲁肃会合并遣诸葛亮赴孙权，这些是孙刘合作的直接前置过程。",
+        "claimRefs": [
+          {
+            "eventId": "event-jingzhou-succession",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-red-cliffs",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-red-cliffs",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-yizhou",
+        "relation": "sequence",
+        "note": "刘备参与赤壁合作后，数年后应邀入益州并取得成都；三方势力的地区发展应分阶段阅读。",
+        "claimRefs": [
+          {
+            "eventId": "event-red-cliffs",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-yizhou",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-yizhou",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-reform-1898",
+    "links": [
+      {
+        "eventId": "event-shimonoseki",
+        "relation": "background",
+        "note": "《马关条约》改变领土、财政和通商处境，甲午战后改革活动成为重要政治背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-shimonoseki",
+            "claimId": "root-2"
+          },
+          {
+            "eventId": "event-shimonoseki",
+            "claimId": "root-6"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qing-new-policy",
+        "relation": "sequence",
+        "note": "1898年变法终止后，1901年清廷又在庚子危机背景下启动新政；两次改革的政治条件不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-reform-1898",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-qing-new-policy",
+            "claimId": "root-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-republic-fabi",
+    "links": [
+      {
+        "eventId": "event-audit-gold-yuan",
+        "relation": "sequence",
+        "note": "1935年法币改革与1948年金圆券改革是不同阶段；战后通胀还受到财政赤字和内战等因素影响。",
+        "claimRefs": [
+          {
+            "eventId": "event-republic-fabi",
+            "claimId": "root-2"
+          },
+          {
+            "eventId": "event-republic-fabi",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-audit-gold-yuan",
+            "claimId": "root-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-civil-war",
+        "relation": "context",
+        "note": "战后内战和财政压力是理解法币后期贬值的重要背景，不能归咎于1935年改革单一因素。",
+        "claimRefs": [
+          {
+            "eventId": "event-republic-fabi",
+            "claimId": "root-4"
+          },
+          {
+            "eventId": "event-civil-war",
+            "claimId": "root-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-republic-start",
+    "links": [
+      {
+        "eventId": "event-wuchang-xinhai",
+        "relation": "cause",
+        "note": "武昌起义及各省响应推动党政力量形成，随后通过建政与南北谈判衔接共和安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-wuchang-xinhai",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-republic-start",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-republic-start",
+            "claimId": "root-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-republic-parliament",
+        "relation": "sequence",
+        "note": "《临时约法》划定初步制度框架，随后在议会选举、二次革命、护国运动中出现制度冲突。",
+        "claimRefs": [
+          {
+            "eventId": "event-republic-start",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-republic-parliament",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-republic-parliament",
+            "claimId": "root-4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-rivals",
+    "links": [
+      {
+        "eventId": "event-huang-capital",
+        "relation": "background",
+        "note": "黄巢建立大齐后，唐末战争仍延续；朱温与李克用又在上源驿发生冲突，标示另一阶段的军事集团竞争。",
+        "claimRefs": [
+          {
+            "eventId": "event-rivals",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-huang-capital",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-tang-end",
+        "relation": "sequence",
+        "note": "884年朱、李在汴州冲突之后，朱温继续参与汴州及周边争夺，直至唐梁更替。",
+        "claimRefs": [
+          {
+            "eventId": "event-rivals",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-tang-end",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-salt",
+    "links": [
+      {
+        "eventId": "event-anshi-rebellion",
+        "relation": "background",
+        "note": "安史之乱在755年爆发，第五琦战时建立官府榷盐，刘晏随后接手盐利和转运；理解战后财政措施。",
+        "claimRefs": [
+          {
+            "eventId": "event-salt",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-anshi-rebellion",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-two-tax",
+        "relation": "context",
+        "note": "刘晏整顿盐利与转运、杨炎改革现居户籍与财产征税是不同财政制度，不应合并成一项政策。",
+        "claimRefs": [
+          {
+            "eventId": "event-salt",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-two-tax",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sanqin",
+    "links": [
+      {
+        "eventId": "event-chu-partition",
+        "relation": "background",
+        "note": "项羽分封章邯、司马欣、董翳为三王，是刘邦后来控制关中时需要调整的政治格局。",
+        "claimRefs": [
+          {
+            "eventId": "event-chu-partition",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-sanqin",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-xingyang",
+        "relation": "context",
+        "note": "萧何经由关中和巴蜀组织供应；荥阳成皋相持中，关中的持续粮食补充是汉军后方的一环。",
+        "claimRefs": [
+          {
+            "eventId": "event-sanqin",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-xingyang",
+            "claimId": "qh-4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-seven-states",
+    "links": [
+      {
+        "eventId": "event-ae-han-kings",
+        "relation": "context",
+        "note": "汉初异姓王格局重整和景帝时宗室诸侯起兵属于不同阶段的中央地方权力问题。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-kings",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-seven-states",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-han-fief",
+        "relation": "context",
+        "note": "主父偃明确引用前日削地引发的冲突作为政策论证，提出以分封其他子弟的方式减少王国集中领地。",
+        "claimRefs": [
+          {
+            "eventId": "event-seven-states",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-han-fief",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-han-fief",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-shang-end",
+    "links": [
+      {
+        "eventId": "event-zhou-start",
+        "relation": "context",
+        "note": "同一克商事件从商亡与周建两个角度叙述；利簋可支持征商事实但不能证明所有战场细节。",
+        "claimRefs": [
+          {
+            "eventId": "event-shang-end",
+            "claimId": "battle"
+          },
+          {
+            "eventId": "event-zhou-start",
+            "claimId": "tribute"
+          }
+        ]
+      },
+      {
+        "eventId": "event-zz-fengjian",
+        "relation": "sequence",
+        "note": "牧野战后安排殷民、封授诸侯属于后续治理问题，不应与战役混成一天。",
+        "claimRefs": [
+          {
+            "eventId": "event-shang-end",
+            "claimId": "after"
+          },
+          {
+            "eventId": "event-zz-fengjian",
+            "claimId": "lu"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-shang-start",
+    "links": [
+      {
+        "eventId": "event-xia-end",
+        "relation": "context",
+        "note": "殷本纪以汤克夏讲商王朝建立，和夏亡条目应对读，均属于传世文献叙事。",
+        "claimRefs": [
+          {
+            "eventId": "event-shang-start",
+            "claimId": "succession"
+          },
+          {
+            "eventId": "event-xia-end",
+            "claimId": "mingtiao"
+          }
+        ]
+      },
+      {
+        "eventId": "event-pan-geng",
+        "relation": "sequence",
+        "note": "殷本纪王统中盘庚迁都属于后来商王统阶段；不要将晚商考古直接用来核定早商故事。",
+        "claimRefs": [
+          {
+            "eventId": "event-shang-start",
+            "claimId": "succession"
+          },
+          {
+            "eventId": "event-pan-geng",
+            "claimId": "speech"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-shang-yang",
+    "links": [
+      {
+        "eventId": "event-ws-qin-relocate",
+        "relation": "sequence",
+        "note": "商鞅首轮改革之后秦迁咸阳并调整县制、土地制度，这是改革的后续阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-shang-yang",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-qin-relocate",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-wuqi-chu",
+        "relation": "context",
+        "note": "商鞅连坐、军功等制度与吴起楚国冗官、公族资源整顿属于不同措施，可比较改革对象。",
+        "claimRefs": [
+          {
+            "eventId": "event-shang-yang",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-wuqi-chu",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-shaoxing",
+    "links": [
+      {
+        "eventId": "event-yuefei",
+        "relation": "background",
+        "note": "绍兴十年宋军与金交战、岳飞奉命班师；后续和议涉及淮河边界和按年银绢交付，应区分战场胜负与谈判结果。",
+        "claimRefs": [
+          {
+            "eventId": "event-shaoxing",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-yuefei",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-chanyuan",
+        "relation": "context",
+        "note": "比较绍兴和议与此前澶渊之盟的年交付银绢数量，这是不同外交对象、时代和财政条件下的安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-shaoxing",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-chanyuan",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-shenlong",
+    "links": [
+      {
+        "eventId": "event-wu-zhou",
+        "relation": "background",
+        "note": "武周后期张易之、张昌宗得宠，神龙政变中张柬之等联络禁军并诛二张，最终恢复唐国号。",
+        "claimRefs": [
+          {
+            "eventId": "event-shenlong",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-wu-zhou",
+            "claimId": "ts-4"
+          }
+        ]
+      },
+      {
+        "eventId": "event-tanglong",
+        "relation": "sequence",
+        "note": "705年中宗复位、710年唐隆政变后睿宗复位，是不同皇帝和不同政治节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-shenlong",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-tanglong",
+            "claimId": "ts-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-shimonoseki",
+    "links": [
+      {
+        "eventId": "event-jiawu",
+        "relation": "cause",
+        "note": "甲午战争陆海战场失利之后，清日进入议和，条约改变朝鲜、辽东、台湾与贸易安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-jiawu",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-shimonoseki",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-shimonoseki",
+            "claimId": "root-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-reform-1898",
+        "relation": "consequence",
+        "note": "甲午战败及条约冲击后，维新与革命活动继续发展；戊戌变法是其中一条政治改革路径。",
+        "claimRefs": [
+          {
+            "eventId": "event-shimonoseki",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-reform-1898",
+            "claimId": "root-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-shu-fall",
+    "links": [
+      {
+        "eventId": "event-shu-late-rule",
+        "relation": "context",
+        "note": "蒋琬、费祎等主持蜀汉政务及汉中防务在前；263年魏攻蜀、刘禅请降，不能把亡国只归因于某次守备政策。",
+        "claimRefs": [
+          {
+            "eventId": "event-shu-late-rule",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-shu-late-rule",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-shu-fall",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-jin-founded",
+        "relation": "sequence",
+        "note": "蜀汉于263年结束，魏末司马氏后来受禅建立晋朝；两次政治变动需分别记忆。",
+        "claimRefs": [
+          {
+            "eventId": "event-shu-fall",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-jin-founded",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-song-founding",
+    "links": [
+      {
+        "eventId": "event-later-zhou",
+        "relation": "background",
+        "note": "后周世宗在位期间处理北汉冲突，后周之后发生禁军拥立赵匡胤，须从五代皇位和军队关系理解宋代开国。",
+        "claimRefs": [
+          {
+            "eventId": "event-song-founding",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-later-zhou",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-song-unification",
+        "relation": "sequence",
+        "note": "960年陈桥兵变建立宋与后续963—979年逐步结束诸地方政权是不同时间节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-song-founding",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-song-unification",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-southern-ming",
+    "links": [
+      {
+        "eventId": "event-qing-enters-beijing",
+        "relation": "background",
+        "note": "大顺入北京、崇祯帝去世后，南京原有的明朝官僚和军政力量讨论拥立福王，形成新的政治中心。",
+        "claimRefs": [
+          {
+            "eventId": "event-southern-ming",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-qing-enters-beijing",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-three-feudatories",
+        "relation": "sequence",
+        "note": "南明多处政治中心先后遭清军攻取，清初南方继续面临重兵藩镇的治理问题；1673年撤藩争议属于后来阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-southern-ming",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-three-feudatories",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-bi",
+    "links": [
+      {
+        "eventId": "event-sp-chen",
+        "relation": "sequence",
+        "note": "楚复封陈与邲之战是楚向中原扩展影响的相继事件，前者不直接造成后者。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-bi",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-chen",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-songchu",
+        "relation": "sequence",
+        "note": "晋救郑失利后，楚又围宋并与宋议和，可比较两个小国面对楚的不同局面。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-bi",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-songchu",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-boju",
+    "links": [
+      {
+        "eventId": "event-sp-zhuan",
+        "relation": "background",
+        "note": "公子光夺位为阖闾在前，吴军攻入郢都发生于其后执政时期。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-boju",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-zhuan",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-shen",
+        "relation": "sequence",
+        "note": "吴入郢导致楚国陷入危机；申包胥求援、秦援楚是后续行动，具体哭秦故事是传世叙述。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-boju",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-shen",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-daogong",
+    "links": [
+      {
+        "eventId": "event-sp-yanling",
+        "relation": "sequence",
+        "note": "鄢陵晋胜发生在厉公遇弑之前；军事胜利未等于君卿关系稳定。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-daogong",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-yanling",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-xiaoYu",
+        "relation": "sequence",
+        "note": "悼公继位是后来萧鱼会中晋国参与外交的执政背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-daogong",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-xiaoYu",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-fengqin",
+    "links": [
+      {
+        "eventId": "event-eastward-move",
+        "relation": "cause",
+        "note": "秦襄公护送平王东迁后获得诸侯封授，《秦本纪》同段明确交代功劳与封赏。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-fengqin",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-eastward-move",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-qinwen",
+        "relation": "sequence",
+        "note": "襄公受封后秦文公继续经营西土，名分到实控并非一次完成。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-fengqin",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-qinwen",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-hong",
+    "links": [
+      {
+        "eventId": "event-sp-qiluan",
+        "relation": "context",
+        "note": "宋襄公与齐争位、齐国前霸权的背景有联系，泓水败战仍有自身外交原因。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-hong",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-qiluan",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-jinwen",
+        "relation": "sequence",
+        "note": "宋楚泓水之战先发生，后晋楚在城濮交战；中原诸侯所面临的联盟局面不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-hong",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-jinwen",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-huangchi",
+    "links": [
+      {
+        "eventId": "event-sp-ailing",
+        "relation": "background",
+        "note": "夫差先北上伐齐，黄池争长延续吴国北方外交，此时越国在吴国本土施压。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-huangchi",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-ailing",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-liwu",
+        "relation": "sequence",
+        "note": "黄池越军入吴与后来笠泽吴越再战发生于不同年份，体现越持续施压。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-huangchi",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-liwu",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-jianqi",
+    "links": [
+      {
+        "eventId": "event-sp-yang",
+        "relation": "background",
+        "note": "田乞改立齐君提供宗族此前参与继承的背景；田常争权并非同一次夺位。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-jianqi",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-yang",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-tian",
+        "relation": "sequence",
+        "note": "田常先实际控制齐政；田和获得周室列侯承认是百年后的名分转变。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-jianqi",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-tian",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-jinf",
+    "links": [
+      {
+        "eventId": "event-three-jins",
+        "relation": "background",
+        "note": "三家列侯时晋公室仍有残余土地，最终分晋发生在后来。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-jinf",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-three-jins",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-tian",
+        "relation": "context",
+        "note": "晋君失位与田和列侯是旧政治权力退出的不同形式，不能混为同一种制度程序。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-jinf",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-tian",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-jinyang",
+    "links": [
+      {
+        "eventId": "event-sp-six",
+        "relation": "background",
+        "note": "此前六卿冲突改变晋国内部格局，为三家与知氏对立提供较早政治背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-jinyang",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-six",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-three-jins",
+        "relation": "sequence",
+        "note": "三家灭知氏在前，周王册命韩赵魏为诸侯在后，实际权力与政治名分不同时变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-jinyang",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-three-jins",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-kuaiji",
+    "links": [
+      {
+        "eventId": "event-sp-zuili",
+        "relation": "background",
+        "note": "越在槜李战胜吴且阖闾死伤在先，随后吴越再战，局面逆转。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-kuaiji",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-zuili",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-changdan",
+        "relation": "sequence",
+        "note": "会稽败困后越国恢复，文种参与国政是后续措施；尝胆属于传世记载。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-kuaiji",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-changdan",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-kui",
+    "links": [
+      {
+        "eventId": "event-sp-shaoling",
+        "relation": "sequence",
+        "note": "召陵齐楚订盟在前，葵丘获得周王礼仪性支持在后。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-kui",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-shaoling",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-guanzi",
+        "relation": "sequence",
+        "note": "葵丘会后管仲等大臣相继去世，可沿时间观察齐国内政变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-kui",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-guanzi",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-liji",
+    "links": [
+      {
+        "eventId": "event-sp-xiqi",
+        "relation": "sequence",
+        "note": "骊姬欲立奚齐、申生之死在前，献公死后奚齐与卓子相继被杀在后。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-liji",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-xiqi",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-quwudai",
+        "relation": "context",
+        "note": "晋国宗族争位的两次不同事件，宜比较继承制度与大臣行为，不简单归成一因。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-liji",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-quwudai",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-mibing",
+    "links": [
+      {
+        "eventId": "event-sp-first",
+        "relation": "sequence",
+        "note": "华元促成晋楚初盟之后，向戌再次斡旋弭兵；两次会盟并非同一次。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-mibing",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-first",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-xiaoYu",
+        "relation": "context",
+        "note": "萧鱼会中的晋郑关系和晋楚弭兵都涉及盟国利益，前后协议条件不完全相同。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-mibing",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-xiaoYu",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-ming",
+    "links": [
+      {
+        "eventId": "event-sp-shangchen",
+        "relation": "sequence",
+        "note": "商臣即楚穆王的继位是早于楚庄王的王统节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-ming",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-shangchen",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-yong",
+        "relation": "context",
+        "note": "灭庸在左传有具体纪年，可参照楚庄王早期行动，不把三年不鸣故事当作实际政务年表。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-ming",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-yong",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-qiluan",
+    "links": [
+      {
+        "eventId": "event-sp-guanzi",
+        "relation": "background",
+        "note": "管仲去世是齐桓公晚期内政背景之一；诸公子党争还需自身原因，非管仲死必然导致。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-qiluan",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-guanzi",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-hong",
+        "relation": "sequence",
+        "note": "齐桓公死后争立使宋国介入齐事，宋襄公随后与楚在泓水交战，属后续不同事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-qiluan",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-hong",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-quwudai",
+    "links": [
+      {
+        "eventId": "event-sp-quwo",
+        "relation": "background",
+        "note": "晋昭侯先封成师于曲沃，使两支政治格局成为理解后来曲沃代翼的背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-quwudai",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-quwo",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-liji",
+        "relation": "context",
+        "note": "曲沃代翼和骊姬之乱都涉及晋国继承秩序，但分别发生在不同政治关系中。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-quwudai",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-liji",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-return",
+    "links": [
+      {
+        "eventId": "event-sp-chuqin",
+        "relation": "background",
+        "note": "重耳在楚与秦期间曾进行交涉，秦召重耳为其返晋提供政治背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-return",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-chuqin",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-xiang",
+        "relation": "sequence",
+        "note": "重耳归晋成为晋文公之后，迎周襄王复位是其执政早期另一件大事。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-return",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-xiang",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-sanhuan",
+    "links": [
+      {
+        "eventId": "event-sp-shui",
+        "relation": "context",
+        "note": "鲁作三军分配役属和早年的初税亩都关系资源，但制度性质不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-sanhuan",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-shui",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-zhao",
+        "relation": "sequence",
+        "note": "三家分掌兵役早于鲁昭公出奔；两事可串联理解公室与大夫关系变化，但非单一因果。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-sanhuan",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-zhao",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-shaoling",
+    "links": [
+      {
+        "eventId": "event-qihuan",
+        "relation": "background",
+        "note": "齐桓公在早期盟会中形成霸业之后，齐楚外交成为跨国秩序的进一步检验。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-shaoling",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-qihuan",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-kui",
+        "relation": "sequence",
+        "note": "召陵齐楚盟约与葵丘获天子赐胙是齐国主持诸侯秩序的先后不同节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-shaoling",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-kui",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-shui",
+    "links": [
+      {
+        "eventId": "event-sp-sanhuan",
+        "relation": "context",
+        "note": "初税亩涉及鲁国征税变化，作三军涉及公室役属分配，两者展示不同制度层面。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-shui",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-sanhuan",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-xingShu",
+        "relation": "context",
+        "note": "初税亩与子产铸刑书分别反映春秋时期税制与公开法律规则之变。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-shui",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-xingShu",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-six",
+    "links": [
+      {
+        "eventId": "event-sp-zhaoGu",
+        "relation": "context",
+        "note": "赵氏早期受难复立与后来六卿斗争可比较晋卿族权力变化，不能把两事写成同一世代。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-six",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-zhaoGu",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-jinyang",
+        "relation": "sequence",
+        "note": "范、中行等卿族争斗在前，韩赵魏灭知氏在后，反映晋卿族格局逐步变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-six",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-jinyang",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-tian",
+    "links": [
+      {
+        "eventId": "event-sp-jianqi",
+        "relation": "background",
+        "note": "田常控制齐政是田氏长期兴起的重要前史，田和列侯属于更晚的周王室承认。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-tian",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-jianqi",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-three-jins",
+        "relation": "context",
+        "note": "三晋获周王正式册命与田齐列侯是相近时期政治合法性变化，原政权终结过程不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-tian",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-three-jins",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-wujin",
+    "links": [
+      {
+        "eventId": "event-sp-first",
+        "relation": "context",
+        "note": "晋联络吴与晋楚议和反映列国外交同时存在多个方向，不表示两事直接因果。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-wujin",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-first",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-boju",
+        "relation": "sequence",
+        "note": "晋吴建立联系早于吴军后来入楚郢，吴国发展不能全部归功于巫臣一人。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-wujin",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-boju",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-xiao",
+    "links": [
+      {
+        "eventId": "event-sp-xian",
+        "relation": "background",
+        "note": "弦高犒秦军使其放弃袭郑；这次东进及回程是崤之战的前置局势。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-xiao",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-xian",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-xirong",
+        "relation": "sequence",
+        "note": "崤败后秦继续调整西方关系，由余协助西拓是后续不同事件，不能据先后断为唯一因果。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-xiao",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-xirong",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-xingShu",
+    "links": [
+      {
+        "eventId": "event-sp-shui",
+        "relation": "context",
+        "note": "郑国公布刑书与鲁国初税亩是不同国家的不同制度变化，适合比较规则与权力边界。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-xingShu",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-shui",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-xirong",
+    "links": [
+      {
+        "eventId": "event-sp-xiao",
+        "relation": "background",
+        "note": "秦晋崤战失败与秦后来经营西方是连续时期的两面，西拓还有戎地交往与地方自身因素。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-xirong",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-xiao",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-fengqin",
+        "relation": "context",
+        "note": "秦早期获封和后来经营西戎可对照，分别体现王室名分及西部扩展。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-xirong",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-fengqin",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-xuge",
+    "links": [
+      {
+        "eventId": "event-sp-zhi",
+        "relation": "background",
+        "note": "此前周郑交质、取王田禾麦，展示两者政治冲突逐步升级的背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-xuge",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-zhi",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qihuan",
+        "relation": "context",
+        "note": "王室在繻葛战中战败，与后来齐国主持诸侯盟会形成对照，不能将两事直接归因。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-xuge",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-qihuan",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-yang",
+    "links": [
+      {
+        "eventId": "event-sp-luangao",
+        "relation": "background",
+        "note": "田鲍击败栾高是田氏先前扩大卿族影响的阶段，随后田乞参与齐君改立。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-yang",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-luangao",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-jianqi",
+        "relation": "sequence",
+        "note": "田乞拥立阳生在前，田常弑简公掌政在后；政治人事与名分继续变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-yang",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-jianqi",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sui-start",
+    "links": [
+      {
+        "eventId": "event-daxing",
+        "relation": "context",
+        "note": "建隋后的新都营建说明政权更替不只仅是皇位转移，还包括新的政治中心建设。",
+        "claimRefs": [
+          {
+            "eventId": "event-sui-start",
+            "claimId": "ts-3"
+          },
+          {
+            "eventId": "event-daxing",
+            "claimId": "ts-4"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sui-unification",
+        "relation": "sequence",
+        "note": "581年隋代周与589年隋灭陈是两个节点；由北方王朝更替读到南北统一。",
+        "claimRefs": [
+          {
+            "eventId": "event-sui-start",
+            "claimId": "ts-5"
+          },
+          {
+            "eventId": "event-sui-unification",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sui-unification",
+    "links": [
+      {
+        "eventId": "event-sui-start",
+        "relation": "background",
+        "note": "杨坚建立隋朝后，北方王朝更替先完成；八年后才出现灭陈和南北统一的第二个节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-sui-unification",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-sui-start",
+            "claimId": "ts-5"
+          }
+        ]
+      },
+      {
+        "eventId": "event-grand-canal",
+        "relation": "context",
+        "note": "灭陈前的渡江行动与后来通济渠连接洛、黄、淮水系，分别帮助理解南北军事交通和制度化运输。",
+        "claimRefs": [
+          {
+            "eventId": "event-sui-unification",
+            "claimId": "ts-3"
+          },
+          {
+            "eventId": "event-grand-canal",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-taichu-calendar-event",
+    "links": [
+      {
+        "eventId": "event-wudi",
+        "relation": "context",
+        "note": "太初改历与唐都、落下闳历算参与，属于武帝时期制度调整的一条独立文化和行政时间线。",
+        "claimRefs": [
+          {
+            "eventId": "event-wudi",
+            "claimId": "qh-4"
+          },
+          {
+            "eventId": "event-taichu-calendar-event",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-taichu-calendar-event",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-han-taixue",
+        "relation": "context",
+        "note": "官方经典教育制度与国家历法均在武帝时期受到重视，但分别属于人才培养和时间标准。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-taixue",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-taichu-calendar-event",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-taiwan-prefecture",
+    "links": [
+      {
+        "eventId": "event-three-feudatories",
+        "relation": "sequence",
+        "note": "1670年代撤藩争议所涉及的是南方军镇；1683—1684年海峡局势与台湾府县设置，是后续不同地区的政治安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-taiwan-prefecture",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-three-feudatories",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qing-frontier",
+        "relation": "context",
+        "note": "台湾设置府县与雅克萨、准噶尔等边疆事件可对照，理解清在沿海和东北、西部采用的不同治理事务。",
+        "claimRefs": [
+          {
+            "eventId": "event-taiwan-prefecture",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-qing-frontier",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-tang-end",
+    "links": [
+      {
+        "eventId": "event-move-luoyang",
+        "relation": "background",
+        "note": "朱全忠此前推动昭宗及百官东迁洛阳，随后在唐末发生王朝更替；不能将迁都直接当作禅代同一事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-tang-end",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-move-luoyang",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-later-tang",
+        "relation": "sequence",
+        "note": "907年唐梁更替之后，923年李存勖称唐帝并灭梁；主要中原王朝依次更迭。",
+        "claimRefs": [
+          {
+            "eventId": "event-tang-end",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-later-tang",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-tang-founding",
+    "links": [
+      {
+        "eventId": "event-jinyang",
+        "relation": "background",
+        "note": "617年李渊入大兴拥立杨侑，是次年杨侑退位与唐朝成立之前的直接政治背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-tang-founding",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-jinyang",
+            "claimId": "ts-4"
+          }
+        ]
+      },
+      {
+        "eventId": "event-luoyang-war",
+        "relation": "context",
+        "note": "唐建立后地方政权仍存在；洛阳王世充力量和窦建德旧将再起属于早唐征服和政权竞争过程。",
+        "claimRefs": [
+          {
+            "eventId": "event-tang-founding",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-luoyang-war",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-tang-law",
+    "links": [
+      {
+        "eventId": "event-kaihuang-law",
+        "relation": "background",
+        "note": "开皇律规定五百条并成为唐律的重要基础；唐贞观、永徽持续删定格律及撰疏，体现前后法制沿革。",
+        "claimRefs": [
+          {
+            "eventId": "event-tang-law",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-kaihuang-law",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-gaozong",
+        "relation": "context",
+        "note": "永徽法制修订与高宗即位后长孙无忌等参与朝政相衔接。",
+        "claimRefs": [
+          {
+            "eventId": "event-tang-law",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-gaozong",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-tanglong",
+    "links": [
+      {
+        "eventId": "event-shenlong",
+        "relation": "background",
+        "note": "神龙政变使中宗复位并恢复唐国号；五年后唐隆政变再次改变宫廷权力与皇位归属。",
+        "claimRefs": [
+          {
+            "eventId": "event-tanglong",
+            "claimId": "ts-3"
+          },
+          {
+            "eventId": "event-shenlong",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-xiantian",
+        "relation": "sequence",
+        "note": "睿宗复位后立李隆基为太子；此后玄宗受禅、先天政变处理太平公主势力。",
+        "claimRefs": [
+          {
+            "eventId": "event-tanglong",
+            "claimId": "ts-3"
+          },
+          {
+            "eventId": "event-xiantian",
+            "claimId": "ts-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-three-feudatories",
+    "links": [
+      {
+        "eventId": "event-southern-ming",
+        "relation": "background",
+        "note": "清初南方战事持续，随后吴三桂等在云贵、福建和广东掌握大军。南明结束与收回藩王权力并非同一次事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-three-feudatories",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-southern-ming",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-taiwan-prefecture",
+        "relation": "sequence",
+        "note": "撤藩战争结束前后清廷转向东南海疆；1684年设置台湾府是之后的行政节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-three-feudatories",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-taiwan-prefecture",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-three-jins",
+    "links": [
+      {
+        "eventId": "event-sp-jinyang",
+        "relation": "background",
+        "note": "赵韩魏联合灭知氏后各自势力扩大，是后来列侯的政治背景，不代表当时已正式列侯。",
+        "claimRefs": [
+          {
+            "eventId": "event-three-jins",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-jinyang",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-jinf",
+        "relation": "sequence",
+        "note": "前403年三家正式列侯后，前376年分晋剩余领地，形成名分与旧国终结两个节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-three-jins",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-jinf",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-three-return",
+    "links": [
+      {
+        "eventId": "event-hebei",
+        "relation": "background",
+        "note": "安史之后河北降将分别获唐官职；穆宗时成德、幽州再次出现地方军人推立和拘禁长官，体现既有军镇网络的持续问题。",
+        "claimRefs": [
+          {
+            "eventId": "event-three-return",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-hebei",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-yuanhe",
+        "relation": "context",
+        "note": "宪宗元和初对西川派兵与穆宗河朔军中变动显示不同阶段中央处理地方军政问题的行动。",
+        "claimRefs": [
+          {
+            "eventId": "event-three-return",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-yuanhe",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-turk",
+    "links": [
+      {
+        "eventId": "event-zhenguan",
+        "relation": "context",
+        "note": "贞观时期中枢治理与630年东突厥政权瓦解同处唐太宗朝，需兼顾国内整顿和北方政治变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-turk",
+            "claimId": "ts-3"
+          },
+          {
+            "eventId": "event-zhenguan",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-gao-chang",
+        "relation": "sequence",
+        "note": "630年颉利被俘与640年高昌归降，分别是唐前期在北方、西域的不同节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-turk",
+            "claimId": "ts-3"
+          },
+          {
+            "eventId": "event-gao-chang",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-two-tax",
+    "links": [
+      {
+        "eventId": "event-households",
+        "relation": "context",
+        "note": "开元括户和两税法都涉及居民户籍与纳税：前者新附客户享期限优免，后者不分主客、按见居和贫富为差。",
+        "claimRefs": [
+          {
+            "eventId": "event-two-tax",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-households",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-salt",
+        "relation": "context",
+        "note": "两税法和刘晏整顿盐利漕运，分别处理税籍、征税规则与跨区域财政供给。",
+        "claimRefs": [
+          {
+            "eventId": "event-two-tax",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-salt",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-victory",
+    "links": [
+      {
+        "eventId": "event-war-resistance",
+        "relation": "background",
+        "note": "从1931局部抗战、1937全面抗战到1945日本投降，抗战各阶段及战后接收应分别理解。",
+        "claimRefs": [
+          {
+            "eventId": "event-war-resistance",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-war-resistance",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-victory",
+            "claimId": "root-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-chongqing-talks",
+        "relation": "sequence",
+        "note": "抗战胜利后和平建国、接收与军事安排问题并存，国共双方随后进入重庆谈判阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-chongqing-talks",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-chongqing-talks",
+            "claimId": "root-2"
+          },
+          {
+            "eventId": "event-victory",
+            "claimId": "root-6"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-wei-reforms",
+    "links": [
+      {
+        "eventId": "event-ws-wuqi-chu",
+        "relation": "sequence",
+        "note": "吴起先在魏任将，后来离魏赴楚任相，见同一人物在不同国家的政治活动。",
+        "claimRefs": [
+          {
+            "eventId": "event-wei-reforms",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-wuqi-chu",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-shang-yang",
+        "relation": "context",
+        "note": "魏国用人与秦国制度改革可作跨国比较，不能把秦改革简单看成魏文侯措施复制。",
+        "claimRefs": [
+          {
+            "eventId": "event-wei-reforms",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-shang-yang",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-western-end",
+    "links": [
+      {
+        "eventId": "event-zz-you-succession",
+        "relation": "cause",
+        "note": "幽王废立太子引发申侯及盟友反抗，《周本纪》直接将其与攻幽王相连；不采用烽火传奇作因果解释。",
+        "claimRefs": [
+          {
+            "eventId": "event-western-end",
+            "claimId": "attack"
+          },
+          {
+            "eventId": "event-zz-you-succession",
+            "claimId": "coalition"
+          }
+        ]
+      },
+      {
+        "eventId": "event-eastward-move",
+        "relation": "consequence",
+        "note": "幽王死后平王被立并为避戎寇东迁洛邑，王室危机与迁都应分别标记。",
+        "claimRefs": [
+          {
+            "eventId": "event-western-end",
+            "claimId": "east"
+          },
+          {
+            "eventId": "event-eastward-move",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-dujiangyan",
+    "links": [
+      {
+        "eventId": "event-qin-bashu",
+        "relation": "background",
+        "note": "秦并蜀后建立地方治理条件，李冰任蜀守治水是后续开发的历史背景；不等同征服直接产生工程。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-dujiangyan",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-qin-bashu",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-zhengguo",
+        "relation": "context",
+        "note": "都江堰服务成都平原，郑国渠服务关中；相同国家水利活动但地形、时间不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-dujiangyan",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-zhengguo",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-maling",
+    "links": [
+      {
+        "eventId": "event-ws-guiling",
+        "relation": "sequence",
+        "note": "桂陵为齐救赵背景，马陵为齐援韩背景，两场战争年代、参战情况应区别。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-maling",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-guiling",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qi-wei-wars",
+        "relation": "context",
+        "note": "齐魏战争总览同时收录桂陵、马陵，独立条目用于明确各自的外交起因。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-maling",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-qi-wei-wars",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-qin-relocate",
+    "links": [
+      {
+        "eventId": "event-shang-yang",
+        "relation": "background",
+        "note": "迁咸阳和县制整顿属于商鞅改革进一步实施的制度环境。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-qin-relocate",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-shang-yang",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-qin-title",
+        "relation": "sequence",
+        "note": "孝公时期迁都在前，惠文君称王与改元在后，秦政治组织和名号变化是不同线索。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-qin-relocate",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-qin-title",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-qin-title",
+    "links": [
+      {
+        "eventId": "event-ws-xuzhou-kings",
+        "relation": "sequence",
+        "note": "齐魏相王与秦惠文君称王是相继的王号变化，不能视为统一政权或共同册命。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-qin-title",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-xuzhou-kings",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-qin-relocate",
+        "relation": "context",
+        "note": "秦迁都县制属于国家组织变化，称王改元属于政治名号变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-qin-title",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-qin-relocate",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-song-falls",
+    "links": [
+      {
+        "eventId": "event-ws-yan-qi-invasion",
+        "relation": "sequence",
+        "note": "齐灭宋后两年，诸侯联合伐齐；宋亡与齐国危机为先后两个节点，不能认作单一原因。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-song-falls",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-yan-qi-invasion",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-yan-dynastic",
+        "relation": "context",
+        "note": "齐在不同阶段干预燕内政、联合伐宋，需分清各国政治利益和时间。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-song-falls",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-yan-dynastic",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-tian-dan-restores",
+    "links": [
+      {
+        "eventId": "event-ws-yan-qi-invasion",
+        "relation": "background",
+        "note": "前284年燕军占领大量齐地但莒、即墨仍守，是齐国日后恢复能依托的地方力量背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-tian-dan-restores",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-yan-qi-invasion",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-yan-qi-war",
+        "relation": "context",
+        "note": "战争总览呈现从联合伐齐到恢复齐地的长期过程，本篇专讲恢复阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-tian-dan-restores",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-yan-qi-war",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-wuqi-chu",
+    "links": [
+      {
+        "eventId": "event-wei-reforms",
+        "relation": "background",
+        "note": "吴起曾获魏文侯任用，之后入楚受楚悼王重用；两国政策作用环境应分辨。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-wuqi-chu",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-wei-reforms",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-shang-yang",
+        "relation": "context",
+        "note": "吴起整顿楚冗官与商鞅变法同属战国改革，政策、支持君主和社会环境不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-wuqi-chu",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-shang-yang",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-xuzhou-kings",
+    "links": [
+      {
+        "eventId": "event-ws-maling",
+        "relation": "sequence",
+        "note": "齐魏马陵战争在前，徐州相王属于后来的名号外交；相王中魏君称法存在纪年异文。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-xuzhou-kings",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-maling",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-qin-title",
+        "relation": "sequence",
+        "note": "徐州相王之后秦亦称王，列国王号变动并不同步；相王魏君称法仍有史料异同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-xuzhou-kings",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-qin-title",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-yan-dynastic",
+    "links": [
+      {
+        "eventId": "event-ws-yan-qi-invasion",
+        "relation": "sequence",
+        "note": "燕内乱与齐干预之后经过多年政权重建和外交调整，才发生多国联合伐齐。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-yan-dynastic",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-yan-qi-invasion",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-song-falls",
+        "relation": "context",
+        "note": "燕因内乱受齐干预及齐灭宋，分别体现齐与其他诸侯的政治关系。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-yan-dynastic",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-song-falls",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-yan-qi-invasion",
+    "links": [
+      {
+        "eventId": "event-ws-song-falls",
+        "relation": "background",
+        "note": "齐吞并宋后列国实力关系变化，是多国联合伐齐的背景之一。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-yan-qi-invasion",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-song-falls",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-tian-dan-restores",
+        "relation": "sequence",
+        "note": "临淄失守后莒即墨仍未归燕，数年后田单组织反攻并迎齐襄王。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-yan-qi-invasion",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-tian-dan-restores",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-ying-falls",
+    "links": [
+      {
+        "eventId": "event-ws-chu-huai-detained",
+        "relation": "background",
+        "note": "楚怀王被扣秦并经历继承危机早于郢都失守，反映多年秦楚压力累积而非同一次事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-ying-falls",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-chu-huai-detained",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-danyang",
+        "relation": "sequence",
+        "note": "丹阳战争发生前312年，秦取郢发生前278年，楚国失地并非一次完成。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-ying-falls",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-ws-danyang",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-zhao-hufu",
+    "links": [
+      {
+        "eventId": "event-shang-yang",
+        "relation": "context",
+        "note": "赵胡服骑射与秦制度改革都是对政治军事环境的回应，政策重点不完全相同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-zhao-hufu",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-shang-yang",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-wuqi-chu",
+        "relation": "context",
+        "note": "赵应对边地环境与楚整顿公族资源是不同改革方向。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-zhao-hufu",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-wuqi-chu",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-zhengguo",
+    "links": [
+      {
+        "eventId": "event-ws-dujiangyan",
+        "relation": "context",
+        "note": "关中郑国渠和成都平原都江堰是不同区域、时期的水利工程，能比较农业基础建设。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-zhengguo",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-dujiangyan",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qin-bashu",
+        "relation": "context",
+        "note": "秦取得蜀地与关中治水是不同资源建设路径，不能把国家扩张归结为一个工程。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-zhengguo",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-qin-bashu",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-zhou-ends",
+    "links": [
+      {
+        "eventId": "event-three-jins",
+        "relation": "background",
+        "note": "周王曾册命韩赵魏，随后王畿和王室力量持续变化至周亡；封命与王室终结相隔多年。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-zhou-ends",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-three-jins",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ws-qin-title",
+        "relation": "context",
+        "note": "秦称王与旧周王室政治终结是名号及实权两个阶段，不能等同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-zhou-ends",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-qin-title",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-wu-yue",
+    "links": [
+      {
+        "eventId": "event-sp-liwu",
+        "relation": "background",
+        "note": "笠泽战败先于吴国最终灭亡，显示越国军事优势逐渐扩大。",
+        "claimRefs": [
+          {
+            "eventId": "event-wu-yue",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-liwu",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-fanli",
+        "relation": "sequence",
+        "note": "吴灭后范蠡离越转向商业活动；其致文种书信属传世叙述。",
+        "claimRefs": [
+          {
+            "eventId": "event-wu-yue",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-fanli",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-wu-zhou",
+    "links": [
+      {
+        "eventId": "event-regency",
+        "relation": "background",
+        "note": "中宗被废为庐陵王、睿宗被立以后，武氏继续居于权力中心；690年改国号周是另一个制度节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-wu-zhou",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-regency",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-shenlong",
+        "relation": "sequence",
+        "note": "690年建立周与705年政变复唐，明确区分武周建号和唐国号恢复的时间。",
+        "claimRefs": [
+          {
+            "eventId": "event-wu-zhou",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-shenlong",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-wuchang-xinhai",
+    "links": [
+      {
+        "eventId": "event-railway-protection",
+        "relation": "cause",
+        "note": "四川保路运动引发调兵入川，改变湖北军政形势；革命组织自身的准备仍是重要因素。",
+        "claimRefs": [
+          {
+            "eventId": "event-wuchang-xinhai",
+            "claimId": "root-2"
+          },
+          {
+            "eventId": "event-railway-protection",
+            "claimId": "root-5"
+          }
+        ]
+      },
+      {
+        "eventId": "event-republic-start",
+        "relation": "consequence",
+        "note": "各省响应与南北战争、议和推进，最终形成南京临时政府并促成清廷退位。",
+        "claimRefs": [
+          {
+            "eventId": "event-wuchang-xinhai",
+            "claimId": "root-4"
+          },
+          {
+            "eventId": "event-wuchang-xinhai",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-wuchang-xinhai",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-republic-start",
+            "claimId": "root-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-xia-end",
+    "links": [
+      {
+        "eventId": "event-shang-start",
+        "relation": "context",
+        "note": "商汤代夏与商王统开端是同一传统叙事的不同视角，具体绝对年代仍不确定。",
+        "claimRefs": [
+          {
+            "eventId": "event-xia-end",
+            "claimId": "mingtiao"
+          },
+          {
+            "eventId": "event-shang-start",
+            "claimId": "succession"
+          }
+        ]
+      },
+      {
+        "eventId": "event-xia-lineage",
+        "relation": "context",
+        "note": "夏本纪王统传承与商汤代夏叙事相接，不能据此精确推算每代年数。",
+        "claimRefs": [
+          {
+            "eventId": "event-xia-end",
+            "claimId": "boundary"
+          },
+          {
+            "eventId": "event-xia-lineage",
+            "claimId": "qi-succession"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-xian-incident",
+    "links": [
+      {
+        "eventId": "event-mukden",
+        "relation": "background",
+        "note": "东北沦陷及局部抗战改变国内政治环境；西安事变还涉及东北军、西北军与国民政府军事安排等因素。",
+        "claimRefs": [
+          {
+            "eventId": "event-mukden",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-mukden",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-xian-incident",
+            "claimId": "root-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-war-resistance",
+        "relation": "context",
+        "note": "西安事变和平解决与1937年国共合作公开形成是两个阶段；从国内军事冲突转入联合抗日的关系需要分清。",
+        "claimRefs": [
+          {
+            "eventId": "event-xian-incident",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-war-resistance",
+            "claimId": "root-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-xiantian",
+    "links": [
+      {
+        "eventId": "event-tanglong",
+        "relation": "background",
+        "note": "唐隆政变后李隆基被立太子，太平公主随后与其发生争权，引入先天政变的政治背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-xiantian",
+            "claimId": "ts-3"
+          },
+          {
+            "eventId": "event-tanglong",
+            "claimId": "ts-4"
+          }
+        ]
+      },
+      {
+        "eventId": "event-kaiyuan",
+        "relation": "sequence",
+        "note": "713年清除太平公主集团之后进入开元时期，后者关注施政、官员和财赋整顿。",
+        "claimRefs": [
+          {
+            "eventId": "event-xiantian",
+            "claimId": "ts-3"
+          },
+          {
+            "eventId": "event-kaiyuan",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-xin-dynasty",
+    "links": [
+      {
+        "eventId": "event-eastern-han",
+        "relation": "sequence",
+        "note": "新朝长安陷落和王莽死亡在先；刘秀随后称帝并逐步结束地方割据，不能把新朝灭亡的年份当成东汉重新统一完成的年份。",
+        "claimRefs": [
+          {
+            "eventId": "event-xin-dynasty",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-eastern-han",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-eastern-han",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-han-founded",
+        "relation": "context",
+        "note": "刘邦建立汉帝国与王莽代汉是两次政权建立，后者以复古与新朝正统论证其政策，与汉初郡国安排可对照。",
+        "claimRefs": [
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-xin-dynasty",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-xining",
+    "links": [
+      {
+        "eventId": "event-qingli",
+        "relation": "background",
+        "note": "庆历新政曾讨论考核、选举和地方治理，熙宁改革更集中处理财力和行政方法；二者有制度问题的连续性，但政策不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-xining",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-qingli",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-me-song-jiaozi",
+        "relation": "context",
+        "note": "青苗等新法争议与交子官营化分别涉及借贷和货币供应；对照政府参与经济管理的不同手段。",
+        "claimRefs": [
+          {
+            "eventId": "event-xining",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-me-song-jiaozi",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-xu-tuntian",
+    "links": [
+      {
+        "eventId": "event-emperor-xu",
+        "relation": "context",
+        "note": "迁许后朝廷重建政务秩序，屯田则为地方生产与军粮筹措提供制度方案，二者是建安初不同工作。",
+        "claimRefs": [
+          {
+            "eventId": "event-emperor-xu",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-xu-tuntian",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-xu-tuntian",
+            "claimId": "qh-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-guandu",
+        "relation": "context",
+        "note": "屯田与军粮保障相关，官渡时期又面临大规模两军相持；不能由此推认屯田独自决定官渡胜负。",
+        "claimRefs": [
+          {
+            "eventId": "event-xu-tuntian",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-guandu",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-xuanwu",
+    "links": [
+      {
+        "eventId": "event-tang-founding",
+        "relation": "background",
+        "note": "唐初宗室承担军事与地方平定任务，随后东宫与秦王府属官发生竞争；理解建国后的皇位争夺。",
+        "claimRefs": [
+          {
+            "eventId": "event-xuanwu",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-tang-founding",
+            "claimId": "ts-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-zhenguan",
+        "relation": "sequence",
+        "note": "武德九年李世民受禅后，贞观初继续任用魏征等原东宫人员，体现政变后进入新朝治理。",
+        "claimRefs": [
+          {
+            "eventId": "event-xuanwu",
+            "claimId": "ts-3"
+          },
+          {
+            "eventId": "event-zhenguan",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-yang-succession",
+    "links": [
+      {
+        "eventId": "event-heir",
+        "relation": "background",
+        "note": "晋王杨广先取代被废太子杨勇入主东宫，后于仁寿四年继位。",
+        "claimRefs": [
+          {
+            "eventId": "event-yang-succession",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-heir",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-east-capital",
+        "relation": "sequence",
+        "note": "杨广继位后的次年开始营建东都洛阳；将皇位继承与政治工程的具体时间分开记忆。",
+        "claimRefs": [
+          {
+            "eventId": "event-yang-succession",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-east-capital",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-yashan",
+    "links": [
+      {
+        "eventId": "event-xiangfan",
+        "relation": "background",
+        "note": "1276年临安受降并送交玉玺和降表后，赵昺等南宋余部继续海上抵抗，1279年才出现崖山最后一战。",
+        "claimRefs": [
+          {
+            "eventId": "event-yashan",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-xiangfan",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-yuan-founding",
+        "relation": "context",
+        "note": "大元国号1271年确立、临安1276受降、1279崖山抵抗终结，是三个不同阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-yashan",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-yuan-founding",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-yellow-turban",
+    "links": [
+      {
+        "eventId": "event-partisan-ban",
+        "relation": "context",
+        "note": "黄巾爆发后朝廷任命皇甫嵩等应对，皇甫嵩又建议解除党禁，两条时间线在184年发生明确交集。",
+        "claimRefs": [
+          {
+            "eventId": "event-yellow-turban",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-partisan-ban",
+            "claimId": "qh-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-dongzhuo-crisis",
+        "relation": "sequence",
+        "note": "184年黄巾主要领袖败亡，189年发生董卓入京及中央军政控制争议；二者相隔数年，不简化为直接因果。",
+        "claimRefs": [
+          {
+            "eventId": "event-yellow-turban",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-dongzhuo-crisis",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-yiling",
+    "links": [
+      {
+        "eventId": "event-jingzhou",
+        "relation": "background",
+        "note": "荆州此前易手，关羽败亡，刘备后来率军东进；陆逊的奏议还强调夷陵对于荆州的地理重要性。",
+        "claimRefs": [
+          {
+            "eventId": "event-jingzhou",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-yiling",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-yiling",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-baidi-reunion",
+        "relation": "sequence",
+        "note": "夷陵战事之后，刘备在永安病重并召诸葛亮托付后事；战争与蜀汉政治继承属于相继节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-yiling",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-baidi-reunion",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-yizhou",
+    "links": [
+      {
+        "eventId": "event-hanzhong",
+        "relation": "context",
+        "note": "刘璋先因曹操可能攻张鲁而邀刘备入益州；汉中随后归曹，益州与汉中成为连贯的政治地理问题。",
+        "claimRefs": [
+          {
+            "eventId": "event-yizhou",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-hanzhong",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-xiangshui",
+        "relation": "context",
+        "note": "刘备取得益州后孙权要求荆州，随后吕蒙夺三郡并最终重新议和，史书明确把已得益州列为孙权请求的前置。",
+        "claimRefs": [
+          {
+            "eventId": "event-yizhou",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-xiangshui",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-xiangshui",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-yongjia",
+    "links": [
+      {
+        "eventId": "event-eight-princes",
+        "relation": "background",
+        "note": "西晋前期宗室政变与军政冲突形成中央政治危机背景；洛阳陷落是后来不同政权冲突所造成的事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-eight-princes",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-eight-princes",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-yongjia",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-eastern-jin",
+        "relation": "sequence",
+        "note": "洛阳陷落后，司马邺在长安即位，后来在建康由司马睿重建晋廷，显示南北政治中心的连续转移。",
+        "claimRefs": [
+          {
+            "eventId": "event-yongjia",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-eastern-jin",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-yongzhen",
+    "links": [
+      {
+        "eventId": "event-yuanhe",
+        "relation": "sequence",
+        "note": "805年顺宗朝任王叔文、调整政务，随后宪宗初处理刘辟争镇；区分中枢革新和藩镇战争。",
+        "claimRefs": [
+          {
+            "eventId": "event-yongzhen",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-yuanhe",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-new-yuefu",
+        "relation": "context",
+        "note": "永贞朝减免欠赋与元和初白居易《新乐府》对农困、宫市等的表现，分别提供政策和文学观察角度。",
+        "claimRefs": [
+          {
+            "eventId": "event-yongzhen",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-new-yuefu",
+            "claimId": "ts-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-yuan-founding",
+    "links": [
+      {
+        "eventId": "event-mongol-xia-jin",
+        "relation": "background",
+        "note": "蒙古灭金过程涉及金哀宗迁蔡州，数十年后忽必烈建国号大元；灭金和改国号不是同一节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-yuan-founding",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-mongol-xia-jin",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-xiangfan",
+        "relation": "context",
+        "note": "1271年大元建号时南宋仍在，1273年襄樊失守与1276年临安受降属于此后军事过程。",
+        "claimRefs": [
+          {
+            "eventId": "event-yuan-founding",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-xiangfan",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-yuanhe",
+    "links": [
+      {
+        "eventId": "event-huaixi",
+        "relation": "sequence",
+        "note": "元和初朝廷讨伐西川刘辟，随后平定淮西并任新军政长官；这是两次不同地方整顿行动。",
+        "claimRefs": [
+          {
+            "eventId": "event-yuanhe",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-huaixi",
+            "claimId": "ts-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-three-return",
+        "relation": "context",
+        "note": "元和时期中央讨地方军镇的过程与穆宗时成德、幽州再变相对照，说明军镇关系并非一次平定便永久稳定。",
+        "claimRefs": [
+          {
+            "eventId": "event-yuanhe",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-three-return",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-zhang-reform",
+    "links": [
+      {
+        "eventId": "event-hongwu-government",
+        "relation": "context",
+        "note": "洪武官制建立六部和地方三司等结构，张居正的考成法则在此类行政机构内调整执行期限和官员追责。",
+        "claimRefs": [
+          {
+            "eventId": "event-zhang-reform",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-hongwu-government",
+            "claimId": "ts-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-wokou",
+        "relation": "context",
+        "note": "戚继光整军与张居正考成法分别体现军队组织和行政执行改革；军费与治理不能只从一场战斗理解。",
+        "claimRefs": [
+          {
+            "eventId": "event-zhang-reform",
+            "claimId": "ts-1"
+          },
+          {
+            "eventId": "event-wokou",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-zhenguan",
+    "links": [
+      {
+        "eventId": "event-xuanwu",
+        "relation": "background",
+        "note": "玄武门之变后李世民即位；魏征曾在东宫而贞观朝继续受任，不能把政变冲突与后来的用人一概而论。",
+        "claimRefs": [
+          {
+            "eventId": "event-zhenguan",
+            "claimId": "ts-2"
+          },
+          {
+            "eventId": "event-xuanwu",
+            "claimId": "ts-4"
+          }
+        ]
+      },
+      {
+        "eventId": "event-tang-law",
+        "relation": "context",
+        "note": "贞观君臣治理与永徽时期继续刪定格律可并读，观察唐前期从政治整顿到法律制度整理。",
+        "claimRefs": [
+          {
+            "eventId": "event-zhenguan",
+            "claimId": "ts-4"
+          },
+          {
+            "eventId": "event-tang-law",
+            "claimId": "ts-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-zhou-start",
+    "links": [
+      {
+        "eventId": "event-shang-end",
+        "relation": "context",
+        "note": "利簋与传世克商记录可横向对读，两条目不是两次独立战争。",
+        "claimRefs": [
+          {
+            "eventId": "event-zhou-start",
+            "claimId": "tribute"
+          },
+          {
+            "eventId": "event-shang-end",
+            "claimId": "battle"
+          }
+        ]
+      },
+      {
+        "eventId": "event-zz-fengjian",
+        "relation": "consequence",
+        "note": "克商后的封授及旧殷民安排，属于周王室建立新政治秩序的后续措施。",
+        "claimRefs": [
+          {
+            "eventId": "event-zhou-start",
+            "claimId": "fief"
+          },
+          {
+            "eventId": "event-zz-fengjian",
+            "claimId": "lu"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-zz-fengjian",
+    "links": [
+      {
+        "eventId": "event-zhou-start",
+        "relation": "background",
+        "note": "周克商后开始封授旧商王子、宗亲和功臣，齐鲁受封是新秩序的一部分。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-fengjian",
+            "claimId": "lu"
+          },
+          {
+            "eventId": "event-zhou-start",
+            "claimId": "fief"
+          }
+        ]
+      },
+      {
+        "eventId": "event-zhou-gong",
+        "relation": "context",
+        "note": "周公辅政与伯禽赴鲁体现王室政治安排和地方执行的联系。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-fengjian",
+            "claimId": "lu"
+          },
+          {
+            "eventId": "event-zhou-gong",
+            "claimId": "settlement"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-zz-luoyi",
+    "links": [
+      {
+        "eventId": "event-zz-rebellion",
+        "relation": "sequence",
+        "note": "平定东方局势后，王室营建洛邑，两项工作时间和目的应分别记忆。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-luoyi",
+            "claimId": "survey"
+          },
+          {
+            "eventId": "event-zz-rebellion",
+            "claimId": "rebel"
+          }
+        ]
+      },
+      {
+        "eventId": "event-eastward-move",
+        "relation": "context",
+        "note": "周初营建洛邑与数百年后平王东迁发生在同一城市政治史脉络，非同一事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-luoyi",
+            "claimId": "material"
+          },
+          {
+            "eventId": "event-eastward-move",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-zz-rebellion",
+    "links": [
+      {
+        "eventId": "event-zhou-gong",
+        "relation": "context",
+        "note": "武王崩后成王年少，管蔡疑周公而与武庚反叛。周公辅政总览可补充该事件的政治背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-rebellion",
+            "claimId": "rebel"
+          },
+          {
+            "eventId": "event-zhou-gong",
+            "claimId": "regency"
+          }
+        ]
+      },
+      {
+        "eventId": "event-zz-fengjian",
+        "relation": "context",
+        "note": "平叛后宋、卫的分封安排和先前齐、鲁封授是不同治理阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-rebellion",
+            "claimId": "resettle"
+          },
+          {
+            "eventId": "event-zz-fengjian",
+            "claimId": "lu"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-zz-republic",
+    "links": [
+      {
+        "eventId": "event-zz-li-crisis",
+        "relation": "context",
+        "note": "厉王出奔后王室治理模式改变；共和由谁执政仍有不同传世说法，宜与厉王危机并读。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-republic",
+            "claimId": "joint"
+          },
+          {
+            "eventId": "event-zz-li-crisis",
+            "claimId": "rebellion"
+          }
+        ]
+      },
+      {
+        "eventId": "event-zz-xuan-restore",
+        "relation": "sequence",
+        "note": "共和时期结束与厉王去世、太子静即位相接，可区分行政状态和新王继位。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-republic",
+            "claimId": "heir"
+          },
+          {
+            "eventId": "event-zz-xuan-restore",
+            "claimId": "renew"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-zz-xuan-restore",
+    "links": [
+      {
+        "eventId": "event-zz-republic",
+        "relation": "background",
+        "note": "共和十四年厉王死，新王宣王即位是恢复通常王年治理的前提。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-xuan-restore",
+            "claimId": "renew"
+          },
+          {
+            "eventId": "event-zz-republic",
+            "claimId": "heir"
+          }
+        ]
+      },
+      {
+        "eventId": "event-western-end",
+        "relation": "sequence",
+        "note": "宣王时期王权调整和幽王时期王室危机为西周晚期先后两段，并非单一政策直接造成亡国。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-xuan-restore",
+            "claimId": "pressure"
+          },
+          {
+            "eventId": "event-western-end",
+            "claimId": "attack"
+          }
+        ]
+      }
+    ]
+  }
+]

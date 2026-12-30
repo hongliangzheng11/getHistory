@@ -101,9 +101,9 @@ const fixture = require('./fixtures/review-1221.json');
   }
   const one = EVENTS.find(e=>QUIZ_QUESTIONS.filter(q=>isRelatedQuestion(q,e.id)).length===1);
   const tooMany = PEOPLE.find(p=>QUIZ_QUESTIONS.filter(q=>isRelatedQuestion(q,p.id)).length>3);
-  const zero = EVENTS.find(e=>!QUIZ_QUESTIONS.some(q=>isRelatedQuestion(q,e.id)));
+  assert.ok(EVENTS.every(e=>QUIZ_QUESTIONS.some(q=>isRelatedQuestion(q,e.id))));
   assert.equal(scopedReview(DEFAULT_STATE,100,'recommended',one.id).questions.length,1);
-  assert.equal(scopedReview(DEFAULT_STATE,100,'recommended',zero.id).scope,'stage');
+  assert.equal(scopedReview(DEFAULT_STATE,100,'recommended','event-no-such-id').scope,'none');
   const firstMany=scopedReview(DEFAULT_STATE,100,'recommended',tooMany.id).questions.slice(0,3);
   const correctMany=firstMany.reduce((state,q)=>recordAnswer(state,q.id,true,100),DEFAULT_STATE);
   const freshMany=nextReviewRound(scopedReview(correctMany,100,'recommended',tooMany.id).questions,firstMany);

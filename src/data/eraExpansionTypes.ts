@@ -15,7 +15,7 @@ export type EraExpansionDraft = {
   question: string;
   answer: number; // section index
   next: [string, string][]; // label, bare event slug
-  people: string[]; // bare person slugs, at least one established participant
+  people: string[]; // bare person slugs; empty for archaeological evidence without identifiable participants
   sources: HistorySource[]; // stable ID, title, URL, publisher, note
   chapterIds?: string[];
   confidence?: string;

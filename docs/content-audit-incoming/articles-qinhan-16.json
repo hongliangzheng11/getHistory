@@ -1,0 +1,567 @@
+[
+  {
+    "eventId": "event-north-unified",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "386代王、439灭北凉",
+      "people": "拓跋珪、拓跋焘、沮渠牧犍",
+      "background": "前秦分裂与多个北方政权",
+      "course": "建立魏、吞并主要割据政权",
+      "outcome": "北方主要政权统一；非全国",
+      "evidence": "魏书帝纪核北凉归降、人口迁徙，其他战事待逐项核"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "拓跋珪如何在前秦瓦解后兴起",
+        "claim": "拓跋珪登国元年即代王位，集会于牛川",
+        "disposition": "verified",
+        "reason": "太祖纪记该纪年与政治仪式。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷2",
+            "title": "《魏书·太祖纪》",
+            "locator": "登国元年，网页第161行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "为什么最后要去河西的姑臧",
+        "claim": "太延五年北魏征北凉，沮渠牧犍于姑臧投降",
+        "disposition": "verified",
+        "reason": "世祖纪上太延五年连续记抵姑臧及牧犍降。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷4上",
+            "title": "《魏书·世祖纪上》",
+            "locator": "太延五年八九月，网页第509—510行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "为什么最后要去河西的姑臧",
+        "claim": "征服后有凉州居民迁到京师",
+        "disposition": "verified",
+        "reason": "同纪冬十月载迁凉州居民、派官镇凉州；数量为史书记载。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷4上",
+            "title": "《魏书·世祖纪上》",
+            "locator": "太延五年冬十月，网页第512行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷2",
+        "disposition": "verified",
+        "reason": "拓跋珪登国元年即代王位，集会于牛川",
+        "locator": "登国元年，网页第161行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷3",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北魏平北凉，统一北方”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷4上",
+        "disposition": "verified",
+        "reason": "太延五年北魏征北凉，沮渠牧犍于姑臧投降；征服后有凉州居民迁到京师",
+        "locator": "太延五年八九月，网页第509—510行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷4下",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北魏平北凉，统一北方”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷99",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北魏平北凉，统一北方”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷106",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北魏平北凉，统一北方”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷123",
+        "disposition": "verified",
+        "reason": "保留上轮已核证的具体结论：北魏攻破姑臧，北凉河西王沮渠牧犍请降，魏军接管河西诸郡。",
+        "locator": "元嘉十六年九月"
+      }
+    ]
+  },
+  {
+    "eventId": "event-liu-song",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "417长安取得、420刘宋建立",
+      "people": "刘裕、姚泓、晋恭帝",
+      "background": "东晋政治危机与北府军",
+      "course": "北伐、受禅",
+      "outcome": "刘宋在建康建立",
+      "evidence": "宋书武帝纪核彼此相隔的政权与军事节点"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "刘裕两次重要北伐去了哪里",
+        "claim": "刘裕所部攻下长安，姚泓败亡",
+        "disposition": "verified",
+        "reason": "武帝纪中明确记王镇恶攻克长安及姚泓被擒。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/宋書/卷2",
+            "title": "《宋书·武帝纪中》",
+            "locator": "义熙十三年，网页第238行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "420年为什么叫刘宋建立",
+        "claim": "永初元年刘裕即皇帝位于南郊，入建康宫",
+        "disposition": "verified",
+        "reason": "武帝纪下记受禅礼、改永初及退位晋帝安排。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/宋書/卷3",
+            "title": "《宋书·武帝纪下》",
+            "locator": "永初元年六月，网页第133—139行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "420年为什么叫刘宋建立",
+        "claim": "晋恭帝被封零陵王",
+        "disposition": "verified",
+        "reason": "武帝纪下明确载退位后的政治安排。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/宋書/卷3",
+            "title": "《宋书·武帝纪下》",
+            "locator": "永初元年，网页第139行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋書/卷1",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘裕代晋，南朝宋建立”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/宋書/卷2",
+        "disposition": "verified",
+        "reason": "刘裕所部攻下长安，姚泓败亡",
+        "locator": "义熙十三年，网页第238行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/宋書/卷3",
+        "disposition": "verified",
+        "reason": "永初元年刘裕即皇帝位于南郊，入建康宫；晋恭帝被封零陵王",
+        "locator": "永初元年六月，网页第133—139行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷099",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘裕代晋，南朝宋建立”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷113",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘裕代晋，南朝宋建立”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷117",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘裕代晋，南朝宋建立”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷119",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘裕代晋，南朝宋建立”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-yungang",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "文成帝复佛法、和平初昙曜开窟",
+      "people": "文成帝、昙曜",
+      "background": "太武帝时期禁佛",
+      "course": "恢复佛教、石窟造像",
+      "outcome": "国家宗教政策改变",
+      "evidence": "释老志核诏与开五窟，现代洞窟具体分期需考古"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "文成帝继位后的变化",
+        "claim": "高宗文成帝即位后诏许相关佛教活动",
+        "disposition": "verified",
+        "reason": "释老志载新君诏恢复寺院及出家规定。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷114",
+            "title": "《魏书·释老志》",
+            "locator": "高宗踐极，网页第154行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "昙曜五窟与平城",
+        "claim": "和平初昙曜继任沙门统并禀请平城西武州塞开窟五所",
+        "disposition": "verified",
+        "reason": "释老志具体记五窟与佛像。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷114",
+            "title": "《魏书·释老志》",
+            "locator": "和平初，网页第156行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "后续石窟史",
+        "claim": "现存云冈各窟开凿期不能仅靠一段史籍确定",
+        "disposition": "insufficient",
+        "reason": "释老志只记早期五窟，尚需现代考古分期材料。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷114",
+        "disposition": "verified",
+        "reason": "高宗文成帝即位后诏许相关佛教活动；和平初昙曜继任沙门统并禀请平城西武州塞开窟五所",
+        "locator": "高宗踐极，网页第154行"
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/1039/",
+        "disposition": "verified",
+        "reason": "保留上轮已核证的具体结论：云冈石窟是中国五至六世纪佛教石窟艺术的代表；昙曜主持的五窟为早期代表。",
+        "locator": "Description 段；昙曜五窟"
+      }
+    ]
+  },
+  {
+    "eventId": "event-southern-succession",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "479齐、502梁",
+      "people": "刘裕、萧道成、萧衍",
+      "background": "南朝皇室及军政权力竞争",
+      "course": "宋齐梁更替",
+      "outcome": "建康政治体系延续而执政者变",
+      "evidence": "齐高帝纪核受禅；梁武帝纪核前置政变"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "萧道成为何能够代宋建立齐",
+        "claim": "萧道成接受宋帝禅位，建元元年即帝位",
+        "disposition": "verified",
+        "reason": "南齐书高帝纪下载即皇帝位与禅代礼。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/南齊書/卷2",
+            "title": "《南齐书·高帝纪下》",
+            "locator": "建元元年四月，网页第134行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "萧衍如何接掌建康",
+        "claim": "萧宝卷被杀后萧衍入建康并获得录尚书等权职",
+        "disposition": "verified",
+        "reason": "梁书武帝纪上记东昏侯被斩及萧衍接掌政治职权。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/梁書/卷01",
+            "title": "《梁书·武帝纪上》",
+            "locator": "中兴元年十二月，网页第165—170行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "萧衍如何接掌建康",
+        "claim": "梁代齐精确日期与受禅程序",
+        "disposition": "insufficient",
+        "reason": "本次定位政变前置过程，尚未定位卷末受禅原句。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋書/卷3",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“南朝宋、齐、梁的更替”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/宋書/卷5",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“南朝宋、齐、梁的更替”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/宋書/卷9",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“南朝宋、齐、梁的更替”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/宋書/卷10",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“南朝宋、齐、梁的更替”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/南齊書/卷1",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“南朝宋、齐、梁的更替”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/南齊書/卷2",
+        "disposition": "verified",
+        "reason": "萧道成接受宋帝禅位，建元元年即帝位",
+        "locator": "建元元年四月，网页第134行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/南齊書/卷6",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“南朝宋、齐、梁的更替”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/南齊書/卷7",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“南朝宋、齐、梁的更替”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/梁書/卷01",
+        "disposition": "verified",
+        "reason": "萧宝卷被杀后萧衍入建康并获得录尚书等权职",
+        "locator": "中兴元年十二月，网页第165—170行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷135",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“南朝宋、齐、梁的更替”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷145",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“南朝宋、齐、梁的更替”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-yongming",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "南齐永明末",
+      "people": "沈约、谢朓、王融、周颙",
+      "background": "文学与声韵研究",
+      "course": "四声制韵",
+      "outcome": "永明体形成",
+      "evidence": "南齐文学传与梁书沈约传可核，非同于唐代成熟格律"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "声律意识如何形成",
+        "claim": "永明末沈约、谢朓、王融等推动声律探索，周颙善识声韵",
+        "disposition": "verified",
+        "reason": "南齐书文学传记诸文学人物。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/南齊書/卷52",
+            "title": "《南齐书·文学传》",
+            "locator": "网页第223行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "关于四声的材料",
+        "claim": "平上去入四声制韵，当时称永明体",
+        "disposition": "verified",
+        "reason": "文学传直接记录其说法和称号。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/南齊書/卷52",
+            "title": "《南齐书·文学传》",
+            "locator": "网页第223行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "关于四声的材料",
+        "claim": "沈约著四声谱",
+        "disposition": "verified",
+        "reason": "梁书沈约传结尾列所著四声谱。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/梁書/卷13",
+            "title": "《梁书·沈约传》",
+            "locator": "网页第170行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/梁書/卷013",
+        "disposition": "insufficient",
+        "reason": "现有URL带前导0未成功读取；本轮改用实际可访问卷13并核明所著四声谱。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/南齊書/卷052",
+        "disposition": "insufficient",
+        "reason": "现有URL带前导0未成功读取；实际可访问卷52的文学传原文已核，具体段落见新增来源。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-northern-wei-land",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "太和九年485",
+      "people": "北魏孝文帝、民户、官府",
+      "background": "土地与税役治理",
+      "course": "均给田土、露田桑田",
+      "outcome": "制度性差别和执行限制",
+      "evidence": "食货志有完整条文，需保留文本异同"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "均田令的核心安排",
+        "claim": "十五以上男受露田40亩、妇20亩，老免或亡归还",
+        "disposition": "verified",
+        "reason": "食货志太和九年诏条文。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷110",
+            "title": "《魏书·食货志》",
+            "locator": "太和九年，网页第146—149行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "均田令的核心安排",
+        "claim": "初受男丁另20亩种桑等，桑田规定为世业",
+        "disposition": "verified",
+        "reason": "食货志载初受田和桑田条；前文桑田退还条存在校勘差异，应避免无限制概括。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷110",
+            "title": "《魏书·食货志》",
+            "locator": "网页第151、153、157行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "不平等与执行难题",
+        "claim": "奴婢依良、丁牛可受30亩限4牛；地狭有减额规则",
+        "disposition": "verified",
+        "reason": "食货志均田诏具体载相关身份与土地限制。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷110",
+            "title": "《魏书·食货志》",
+            "locator": "网页第147、166行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷110",
+        "disposition": "verified",
+        "reason": "十五以上男受露田40亩、妇20亩，老免或亡归还；初受男丁另20亩种桑等，桑田规定为世业；奴婢依良、丁牛可受30亩限4牛；地狭有减额规则",
+        "locator": "太和九年，网页第146—149行"
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-north-threeheads",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "太和十年486",
+      "people": "李冲、北魏基层户组",
+      "background": "豪强蔭附、赋役治理",
+      "course": "五家邻、五邻里、五里党",
+      "outcome": "基层组织调整",
+      "evidence": "食货志原文核组织和部分实施限制"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "李冲的建议",
+        "claim": "太和十年李冲提议建立三长",
+        "disposition": "verified",
+        "reason": "食货志前述无三长而民多蔭附，继记李冲上言。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷110",
+            "title": "《魏书·食货志》",
+            "locator": "太和十年，网页第175行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "三长组织的作用",
+        "claim": "五家邻长、五邻里长、五里党长",
+        "disposition": "verified",
+        "reason": "食货志明列组织及复役规定；25家与125家系按编组理论推算。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷110",
+            "title": "《魏书·食货志》",
+            "locator": "网页第175行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "身份与基层关系",
+        "claim": "太和十一年饥荒时三长参与赈养，仍有执行不当",
+        "disposition": "verified",
+        "reason": "食货志记三长赡养及主管官员未明察。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷110",
+            "title": "《魏书·食货志》",
+            "locator": "太和十一年，网页第177行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷110",
+        "disposition": "verified",
+        "reason": "太和十年李冲提议建立三长；五家邻长、五邻里长、五里党长；太和十一年饥荒时三长参与赈养，仍有执行不当",
+        "locator": "太和十年，网页第175行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷053",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北魏三长制与基层户籍”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  }
+]

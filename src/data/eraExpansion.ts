@@ -3,13 +3,17 @@ import { middleDrafts, middlePeople, middleLevels } from './allEraMiddle';
 import { lateDrafts, latePeople, lateLevels } from './allEraLate';
 import { songEntry } from './songEntry';
 import { coreDrafts, corePeople } from './allEraCore';
+import { auditAncientDrafts } from './auditAncient';
+import { auditModernDrafts } from './auditModern';
+import { auditSocialDrafts } from './auditSocial';
+import { auditPeople,auditPersonSources } from './auditPeople';
 import type { EraExpansionDraft } from './eraExpansionTypes';
 import type { HistoricalGranularity } from './historicalGranularity';
 import type { Event, Person } from './shiji';
 
 // Extend with individually reviewed batch modules when their files are stable.
-export const allEraDrafts: EraExpansionDraft[] = [...coreDrafts,...earlyDrafts,...middleDrafts,...lateDrafts];
-const allEraPeopleRaw: Person[] = [...corePeople,...earlyPeople,...middlePeople,...latePeople];
+export const allEraDrafts: EraExpansionDraft[] = [...coreDrafts,...earlyDrafts,...middleDrafts,...lateDrafts,...auditAncientDrafts,...auditModernDrafts,...auditSocialDrafts];
+const allEraPeopleRaw: Person[] = [...corePeople,...earlyPeople,...middlePeople,...latePeople,...auditPeople];
 export const allEraPeople=allEraPeopleRaw.map(person=>{
   const sources=allEraDrafts.filter(d=>d.people.includes(person.id.slice(7))||person.eventIds.includes('event-'+d.id)).flatMap(d=>d.sources.map(s=>s.id));
   return {...person,sourceIds:[...new Set([...(person.sourceIds??[]),...sources])]};
@@ -19,7 +23,7 @@ export const allEraLevels: Record<string,HistoricalGranularity> = {
   ...allEraOldLevels,
   ...Object.fromEntries(allEraDrafts.map(item=>['event-'+item.id,item.level])),
 };
-const uniqueSources=new Map(allEraDrafts.flatMap(d=>d.sources).map(s=>[s.id,s]));
+const uniqueSources=new Map([...allEraDrafts.flatMap(d=>d.sources),...auditPersonSources].map(s=>[s.id,s]));
 export const allEraSources=[...uniqueSources.values()];
 export const allEraEntries = allEraDrafts.map(d=>songEntry({...d,sources:d.sources.map(s=>s.url)}));
 export const allEraEvents: Event[]=allEraEntries.map((e,i)=>{

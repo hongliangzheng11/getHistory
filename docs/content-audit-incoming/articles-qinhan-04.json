@@ -1,0 +1,582 @@
+[
+  {
+    "eventId": "event-han-founded",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "前202年即帝位；汉历与现代月份须区分",
+      "people": "刘邦、萧何、张良",
+      "background": "楚汉结束后分封与行政重建",
+      "course": "即位、分封、复员、议都",
+      "outcome": "郡国结构延续变化",
+      "evidence": "史记可核即位及封授，不能证明全部社会统计"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "胜利如何转为帝位",
+        "claim": "诸侯推刘邦称帝",
+        "disposition": "verified",
+        "reason": "高祖本纪五年正月至即位叙事。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第54段",
+            "quote": "正月，諸侯及將相相與共請尊漢王為皇帝。漢王曰：「吾聞帝賢者有也，空言虛語，非所守也，吾不敢當帝位。」群臣皆曰：",
+            "chapterId": "chapter-gaozu",
+            "anchor": "正月，諸侯及將相相與共請尊漢王為皇帝。漢"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "汉初怎样处理地方",
+        "claim": "韩信改封楚王，彭越梁王，其他王国仍存",
+        "disposition": "verified",
+        "reason": "高祖本纪列称帝后封授。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第55段",
+            "quote": "皇帝曰義帝無後。齊王韓信習楚風俗，徙為楚王，都下邳。立建成侯彭越為梁王，都定陶。故韓王信為韓王，都陽翟。徙衡山",
+            "chapterId": "chapter-gaozu",
+            "anchor": "皇帝曰義帝無後。齊王韓信習楚風俗，徙為楚"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "中央行政如何重新组织",
+        "claim": "萧何接收秦律令图书",
+        "disposition": "verified",
+        "reason": "萧相国世家记入咸阳取典籍；但不能据此证明其亲自制定汉全部法律。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷053",
+            "title": "《史记·萧相国世家》",
+            "locator": "卷53，内置原文第5段",
+            "quote": "及高祖起為沛公，何常為丞督事。沛公至咸陽，諸將皆爭走金帛財物之府分之，何獨先入收秦丞相御史律令圖書藏之。沛公為",
+            "chapterId": "shiji-053",
+            "anchor": "及高祖起為沛公，何常為丞督事。沛公至咸陽"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "战争后的社会恢复",
+        "claim": "汉五年罢军归家",
+        "disposition": "verified",
+        "reason": "本纪载五月罢兵，并有复除规定。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第57段",
+            "quote": "五月，兵皆罷歸家。諸侯子在關中者復之十二歲，其歸者復之六歲，食之一歲。",
+            "chapterId": "chapter-gaozu",
+            "anchor": "五月，兵皆罷歸家。諸侯子在關中者復之十二"
+          }
+        ]
+      },
+      {
+        "id": "qh-5",
+        "sectionTitle": "都城怎样与治理条件有关",
+        "claim": "刘敬张良支持都关中",
+        "disposition": "verified",
+        "reason": "本纪和留侯世家均记两人的建议。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第59段",
+            "quote": "高祖欲長都雒陽，齊人劉敬說，及留侯勸上入都關中，高祖是日駕，入都關中。六月，大赦天下。",
+            "chapterId": "chapter-gaozu",
+            "anchor": "高祖欲長都雒陽，齊人劉敬說，及留侯勸上入"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷055",
+            "title": "《史记·留侯世家》",
+            "locator": "卷55，内置原文第21段",
+            "quote": "劉敬說高帝曰：「都關中。」上疑之。左右大臣皆山東人，多勸上都雒陽：「雒陽東有成皋，西有殽黽，倍河，向伊雒，其固",
+            "chapterId": "chapter-liuhou",
+            "anchor": "劉敬說高帝曰：「都關中。」上疑之。左右大"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷008",
+        "disposition": "verified",
+        "reason": "诸侯推刘邦称帝；韩信改封楚王，彭越梁王，其他王国仍存；汉五年罢军归家；刘敬张良支持都关中",
+        "locator": "卷8，内置原文第54段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷017",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉朝建立与汉初郡国安排”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷018",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉朝建立与汉初郡国安排”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷053",
+        "disposition": "verified",
+        "reason": "萧何接收秦律令图书",
+        "locator": "卷53，内置原文第5段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷055",
+        "disposition": "verified",
+        "reason": "刘敬张良支持都关中",
+        "locator": "卷55，内置原文第21段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-capital",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "前202年决策，后续多年建设",
+      "people": "刘敬、张良、刘邦",
+      "background": "洛阳议都",
+      "course": "采纳关中建议",
+      "outcome": "长安成为朝廷所在地",
+      "evidence": "史记本纪、世家可核，具体城建范围尚需考古"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "洛阳作为备选地点",
+        "claim": "刘邦先都洛阳",
+        "disposition": "verified",
+        "reason": "本纪称天下大定高祖都雒阳。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第56段",
+            "quote": "天下大定。高祖都雒陽，諸侯皆臣屬。故臨江王驩為項羽叛漢，令盧綰、劉賈圍之，不下。數月而降，殺之雒陽。",
+            "chapterId": "chapter-gaozu",
+            "anchor": "天下大定。高祖都雒陽，諸侯皆臣屬。故臨江"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "刘敬等人的建议",
+        "claim": "刘敬与张良建议入都关中",
+        "disposition": "verified",
+        "reason": "本纪和留侯世家相互印证。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第59段",
+            "quote": "高祖欲長都雒陽，齊人劉敬說，及留侯勸上入都關中，高祖是日駕，入都關中。六月，大赦天下。",
+            "chapterId": "chapter-gaozu",
+            "anchor": "高祖欲長都雒陽，齊人劉敬說，及留侯勸上入"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷055",
+            "title": "《史记·留侯世家》",
+            "locator": "卷55，内置原文第21段",
+            "quote": "劉敬說高帝曰：「都關中。」上疑之。左右大臣皆山東人，多勸上都雒陽：「雒陽東有成皋，西有殽黽，倍河，向伊雒，其固",
+            "chapterId": "chapter-liuhou",
+            "anchor": "劉敬說高帝曰：「都關中。」上疑之。左右大"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "长安城的形成需时",
+        "claim": "长乐宫完成后丞相等移治长安，未央宫亦后建",
+        "disposition": "verified",
+        "reason": "高祖七年记长乐宫成，八年记萧何营建未央宫。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第66段",
+            "quote": "二月，高祖自平城過趙、雒陽，至長安。長樂宮成，丞相已下徙治長安。",
+            "chapterId": "chapter-gaozu",
+            "anchor": "二月，高祖自平城過趙、雒陽，至長安。長樂"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第68段",
+            "quote": "蕭丞相營作未央宮，立東闕、北闕、前殿、武庫、太倉。高祖還，見宮闕壯甚，怒，謂蕭何曰：「天下匈匈苦戰數歲，成敗未",
+            "chapterId": "chapter-gaozu",
+            "anchor": "蕭丞相營作未央宮，立東闕、北闕、前殿、武"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷008",
+        "disposition": "verified",
+        "reason": "刘邦先都洛阳；刘敬与张良建议入都关中；长乐宫完成后丞相等移治长安，未央宫亦后建",
+        "locator": "卷8，内置原文第56段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-kings",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "高祖时期连续变化，非统一年",
+      "people": "韩信、彭越、英布、刘氏宗室",
+      "background": "战争联盟遗留权力",
+      "course": "分封与改封",
+      "outcome": "宗室王增多",
+      "evidence": "本纪可核封号和变动，谋反动机须辨史家立场"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "封授安排及地方差别",
+        "claim": "齐王韩信改封楚王，彭越为梁王",
+        "disposition": "verified",
+        "reason": "高祖本纪列称帝初分封。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第55段",
+            "quote": "皇帝曰義帝無後。齊王韓信習楚風俗，徙為楚王，都下邳。立建成侯彭越為梁王，都定陶。故韓王信為韓王，都陽翟。徙衡山",
+            "chapterId": "chapter-gaozu",
+            "anchor": "皇帝曰義帝無後。齊王韓信習楚風俗，徙為楚"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "政治格局的重新安排",
+        "claim": "韩信降为淮阴侯，楚地分设王国，刘肥为齐王",
+        "disposition": "verified",
+        "reason": "高祖本纪具体列新授封。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第64段",
+            "quote": "後十餘日，封韓信為淮陰侯，分其地為二國。高祖曰將軍劉賈數有功，以為荊王，王淮東。弟交為楚王，王淮西。子肥為齊王",
+            "chapterId": "chapter-gaozu",
+            "anchor": "後十餘日，封韓信為淮陰侯，分其地為二國。"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "史料与人物评价",
+        "claim": "韩信谋反指控不等于独立确证",
+        "disposition": "insufficient",
+        "reason": "高祖本纪记录有人告变及被执过程；没有独立案卷可确认指控。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第63段",
+            "quote": "十二月，人有上變事告楚王信謀反，上問左右，左右爭欲擊之。用陳平計，乃偽遊雲夢，會諸侯於陳，楚王信迎，即因執之。",
+            "chapterId": "chapter-gaozu",
+            "anchor": "十二月，人有上變事告楚王信謀反，上問左右"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷008",
+        "disposition": "verified",
+        "reason": "齐王韩信改封楚王，彭越为梁王；韩信降为淮阴侯，楚地分设王国，刘肥为齐王；韩信谋反指控不等于独立确证",
+        "locator": "卷8，内置原文第55段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷092",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉初异姓王格局变动”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-baiden",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "高祖七年，前200年通行换算",
+      "people": "刘邦、刘敬、冒顿、韩王信",
+      "background": "汉初与匈奴关系",
+      "course": "白登事件、和亲",
+      "outcome": "关系反复",
+      "evidence": "本纪与匈奴列传均记事件，细部无独证"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "白登事件前后",
+        "claim": "汉高祖七年遭匈奴围于平城，匈奴列传称白登",
+        "disposition": "verified",
+        "reason": "本纪与匈奴列传有对应事件。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第65段",
+            "quote": "七年，匈奴攻韓王信馬邑，信因與謀反太原。白土曼丘臣、王黃立故趙將趙利為王以反，高祖自往擊之。會天寒，士卒墮指者",
+            "chapterId": "chapter-gaozu",
+            "anchor": "七年，匈奴攻韓王信馬邑，信因與謀反太原。"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷110",
+            "title": "《史记·匈奴列传》",
+            "locator": "卷110，内置原文第14段",
+            "quote": "是時漢初定中國，徙韓王信於代，都馬邑。匈奴大攻圍馬邑，韓王信降匈奴。匈奴得信，因引兵南踰句注，攻太原，至晉陽下",
+            "chapterId": "shiji-110",
+            "anchor": "是時漢初定中國，徙韓王信於代，都馬邑。匈"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "和亲政策的产生",
+        "claim": "事后刘敬结和亲约，另有婚姻与物资给付",
+        "disposition": "verified",
+        "reason": "匈奴列传分段记外交承诺。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷110",
+            "title": "《史记·匈奴列传》",
+            "locator": "卷110，内置原文第14段",
+            "quote": "是時漢初定中國，徙韓王信於代，都馬邑。匈奴大攻圍馬邑，韓王信降匈奴。匈奴得信，因引兵南踰句注，攻太原，至晉陽下",
+            "chapterId": "shiji-110",
+            "anchor": "是時漢初定中國，徙韓王信於代，都馬邑。匈"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷110",
+            "title": "《史记·匈奴列传》",
+            "locator": "卷110，内置原文第15段",
+            "quote": "是後韓王信爲匈奴將，及趙利、王黃等數倍約，侵盜代、雲中。居無幾何，陳豨反，又與韓信合謀擊代。漢使樊噲往擊之，復",
+            "chapterId": "shiji-110",
+            "anchor": "是後韓王信爲匈奴將，及趙利、王黃等數倍約"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "关系仍然具有变化",
+        "claim": "和亲未阻断后续冲突",
+        "disposition": "verified",
+        "reason": "匈奴列传记文帝修和亲后边境仍发生冲突。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷110",
+            "title": "《史记·匈奴列传》",
+            "locator": "卷110，内置原文第17段",
+            "quote": "至孝文帝初立，復修和親之事。其三年五月，匈奴右賢王入居河南地，侵盜上郡葆塞蠻夷，殺略人民。於是孝文帝詔丞相灌嬰",
+            "chapterId": "shiji-110",
+            "anchor": "至孝文帝初立，復修和親之事。其三年五月，"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷008",
+        "disposition": "verified",
+        "reason": "汉高祖七年遭匈奴围于平城，匈奴列传称白登",
+        "locator": "卷8，内置原文第65段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷110",
+        "disposition": "verified",
+        "reason": "汉高祖七年遭匈奴围于平城，匈奴列传称白登；事后刘敬结和亲约，另有婚姻与物资给付；和亲未阻断后续冲突",
+        "locator": "卷110，内置原文第14段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-lu-hou",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "前195惠帝继、前188崩、前180代王即位",
+      "people": "吕后、刘盈、周勃、陈平、刘恒",
+      "background": "皇位与权力分配",
+      "course": "太后称制、封吕、诸吕被诛",
+      "outcome": "文帝即位",
+      "evidence": "吕后本纪、绛侯世家可核过程；动机为史书叙述"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "前188年后何谓临朝称制",
+        "claim": "惠帝七年去世后太后称制",
+        "disposition": "verified",
+        "reason": "吕太后本纪七年秋记惠帝崩，后一段载称制。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷009",
+            "title": "《史记·吕太后本纪》",
+            "locator": "卷9，内置原文第7段",
+            "quote": "七年秋八月戊寅，孝惠帝崩。發喪，太后哭，泣不下。留侯子張辟彊為侍中，年十五，謂丞相曰：「太后獨有孝惠，今崩，哭",
+            "chapterId": "shiji-009",
+            "anchor": "七年秋八月戊寅，孝惠帝崩。發喪，太后哭，"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷009",
+            "title": "《史记·吕太后本纪》",
+            "locator": "卷9，内置原文第8段",
+            "quote": "太后稱制，議欲立諸呂為王，問右丞相王陵。王陵曰：「高帝刑白馬盟曰『非劉氏而王，天下共擊之』。今王呂氏，非約也。",
+            "chapterId": "shiji-009",
+            "anchor": "太后稱制，議欲立諸呂為王，問右丞相王陵。"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "吕氏封王为何激化矛盾",
+        "claim": "吕氏获封王，并出现政治冲突",
+        "disposition": "verified",
+        "reason": "吕太后本纪记王吕氏及封吕产。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷009",
+            "title": "《史记·吕太后本纪》",
+            "locator": "卷9，内置原文第10段",
+            "quote": "太后欲王呂氏，先立孝惠後宮子彊為淮陽王，子不疑為常山王，子山為襄城侯，子朝為軹侯，子武為壺關侯。太后風大臣，大",
+            "chapterId": "shiji-009",
+            "anchor": "太后欲王呂氏，先立孝惠後宮子彊為淮陽王，"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷009",
+            "title": "《史记·吕太后本纪》",
+            "locator": "卷9，内置原文第11段",
+            "quote": "宣平侯女為孝惠皇后時，無子，詳為有身，取美人子名之，殺其母，立所名子為太子。孝惠崩，太子立為帝。帝壯，或聞其母",
+            "chapterId": "shiji-009",
+            "anchor": "宣平侯女為孝惠皇后時，無子，詳為有身，取"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "吕后去世后局势怎样变化",
+        "claim": "齐王起兵、周勃陈平掌握中枢后诸吕被诛",
+        "disposition": "verified",
+        "reason": "吕太后本纪及绛侯周勃世家记政变。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷009",
+            "title": "《史记·吕太后本纪》",
+            "locator": "卷9，内置原文第24段",
+            "quote": "齊王乃遺諸侯王書曰：「高帝平定天下，王諸子弟，悼惠王王齊。悼惠王薨，孝惠帝使留侯良立臣為齊王。孝惠崩，高后用事",
+            "chapterId": "shiji-009",
+            "anchor": "齊王乃遺諸侯王書曰：「高帝平定天下，王諸"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷009",
+            "title": "《史记·吕太后本纪》",
+            "locator": "卷9，内置原文第29段",
+            "quote": "然尚有南軍。平陽侯聞之，以呂產謀告丞相平，丞相平乃召朱虛侯佐太尉。太尉令朱虛侯監軍門。令平陽侯告衛尉：「毋入相",
+            "chapterId": "shiji-009",
+            "anchor": "然尚有南軍。平陽侯聞之，以呂產謀告丞相平"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷009",
+            "title": "《史记·吕太后本纪》",
+            "locator": "卷9，内置原文第30段",
+            "quote": "朱虛侯已殺產，帝命謁者持節勞朱虛侯。朱虛侯欲奪節信，謁者不肯，朱虛侯則從與載，因節信馳走，斬長樂衛尉呂更始。還",
+            "chapterId": "shiji-009",
+            "anchor": "朱虛侯已殺產，帝命謁者持節勞朱虛侯。朱虛"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷057",
+            "title": "《史记·绛侯周勃世家》",
+            "locator": "卷57，内置原文第9段",
+            "quote": "勃既定燕而歸，高祖已崩矣，以列侯事孝惠帝。孝惠帝六年，置太尉官，以勃為太尉。十歲，高后崩。呂祿以趙王為漢上將軍",
+            "chapterId": "shiji-057",
+            "anchor": "勃既定燕而歸，高祖已崩矣，以列侯事孝惠帝"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "为什么最终迎立代王",
+        "claim": "大臣迎代王入京为帝",
+        "disposition": "verified",
+        "reason": "吕太后本纪记议立和入宫。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷009",
+            "title": "《史记·吕太后本纪》",
+            "locator": "卷9，内置原文第31段",
+            "quote": "諸大臣相與陰謀曰：「少帝及梁、淮陽、常山王，皆非真孝惠子也。呂后以計詐名他人子，殺其母，養後宮，令孝惠子之，立",
+            "chapterId": "shiji-009",
+            "anchor": "諸大臣相與陰謀曰：「少帝及梁、淮陽、常山"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷009",
+            "title": "《史记·吕太后本纪》",
+            "locator": "卷9，内置原文第32段",
+            "quote": "東牟侯興居曰：「誅呂氏吾無功，請得除宮。」乃與太仆汝陰侯滕公入宮，前謂少帝曰：「足下非劉氏，不當立。」乃顧麾左",
+            "chapterId": "shiji-009",
+            "anchor": "東牟侯興居曰：「誅呂氏吾無功，請得除宮。"
+          }
+        ]
+      },
+      {
+        "id": "qh-5",
+        "sectionTitle": "吕后时期怎样评价",
+        "claim": "史记评价惠吕时期农业恢复、刑罚较少",
+        "disposition": "verified",
+        "reason": "结尾系司马迁史家评价，不可当作全面统计。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷009",
+            "title": "《史记·吕太后本纪》",
+            "locator": "卷9，内置原文第34段",
+            "quote": "太史公曰：孝惠皇帝、高后之時，黎民得離戰國之苦，君臣俱欲休息乎無為，故惠帝垂拱，高后女主稱制，政不出房戶，天下",
+            "chapterId": "shiji-009",
+            "anchor": "太史公曰：孝惠皇帝、高后之時，黎民得離戰"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷009",
+        "disposition": "verified",
+        "reason": "惠帝七年去世后太后称制；吕氏获封王，并出现政治冲突；齐王起兵、周勃陈平掌握中枢后诸吕被诛；大臣迎代王入京为帝；史记评价惠吕时期农业恢复、刑罚较少",
+        "locator": "卷9，内置原文第7段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷017",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“惠帝、吕后临朝称制与诛诸吕”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷019",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“惠帝、吕后临朝称制与诛诸吕”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷052",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“惠帝、吕后临朝称制与诛诸吕”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷056",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“惠帝、吕后临朝称制与诛诸吕”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷057",
+        "disposition": "verified",
+        "reason": "齐王起兵、周勃陈平掌握中枢后诸吕被诛",
+        "locator": "卷57，内置原文第9段"
+      }
+    ]
+  }
+]

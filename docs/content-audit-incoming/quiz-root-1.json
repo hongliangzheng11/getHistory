@@ -1,0 +1,146 @@
+[
+  {
+    "eventId": "event-second-opium",
+    "sectionTitle": "《天津条约》扩大哪些权利",
+    "studyKind": "institution",
+    "question": "与第一次鸦片战争后的开港安排相比，1858年中英《天津条约》还将外国商人的活动范围怎样改变？",
+    "options": [
+      "保留原五口，把新增规定主要集中在香港",
+      "增开口岸，扩大长江通商及持照内地活动范围",
+      "扩大使馆外交权利，但维持原有通商区域"
+    ],
+    "answer": 1,
+    "explanation": "条约内容扩大了原有通商口岸与外国人在中国境内活动范围，理解第二次战争后的条约权益升级。",
+    "optionExplanations": [
+      "五口并非1858年的终点，此次新增更多口岸和内地活动安排。",
+      "条约涉及新增口岸、持照内地活动及长江通商等。",
+      "条约涉及外交权利，同时扩大通商区域，不是只改变外交。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-second-opium",
+        "claimId": "root-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-taiping-end",
+    "sectionTitle": "为什么安庆失守影响天京命运",
+    "studyKind": "cause",
+    "question": "从交通和补给看，1861年安庆失守为什么对天京守军不利？",
+    "options": [
+      "失去长江交通与补给支点，天京防守压力增加",
+      "失去城池主要改变北伐方向，天京补给仍基本不变",
+      "湘军攻占安庆后转向别处，天京压力暂时解除"
+    ],
+    "answer": 0,
+    "explanation": "安庆位于长江沿线，是太平军重要据点，失守影响天京补给与交通，是后来政权败亡的重要背景之一。",
+    "optionExplanations": [
+      "安庆失守削弱太平军的长江交通与补给。",
+      "安庆与天京的补给密切相关，并非影响北伐为主。",
+      "安庆失守加重天京防御压力，不能理解为压力解除。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-taiping-end",
+        "claimId": "root-4"
+      }
+    ]
+  },
+  {
+    "eventId": "event-western-frontier",
+    "sectionTitle": "伊犁怎样通过重新交涉得到大部分归还",
+    "studyKind": "chronology",
+    "question": "收复新疆与伊犁交涉之间，哪种理解更符合实际经过？",
+    "options": [
+      "收复新疆南北疆后，清廷即凭军事胜利接收伊犁",
+      "在新疆建省之后，清廷才派代表与俄重新订约",
+      "恢复多地控制后，伊犁仍须由外交交涉处理"
+    ],
+    "answer": 2,
+    "explanation": "1879年崇厚签约引发反对，清廷派曾纪泽重新交涉。伊犁的处理不能与南北疆军事收复混为一谈。",
+    "optionExplanations": [
+      "部分地区军事收复与伊犁外交交涉不是同一过程。",
+      "伊犁谈判先于1884年新疆建省。",
+      "重新交涉涉及不同的外交安排，符合事件过程。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-western-frontier",
+        "claimId": "root-5"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sino-french",
+    "sectionTitle": "为什么镇南关获胜后仍签订中法新约",
+    "studyKind": "institution",
+    "question": "镇南关战事出现有利转折后，1885年中法新约仍作出了哪方面安排？",
+    "options": [
+      "法国放弃与越南的条约关系，清廷维持旧安排",
+      "承认法国处理与越南的条约事务，涉及边境通商",
+      "只谈停火与撤军，不涉及越南的对外关系"
+    ],
+    "answer": 1,
+    "explanation": "战场局部获胜不等于谈判恢复全部旧有安排。中法新约涉及法国在越南的地位和中越边境通商。",
+    "optionExplanations": [
+      "这不是中法新约的实际安排。",
+      "中法新约明确涉及法国与越南的条约关系及边境通商。",
+      "中法新约明确涉及越南对外关系及边境通商，并非仅有停火撤军。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sino-french",
+        "claimId": "root-5"
+      }
+    ]
+  },
+  {
+    "eventId": "event-boxer",
+    "sectionTitle": "《辛丑条约》如何进一步限制清朝主权",
+    "studyKind": "institution",
+    "question": "《辛丑条约》对清朝的约束，哪项概括最准确？",
+    "options": [
+      "主要是赔款及商贸安排，首都管理制度未受影响",
+      "侧重外交礼节，赔款只属于临时谈判条件",
+      "长期赔款和使馆区等限制并存，影响财政与主权"
+    ],
+    "answer": 2,
+    "explanation": "条约的影响不仅是赔偿，它还包含使馆区及其他政治、安全等约束，需要把财政负担与主权限制结合理解。",
+    "optionExplanations": [
+      "过度缩小条约内容，遗漏使馆区等限制。",
+      "赔款期限、利率等有明确条约安排，并非临时谈判条件。",
+      "兼顾赔款与其他限制，较全面。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-boxer",
+        "claimId": "root-5"
+      }
+    ]
+  },
+  {
+    "eventId": "event-qing-new-policy",
+    "sectionTitle": "1905年为什么停办科举",
+    "studyKind": "institution",
+    "question": "1905年宣布停办科举，最重要的制度含义是什么？",
+    "options": [
+      "由科举取士转向新式学校与新的选才方式",
+      "保留科举取士，另外设置学堂补充人才培养",
+      "将科举考试统一改为新式学堂毕业考试"
+    ],
+    "answer": 0,
+    "explanation": "停科举与新式学校体系、经费配置及选官渠道变化相关，是教育和人才制度转型的重要标志。",
+    "optionExplanations": [
+      "清廷在发展新式教育背景下废除科举，改变人才培养与选拔。",
+      "1905年清廷宣布从次年停办乡试、会试等科举考试，并非保留旧取士渠道、同时增设学堂。",
+      "学堂毕业和旧科举并非同一套考试制度，1905年的决定是停废科举。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-qing-new-policy",
+        "claimId": "root-3"
+      }
+    ]
+  }
+]

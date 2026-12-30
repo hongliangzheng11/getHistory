@@ -1,0 +1,510 @@
+[
+  {
+    "a": "qianlong",
+    "b": "amursana",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "阿睦尔撒纳归附清廷，乾隆帝任其为副将军参与对达瓦齐的战争；此后因权力安排发生冲突并反清。",
+    "reason": "任命、分治计划、阿睦尔撒纳脱离清廷均有明确记载。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷312",
+        "title": "清史稿/卷312",
+        "locator": "班第传，乾隆二十年"
+      }
+    ],
+    "forwardLabel": "先归附后反清的准噶尔领袖",
+    "reverseLabel": "先授职后与其敌对的乾隆帝"
+  },
+  {
+    "a": "qianlong",
+    "b": "macartney",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "乾隆帝接见英国马戛尔尼使团，拒绝英方扩大外交与通商安排的要求。",
+    "reason": "藏品说明明确接见和拒绝请求；此证据不独立确认接见地点，避免夸大。",
+    "sources": [
+      {
+        "url": "https://www.rct.uk/collection/1022341/an-authentic-account-of-an-embassy-from-the-king-of-great-britain-to-the-emperor-of-china-taken-chiefly-from-the-papers-of-the-earl-of-macartney-etc-first-edition-vol-3",
+        "title": "Royal Collection Trust：斯当东使团纪行",
+        "locator": "Royal Collection Trust，斯当东使团原始纪行藏品说明"
+      }
+    ],
+    "forwardLabel": "获接见的英国使团团长",
+    "reverseLabel": "接见英国使团的乾隆帝"
+  },
+  {
+    "a": "macartney",
+    "b": "staunton",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "老斯当东乔治·伦纳德·斯当东任马戛尔尼使团主要秘书，并撰写使团纪行。",
+    "reason": "确认身份为老斯当东，而非其参与使团的儿子；来源明称主要秘书，标签采用明确职务。",
+    "sources": [
+      {
+        "url": "https://www.rct.uk/collection/1022341/an-authentic-account-of-an-embassy-from-the-king-of-great-britain-to-the-emperor-of-china-taken-chiefly-from-the-papers-of-the-earl-of-macartney-etc-first-edition-vol-3",
+        "title": "Royal Collection Trust：斯当东使团纪行",
+        "locator": "Royal Collection Trust，斯当东著作藏品说明"
+      }
+    ],
+    "forwardLabel": "使团主要秘书",
+    "reverseLabel": "使团团长"
+  },
+  {
+    "a": "daoguang",
+    "b": "linzexu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "道光帝授林则徐钦差大臣，令其赴广东查办鸦片问题，后来又责其办事不善并革职。",
+    "reason": "同时记载任命与责黜，呈现政策转变。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷369",
+        "title": "清史稿/卷369",
+        "locator": "林则徐传，道光十八年至二十年"
+      }
+    ],
+    "forwardLabel": "受命赴广东的钦差",
+    "reverseLabel": "任命后革职林则徐的道光帝"
+  },
+  {
+    "a": "linzexu",
+    "b": "charles-elliot",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "林则徐谕英国领事义律缴出鸦片，义律参与交涉并安排交缴。",
+    "reason": "本传明确谕令、交缴，属双方直接交涉。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷369",
+        "title": "清史稿/卷369",
+        "locator": "林则徐传，道光十九年"
+      }
+    ],
+    "forwardLabel": "英国贸易官员、交涉方",
+    "reverseLabel": "清廷禁烟钦差"
+  },
+  {
+    "a": "linzexu",
+    "b": "guan-tianpei",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "林则徐赴粤禁烟时委任水师提督关天培整顿海防。",
+    "reason": "本传直接指名委任，不仅是同一时期人物。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷369",
+        "title": "清史稿/卷369",
+        "locator": "林则徐传，道光十九年"
+      }
+    ],
+    "forwardLabel": "协办防务的广东水师提督",
+    "reverseLabel": "统筹禁烟、防务的钦差"
+  },
+  {
+    "a": "linzexu",
+    "b": "wei-yuan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "魏源《海国图志》以林则徐主持译编的《四洲志》为基础之一，并汇集其他中外材料扩写。",
+    "reason": "魏源自述编纂来源，不把全书等同于林则徐原稿。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/海國圖志/原敘",
+        "title": "海國圖志/原敘",
+        "locator": "魏源原序，首段"
+      }
+    ],
+    "forwardLabel": "使用《四洲志》的编著者",
+    "reverseLabel": "提供主要资料基础的前辈"
+  },
+  {
+    "a": "qishan",
+    "b": "charles-elliot",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "琦善与英方义律交涉，形成涉及通商、赔偿及香港等问题的草约，但未获清廷认可。",
+    "reason": "记载交涉及皇帝不许，区别草约与正式生效条约。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史紀事本末/卷四十四",
+        "title": "清史紀事本末/卷四十四",
+        "locator": "鸦片战争相关，琦善赴粤后草约"
+      }
+    ],
+    "forwardLabel": "交涉的英方代表",
+    "reverseLabel": "交涉的清方钦差"
+  },
+  {
+    "a": "qiying",
+    "b": "pottinger",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "耆英与璞鼎查同列《南京条约》议约代表，分别代表清廷与英国。",
+    "reason": "原条约直接列名与授权。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/南京條約",
+        "title": "南京條約",
+        "locator": "条约开篇代表名单"
+      }
+    ],
+    "forwardLabel": "英国全权议约代表",
+    "reverseLabel": "清廷钦差议约代表"
+  },
+  {
+    "a": "qiying",
+    "b": "yilibu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "耆英与伊里布同列《南京条约》清方代表。",
+    "reason": "原条约直接列举二人职权，并非只因同属清廷。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/南京條約",
+        "title": "南京條約",
+        "locator": "条约开篇代表名单"
+      }
+    ],
+    "forwardLabel": "共同议约的清方代表",
+    "reverseLabel": "共同议约的清方代表"
+  },
+  {
+    "a": "chen-huacheng",
+    "b": "guan-tianpei",
+    "reviewedAt": "2026-12-28",
+    "disposition": "insufficient",
+    "claim": "陈化成和关天培分别在鸦片战争的不同地区负责海防并与英军交战。",
+    "reason": "独立传记能核实各自职务与经历，尚无直接交往或指挥关系证据，不宜将并行事件当作人物关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷372",
+        "title": "清史稿/卷372",
+        "locator": "陈化成传、关天培传"
+      }
+    ]
+  },
+  {
+    "a": "hong-xiuquan",
+    "b": "feng-yunshan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "洪秀全与冯云山共同在广西组织传教，冯云山后来参与太平天国的组织与建立。",
+    "reason": "明确共同传教及冯云山参与组织；清方史书对宗教起源的具体叙述有立场，不作延伸。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷475",
+        "title": "清史稿/卷475",
+        "locator": "洪秀全传，篇首及永安封王段"
+      }
+    ],
+    "forwardLabel": "共同传教的南王",
+    "reverseLabel": "共同传教的天王"
+  },
+  {
+    "a": "hong-xiuquan",
+    "b": "yang-xiuqing",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "洪秀全为天王，杨秀清受封东王并掌军政大权，后来双方权力关系趋于冲突。",
+    "reason": "封王和实际军政权力可查，区分早期合作和后期矛盾。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷475",
+        "title": "清史稿/卷475",
+        "locator": "洪秀全传，永安封王及天京事变段"
+      }
+    ],
+    "forwardLabel": "掌军政大权的东王",
+    "reverseLabel": "名义最高领袖天王"
+  },
+  {
+    "a": "hong-xiuquan",
+    "b": "xiao-chaogui",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "洪秀全与萧朝贵共同参与太平天国，萧朝贵受封西王并早期战死。",
+    "reason": "明确封王及领导组织关系，史书对姻亲记载不在此扩展。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷475",
+        "title": "清史稿/卷475",
+        "locator": "洪秀全传，永安封王及进军湖南段"
+      }
+    ],
+    "forwardLabel": "受封西王的早期领袖",
+    "reverseLabel": "天王、最高领袖"
+  },
+  {
+    "a": "lin-fengxiang",
+    "b": "li-kaifang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "林凤祥与李开芳同受太平天国调遣，参加北伐，最终分别被清军俘获。",
+    "reason": "具体共同命令和军事目标证明合作关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷475",
+        "title": "清史稿/卷475",
+        "locator": "洪秀全传，咸丰三至五年北伐段"
+      }
+    ],
+    "forwardLabel": "共同参与北伐的将领",
+    "reverseLabel": "共同参与北伐的将领"
+  },
+  {
+    "a": "hong-xiuquan",
+    "b": "shi-dakai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "石达开受封翼王，天京事变后曾回朝主持事务，后来离开太平天国中枢。",
+    "reason": "明确任职和离开，不能只列称号。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷475",
+        "title": "清史稿/卷475",
+        "locator": "洪秀全传，永安封王及天京事变后"
+      }
+    ],
+    "forwardLabel": "翼王、后离开中枢",
+    "reverseLabel": "天王、最高领袖"
+  },
+  {
+    "a": "hong-xiuquan",
+    "b": "wei-changhui",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "韦昌辉初为北王，天京事变后与洪秀全的政治关系破裂，韦最终被处死。",
+    "reason": "明确封王与最终处置，不确定具体命令细节不作扩充。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷475",
+        "title": "清史稿/卷475",
+        "locator": "洪秀全传，永安封王及天京事变"
+      }
+    ],
+    "forwardLabel": "北王、后来失势",
+    "reverseLabel": "天王、后来政治对立"
+  },
+  {
+    "a": "wei-changhui",
+    "b": "yang-xiuqing",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "天京事变中，韦昌辉与杨秀清由太平天国同僚转为政治冲突双方，杨秀清被杀。",
+    "reason": "事变与二人权力冲突直接相关，不把单一动机当定论。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷475",
+        "title": "清史稿/卷475",
+        "locator": "洪秀全传，天京事变段"
+      }
+    ],
+    "forwardLabel": "东王、事变遇害者",
+    "reverseLabel": "北王、事变参与者"
+  },
+  {
+    "a": "hong-xiuquan",
+    "b": "hong-rengan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "洪仁玕为洪秀全族弟，1859年到天京后受封干王并参与朝政，呈《资政新篇》。",
+    "reason": "明确族弟及受封任职，未将其改革计划描述为全面实施。",
+    "sources": [
+      {
+        "url": "https://www.beijinglu.yuexiu.gov.cn/bjl/sj_bjl/lydl_bjl_sj/ls_bjl_sj/gfrw_bjl_sj/20181120/detail-210006.shtml",
+        "title": "广州市越秀区：洪仁玕",
+        "locator": "广州市越秀区文化资料，洪仁玕条"
+      }
+    ],
+    "forwardLabel": "族弟、干王",
+    "reverseLabel": "族兄、天王"
+  },
+  {
+    "a": "hong-xiuquan",
+    "b": "hong-tianguifu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "洪天贵福为洪秀全之子，洪秀全死后承继天王名号。",
+    "reason": "明确儿子袭位，洪天贵福亦见洪福瑱之称。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷475",
+        "title": "清史稿/卷475",
+        "locator": "洪秀全传，同治三年太平天国覆亡段"
+      }
+    ],
+    "forwardLabel": "儿子、幼天王",
+    "reverseLabel": "父亲、天王"
+  },
+  {
+    "a": "hong-tianguifu",
+    "b": "hong-rengan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "天京陷落后，洪仁玕迎幼天王洪天贵福至广德，后随其经湖州转入江西。",
+    "reason": "直接记载迎接及同行，不只因二人在江西同时被俘。",
+    "sources": [
+      {
+        "url": "https://www.beijinglu.yuexiu.gov.cn/bjl/sj_bjl/lydl_bjl_sj/ls_bjl_sj/gfrw_bjl_sj/20181120/detail-210006.shtml",
+        "title": "广州市越秀区：洪仁玕",
+        "locator": "广州市越秀区文化资料，洪仁玕条"
+      }
+    ],
+    "forwardLabel": "迎护幼天王的干王",
+    "reverseLabel": "受洪仁玕迎护的幼天王"
+  },
+  {
+    "a": "chen-yucheng",
+    "b": "li-xiucheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "陈玉成与李秀成同任太平天国后期军政要职，曾参与共同军事行动。",
+    "reason": "具体共同受调及在蒙得恩节制下任掌率，支持同僚合作；不推断二人始终意见一致。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷475",
+        "title": "清史稿/卷475",
+        "locator": "洪秀全传，咸丰五至八年"
+      }
+    ],
+    "forwardLabel": "共同任职的忠王",
+    "reverseLabel": "共同任职的英王"
+  },
+  {
+    "a": "zeng-guofan",
+    "b": "hong-xiuquan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "曾国藩组织湘军对抗洪秀全所领导的太平天国，并发布檄文公开阐述敌对立场。",
+    "reason": "曾国藩本人檄文直接点名洪秀全，檄文是战争宣传，不能直接采信其全部指控。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/討粵匪檄",
+        "title": "討粵匪檄",
+        "locator": "曾国藩檄文，篇首"
+      }
+    ],
+    "forwardLabel": "湘军对抗的太平天国领袖",
+    "reverseLabel": "组织湘军的清方统帅"
+  },
+  {
+    "a": "zeng-guofan",
+    "b": "zeng-guoquan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "曾国荃是曾国藩之弟，参与兄长经略太平军的军事活动，后来指挥清军取得天京。",
+    "reason": "身份、兄弟关系及军事合作明确。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷413",
+        "title": "清史稿/卷413",
+        "locator": "曾国荃传，篇首及同治三年"
+      }
+    ],
+    "forwardLabel": "弟弟、湘军将领",
+    "reverseLabel": "兄长、湘军统帅"
+  },
+  {
+    "a": "zeng-guoquan",
+    "b": "li-xiucheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "曾国荃在天京围城期间与李秀成军直接对抗，天京陷落后李秀成被俘。",
+    "reason": "双方有直接战事记录，但不称曾国荃本人亲手擒获李秀成。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷413",
+        "title": "清史稿/卷413",
+        "locator": "曾国荃传，同治元年至三年"
+      }
+    ],
+    "forwardLabel": "天京防守、后被俘的忠王",
+    "reverseLabel": "天京围城的湘军将领"
+  },
+  {
+    "a": "xianfeng",
+    "b": "yixin",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "咸丰帝与恭亲王奕訢是道光帝异母子，咸丰帝离京后授奕訢办理议和。",
+    "reason": "明确亲缘与授权，均属道光帝子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷221",
+        "title": "清史稿/卷221",
+        "locator": "宣宗诸子，恭忠亲王奕訢传"
+      }
+    ],
+    "forwardLabel": "异母弟、留京议和",
+    "reverseLabel": "异母兄、咸丰帝"
+  },
+  {
+    "a": "xianfeng",
+    "b": "cixi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "慈禧初为咸丰帝妃嫔，生同治帝；咸丰帝死后尊为皇太后。",
+    "reason": "册封、母子关系与尊太后均有明文，不以皇后生前称谓混淆。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷214",
+        "title": "清史稿/卷214",
+        "locator": "孝钦显皇后传"
+      }
+    ],
+    "forwardLabel": "妃嫔、同治帝生母",
+    "reverseLabel": "咸丰帝、配偶"
+  },
+  {
+    "a": "yixin",
+    "b": "elgin",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "恭亲王奕訢和额尔金分别受清廷、英国授权参与签订中英北京条约。",
+    "reason": "条约原文明确列名、授权。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/中英北京續增條約",
+        "title": "中英北京續增條約",
+        "locator": "条约开篇全权代表名单"
+      }
+    ],
+    "forwardLabel": "英国全权代表",
+    "reverseLabel": "清廷全权代表"
+  },
+  {
+    "a": "ye-mingchen",
+    "b": "elgin",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "额尔金受英方派遣赴粤并致书叶名琛，双方交涉未果，广州失守后叶被英方捕获。",
+    "reason": "直接通信与后续处置均有记载，避免主观归责。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷394",
+        "title": "清史稿/卷394",
+        "locator": "叶名琛传，咸丰七年"
+      }
+    ],
+    "forwardLabel": "英国全权交涉代表",
+    "reverseLabel": "两广总督、交涉对方"
+  },
+  {
+    "a": "sengge-rinchen",
+    "b": "lin-fengxiang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "僧格林沁参加清军对太平军北伐部队的作战，林凤祥被清军俘获后遇害。",
+    "reason": "明确对抗、参与合军，非僧格林沁个人捕获。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷475",
+        "title": "清史稿/卷475",
+        "locator": "洪秀全传，咸丰四至五年北伐段"
+      }
+    ],
+    "forwardLabel": "被清军对抗的北伐将领",
+    "reverseLabel": "参与对抗北伐军的清军统帅"
+  }
+]

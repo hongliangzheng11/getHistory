@@ -1,0 +1,274 @@
+[
+  {
+    "eventId": "event-sp-xiaobai",
+    "sectionTitle": "先到如何变成被拥立",
+    "studyKind": "chronology",
+    "question": "公子纠与小白争位及齐鲁冲突，最合理的时间顺序是什么？",
+    "options": [
+      "齐桓公先任用管仲—小白逃莒—公子纠继位",
+      "小白入齐获拥立—鲁方败于乾时—齐桓公后来重用管仲",
+      "鲁国拥立公子纠统治齐国多年—小白取得齐君名位"
+    ],
+    "answer": 1,
+    "explanation": "《春秋》《左传》记小白入齐、鲁纳纠而败；管仲的任用发生在齐桓公即位之后。",
+    "optionExplanations": [
+      "管仲当时效力公子纠，而非小白已经任命的大臣。",
+      "《春秋》《左传》记小白入齐、鲁纳纠而败；管仲的任用发生在齐桓公即位之后。",
+      "公子纠未因鲁国支持而在齐建立多年统治。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-xiaobai",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-bao",
+    "sectionTitle": "召忽与管仲作了不同选择",
+    "studyKind": "person",
+    "question": "鲍叔牙为何在小白即位后举荐曾效力公子纠的管仲？",
+    "options": [
+      "管仲一直是小白身边的大臣，未参与争位冲突",
+      "鲍叔认为管仲的治国才能有长期价值，将用人需求置于争位旧怨之上",
+      "鲍叔举荐管仲是为了照顾公子纠旧部，管仲因此只负责安置他们"
+    ],
+    "answer": 1,
+    "explanation": "史传记召忽死、管仲请囚、鲍叔接纳并推荐其为相，体现政治用人判断。",
+    "optionExplanations": [
+      "管仲曾帮助公子纠，在争位过程中与小白敌对。",
+      "史传记召忽死、管仲请囚、鲍叔接纳并推荐其为相，体现政治用人判断。",
+      "荐相的重点是治国用人与诸侯关系，不限于照顾原来的政治集团。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-bao",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-bao",
+        "claimId": "claim-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-guan",
+    "sectionTitle": "《史记》与《管子》证据不同",
+    "studyKind": "evidence",
+    "question": "用《管子》和《史记》研究管仲治国时，哪项方法最合适？",
+    "options": [
+      "先依据《管晏列传》等明确记载研究管仲，再区分《管子》多时期思想材料",
+      "《管子》每篇均是管仲本人颁布的可精确纪年法令",
+      "只读《管子》的后世篇章便足以重建齐桓公时期每一项制度"
+    ],
+    "answer": 0,
+    "explanation": "《管晏列传》记通货积财富国强兵，《管子》各篇是否为管仲本人主张还需分别辨析。",
+    "optionExplanations": [
+      "《管晏列传》记通货积财富国强兵，《管子》各篇是否为管仲本人主张还需分别辨析。",
+      "《管子》有不同年代、不同层次的文本，不能一概视为管仲本人法令。",
+      "后世思想文本并不等于管仲时代的全部行动记录。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-guan",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-guan",
+        "claimId": "scope-boundary"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-changshao",
+    "sectionTitle": "史家怎样串起临阵判断",
+    "studyKind": "cause",
+    "question": "曹刿论战的叙事为什么在战前要讨论鲁国政治事务，而不仅仅讲“一鼓作气”？",
+    "options": [
+      "战前讨论祭祀和分食是为了取得诸侯对鲁国的会盟承认",
+      "曹刿只是在战后说明一种抽象哲理，与鲁国的处境无关",
+      "讨论治理和民众信任，说明弱势鲁国的防御不仅取决于战场判断"
+    ],
+    "answer": 2,
+    "explanation": "《左传》通过鲁庄公与曹刿的战前问答和战后解释，将政治信任及军事成败联系起来。",
+    "optionExplanations": [
+      "曹刿讨论的是鲁庄公施政、处理诉讼和民众信任，并未以取得诸侯盟会承认为主要目的。",
+      "该段叙事同时包括战前问答、战中判断和战后解释。",
+      "《左传》通过鲁庄公与曹刿的战前问答和战后解释，将政治信任及军事成败联系起来。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-changshao",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-ke",
+    "sectionTitle": "两个曹氏是否一人",
+    "studyKind": "evidence",
+    "question": "读柯之盟时，怎样区分《春秋》《左传》与《史记》的证据层次？",
+    "options": [
+      "《春秋》详记曹沫在盟坛夺回鲁国土地的全部动作",
+      "《左传》明确认定曹沫与曹刿同一人，可以消除一切异文",
+      "《春秋》载盟，《史记》详叙索地；曹沫曹刿同人有争议"
+    ],
+    "answer": 2,
+    "explanation": "经文可支持盟会，《史记》提供曹沫传记叙事，两个曹氏的身份尚不能强归一人。",
+    "optionExplanations": [
+      "《春秋》只简要记盟，并没有该故事的全部细节。",
+      "左传没有提供可消除这一身份争议的明确结论。",
+      "经文可支持盟会，《史记》提供曹沫传记叙事，两个曹氏的身份尚不能强归一人。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-ke",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-ke",
+        "claimId": "claim-2"
+      },
+      {
+        "eventId": "event-sp-ke",
+        "claimId": "scope-boundary"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-bei",
+    "sectionTitle": "同年事不可混作一处",
+    "studyKind": "institution",
+    "question": "北杏会合诸侯和齐国随后灭遂，分别体现了盟会体系的哪两方面？",
+    "options": [
+      "北杏会商议齐鲁领土问题，齐灭遂则是解决宋国内乱的直接措施",
+      "召集诸侯处理宋乱以及对不参加会盟者施加压力",
+      "齐国退出诸侯交往与遂国主持大会"
+    ],
+    "answer": 1,
+    "explanation": "左传同年记北杏平宋乱、遂人不至及齐灭遂，呈现联盟协调与强制的两面。",
+    "optionExplanations": [
+      "北杏会目的为平宋乱；遂不赴会后遭齐灭，不能互换两个事件的政治对象。",
+      "左传同年记北杏平宋乱、遂人不至及齐灭遂，呈现联盟协调与强制的两面。",
+      "齐是重要召集者，遂没有参加会盟。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-bei",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-wan",
+    "sectionTitle": "辞卿、为工正与入齐身份",
+    "studyKind": "person",
+    "question": "陈完流亡齐国后辞卿而为工正，哪项理解符合当时身份与后世田氏兴起的区别？",
+    "options": [
+      "陈完在齐取得管理百工的职务；后代数世的发展才与田氏掌齐政相关",
+      "陈完被立为齐国国君，田氏代齐当年已经完成",
+      "工正是周天子名下的独立诸侯名号，陈完由此建立新的齐国"
+    ],
+    "answer": 0,
+    "explanation": "《田敬仲完世家》记陈完辞卿、任工正，其后代发展是长期过程。",
+    "optionExplanations": [
+      "《田敬仲完世家》记陈完辞卿、任工正，其后代发展是长期过程。",
+      "陈完入齐是接受齐国官职，并非取代齐君。",
+      "工正是管理百工的职务，不是独立的诸侯称号。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-wan",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-wan",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-yanqi",
+    "sectionTitle": "老马故事不是同一本史书",
+    "studyKind": "evidence",
+    "question": "怎样处理齐桓公北援燕国的材料与“老马识途”故事？",
+    "options": [
+      "后出的说理故事可以补齐《齐太公世家》未记载的每一步军旅经过",
+      "两部书中的叙述都证明齐国后来实际控制了燕国所有领地",
+      "把齐伐山戎及齐侯让地的历史记载，与《韩非子》的说理故事分别阅读"
+    ],
+    "answer": 2,
+    "explanation": "左传记齐伐山戎，齐世家记让地；老马识途来自另一文本，不能混作同一史料层次。",
+    "optionExplanations": [
+      "后世故事不等同于原始行军记录。",
+      "救援和让地不意味着齐国全面治理燕国。",
+      "左传记齐伐山戎，齐世家记让地；老马识途来自另一文本，不能混作同一史料层次。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-yanqi",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-yanqi",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-weidi",
+    "sectionTitle": "与楚丘营筑分开读",
+    "studyKind": "chronology",
+    "question": "卫国旧都被狄人攻陷后，为什么不能立即说卫国已经永久灭亡？",
+    "options": [
+      "卫懿公战死、旧都失守是军事危机，幸存人口与继承安排仍有机会重建政权",
+      "卫懿公并未遇害，卫国始终留在原都",
+      "卫在旧都失守当天已完成楚丘营建，政权无须任何外援"
+    ],
+    "answer": 0,
+    "explanation": "旧都失守与政权最终灭亡不是同一件事；卫国后来仍能通过安置与新都建设延续。",
+    "optionExplanations": [
+      "旧都失守与政权最终灭亡不是同一件事；卫国后来仍能通过安置与新都建设延续。",
+      "左传与卫世家均记狄人进攻、卫懿公遇害。",
+      "楚丘营建和临时安置属于后续不同阶段，恢复需要地方及外援。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-weidi",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-weidi",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-chq",
+    "sectionTitle": "新都如何从设施变为政权中心",
+    "studyKind": "institution",
+    "question": "诸侯为卫筑楚丘的直接政治意义是什么？",
+    "options": [
+      "把卫国永久合并为齐国的一个直接行政区",
+      "重建卫国长期政治中心，人口、生产和治理仍待恢复",
+      "使卫国当日立即恢复失都前的一切军事与财政资源"
+    ],
+    "answer": 1,
+    "explanation": "经传记诸侯为卫营筑楚丘，卫世家又将其与文公继位相连，体现救助政权的后续安置。",
+    "optionExplanations": [
+      "卫国继续拥有自己的君主和政治秩序，并非变为齐国属县。",
+      "经传记诸侯为卫营筑楚丘，卫世家又将其与文公继位相连，体现救助政权的后续安置。",
+      "城邑营建只是恢复条件，不等于全部国力即时重建。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-chq",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-chq",
+        "claimId": "claim-2"
+      }
+    ]
+  }
+]

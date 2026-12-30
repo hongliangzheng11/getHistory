@@ -1,12 +1,23 @@
 import { SUI_TANG_QUIZ } from './suitang/questions';
 import { findLibraryItem } from './shiji';
+import { canonicalPersonId } from './personIdentity';
 import { UNIT_QUIZ } from './unitQuiz';
 import { SPRING_PILOT_QUIZ } from './spring/pilotQuiz';
 import { P1_QUESTIONS } from './p1Quiz';
+import { P2_CORE_QUESTIONS } from './p2CoreQuiz';
+import { AUDIT_QUESTIONS } from './auditQuiz';
+import knowledgeQuiz from './knowledgeQuiz.json';
+import { eventContractById } from './eventContract';
 
 export type QuizKind = 'fact' | 'cause' | 'person' | 'evidence' | 'order';
 
+export type StudyKind = 'chronology'|'cause'|'person'|'institution'|'evidence';
 export type QuizQuestion = {
+  map?: { topic: string; date: string; places: [string, string, string] };
+  skill?: string;
+  studyKind?: StudyKind;
+  optionExplanations?: [string,string,string];
+  claimRefs?: {eventId:string;claimId:string}[];
   kind?: QuizKind;
   sourceEventIds?: string[];
   unit?: string;
@@ -22,7 +33,7 @@ export type QuizQuestion = {
 };
 
 export const quizUnit = (question: QuizQuestion): string => question.unit ?? 'chu';
-export const isRelatedQuestion = (question: QuizQuestion, id: string): boolean => question.relatedId === id || question.topics.includes(id);
+export const isRelatedQuestion = (question: QuizQuestion, id: string): boolean => canonicalPersonId(question.relatedId) === canonicalPersonId(id) || question.topics.some(topic => canonicalPersonId(topic) === canonicalPersonId(id));
 
 // 题目按史记篇目核对，id 供本机回顾记录使用，调整题序时保持不变。
 export const BASE_QUIZ_QUESTIONS: QuizQuestion[] = [
@@ -190,7 +201,12 @@ export const BASE_QUIZ_QUESTIONS: QuizQuestion[] = [
   }),
 ];
 
-export const QUIZ_QUESTIONS: QuizQuestion[] = [...BASE_QUIZ_QUESTIONS, ...P1_QUESTIONS];
+const knowledgeRows=knowledgeQuiz as {eventId:string;sectionTitle:string;studyKind:StudyKind;question:string;options:[string,string,string];answer:0|1|2;explanation:string;optionExplanations:[string,string,string];claimRefs:{eventId:string;claimId:string}[]}[];
+export const KNOWLEDGE_QUESTIONS:QuizQuestion[]=knowledgeRows.map(r=>{
+ const row=eventContractById.get(r.eventId)!;
+ return {id:'knowledge-'+r.eventId.slice(6),relatedId:r.eventId,anchor:r.sectionTitle==='摘要'?'':r.sectionTitle,unit:row.topicStages[0]?.topicId,topics:[r.eventId],kind:r.studyKind==='cause'?'cause':r.studyKind==='person'?'person':r.studyKind==='evidence'?'evidence':'fact',studyKind:r.studyKind,question:r.question,options:r.options,answer:r.answer,explanation:r.explanation,optionExplanations:r.optionExplanations,claimRefs:r.claimRefs};
+});
+export const QUIZ_QUESTIONS: QuizQuestion[] = [...BASE_QUIZ_QUESTIONS, ...P1_QUESTIONS, ...P2_CORE_QUESTIONS, ...AUDIT_QUESTIONS, ...KNOWLEDGE_QUESTIONS];
 
 // Explicitly adjudicated single-article evidence from legacy chapter questions.
 // Keep old quiz objects, IDs, topics and answer indexes unchanged. Broad association

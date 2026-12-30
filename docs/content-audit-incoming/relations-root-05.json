@@ -1,0 +1,254 @@
+[
+  {
+    "a": "li-zhi",
+    "b": "wang-empress",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "王氏自晋王妃、皇太子妃至永徽初皇后，永徽六年与萧氏俱被废；武昭仪随后立后。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷51",
+        "title": "《旧唐书》卷51 后妃上",
+        "locator": "高宗 · 废后王氏"
+      }
+    ],
+    "forwardLabel": "原配王皇后；655年废为庶人",
+    "reverseLabel": "夫唐高宗；永徽初立为后",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "li-zhi",
+    "b": "xiao-consort",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "卷51载王皇后与萧良娣在永徽六年俱废；文中高宗称其淑妃。关于后二人的死亡经过叙述前后有异，不据此断定细节。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷51",
+        "title": "《旧唐书》卷51 后妃上",
+        "locator": "高宗 · 废后王氏、良娣萧氏"
+      }
+    ],
+    "forwardLabel": "萧氏淑妃；655年被废",
+    "reverseLabel": "唐高宗；曾任东宫良娣，后为淑妃",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "li-zhi",
+    "b": "li-hong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "本传明确称李弘为高宗第五子，显庆元年立为皇太子；上元二年去世后获追谥。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷86",
+        "title": "《旧唐书》卷86 高宗诸子",
+        "locator": "孝敬皇帝弘传"
+      }
+    ],
+    "forwardLabel": "第五子、皇太子李弘",
+    "reverseLabel": "父亲唐高宗，立李弘为太子",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "li-zhi",
+    "b": "li-xian",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "本卷记李贤为高宗之子，又载其继李弘为太子。此处只确认父子和储位，不据宫廷传闻确定其生母争议。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷86",
+        "title": "《旧唐书》卷86 高宗诸子",
+        "locator": "章怀太子贤传；本卷诸子开篇"
+      }
+    ],
+    "forwardLabel": "第六子、章怀太子李贤",
+    "reverseLabel": "父亲唐高宗",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "ae-bangu",
+    "b": "ae-banzhao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "记班固八表及天文志未竟而卒，汉和帝命班昭接续，马续后来也参与完成；不把全书归一人独成。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷84",
+        "title": "《后汉书》卷84 列女传",
+        "locator": "班昭传首段"
+      }
+    ],
+    "forwardLabel": "妹妹班昭；接续《汉书》编纂",
+    "reverseLabel": "兄长班固；其未竟著作由班昭接续",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "wu-zetian",
+    "b": "li-hong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "卷首载李弘为则天皇后所生。其死亡原因诸说有异，本条仅确认史书记载的母子关系。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷86",
+        "title": "《旧唐书》卷86 高宗诸子",
+        "locator": "卷首高宗八男及孝敬皇帝弘传"
+      }
+    ],
+    "forwardLabel": "儿子李弘，曾为皇太子",
+    "reverseLabel": "母亲武则天",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "qianlong",
+    "b": "audit-jiaqing",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "1796年乾隆传位颙琰，随后以太上皇身份训政；1799年乾隆死后嘉庆亲政。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://www.dpm.org.cn/court/lineage/226238.html",
+        "title": "故宫博物院·嘉庆皇帝",
+        "locator": "嘉庆元年授受大典；嘉庆四年"
+      }
+    ],
+    "forwardLabel": "儿子嘉庆帝，1796年接受传位",
+    "reverseLabel": "父亲乾隆帝，禅位后为太上皇",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "audit-jiaqing",
+    "b": "daoguang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "故宫帝王年表记嘉庆去世后宣示秘旨立皇二子绵宁；其后旻宁即皇帝位。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。秘密立储与公开册立有别，纠正原标签。",
+    "sources": [
+      {
+        "url": "https://www.dpm.org.cn/court/lineage/226238.html",
+        "title": "故宫博物院·嘉庆皇帝",
+        "locator": "嘉庆二十五年继承安排"
+      }
+    ],
+    "forwardLabel": "皇二子绵宁，1820年继位",
+    "reverseLabel": "父亲嘉庆帝，秘旨立其为储",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "audit-zhu-de",
+    "b": "mao-zedong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱德陈毅所领力量与毛泽东所领部队会师，组建工农革命军第四军；朱德任军长，毛泽东任党代表。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1928年4月下旬条"
+      }
+    ],
+    "forwardLabel": "1928年井冈山会师的共同领导者",
+    "reverseLabel": "1928年井冈山会师的共同领导者",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "audit-zhu-de",
+    "b": "chen-yi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱德、陈毅共同带领南昌起义保留下来的部队和湘南起义农军，与毛泽东领导的部队会合。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1928年4月下旬井冈山会师条"
+      }
+    ],
+    "forwardLabel": "共同组织起义后保留下来的力量",
+    "reverseLabel": "共同组织起义后保留下来的力量",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "audit-he-long",
+    "b": "zhou-enlai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "周恩来担任中共前敌委员会书记，贺龙担任起义军总指挥；二人为起义组织中的共同领导者。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记及贺龙生平",
+        "locator": "1927年8月1日起义条"
+      }
+    ],
+    "forwardLabel": "南昌起义前敌委员会书记周恩来",
+    "reverseLabel": "南昌起义总指挥贺龙",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "audit-zhu-de",
+    "b": "audit-he-long",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "大事记明确列周恩来、贺龙、叶挺、朱德、刘伯承等为起义领导者，属于明确的共同组织活动。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1927年8月1日条"
+      }
+    ],
+    "forwardLabel": "共同参与领导南昌起义",
+    "reverseLabel": "共同参与领导南昌起义",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "audit-zhang-wentian",
+    "b": "mao-zedong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "遵义会议增选毛泽东为常委，随后的常委会决定张闻天负总责；毛泽东协助周恩来军事指挥。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记（1921—1977）",
+        "locator": "1935年遵义会议及随后的组织分工"
+      }
+    ],
+    "forwardLabel": "在遵义会议后参与中央集体领导的毛泽东",
+    "reverseLabel": "遵义会议后任中央总负责人的张闻天",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "ae-bangu",
+    "b": "banchao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "明确记班超为班彪少子；兄班固受召校书时，班超与母亲一同前往洛阳。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷47",
+        "title": "《后汉书》卷47 班超传",
+        "locator": "班超传首段，永平五年"
+      }
+    ],
+    "forwardLabel": "弟弟班超，后来从事西域事务",
+    "reverseLabel": "兄长班固，编纂《汉书》",
+    "priorEvidenceOnly": true
+  }
+]
