@@ -1,12 +1,13 @@
-import { AppLink as Link, useAppRouter as useRouter } from '../navigation';
+import { AppLink as Link } from '../navigation';
+import { PaperTexture } from '../components/PaperArt';
 import React, { useEffect, useRef, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Card, Pill, SearchField, Tag, useColors } from '../components/AppUI';
 import { type LibraryItem } from '../data/shiji';
 import { lookup, usesChapterIndex, type Hit } from '../data/search';
 import { requestSearchIndexRetry, searchIndexStatus } from '../data/searchIndex';
-import { Mark } from '../components/Reading';
+import { Bar, Mark } from '../components/Reading';
 import { PersonAvatar } from '../components/PersonPortrait';
 import { serif } from '../components/Ink';
 import { normalizeSearch } from '../data/normalize';
@@ -24,9 +25,9 @@ function typeOf(item: LibraryItem): Exclude<Category, '全部'> {
 }
 
 export default function SearchScreen() {
-  const router = useRouter();
+  const wide = useWindowDimensions().width >= 960;
   const colors = useColors();
-  const { fontScale } = useApp();
+  const { fontScale, darkMode } = useApp();
   const [query, updateQuery] = useState('');
   const [category, updateCategory] = useState<Category>('全部');
   const [limit, setLimit] = useState(40);
@@ -83,27 +84,11 @@ export default function SearchScreen() {
 
   return (
     <SafeAreaView edges={['top']} style={[styles.safe, { backgroundColor: colors.background }]}>
-      <View style={styles.page}>
-        <View style={styles.topRow}>
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel="返回"
-            onPress={() => router.back()}
-            style={({ pressed }) => [
-              styles.back,
-              { backgroundColor: colors.paper, borderColor: colors.line, opacity: pressed ? 0.7 : 1 },
-            ]}
-          >
-            <Text style={{ color: colors.ink, fontSize: 25, marginTop: -3 }}>‹</Text>
-          </Pressable>
-          <View style={styles.heading}>
-            <Text style={[styles.kicker, { color: colors.accent }]}>全文检索</Text>
-            <Text style={[styles.title, { color: colors.ink }]}>在历史中寻找</Text>
-          </View>
-          <View style={[styles.countBadge, {backgroundColor: colors.accent}]}>
-            <Text style={[styles.countBadgeText, { color: colors.paper }]}>史</Text>
-          </View>
-        </View>
+      <PaperTexture dark={darkMode}/>
+      <View style={[styles.page,wide && {maxWidth:1180}]}>
+        <Bar title="全局搜索" compact/>
+        <View style={wide ? {flexDirection:"row",flex:1,minHeight:0,gap:20} : {flex:1,minHeight:0}}>
+        <View style={wide && {width:320}}>
         <SearchField
           value={query}
           onChangeText={setQuery}
@@ -118,6 +103,30 @@ export default function SearchScreen() {
             ))}
           </View>
         ) : null}
+          {(!normalized || wide) ? (
+            <View style={styles.suggestions}>
+              <Text style={[styles.suggestionTitle, { color: colors.muted }]}>从这些线索开始</Text>
+              <View style={styles.suggestionGrid}>
+                {[['鸿门宴','事件'],['汉高祖','人物'],['五帝本纪','篇目'],['前221年','纪年']].map(([word,type], index) => (
+                  <Pressable
+                    key={word}
+                    onPress={() => setQuery(word)}
+                    style={({ pressed }) => [
+                      styles.suggestion,
+                      { backgroundColor: colors.paper, borderColor: colors.line, opacity: pressed ? 0.7 : 1 },
+                    ]}
+                  >
+                    <Text style={[styles.suggestionIndex, { color: colors.gold }]}>0{index + 1}</Text>
+                    <Text style={[styles.suggestionText, { color: colors.ink }]}>{word}</Text>
+                    <Text style={{color:colors.green,fontSize:12}}>{type}</Text>
+                    <Text style={[styles.suggestionArrow, { color: colors.accent }]}>›</Text>
+                  </Pressable>
+                ))}
+              </View>
+            </View>
+          ) : null}
+        </View>
+        <View style={{flex:1,minWidth:0,minHeight:0}}>
         <View style={styles.resultMeta}>
           <Text style={[styles.hint, { color: colors.muted }]}>
             {failed
@@ -218,28 +227,9 @@ export default function SearchScreen() {
               <Text style={{ color: colors.accent }}>查看全部 {hits.length} 条结果</Text>
             </Pressable>
           )}
-          {!normalized ? (
-            <View style={styles.suggestions}>
-              <Text style={[styles.suggestionTitle, { color: colors.muted }]}>从这些线索开始</Text>
-              <View style={styles.suggestionGrid}>
-                {['鸿门宴', '赤壁之战', '汉高祖', '王侯将相宁有种乎'].map((word, index) => (
-                  <Pressable
-                    key={word}
-                    onPress={() => setQuery(word)}
-                    style={({ pressed }) => [
-                      styles.suggestion,
-                      { backgroundColor: colors.paper, borderColor: colors.line, opacity: pressed ? 0.7 : 1 },
-                    ]}
-                  >
-                    <Text style={[styles.suggestionIndex, { color: colors.gold }]}>0{index + 1}</Text>
-                    <Text style={[styles.suggestionText, { color: colors.ink }]}>{word}</Text>
-                    <Text style={[styles.suggestionArrow, { color: colors.accent }]}>›</Text>
-                  </Pressable>
-                ))}
-              </View>
-            </View>
-          ) : null}
         </ScrollView>
+        </View>
+        </View>
       </View>
     </SafeAreaView>
   );
@@ -256,27 +246,6 @@ const styles = StyleSheet.create({
     paddingTop: 17,
     paddingBottom: 20,
   },
-  topRow: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 18 },
-  back: {
-    width: 44,
-    height: 44,
-    borderRadius: 15,
-    borderWidth: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  heading: { flex: 1, minWidth: 0 },
-  kicker: { fontSize: 12, fontWeight: '700', letterSpacing: 0.6, lineHeight: 18 },
-  title: { fontFamily: serif, fontSize: 22, fontWeight: '700', marginTop: 2, lineHeight: 31 },
-  countBadge: {
-    width: 35,
-    height: 35,
-    borderRadius: 12,
-    backgroundColor: '#EDE5D5',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  countBadgeText: { fontFamily: serif, fontSize: 20, fontWeight: '700' },
   filterRow: { flexDirection: 'row', flexWrap: 'wrap', marginTop: 15 },
   resultMeta: {
     flexDirection: 'row',

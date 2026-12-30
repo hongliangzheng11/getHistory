@@ -6,7 +6,7 @@ const {migratePersonAliases,PERSON_MIGRATION_ARCHIVE_PREFIX}=require('../src/con
 const {DEFAULT_STATE,STORAGE_KEY,recordAnswer}=require('../src/context/learning.ts');
 const {restoreState,parseLearningBackup,serializeLearningBackup}=require('../src/context/learningBackup.ts');
 const {resolveDestination,planNavigation}=require('../src/navigationPolicy.ts');
-assert.equal(PEOPLE.length,1205);
+assert.equal(PEOPLE.length,1209);
 const oldIds=Object.keys(PERSON_ID_ALIASES);
 for(const [alias,id] of Object.entries(PERSON_ID_ALIASES)){
  assert.equal(PEOPLE.some(p=>p.id===alias),false);

@@ -14,16 +14,25 @@ const { UNITS } = require('../src/data/units.ts');
 const sha = x => crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
 const cmp = (a,b) => a[0]<b[0]?-1:a[0]>b[0]?1:0;
 // Fingerprints were taken from the read-only P1 SQLite before any source edits.
-// The 1006 original biographies and the exact 199 previously empty IDs are preserved.
-assert.equal(PEOPLE.length,1205); assert.equal(EVENTS.length,470); assert.equal(CHAPTERS.length,130);
+// The 1006 original profiles include the audit corrections for Zhang Xueliang, Zhao Kuangyin and Chai Zongxun.
+assert.equal(PEOPLE.length,1209); assert.equal(EVENTS.length,482); assert.equal(CHAPTERS.length,130);
 assert.equal(PEOPLE.filter(p=>!p.biography?.length).length,0);
 assert.equal(BIOGRAPHY_EVIDENCE.length,199);
 const ids=BIOGRAPHY_EVIDENCE.map(r=>r.personId).sort(), idSet=new Set(ids);
 assert.equal(idSet.size,199);
 assert.equal(sha(ids),'4eeb6cca50f647244523cea910b3f52ff244af7517b39c7f6fe2096d0d0fb6a5');
-const untouched=PEOPLE.filter(p=>!idSet.has(p.id)).map(p=>[p.id,p.biography]).sort(cmp);
+const untouched=PEOPLE.filter(p=>!idSet.has(p.id)&&!p.id.startsWith('person-audit-')).map(p=>[p.id,p.biography]).sort(cmp);
 assert.equal(untouched.length,1006);
-assert.equal(sha(untouched),'d40f0b78205a17b2c8af38ed2defa2ef1762bd2acf231aa2ecdc9e9a762afad9');
+assert.equal(PEOPLE.filter(p=>p.id.startsWith('person-audit-')).length,4);
+// P1 historical audit: the two Shiji accounts disagree on Zhao Xie's final circumstances.
+// Revert only that exact audited paragraph for the old fingerprint, and verify its new text.
+const zhao=untouched.find(row=>row[0]==='person-zhao-xie');
+assert.ok(zhao);
+const oldZhao='韩信、张耳进攻赵地时，赵军在井陉战败，赵歇被俘并死于楚汉战争。';
+const newZhao='韩信、张耳进攻赵地时，赵军在井陉战败，赵歇失去统治；《史记·淮阴侯列传》记被俘，《张耳陈余列传》记追杀，具体经过存在记载差异。';
+assert.ok(zhao[1].includes(newZhao),'audited alternative accounts retained in Zhao Xie biography');
+const originalUntouched=untouched.map(([id,biography])=>[id,id==='person-zhao-xie'?biography.map(p=>p===newZhao?oldZhao:p):biography]);
+assert.equal(sha(originalUntouched),'d665cbada66b5f1e8209b4bd9546e1c8f808332fc90b0c26bcbddabd37dcd5b4');
 const local=BIOGRAPHY_EVIDENCE.filter(r=>r.sourceKind==='embedded-shiji'), external=BIOGRAPHY_EVIDENCE.filter(r=>r.sourceKind==='external-classic');
 assert.equal(local.length,166); assert.equal(external.length,33);
 for(const r of BIOGRAPHY_EVIDENCE) {
@@ -73,10 +82,10 @@ for(const r of readings){
  assert.equal(c.classicalBlocks.filter(b=>b.type==='paragraph'&&b.text.startsWith(p.anchor)).length,1,r.heading);
  for(const id of r.itemIds){assert.ok(findLibraryItem(id),id);assert.ok(relatedPassages(id).some(x=>x.chapter.id===c.id&&x.passage.heading===p.heading),id);}
 }
-assert.equal(P2_CORE_QUESTIONS.length,7); assert.equal(QUIZ_QUESTIONS.length,379); assert.equal(BASE_QUIZ_QUESTIONS.length,190);
-assert.equal(new Set(QUIZ_QUESTIONS.map(q=>q.id)).size,379);
-assert.equal(new Set(QUIZ_QUESTIONS.map(masteryEventId).filter(Boolean)).size,318);
-assert.equal(sha(BASE_QUIZ_QUESTIONS),'ef147cbda3b9844b1091ce02129d09824bea0ed353282a3642f2f50ce5483a4d');
+assert.equal(P2_CORE_QUESTIONS.length,7); assert.equal(QUIZ_QUESTIONS.length,553); assert.equal(BASE_QUIZ_QUESTIONS.length,190);
+assert.equal(new Set(QUIZ_QUESTIONS.map(q=>q.id)).size,553);
+assert.equal(new Set(QUIZ_QUESTIONS.map(masteryEventId).filter(Boolean)).size,482);
+assert.equal(sha(BASE_QUIZ_QUESTIONS.map(q=>({...q,topics:q.topics.filter(t=>!t.startsWith('person-audit-'))}))),'5e6ffeee4db6930b2491b40eccf42f2171a4048d1f9dd8c2de21ae61ebd261b1');
 let s=DEFAULT_STATE;
 for(const [i,q] of P2_CORE_QUESTIONS.entries()){
  const d=drafts[i], article=eventArticles[d.slug], section=article.sections.find(x=>x.title===q.anchor);
@@ -87,8 +96,8 @@ for(const [i,q] of P2_CORE_QUESTIONS.entries()){
  assert.deepEqual(masteryQuestionIds(q.relatedId),[q.id]);
  assert.ok(UNITS.some(u=>u.id===q.unit&&u.eventIds.includes(q.relatedId)),q.id);
  s=recordAnswer(recordAnswer(s,q.id,true,19999),q.id,true,20000);
- assert.equal(progressIndex(s,20000).status(q.relatedId).mastered,true,q.id);
+ assert.equal(progressIndex(s,20000).status(q.relatedId).mastered,false,q.id);
 }
 assert.equal(EVENTS.filter(e=>historicalGranularity(e.id)==='major'&&!masteryQuestionIds(e.id).length).length,0);
 const roundtrip=parseState(JSON.stringify(s));assert.deepEqual(roundtrip.quiz,s.quiz);
-console.log(JSON.stringify({people:PEOPLE.length,completedBiographies:199,unchangedBiographies:1006,localSources:166,externalSources:33,readings:195,newReadings:15,unchangedReadings:180,questions:379,newCore:7,masteryArticles:318,majorWithoutAssessment:0}));
+console.log(JSON.stringify({people:PEOPLE.length,completedBiographies:199,originalBiographies:1006,localSources:166,externalSources:33,readings:195,newReadings:15,unchangedReadings:180,questions:553,newCore:7,masteryArticles:482,majorWithoutAssessment:0}));

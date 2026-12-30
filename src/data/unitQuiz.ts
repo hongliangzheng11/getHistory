@@ -591,7 +591,7 @@ export const UNIT_QUIZ: Omit<QuizQuestion, 'anchor' | 'topics'>[] = [
     question: '日本代表正式签署投降书是在哪一天？',
     options: ['1945年8月15日', '1945年9月9日', '1945年9月2日'],
     answer: 2,
-    explanation: '8月15日广播宣布接受公告，9月2日正式签字，9月9日在南京举行中国战区受降仪式。',
+    explanation: '8月15日日本天皇通过广播宣布接受《波茨坦公告》，9月2日正式签字，9月9日在南京举行中国战区受降仪式。',
     relatedId: 'event-victory',
   },
   {

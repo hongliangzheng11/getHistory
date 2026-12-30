@@ -1,6 +1,8 @@
+import { darkColors } from '../theme';
+import { PaperTexture } from './PaperArt';
 import { ProgressSummary, EventProgress } from './LearningProgress';
 import { GranularityTag, GranularitySummary } from './Granularity';
-import { TopicNavigation, TopicToolbar } from './TopicNavigation';
+import { TopicNavigation, TopicHeaderAction, TopicOverview } from './TopicNavigation';
 import { lateTangSnapshots } from '../data/suitang/lateSnapshots';
 import { warTangSnapshots } from '../data/suitang/warSnapshots';
 import { midTangSnapshots } from '../data/suitang/midSnapshots';
@@ -14,7 +16,7 @@ import { TangTerritory } from './TangTerritory';
 import { TangCommands } from './TangCommands';
 import { AppLink as Link } from '../navigation';
 import { useRef, useState } from 'react';
-import { Image, Pressable, ScrollView, Text, View, StyleSheet } from 'react-native';
+import { Pressable, ScrollView, Text, View, StyleSheet, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { findLibraryItem, type Person, type Event } from '../data/shiji';
 import { UNITS } from '../data/units';
@@ -28,7 +30,7 @@ import { Bar } from './Reading';
 import { Pill, SearchField, useColors, SectionHeading } from './AppUI';
 import { serif } from './Ink';
 import { RelationshipTree } from './UnitGuide';
-import { TangGallery, cover } from './TangGallery';
+import { TangGallery } from './TangGallery';
 import { TangAtlas } from './TangAtlas';
 import { TangFamily } from './TangFamily';
 import { useApp } from '../context/AppContext';
@@ -51,13 +53,10 @@ const quiz = QUIZ_QUESTIONS.filter((q) => quizUnit(q) === 'tang');
 export function StageList({ compact = false, start }: { compact?: boolean; start?: string }) {
   const c = useColors(),
     { quiz: saved } = useApp();
-  const [expanded, setExpanded] = useState(() =>
-    sections.filter((s) => s.keys[0] === start).map((s) => s.keys[0]),
-  );
-  const [single, limit] = useState(expanded.length > 0);
+  const [expanded, setExpanded] = useState(() => [start && sections.some(section=>section.keys[0]===start) ? start : sections[0].keys[0]]);
+  const [single, limit] = useState(!!start && expanded.includes(start));
   return (
     <View style={{ gap: 10 }}>
-      {!compact && <GranularitySummary ids={unit.eventIds} topic='tang'/>}
       {single && (
         <Pressable accessibilityRole="button" onPress={() => limit(false)} style={{ paddingVertical: 12 }}>
           <Text style={{ color: c.green }}>‹ 查看全部阶段</Text>
@@ -508,15 +507,16 @@ export function SuiTangGuide({
   const scroller = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const last = recentReadingResume(app, id => unit.eventIds.includes(id));
   const focus = chapter;
+  const wide = useWindowDimensions().width >= 960;
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: c.background }}>
-      <Bar title={unit.title} />
+      <PaperTexture dark={c.background === darkColors.background}/>
+      <Bar title={unit.title} compact action={<TopicHeaderAction topic={unit.id} ids={unit.eventIds} quizCount={quiz.length} map={panel===4}/>}/>
       <ScrollView
         ref={scroller}
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={{ paddingBottom: 64 }}
       >
-        <TopicToolbar topic={unit.id} ids={unit.eventIds} quizCount={quiz.length} />
         <TopicNavigation panels={tabs.map((label, i) => [String(i), label] as const)}
           active={String(panel)} onSelect={id => {
             if (Number(id) !== panel) {
@@ -531,60 +531,18 @@ export function SuiTangGuide({
           style={{ padding: 16 }}
         >
           {panel === 0 && (
-            <View
-              style={{
-                height: 185,
-                overflow: 'hidden',
-                borderRadius: 16,
-                backgroundColor: '#19292B',
-                justifyContent: 'flex-end',
-                padding: 15,
-              }}
-            >
-              <Image
-                source={cover}
-                style={[StyleSheet.absoluteFill, { width: '100%', height: '100%' }]}
-                resizeMode="cover"
-              />
-              <View
-                style={{
-                  position: 'absolute',
-                  bottom: 0,
-                  left: 0,
-                  right: 0,
-                  height: 75,
-                  backgroundColor: '#111E20DB',
-                }}
-              />
-              <Text
-                style={{
-                  position: 'absolute',
-                  top: 10,
-                  right: 10,
-                  paddingVertical: 4,
-                  paddingHorizontal: 8,
-                  color: '#FFF4DA',
-                  backgroundColor: '#2D2925BF',
-                  borderRadius: 6,
-                  fontSize: 11,
-                }}
-              >
-                含元殿 · AI 复原示意
-              </Text>
-              <Text style={{ color: '#F8D3A0', fontSize: 12, letterSpacing: 1 }}>
-                581 — 907 年　／　隋 · 唐 · 武周
-              </Text>
-              <Text
-                style={{ fontFamily: serif, color: '#FFF7DF', fontSize: 19, fontWeight: '700', marginTop: 5 }}
-              >
-                从统一到分裂，转折在哪？
-              </Text>
-            </View>
-          )}
-          {panel === 0 && (
-            <>
-              <Text style={[s.body, { color: c.ink }]}>
-                隋以关中为根基，开通南北水路，却在频繁征发中失去人心。唐继承两京和律令，安史之乱后，朝廷越来越依靠地方军镇与江淮财赋。沿着都城、税收和兵权三条线，读懂这三百多年。
+            <View style={{flexDirection:wide?"row":"column",gap:wide?20:10}}>
+              <View style={wide && {width:"32%"}}>
+                <TopicOverview unit={unit}
+                  onMap={()=>{setLayer("early");set(4);scroller.current?.scrollTo({y:0,animated:false});}}
+                  onRelations={()=>{toggle(true);set(1);scroller.current?.scrollTo({y:0,animated:false});}}/>
+              </View>
+              <View style={{flex:wide?1:undefined,minWidth:0,gap:8}}>
+              <Text style={[s.heading,{color:c.ink}]}>十二阶段</Text>
+              <StageList key={focus ?? "start"} start={focus} />
+              <GranularitySummary ids={unit.eventIds} topic="tang"/>
+              <Text style={[s.body,{color:c.ink}]}>
+                隋以关中为根基，开通南北水路，却在频繁征发中失去人心。唐继承两京和律令，安史之乱后，朝廷越来越依靠地方军镇与江淮财赋。
               </Text>
               {last && (
                 <Link
@@ -655,8 +613,6 @@ export function SuiTangGuide({
               {!focus && <DivisionComparison snapshots={midTangSnapshots} title="高宗至天宝同年时局" description="649—754年 · 对照宫廷、边疆与文化交流" yearLabel="时局年份" />}
               {!focus && <DivisionComparison snapshots={warTangSnapshots} title="安史至中唐同年时局" description="755—794年 · 同看两京、地方军镇、财赋与西南外交" yearLabel="时局年份" />}
               {!focus && <DivisionComparison snapshots={lateTangSnapshots} title="元和至唐末同年时局" description="805—907年 · 中央政务、边地与地方势力变化" yearLabel="时局年份" />}
-              <SectionHeading title="十二阶段" note="点开查看事件" />
-              <StageList key={focus ?? 'start'} start={focus} />
               <SectionHeading title="时代交接" />
               <Link
                 href={{ pathname: '/unit', params: { topic: 'song' } }}
@@ -666,9 +622,10 @@ export function SuiTangGuide({
                 下一专题 · 五代与宋辽夏金　→
               </Link>
               <Text style={[s.note, { color: c.muted }]}>
-                封面为含元殿建筑示意，资料见图录。日期以事件起点归段，跨期事件可与前后段合读。
+                含元殿建筑示意与资料出处见图录。日期以事件起点归段，跨期事件可与前后段合读。
               </Text>
-            </>
+              </View>
+            </View>
           )}
           {panel === 1 && (
             <>
@@ -684,7 +641,6 @@ export function SuiTangGuide({
           {panel === 5 && <TangGallery />}
           {panel === 4 && (
             <>
-              <Text style={{ color: c.muted, lineHeight: 22, marginBottom: 10 }}>选择疆域、藩镇或事件地点，结合年代与史料研读；事件图是地理示意，不是精确疆界。</Text>
               <View style={{ flexDirection: 'row', gap: 5, marginBottom: 14 }}>
                 {[
                   ['territory', '疆域图'],

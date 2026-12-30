@@ -11,7 +11,7 @@ import { topicTerms } from './topics/terms';
 import { eventContractById } from './eventContract';
 import { visibleReadingNote } from './readingVisibility';
 
-export type EventTarget = { section?: string; paragraph?: string; node?: string; excerpt?: string; q?: string };
+export type EventTarget = { section?: string; paragraph?: string; node?: string; reading?: string; excerpt?: string; q?: string };
 export type Hit = {
   item: LibraryItem;
   preview: string;

@@ -1,0 +1,279 @@
+[
+  {
+    "eventId": "event-republic-fabi",
+    "links": [
+      {
+        "eventId": "event-audit-gold-yuan",
+        "relation": "sequence",
+        "note": "1935年法币改革与1948年金圆券改革是不同阶段；战后通胀还受到财政赤字和内战等因素影响。",
+        "claimRefs": [
+          {
+            "eventId": "event-republic-fabi",
+            "claimId": "root-2"
+          },
+          {
+            "eventId": "event-republic-fabi",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-audit-gold-yuan",
+            "claimId": "root-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-civil-war",
+        "relation": "context",
+        "note": "战后内战和财政压力是理解法币后期贬值的重要背景，不能归咎于1935年改革单一因素。",
+        "claimRefs": [
+          {
+            "eventId": "event-republic-fabi",
+            "claimId": "root-4"
+          },
+          {
+            "eventId": "event-civil-war",
+            "claimId": "root-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-xian-incident",
+    "links": [
+      {
+        "eventId": "event-mukden",
+        "relation": "background",
+        "note": "东北沦陷及局部抗战改变国内政治环境；西安事变还涉及东北军、西北军与国民政府军事安排等因素。",
+        "claimRefs": [
+          {
+            "eventId": "event-mukden",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-mukden",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-xian-incident",
+            "claimId": "root-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-war-resistance",
+        "relation": "context",
+        "note": "西安事变和平解决与1937年国共合作公开形成是两个阶段；从国内军事冲突转入联合抗日的关系需要分清。",
+        "claimRefs": [
+          {
+            "eventId": "event-xian-incident",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-war-resistance",
+            "claimId": "root-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-victory",
+    "links": [
+      {
+        "eventId": "event-war-resistance",
+        "relation": "background",
+        "note": "从1931局部抗战、1937全面抗战到1945日本投降，抗战各阶段及战后接收应分别理解。",
+        "claimRefs": [
+          {
+            "eventId": "event-war-resistance",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-war-resistance",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-victory",
+            "claimId": "root-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-chongqing-talks",
+        "relation": "sequence",
+        "note": "抗战胜利后和平建国、接收与军事安排问题并存，国共双方随后进入重庆谈判阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-chongqing-talks",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-chongqing-talks",
+            "claimId": "root-2"
+          },
+          {
+            "eventId": "event-victory",
+            "claimId": "root-6"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-chongqing-talks",
+    "links": [
+      {
+        "eventId": "event-victory",
+        "relation": "background",
+        "note": "日本投降后的接收与政治安排为重庆谈判提供背景，而不是抗战胜利当日就完成政治统一。",
+        "claimRefs": [
+          {
+            "eventId": "event-victory",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-chongqing-talks",
+            "claimId": "root-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-civil-war",
+        "relation": "sequence",
+        "note": "双十协定、政协会议及1946年战争扩大先后发生；未解决的分歧需与实际战争进程分开学习。",
+        "claimRefs": [
+          {
+            "eventId": "event-chongqing-talks",
+            "claimId": "root-3"
+          },
+          {
+            "eventId": "event-chongqing-talks",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-civil-war",
+            "claimId": "root-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-un-charter",
+    "links": [
+      {
+        "eventId": "event-victory",
+        "relation": "context",
+        "note": "《联合国宪章》于日本正式投降前签署、战后生效，世界反法西斯战争终结与战后国际制度建设相衔接。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-un-charter",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-victory",
+            "claimId": "root-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-prc-founding",
+        "relation": "sequence",
+        "note": "1945年中国代表签署宪章与1949年中华人民共和国成立是不同历史节点；勿与1971年代表权变更混淆。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-un-charter",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-prc-founding",
+            "claimId": "root-4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-gold-yuan",
+    "links": [
+      {
+        "eventId": "event-republic-fabi",
+        "relation": "sequence",
+        "note": "金圆券替换法币，说明战后货币制度变化；1935年改革非1948年通胀的唯一原因。",
+        "claimRefs": [
+          {
+            "eventId": "event-republic-fabi",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-audit-gold-yuan",
+            "claimId": "root-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-civil-war",
+        "relation": "background",
+        "note": "战后财政开支与内战压力加剧货币贬值，金圆券制度的实际结果须与政策目标分开。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-gold-yuan",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-audit-gold-yuan",
+            "claimId": "root-3"
+          },
+          {
+            "eventId": "event-republic-fabi",
+            "claimId": "root-4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-prc-founding",
+    "links": [
+      {
+        "eventId": "event-civil-war",
+        "relation": "background",
+        "note": "1949年战事及各地政权变动与新政协筹备并行；新政府成立不是各地接管立即结束。",
+        "claimRefs": [
+          {
+            "eventId": "event-civil-war",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-civil-war",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-prc-founding",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-prc-founding",
+            "claimId": "root-5"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-un-charter",
+        "relation": "context",
+        "note": "1945年中国参加联合国创建与1949年国家政权变化应分开，代表权变更又是另一历史事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-un-charter",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-prc-founding",
+            "claimId": "root-4"
+          }
+        ]
+      }
+    ]
+  }
+]

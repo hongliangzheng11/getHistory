@@ -1,0 +1,581 @@
+[
+  {
+    "eventId": "event-luoyang-move",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "485/486改革，493迁都决策，496改元氏",
+      "people": "孝文帝、李冲等",
+      "background": "北魏土地户籍及中原整合",
+      "course": "定迁都、建洛京、改姓",
+      "outcome": "洛阳政治中心加强",
+      "evidence": "高祖纪和食货志逐年证据"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "迁都之前为什么先改革土地和户籍",
+        "claim": "太和九年均田、十年三长",
+        "disposition": "verified",
+        "reason": "食货志列两年政令及李冲建议。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷110",
+            "title": "《魏书·食货志》",
+            "locator": "网页第146、175行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "平城为什么不再足够",
+        "claim": "太和十七年群臣请停南伐，帝乃定迁都之计",
+        "disposition": "verified",
+        "reason": "高祖纪下记幸洛阳及确定迁都，具体君主内心仍属解释。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷7下",
+            "title": "《魏书·高祖纪下》",
+            "locator": "太和十七年九月，网页第321行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "北来的官员为什么不愿意留下",
+        "claim": "后令穆亮李冲董爵经营洛京，另诏告迁都",
+        "disposition": "verified",
+        "reason": "高祖纪下连续记录建设新都和告天下。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷7下",
+            "title": "《魏书·高祖纪下》",
+            "locator": "网页第323、331行"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "姓氏、衣服和语言怎么改变",
+        "claim": "太和二十年诏改姓元氏",
+        "disposition": "verified",
+        "reason": "高祖纪下正月直接记改姓。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷7下",
+            "title": "《魏书·高祖纪下》",
+            "locator": "太和二十年，网页第375行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷7上",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孝文帝迁都洛阳”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷7下",
+        "disposition": "verified",
+        "reason": "太和十七年群臣请停南伐，帝乃定迁都之计；后令穆亮李冲董爵经营洛京，另诏告迁都；太和二十年诏改姓元氏",
+        "locator": "太和十七年九月，网页第321行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷13",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孝文帝迁都洛阳”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷110",
+        "disposition": "verified",
+        "reason": "太和九年均田、十年三长",
+        "locator": "网页第146、175行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷136",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孝文帝迁都洛阳”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷137",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孝文帝迁都洛阳”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷138",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孝文帝迁都洛阳”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷139",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孝文帝迁都洛阳”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷140",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孝文帝迁都洛阳”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-six-towns",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "523/524六镇起事纪年有考异，534东魏、535西魏",
+      "people": "破六韩拔陵、高欢、宇文泰、元善见元宝炬",
+      "background": "北镇动荡、中央危机",
+      "course": "起事、东西魏分立",
+      "outcome": "两个政权并立",
+      "evidence": "魏书正文与校勘有区别，周书核西魏拥立"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "523—524年为什么陆续发生起兵",
+        "claim": "沃野破六韩拔陵起事传统系524年，考异认为可能523年冬",
+        "disposition": "disputed",
+        "reason": "魏书肅宗纪正文系正光五年三月；校勘记据通鉴考异指出此前一年可能已经起事。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷9",
+            "title": "《魏书·肃宗纪》",
+            "locator": "正光五年三月及校勘记，网页第336、442行"
+          }
+        ],
+        "correction": "《魏书》将沃野镇破六韩拔陵起事系正光五年（524）三月，但《资治通鉴考异》和今校勘指出此处可能按朝廷派兵讨伐系年，起事本身或始于523年冬。可将523—524年作为这一阶段的时间范围。"
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "为什么一个魏国出现两个皇帝",
+        "claim": "元善见即位后迁都邺城",
+        "disposition": "verified",
+        "reason": "孝静纪天平元年记即位、车驾北迁邺。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/魏書/卷12",
+            "title": "《魏书·孝静帝纪》",
+            "locator": "天平元年，网页第149、151行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "为什么一个魏国出现两个皇帝",
+        "claim": "宇文泰等在魏孝武帝死后拥立元宝炬",
+        "disposition": "verified",
+        "reason": "周书文帝纪上记定策尊立南阳王宝炬。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/周書/卷01",
+            "title": "《周书·文帝纪上》",
+            "locator": "闰十二月，网页第176行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷9",
+        "disposition": "disputed",
+        "reason": "沃野破六韩拔陵起事传统系524年，考异认为可能523年冬",
+        "locator": "正光五年三月及校勘记，网页第336、442行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷10",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北魏六镇动荡与东西魏形成”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷11",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北魏六镇动荡与东西魏形成”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷12",
+        "disposition": "verified",
+        "reason": "元善见即位后迁都邺城",
+        "locator": "天平元年，网页第149、151行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷74",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北魏六镇动荡与东西魏形成”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/北齊書/卷1",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北魏六镇动荡与东西魏形成”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/北齊書/卷2",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北魏六镇动荡与东西魏形成”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷01",
+        "disposition": "verified",
+        "reason": "宇文泰等在魏孝武帝死后拥立元宝炬",
+        "locator": "闰十二月，网页第176行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷02",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北魏六镇动荡与东西魏形成”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷150",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北魏六镇动荡与东西魏形成”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷156",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北魏六镇动荡与东西魏形成”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-zhou-system",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "西魏大统年间筹备、西魏恭帝三年556实施六官",
+      "people": "宇文泰、苏绰、卢辩等",
+      "background": "东西魏分立与组织调整",
+      "course": "依周礼建六官",
+      "outcome": "制度延续至北周",
+      "evidence": "周书文帝纪下区分筹措与成制"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "宇文泰与制度建设",
+        "claim": "宇文泰命苏绰、卢辩依周制调整官制",
+        "disposition": "verified",
+        "reason": "周书文帝纪下说明大统中筹备原因及人员。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/周書/卷02",
+            "title": "《周书·文帝纪下》",
+            "locator": "网页第260行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "六官的名称与政治象征",
+        "claim": "恭帝三年春初行周礼建六官",
+        "disposition": "verified",
+        "reason": "同段直接记六官及所授主要职位。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/周書/卷02",
+            "title": "《周书·文帝纪下》",
+            "locator": "恭帝三年正月，网页第260行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "六官的名称与政治象征",
+        "claim": "六官并非直接复制西周实际政务",
+        "disposition": "verified",
+        "reason": "周书明确先期置六卿但政务归台阁，说明名称设置与实际运行有别。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/周書/卷02",
+            "title": "《周书·文帝纪下》",
+            "locator": "网页第260行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷001",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西魏北周制度整合与官制”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷002",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西魏北周制度整合与官制”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷005",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“西魏北周制度整合与官制”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷02",
+        "disposition": "verified",
+        "reason": "宇文泰命苏绰、卢辩依周制调整官制；恭帝三年春初行周礼建六官；六官并非直接复制西周实际政务",
+        "locator": "网页第260行"
+      }
+    ]
+  },
+  {
+    "eventId": "event-houjing",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "548—552侯景之乱，557陈建立",
+      "people": "侯景、王僧辩、陈霸先、梁武帝",
+      "background": "南北政治与梁中央危机",
+      "course": "起事、反攻、后续政权",
+      "outcome": "梁末分裂与陈建立",
+      "evidence": "梁侯景传与陈书，民生损失不可用单一方记录作精确数字"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "寿阳的梁将怎么变成了叛军",
+        "claim": "侯景在寿阳掌握地方军政并与梁朝通和政策产生争议",
+        "disposition": "verified",
+        "reason": "梁书侯景传保存其上书自辩，须注意文书为其立场。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/梁書/卷56",
+            "title": "《梁书·侯景传》",
+            "locator": "网页第205、213行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "王僧辩与陈霸先如何结束侯景统治",
+        "claim": "陈霸先与王僧辩奉命讨侯景，陈曾资助王军粮食",
+        "disposition": "verified",
+        "reason": "陈书高祖纪上记会军及粮食安排。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/陳書/卷1",
+            "title": "《陈书·高祖纪上》",
+            "locator": "网页第141行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "陈朝为什么在557年建立",
+        "claim": "陈霸先永定元年即皇帝位",
+        "disposition": "verified",
+        "reason": "陈书高祖纪下明确记受禅与改朝。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/陳書/卷2",
+            "title": "《陈书·高祖纪下》",
+            "locator": "永定元年十月，网页第132行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/梁書/卷03",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“侯景之乱与梁朝衰落”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/梁書/卷05",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“侯景之乱与梁朝衰落”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/梁書/卷56",
+        "disposition": "verified",
+        "reason": "侯景在寿阳掌握地方军政并与梁朝通和政策产生争议",
+        "locator": "网页第205、213行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/陳書/卷1",
+        "disposition": "verified",
+        "reason": "陈霸先与王僧辩奉命讨侯景，陈曾资助王军粮食",
+        "locator": "网页第141行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/陳書/卷2",
+        "disposition": "verified",
+        "reason": "陈霸先永定元年即皇帝位",
+        "locator": "永定元年十月，网页第132行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷160",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“侯景之乱与梁朝衰落”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷163",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“侯景之乱与梁朝衰落”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷165",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“侯景之乱与梁朝衰落”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷167",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“侯景之乱与梁朝衰落”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-north-qi-zhou",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "550北齐、557北周、577北齐灭亡",
+      "people": "高洋、宇文觉、宇文邕、高纬",
+      "background": "东西魏二元政局",
+      "course": "各立国、北周灭齐",
+      "outcome": "北方主要政权统一",
+      "evidence": "北齐文宣纪、周书武帝纪核关键节点"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "高洋怎样建立北齐",
+        "claim": "高洋接受魏帝禅位、北齐建立",
+        "disposition": "verified",
+        "reason": "北齐书文宣帝纪记受禅告天文字，正统主张为官方表达。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/北齊書/卷4",
+            "title": "《北齐书·文宣帝纪》",
+            "locator": "网页第162行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "北周建立之后，谁掌握军政权力",
+        "claim": "宇文泰死后孝闵帝受禅，追尊文王",
+        "disposition": "verified",
+        "reason": "周书文帝纪下在宇文泰卒后直接记孝闵帝受禅。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/周書/卷02",
+            "title": "《周书·文帝纪下》",
+            "locator": "网页第267行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "577年北齐如何灭亡",
+        "claim": "北齐末高纬传位高恒，北周进入邺城",
+        "disposition": "verified",
+        "reason": "周书武帝纪下建德六年记传位及邺城失守。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/周書/卷06",
+            "title": "《周书·武帝纪下》",
+            "locator": "建德六年正月，网页第201行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/北齊書/卷4",
+        "disposition": "verified",
+        "reason": "高洋接受魏帝禅位、北齐建立",
+        "locator": "网页第162行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/北齊書/卷8",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北齐北周的建立与北周灭齐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷02",
+        "disposition": "verified",
+        "reason": "宇文泰死后孝闵帝受禅，追尊文王",
+        "locator": "网页第267行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷03",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北齐北周的建立与北周灭齐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷05",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北齐北周的建立与北周灭齐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷06",
+        "disposition": "verified",
+        "reason": "北齐末高纬传位高恒，北周进入邺城",
+        "locator": "建德六年正月，网页第201行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷07",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北齐北周的建立与北周灭齐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷172",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北齐北周的建立与北周灭齐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷173",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“北齐北周的建立与北周灭齐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-qimin",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "约北魏至6世纪，成书精确年不明",
+      "people": "贾思勰",
+      "background": "北方农业与技术传承",
+      "course": "农书知识汇编",
+      "outcome": "农业与物产知识保存",
+      "evidence": "传世齐民要术目录可核多类型内容，成书年与作者经历仍待证"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "农书的内容结构",
+        "claim": "农书包含桑、树木、食品加工等多种主题",
+        "disposition": "verified",
+        "reason": "传世齐民要术目录列卷五及卷九相关篇名。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/齊民要術",
+            "title": "《齐民要术》",
+            "locator": "卷第五及卷第九目录，网页第123、127行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "贾思勰与文本",
+        "claim": "作品具体成书日期与作者仕宦经历",
+        "disposition": "insufficient",
+        "reason": "所查目录的作者分类不是传记证据，尚需古籍序跋和专门研究。",
+        "sources": []
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "农业与社会治理",
+        "claim": "书中技术不等于任何时代全国所有农户的真实实践",
+        "disposition": "insufficient",
+        "reason": "农书是规范、知识汇编而非全面田间调查，缺实际农户统计。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/齊民要術",
+        "disposition": "verified",
+        "reason": "农书包含桑、树木、食品加工等多种主题",
+        "locator": "卷第五及卷第九目录，网页第123、127行"
+      }
+    ]
+  }
+]

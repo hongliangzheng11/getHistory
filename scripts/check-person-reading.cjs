@@ -25,3 +25,17 @@ for(const id of vulnerable){assert.ok(personLifeTimeline(findLibraryItem(id)).le
 assert.equal(linked,PEOPLE.length);assert.equal(sourcePeople,PEOPLE.length);assert.ok(approx>0&&tradition>0&&spring>0);
 assert.equal(checked,199);assert.equal(personLifeTimeline(findLibraryItem('person-meng-chang')).length,2);assert.ok(personReadingSources(findLibraryItem('person-guanyu')).sourceRows.some(r=>!r.chapterId));
 console.log(JSON.stringify({people:PEOPLE.length,linked,sourcePeople,checked,approx,tradition,spring,isolatedPeopleWithDocumentedEvents:vulnerable.length}));
+
+const {personDossier,personDossierEvidenceRows}=require('../src/data/personDossiers.ts');
+let before=0,after=0,removedEmbedded=0,removedExternal=0;
+for(const p of PEOPLE){
+ const old=personDossier(p.id)?.evidence??[],{checked}=personReadingSources(p),rows=personDossierEvidenceRows(p.id,checked);
+ before+=old.length;after+=rows.length;
+ for(const row of old.filter(r=>!rows.includes(r))){
+  assert.ok(checked);assert.equal(row.title,checked.sourceTitle);assert.equal(row.locator,checked.locator);
+  if(checked.chapterId){removedEmbedded++;assert.ok(!row.chapterId||row.chapterId===checked.chapterId&&row.blockSeq===checked.blockSeq);}
+  else{removedExternal++;assert.equal(row.url,checked.sourceUrl);}
+ }
+}
+assert.deepEqual([before,after,removedEmbedded,removedExternal],[1030,831,166,33]);
+console.log('Dossier source deduplication: '+before+' → '+after+' visible dossier cards; 199 checked records retained with anchors.');

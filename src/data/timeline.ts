@@ -100,11 +100,11 @@ export const TIMELINE_SOURCES: TimelineSource[] = [
 export const TIMELINE_ERAS: TimelineEra[] = [
   {
     id: 'legend',
-    name: '上古传说',
-    range: '约前3000—前2000',
-    confidence: '传统年表参考范围',
+    name: '上古传说与考古',
+    range: '约前3300—前1800',
+    confidence: '考古范围与传说叙事分开',
     group: '上古',
-    note: '《史记》从五帝写起。这里的公元前年份是故宫年表所列的宽泛参考期，不是已证实的个人生年或逐年纪年；该参考范围与夏代估年有交叠，不表示两者可以精确划界。',
+    note: '《史记》从五帝写起。新增良渚、陶寺与石峁等遗址展示早期区域文明。公元前年份为遗址考古参考范围，不是五帝个人生年或逐年纪年；它与夏代估年有交叠，不表示两者可以精确划界。',
     sourceIds: ['palace-calendar'],
     milestones: [
       {
@@ -411,10 +411,10 @@ export const TIMELINE_ERAS: TimelineEra[] = [
   {
     id: 'chu-han',
     name: '楚汉相争',
-    range: '约前206—前202',
+    range: '约前207—前202',
     confidence: '按汉元年至汉五年纪事换算',
     group: '秦汉',
-    note: '汉元年、汉五年是《史记》原书纪年；鸿门宴按原书纪月展示，不将月份硬换成某一个公历年份。',
+    note: '《史记》按汉元年等纪年，秦汉初以十月为岁首。前207、前206年均设交界入口，详情保留原书纪月。',
     sourceIds: ['chu-han-table'],
     milestones: [
       {
@@ -512,10 +512,10 @@ export const TIMELINE_ERAS: TimelineEra[] = [
   {
     id: 'western-han',
     name: '西汉 · 高祖至武帝',
-    range: '前202—约前104',
-    confidence: '常见说法止于太初；另有异说',
+    range: '前202—前87',
+    confidence: '按高祖称帝至武帝去世分期',
     group: '秦汉',
-    note: '中央纪委国家监委网站所载文章采用太初年间（约前104—前101）说；学术论文还讨论天汉（前100—前97）及汉武帝末年（前87）等说法。西汉王朝本身延续到公元8年，长于《史记》的主要叙事范围。',
+    note: '本时期到汉武帝去世为止，前87年衔接昭帝即位。《史记》记事下限的不同说法见《太史公自序》读书说明。',
     sourceIds: ['palace-calendar', 'han-rulers', 'shiji-endpoint', 'shiji-endpoint-study'],
     milestones: [
       {
@@ -595,7 +595,7 @@ export const LATER_HISTORY_ERAS: LaterHistoryEra[] = [
   {
     id: 'han-after-shiji',
     name: '西汉后期至东汉',
-    range: '前104—公元220',
+    range: '前87—公元220',
     note: '《史记》主要记事到汉武帝时期，西汉王朝仍延续到公元8年。以下起止年按故宫年表列示；王朝更替年份采用同一来源口径。',
     regimes: [
       { name: '西汉', range: '前202—公元8', note: '《史记》记载只覆盖西汉前半段。' },

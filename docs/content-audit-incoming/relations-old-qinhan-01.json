@@ -1,0 +1,950 @@
+[
+  {
+    "a": "zhou-wuwang",
+    "b": "zhougong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "《鲁周公世家》明确称周公旦为周武王之弟，并记其辅佐。",
+    "reason": "保留既有2026-12-25年次核证；本次检查周武王与周公旦的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷033",
+        "title": "《史记》卷33 · 鲁周公世家",
+        "locator": "篇首周公世系",
+        "chapterId": "shiji-033",
+        "anchor": "周公旦者，周武王弟也"
+      }
+    ],
+    "forwardLabel": "兄长；周公辅佐武王",
+    "reverseLabel": "弟弟；曾辅佐武王"
+  },
+  {
+    "a": "sp-90d1-5e84-516c",
+    "b": "sp-5171-53d4-6bb5",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "郑庄公寤生与共叔段为同母兄弟。《郑世家》记庄公封弟段于京。",
+    "reason": "保留既有2026-12-28年次核证；本次检查郑庄公与共叔段的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点2处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷042",
+        "title": "《史记》卷42 · 郑世家",
+        "locator": "武公卒及庄公元年",
+        "chapterId": "shiji-042",
+        "anchor": "封弟段於京"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷042",
+        "title": "《史记》卷42 · 郑世家",
+        "locator": "武公娶武姜及兄弟出生段",
+        "chapterId": "shiji-042",
+        "anchor": "生太子寤生"
+      }
+    ],
+    "forwardLabel": "兄长",
+    "reverseLabel": "弟弟"
+  },
+  {
+    "a": "sp-90d1-5e84-516c",
+    "b": "sp-6b66-59dc",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "武姜生太子寤生，寤生后为郑庄公；段也是武姜所生。",
+    "reason": "保留既有2026-12-28年次核证；本次检查郑庄公与武姜的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷042",
+        "title": "《史记》卷42 · 郑世家",
+        "locator": "武公十年至二十七年",
+        "chapterId": "shiji-042",
+        "anchor": "生太子寤生"
+      }
+    ],
+    "forwardLabel": "儿子",
+    "reverseLabel": "母亲"
+  },
+  {
+    "a": "sp-90d1-5e84-516c",
+    "b": "sp-90d1-6b66-516c",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "郑武公去世后太子寤生继位为庄公。",
+    "reason": "保留既有2026-12-28年次核证；本次检查郑庄公与郑武公的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷042",
+        "title": "《史记》卷42 · 郑世家",
+        "locator": "武公二十七年",
+        "chapterId": "shiji-042",
+        "anchor": "武公卒，寤生立"
+      }
+    ],
+    "forwardLabel": "儿子",
+    "reverseLabel": "父亲"
+  },
+  {
+    "a": "sp-90d1-5e84-516c",
+    "b": "sp-796d-4ef2",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "祭仲曾受郑庄公重用为卿。",
+    "reason": "保留既有2026-12-28年次核证；本次检查郑庄公与祭仲的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷042",
+        "title": "《史记》卷42 · 郑世家",
+        "locator": "庄公四十三年",
+        "chapterId": "shiji-042",
+        "anchor": "莊公使爲卿"
+      }
+    ],
+    "forwardLabel": "任用大夫",
+    "reverseLabel": "辅佐庄公"
+  },
+  {
+    "a": "sp-90d1-5e84-516c",
+    "b": "sp-5468-6853-738b",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "周桓王率诸侯伐郑，郑庄公与祭仲等出兵应对，王师败。",
+    "reason": "保留既有2026-12-28年次核证；本次检查郑庄公与周桓王的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷042",
+        "title": "《史记》卷42 · 郑世家",
+        "locator": "庄公三十七年",
+        "chapterId": "shiji-042",
+        "anchor": "周桓王率陳、蔡、虢、衞伐鄭"
+      }
+    ],
+    "forwardLabel": "繻葛抗王师",
+    "reverseLabel": "领兵伐郑"
+  },
+  {
+    "a": "guanzhong",
+    "b": "sp-9c8d-53d4-7259",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "《管晏列传》记管仲自述曾与鲍叔经商，又记鲍叔推荐管仲受齐桓公重用。",
+    "reason": "保留既有2026-12-28年次核证；本次检查管仲与鲍叔牙的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点2处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷062",
+        "title": "《史记》卷62 · 管晏列传",
+        "locator": "管仲传首段",
+        "chapterId": "shiji-062",
+        "anchor": "鮑叔遂進管仲"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷062",
+        "title": "《史记》卷62 · 管晏列传",
+        "locator": "管仲自述共同经商段",
+        "chapterId": "shiji-062",
+        "anchor": "嘗與鮑叔賈"
+      }
+    ],
+    "forwardLabel": "少时合伙，后受举荐",
+    "reverseLabel": "举荐为相"
+  },
+  {
+    "a": "qihuan",
+    "b": "sp-516c-5b50-7ea0",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "小白和子纠作为齐襄公诸弟，分别得到国内外支持，齐桓公立后与鲁争子纠。",
+    "reason": "保留既有2026-12-28年次核证；本次检查齐桓公与公子纠的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷032",
+        "title": "《史记》卷32 · 齐太公世家",
+        "locator": "齐桓公继位段",
+        "chapterId": "shiji-032",
+        "anchor": "子糾兄弟"
+      }
+    ],
+    "forwardLabel": "兄弟争位",
+    "reverseLabel": "兄弟争位"
+  },
+  {
+    "a": "qihuan",
+    "b": "sp-5b8b-8944-516c",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "齐桓公与管仲托付太子昭于宋襄公，太子昭后来奔宋并获援立。",
+    "reason": "保留既有2026-12-28年次核证；本次检查齐桓公与宋襄公的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点2处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷032",
+        "title": "《史记》卷32 · 齐太公世家",
+        "locator": "桓公四十三年",
+        "chapterId": "shiji-032",
+        "anchor": "桓公與管仲屬孝公於宋襄公"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷032",
+        "title": "《史记》卷32 · 齐太公世家",
+        "locator": "齐孝公元年",
+        "chapterId": "shiji-032",
+        "anchor": "五月，宋敗齊四公子師而立太子昭"
+      }
+    ],
+    "forwardLabel": "托付太子",
+    "reverseLabel": "扶立齐孝公"
+  },
+  {
+    "a": "sp-5b8b-8944-516c",
+    "b": "sp-76ee-5937",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋襄公为太子茲甫，其庶兄目夷曾被推荐继位，襄公即位后任目夷为相。",
+    "reason": "保留既有2026-12-28年次核证；本次检查宋襄公与目夷的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷038",
+        "title": "《史记》卷38 · 宋微子世家",
+        "locator": "宋桓公三十、三十一年",
+        "chapterId": "shiji-038",
+        "anchor": "以其庶兄目夷爲相"
+      }
+    ],
+    "forwardLabel": "弟弟",
+    "reverseLabel": "兄长"
+  },
+  {
+    "a": "sp-5b8b-8944-516c",
+    "b": "sp-695a-6210-738b",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋襄公争盟，楚在盂会扣留宋襄公，至亳会释放。",
+    "reason": "保留既有2026-12-28年次核证；本次检查宋襄公与楚成王的身份及两向标签。按原文更正标签，避免扩大个人行为或忽略前后阶段。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷038",
+        "title": "《史记》卷38 · 宋微子世家",
+        "locator": "宋襄公十二年",
+        "chapterId": "shiji-038",
+        "anchor": "於是楚執宋襄公以伐宋"
+      }
+    ],
+    "forwardLabel": "争盟遇挫",
+    "reverseLabel": "楚方执宋公于盂"
+  },
+  {
+    "a": "jinwen",
+    "b": "sp-664b-732e-516c",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "《晋世家》明确称晋文公重耳为晋献公之子。",
+    "reason": "保留既有2026-12-25年次核证；本次检查晋文公与晋献公的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷039",
+        "title": "《史记》卷39 · 晋世家",
+        "locator": "晋文公重耳段",
+        "chapterId": "shiji-039",
+        "anchor": "晉文公重耳，晉獻公之子也"
+      }
+    ],
+    "forwardLabel": "儿子",
+    "reverseLabel": "父亲"
+  },
+  {
+    "a": "jinwen",
+    "b": "sp-664b-60e0-516c",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "晋献公两子重耳和夷吾先后为晋文公、晋惠公。",
+    "reason": "保留既有2026-12-28年次核证；本次检查晋文公与晋惠公的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷039",
+        "title": "《史记》卷39 · 晋世家",
+        "locator": "重耳居狄段",
+        "chapterId": "shiji-039",
+        "anchor": "其弟夷吾立之"
+      }
+    ],
+    "forwardLabel": "兄弟先后为君",
+    "reverseLabel": "兄弟先后为君"
+  },
+  {
+    "a": "jinwen",
+    "b": "sp-72d0-5043",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "史记明确称狐偃咎犯为重耳之舅，并记其列于文公早年贤士。",
+    "reason": "保留既有2026-12-25年次核证；本次检查晋文公与狐偃的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷039",
+        "title": "《史记》卷39 · 晋世家",
+        "locator": "晋文公早年贤士段",
+        "chapterId": "shiji-039",
+        "anchor": "狐偃咎犯，文公舅也"
+      }
+    ],
+    "forwardLabel": "外甥，狐偃为其随从旧臣",
+    "reverseLabel": "舅父，辅佐重耳"
+  },
+  {
+    "a": "jinwen",
+    "b": "sp-8d75-8870",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "赵衰早年追随重耳出亡，文公归国后任赵衰为卿并封原。",
+    "reason": "保留既有2026-12-28年次核证；本次检查晋文公与赵衰的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点2处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷039",
+        "title": "《史记》卷39 · 晋世家",
+        "locator": "文公流亡及四年",
+        "chapterId": "shiji-039",
+        "anchor": "命趙衰爲卿"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷039",
+        "title": "《史记》卷39 · 晋世家",
+        "locator": "晋文公出亡与五贤士段",
+        "chapterId": "shiji-039",
+        "anchor": "從此五士"
+      }
+    ],
+    "forwardLabel": "任用旧臣",
+    "reverseLabel": "追随流亡"
+  },
+  {
+    "a": "jinwen",
+    "b": "sp-79e6-7a46-516c",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "秦穆公以秦宗女联姻并发兵助重耳归晋。",
+    "reason": "保留既有2026-12-28年次核证；本次检查晋文公与秦穆公的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷039",
+        "title": "《史记》卷39 · 晋世家",
+        "locator": "重耳至秦段",
+        "chapterId": "shiji-039",
+        "anchor": "秦繆公乃發兵與重耳歸晉"
+      }
+    ],
+    "forwardLabel": "借秦力归国",
+    "reverseLabel": "护送返国"
+  },
+  {
+    "a": "jinwen",
+    "b": "sp-695a-6210-738b",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "楚成王以诸侯礼厚遇重耳，重耳答应日后若交战将退避。",
+    "reason": "保留既有2026-12-28年次核证；本次检查晋文公与楚成王的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷039",
+        "title": "《史记》卷39 · 晋世家",
+        "locator": "重耳到楚段",
+        "chapterId": "shiji-039",
+        "anchor": "請辟王三舍"
+      }
+    ],
+    "forwardLabel": "承诺退避",
+    "reverseLabel": "礼遇重耳"
+  },
+  {
+    "a": "jinwen",
+    "b": "sp-5468-8944-738b",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "《晋世家》记晋文公迎周襄王复位、周王赐地，后另记周王遣王子虎命晋侯为伯。",
+    "reason": "保留既有2026-12-28年次核证；本次检查晋文公与周襄王的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点2处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷039",
+        "title": "《史记》卷39 · 晋世家",
+        "locator": "文公二年",
+        "chapterId": "shiji-039",
+        "anchor": "入襄王于周"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷039",
+        "title": "《史记》卷39 · 晋世家",
+        "locator": "晋文公五年周王命为伯段",
+        "chapterId": "shiji-039",
+        "anchor": "天子使王子虎命晉侯爲伯"
+      }
+    ],
+    "forwardLabel": "迎王复位",
+    "reverseLabel": "册命侯伯"
+  },
+  {
+    "a": "sp-79e6-7a46-516c",
+    "b": "sp-5b5f-660e-89c6",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "崤之战中孟明视等败归，秦穆公承认自己的决策责任，恢复三将官秩。",
+    "reason": "保留既有2026-12-28年次核证；本次检查秦穆公与孟明视的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点2处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷005",
+        "title": "《史记》卷5 · 秦本纪",
+        "locator": "穆公三十三年",
+        "chapterId": "shiji-005",
+        "anchor": "遂復三人官秩如故"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷005",
+        "title": "《史记》卷05 · 秦本纪",
+        "locator": "穆公遣孟明视等段",
+        "chapterId": "shiji-005",
+        "anchor": "使百里傒子孟明視"
+      }
+    ],
+    "forwardLabel": "败后仍任用",
+    "reverseLabel": "奉命东行"
+  },
+  {
+    "a": "sp-79e6-7a46-516c",
+    "b": "sp-8e47-53d4",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "秦穆公问计于蹇叔、百里傒，两人反对跨国远袭，秦穆公不采纳。",
+    "reason": "保留既有2026-12-28年次核证；本次检查秦穆公与蹇叔的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷005",
+        "title": "《史记》卷5 · 秦本纪",
+        "locator": "穆公三十三年伐郑前",
+        "chapterId": "shiji-005",
+        "anchor": "繆公問蹇叔、百里傒"
+      }
+    ],
+    "forwardLabel": "问计未纳",
+    "reverseLabel": "劝阻袭郑"
+  },
+  {
+    "a": "confucius",
+    "b": "sp-5b50-8def",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "《仲尼弟子列传》明确称仲由字子路，后因门人请求成为孔子弟子。",
+    "reason": "保留既有2026-12-28年次核证；本次检查孔子与子路的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点2处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷067",
+        "title": "《史记》卷67 · 仲尼弟子列传",
+        "locator": "仲由段及弟子分类段",
+        "chapterId": "shiji-067",
+        "anchor": "仲由字子路"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷067",
+        "title": "《史记》卷67 · 仲尼弟子列传",
+        "locator": "子路请为孔子弟子段",
+        "chapterId": "shiji-067",
+        "anchor": "因門人請爲弟子"
+      }
+    ],
+    "forwardLabel": "老师",
+    "reverseLabel": "弟子"
+  },
+  {
+    "a": "confucius",
+    "b": "sp-5b50-8d21",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "端木赐字子贡，曾受业于孔子并向老师请教。",
+    "reason": "保留既有2026-12-28年次核证；本次检查孔子与子贡的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷067",
+        "title": "《史记》卷67 · 仲尼弟子列传",
+        "locator": "端木赐段",
+        "chapterId": "shiji-067",
+        "anchor": "子貢既已受業"
+      }
+    ],
+    "forwardLabel": "老师",
+    "reverseLabel": "弟子"
+  },
+  {
+    "a": "confucius",
+    "b": "sp-5189-6c42",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "冉求字子有，为孔门弟子，季康子曾就冉求才干询问孔子。",
+    "reason": "保留既有2026-12-28年次核证；本次检查孔子与冉求的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点2处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷067",
+        "title": "《史记》卷67 · 仲尼弟子列传",
+        "locator": "冉求段",
+        "chapterId": "shiji-067",
+        "anchor": "季康子問孔子曰：「冉求仁乎？」"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷067",
+        "title": "《史记》卷67 · 仲尼弟子列传",
+        "locator": "冉求与子路向孔子请教段",
+        "chapterId": "shiji-067",
+        "anchor": "求問曰：「聞斯行諸？」"
+      }
+    ],
+    "forwardLabel": "老师",
+    "reverseLabel": "弟子"
+  },
+  {
+    "a": "confucius",
+    "b": "sp-989c-56de",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孔子评价弟子颜回好学，颜回早逝而孔子哀悼。",
+    "reason": "保留既有2026-12-28年次核证；本次检查孔子与颜回的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷067",
+        "title": "《史记》卷67 · 仲尼弟子列传",
+        "locator": "颜回段",
+        "chapterId": "shiji-067",
+        "anchor": "有顏回者好學"
+      }
+    ],
+    "forwardLabel": "老师",
+    "reverseLabel": "弟子"
+  },
+  {
+    "a": "confucius",
+    "b": "sp-9c81-5b9a-516c",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "鲁定公任孔子为中都宰，夹谷会盟由孔子摄相事。",
+    "reason": "保留既有2026-12-28年次核证；本次检查孔子与鲁定公的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点2处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷047",
+        "title": "《史记》卷47 · 孔子世家",
+        "locator": "鲁定公十年前后",
+        "chapterId": "shiji-047",
+        "anchor": "定公以孔子為中都宰"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷047",
+        "title": "《史记》卷47 · 孔子世家",
+        "locator": "鲁定公十年夹谷会盟",
+        "chapterId": "shiji-047",
+        "anchor": "會於夾谷。魯定公且以乘車好往。孔子攝相事"
+      }
+    ],
+    "forwardLabel": "辅佐会盟",
+    "reverseLabel": "任用孔子"
+  },
+  {
+    "a": "wuzixu",
+    "b": "sp-4f0d-5962",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "伍子胥名员，父亲为伍奢。",
+    "reason": "保留既有2026-12-28年次核证；本次检查伍子胥与伍奢的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷066",
+        "title": "《史记》卷66 · 伍子胥列传",
+        "locator": "伍子胥传首段",
+        "chapterId": "shiji-066",
+        "anchor": "員父曰伍奢"
+      }
+    ],
+    "forwardLabel": "儿子",
+    "reverseLabel": "父亲"
+  },
+  {
+    "a": "wuzixu",
+    "b": "sp-4f0d-5c1a",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "伍尚是伍员的兄长。",
+    "reason": "保留既有2026-12-28年次核证；本次检查伍子胥与伍尚的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷066",
+        "title": "《史记》卷66 · 伍子胥列传",
+        "locator": "伍子胥传首段",
+        "chapterId": "shiji-066",
+        "anchor": "員兄曰伍尚"
+      }
+    ],
+    "forwardLabel": "弟弟",
+    "reverseLabel": "兄长"
+  },
+  {
+    "a": "wuzixu",
+    "b": "sp-7533-5305-80e5",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "伍员和申包胥原有交情，伍员后来随吴兵入楚，申包胥求秦援楚，两人政治选择不同。",
+    "reason": "保留既有2026-12-28年次核证；本次检查伍子胥与申包胥的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷066",
+        "title": "《史记》卷66 · 伍子胥列传",
+        "locator": "吴兵入郢段",
+        "chapterId": "shiji-066",
+        "anchor": "始伍員與申包胥為交"
+      }
+    ],
+    "forwardLabel": "故交，入郢复仇",
+    "reverseLabel": "故交，奔秦救楚"
+  },
+  {
+    "a": "sp-9616-95fe",
+    "b": "sp-592b-5dee",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "《吴太伯世家》记阖闾病重立太子夫差，并以父仇叮嘱夫差；明确父子及继承关系。",
+    "reason": "保留既有2026-12-28年次核证；本次检查阖闾与夫差的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷031",
+        "title": "《史记》卷31 · 吴太伯世家",
+        "locator": "阖闾十九年及夫差元年",
+        "chapterId": "shiji-031",
+        "anchor": "闔廬使立太子夫差"
+      }
+    ],
+    "forwardLabel": "父亲",
+    "reverseLabel": "儿子"
+  },
+  {
+    "a": "goujian",
+    "b": "sp-592b-5dee",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "勾践夫椒败后会稽请和，吴最终败于越，夫差身亡。",
+    "reason": "保留既有2026-12-28年次核证；本次检查勾践与夫差的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点2处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷041",
+        "title": "《史记》卷41 · 越王句践世家",
+        "locator": "句践三年及灭吴段",
+        "chapterId": "shiji-041",
+        "anchor": "敗之夫椒"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷031",
+        "title": "《史记》卷31 · 吴太伯世家",
+        "locator": "吴王夫差二十三年",
+        "chapterId": "shiji-031",
+        "anchor": "越王滅吳，誅太宰嚭"
+      }
+    ],
+    "forwardLabel": "会稽请和，后来灭吴",
+    "reverseLabel": "先胜后败"
+  },
+  {
+    "a": "goujian",
+    "b": "sp-6587-79cd",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "勾践在会稽受困时派文种通过吴太宰伯嚭向吴求和。",
+    "reason": "保留既有2026-12-28年次核证；本次检查勾践与文种的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点2处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷031",
+        "title": "《史记》卷31 · 吴太伯世家",
+        "locator": "夫差二年",
+        "chapterId": "shiji-031",
+        "anchor": "使大夫種因吳太宰嚭而行成"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷041",
+        "title": "《史记》卷41 · 越王句践世家",
+        "locator": "勾践归越后任文种国政",
+        "chapterId": "shiji-041",
+        "anchor": "舉國政屬大夫種"
+      }
+    ],
+    "forwardLabel": "派往吴国请和",
+    "reverseLabel": "辅佐恢复"
+  },
+  {
+    "a": "sp-7530-4e5e",
+    "b": "sp-7530-5e38",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "田乞、田常为父子，田氏权力由田乞传至田常。",
+    "reason": "保留既有2026-12-28年次核证；本次检查田乞与田常的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷046",
+        "title": "《史记》卷46 · 田敬仲完世家",
+        "locator": "田乞至田常段",
+        "chapterId": "shiji-046",
+        "anchor": "田乞卒，子常代立"
+      }
+    ],
+    "forwardLabel": "父亲",
+    "reverseLabel": "儿子"
+  },
+  {
+    "a": "sp-7530-5e38",
+    "b": "sp-9f50-7b80-516c",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "《田敬仲完世家》记田常与监止争权；田氏之徒追执并杀齐简公，田常另立齐平公。史文未称田常亲手杀简公。",
+    "reason": "保留既有2026-12-28年次核证；本次检查田常与齐简公的身份及两向标签。按原文更正标签，避免扩大个人行为或忽略前后阶段。本次内置原文锚点2处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷046",
+        "title": "《史记》卷46 · 田敬仲完世家",
+        "locator": "简公四年",
+        "chapterId": "shiji-046",
+        "anchor": "遂殺簡公"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷046",
+        "title": "《史记》卷46 · 田敬仲完世家",
+        "locator": "田常与监止相简公段",
+        "chapterId": "shiji-046",
+        "anchor": "田常成子與監止倶爲左右相"
+      }
+    ],
+    "forwardLabel": "田氏追执杀简公、田常另立平公",
+    "reverseLabel": "被田氏追执所杀"
+  },
+  {
+    "a": "qihuan",
+    "b": "guanzhong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "史记记齐桓公获得管仲后，与其及鲍叔等修整齐国政务。",
+    "reason": "保留既有2026-12-25年次核证；本次检查齐桓公与管仲的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷032",
+        "title": "《史记》卷32 · 齐太公世家",
+        "locator": "桓公得管仲段",
+        "chapterId": "shiji-032",
+        "anchor": "桓公既得管仲"
+      }
+    ],
+    "forwardLabel": "任用管仲参与齐国政务",
+    "reverseLabel": "受齐桓公任用并参与修齐政"
+  },
+  {
+    "a": "goujian",
+    "b": "fanli",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "《越王句践世家》记勾践最初未听范蠡劝慎战，兵败后接受其求和建议，后来两人共同谋划恢复越国。",
+    "reason": "保留既有2026-12-28年次核证；本次检查勾践与范蠡的身份及两向标签。按原文更正标签，避免扩大个人行为或忽略前后阶段。本次内置原文锚点3处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷041",
+        "title": "《史记》卷41 · 越王句践世家",
+        "locator": "句践三年及复国段",
+        "chapterId": "shiji-041",
+        "anchor": "范蠡諫曰"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷041",
+        "title": "《史记》卷41 · 越王句践世家",
+        "locator": "勾践接受范蠡求和建议",
+        "chapterId": "shiji-041",
+        "anchor": "句踐曰：「諾。」乃令大夫種行成於呉"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷041",
+        "title": "《史记》卷41 · 越王句践世家",
+        "locator": "范蠡与勾践谋划复国段",
+        "chapterId": "shiji-041",
+        "anchor": "范蠡事越王句踐"
+      }
+    ],
+    "forwardLabel": "先拒慎战之谏，后采纳求和等建议",
+    "reverseLabel": "劝慎战，后辅佐复国"
+  },
+  {
+    "a": "goujian",
+    "b": "wuzixu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "伍子胥反对吴王放过勾践，多次劝吴王注意越国威胁；不是两人同一政权的君臣关系。",
+    "reason": "保留既有2026-12-28年次核证；本次检查勾践与伍子胥的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷031",
+        "title": "《史记》卷31 · 吴太伯世家",
+        "locator": "夫差二年、七年",
+        "chapterId": "shiji-031",
+        "anchor": "今不滅，後必悔之"
+      }
+    ],
+    "forwardLabel": "面对吴臣反对和越",
+    "reverseLabel": "劝吴王警惕越国"
+  },
+  {
+    "a": "qin-xiaogong",
+    "b": "shangyang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "该传明确记秦孝公任用卫鞅、继而讨论变法。",
+    "reason": "保留既有2026-12-25年次核证；本次检查秦孝公与商鞅的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷068",
+        "title": "《史记》卷68 · 商君列传",
+        "locator": "孝公用卫鞅段",
+        "chapterId": "shiji-068",
+        "anchor": "孝公既用衛鞅"
+      }
+    ],
+    "forwardLabel": "任用卫鞅并支持变法",
+    "reverseLabel": "受秦孝公任用推行改革"
+  },
+  {
+    "a": "sun-bin",
+    "b": "tian-ji",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "田忌领军，孙膑为军师，田忌采纳孙膑意见。",
+    "reason": "保留既有2026-12-28年次核证；本次检查孙膑与田忌的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷065",
+        "title": "《史记》卷65 · 孙子吴起列传",
+        "locator": "孙膑救赵段",
+        "chapterId": "shiji-065",
+        "anchor": "以田忌為將，而孫子為師"
+      }
+    ],
+    "forwardLabel": "谋划齐军作战",
+    "reverseLabel": "采纳孙膑谋划"
+  },
+  {
+    "a": "tian-dan",
+    "b": "yan-huiwang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "燕惠王疑乐毅而以骑劫代将，田单后来击败骑劫并恢复齐地。",
+    "reason": "保留既有2026-12-28年次核证；本次检查田单与燕惠王的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点2处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷082",
+        "title": "《史记》卷82 · 田单列传",
+        "locator": "燕昭王卒及即墨段",
+        "chapterId": "shiji-082",
+        "anchor": "使騎劫代樂毅"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷082",
+        "title": "《史记》卷82 · 田单列传",
+        "locator": "田单恢复齐地段",
+        "chapterId": "shiji-082",
+        "anchor": "齊人遂夷殺其將騎劫"
+      }
+    ],
+    "forwardLabel": "击退其燕军",
+    "reverseLabel": "攻齐受挫"
+  },
+  {
+    "a": "qinshihuang",
+    "b": "lisi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李斯向秦王献兼并之策，受任长史、客卿。",
+    "reason": "保留既有2026-12-24年次核证；本次检查秦始皇与李斯的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷087",
+        "title": "《史记》卷87 · 李斯列传",
+        "locator": "李斯入秦段",
+        "chapterId": "shiji-087",
+        "anchor": "秦王乃拜斯為長史"
+      }
+    ],
+    "forwardLabel": "采纳李斯兼并诸侯建议，授官",
+    "reverseLabel": "入秦献兼并之策，受秦王任用"
+  },
+  {
+    "a": "qinshihuang",
+    "b": "jingke",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "传世史书记荆轲行刺秦王未成；不据此段推断所有文学再创作细节。",
+    "reason": "保留既有2026-12-25年次核证；本次检查秦始皇与荆轲的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷086",
+        "title": "《史记》卷86 · 刺客列传",
+        "locator": "荆轲段",
+        "chapterId": "shiji-086",
+        "anchor": "荊軻逐秦王，秦王環柱而走"
+      }
+    ],
+    "forwardLabel": "秦王政时遭荆轲行刺，未被杀害",
+    "reverseLabel": "入秦行刺秦王政未成功"
+  },
+  {
+    "a": "lianpo",
+    "b": "linxiangru",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "传文叙廉颇向蔺相如谢罪并成为好友，是成语负荆请罪的传世来源。",
+    "reason": "保留既有2026-12-28年次核证；本次检查廉颇与蔺相如的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷081",
+        "title": "《史记》卷81 · 廉颇蔺相如列传",
+        "locator": "廉颇负荆段",
+        "chapterId": "shiji-081",
+        "anchor": "肉袒負荊"
+      }
+    ],
+    "forwardLabel": "负荆请罪",
+    "reverseLabel": "与廉颇和解"
+  },
+  {
+    "a": "pingyuan",
+    "b": "xinling",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "信陵君的姐姐为平原君夫人，邯郸被围时平原君一方向信陵君等求救。",
+    "reason": "保留既有2026-12-28年次核证；本次检查平原君与信陵君的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点1处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷077",
+        "title": "《史记》卷77 · 魏公子列传",
+        "locator": "魏安釐王二十年",
+        "chapterId": "shiji-077",
+        "anchor": "公子姊為趙惠文王弟平原君夫人"
+      }
+    ],
+    "forwardLabel": "姻亲，同救邯郸",
+    "reverseLabel": "姻亲，援救赵国"
+  },
+  {
+    "a": "chensheng",
+    "b": "wu-chen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "陈胜派武臣、张耳、陈余赴赵地，武臣后来在邯郸自立赵王。",
+    "reason": "保留既有2026-12-28年次核证；本次检查陈胜与武臣的身份及两向标签。关系方向与具体传文相符。本次内置原文锚点2处均唯一。此为传世文献所载，不等于同期实证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷048",
+        "title": "《史记》卷48 · 陈涉世家",
+        "locator": "陈王遣武臣等徇赵段",
+        "chapterId": "shiji-048",
+        "anchor": "武臣到邯鄲，自立為趙王"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷048",
+        "title": "《史记》卷48 · 陈涉世家",
+        "locator": "陈王分遣军队徇地段",
+        "chapterId": "shiji-048",
+        "anchor": "令陳人武臣、張耳、陳餘徇趙地"
+      }
+    ],
+    "forwardLabel": "命其攻赵",
+    "reverseLabel": "受命攻赵后自立"
+  }
+]

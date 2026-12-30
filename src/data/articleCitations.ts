@@ -3,6 +3,7 @@ import { eventArticles } from './eventArticles';
 import { HISTORY_SOURCES } from './history';
 import { type EvidenceRecord } from './evidence';
 import { reviewedArticleEvidence } from './reviewedArticleEvidence';
+import { articleAuditFor, auditEvidenceStatus } from './contentAudit';
 
 const notes: Record<string, Record<string, string>> = {
   'eastward-move': {
@@ -75,5 +76,33 @@ export function articleCitations(event: Event) {
     return { url, label, chapterId: chapter?.id, hint, evidence,
       kind: chapter ? (contextual.has(event.id+':'+volume) ? '比较引用' : '直达原典') : '参考文献',
       linked: !!chapter && event.chapterIds.includes(chapter.id) };
+  });
+}
+
+// Display/build overlay: the source URL and existing source ID are unchanged.
+// A citation may support several independent claims; the full sidecar remains
+// the authoritative record, rather than overwriting a previous claim.
+export function auditedArticleCitations(event:Event) {
+  const audit=articleAuditFor(event.id);
+  const canonical=(url:string)=>decodeURI(new URL(url).href);
+  const matches=(source:string,url:string)=>{const a=canonical(source),b=canonical(url);return a===b||a.startsWith(b+'/')||a.startsWith(b+'#');};
+  return articleCitations(event).map(row=>{
+    const disposition=audit?.citations.find(c=>canonical(c.url)===canonical(row.url));
+    const claims=audit?.claims.filter(c=>c.sources.some(s=>matches(s.url,row.url)))??[];
+    if(!disposition||!audit||disposition.retainPriorEvidence)return {...row,auditClaims:claims,citationAudit:disposition};
+    const first=claims.find(c=>c.disposition===disposition.disposition);
+    const source=first?.sources.find(s=>matches(s.url,row.url));
+    const status=auditEvidenceStatus(disposition.disposition);
+    const evidence:EvidenceRecord={
+      ...row.evidence,
+      title:source?.title??row.evidence.title,
+      locator:disposition.locator??source?.locator??row.evidence.locator,
+      claim:first?.claim??disposition.readerNote??disposition.reason,
+      status,
+      reviewedAt:status.startsWith('本轮核对')?audit.reviewedAt:undefined,
+      chapterId:source?.chapterId??row.evidence.chapterId,
+      anchor:source?.anchor??row.evidence.anchor,
+    };
+    return {...row,evidence,auditClaims:claims,citationAudit:disposition};
   });
 }

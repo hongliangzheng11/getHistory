@@ -1,0 +1,274 @@
+[
+  {
+    "eventId": "event-sp-quwo",
+    "sectionTitle": "曲沃为何不只是一个头衔",
+    "studyKind": "cause",
+    "question": "昭侯将叔父成师封于曲沃，为什么这一安排后来具有政治风险？",
+    "options": [
+      "曲沃只具有祭祀意义，完全没有居民和土地资源",
+      "周王同时宣布所有受封者必然继承晋君位",
+      "曲沃大于翼，旁支由此经营地方资源、形成政治势力"
+    ],
+    "answer": 2,
+    "explanation": "《晋世家》记曲沃大于翼，《左传》以本大末小讨论国本与支系关系。",
+    "optionExplanations": [
+      "曲沃是实际城邑，拥有地方资源，并非仅有礼仪地位。",
+      "分封并不等于确认受封者为晋国下一任君主。",
+      "《晋世家》记曲沃大于翼，《左传》以本大末小讨论国本与支系关系。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-quwo",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-quwo",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-jing",
+    "sectionTitle": "先求制与转求京的差别",
+    "studyKind": "institution",
+    "question": "武姜为共叔段求封，最终取得的是哪一种地位？",
+    "options": [
+      "制邑及郑国太子之位",
+      "与郑庄公并列的两个完全独立的诸侯国君位",
+      "京的封邑治理权，并非郑国储君或君主的正式名位"
+    ],
+    "answer": 2,
+    "explanation": "庄公拒绝封制而同意封京，段成为京城大叔，仍非正式继承人。",
+    "optionExplanations": [
+      "制的请求被拒，武姜此前立段为继承人的要求也未获准。",
+      "段虽能经营京邑，但并未因此获两国国君名位的承认。",
+      "庄公拒绝封制而同意封京，段成为京城大叔，仍非正式继承人。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-jing",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-jing",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-yan",
+    "sectionTitle": "京与鄢并不是同一次失守",
+    "studyKind": "chronology",
+    "question": "《左传》《郑世家》所记共叔段失去政治落脚点的先后，哪一项正确？",
+    "options": [
+      "京邑失去支持，段退往鄢，最终出奔共",
+      "先出奔共，再返回京，最后驻鄢",
+      "段先在鄢取得君位，再迁至京，最后被立为太子"
+    ],
+    "answer": 0,
+    "explanation": "两书均叙共叔段退鄢并出奔共，京人与段关系变化在先。",
+    "optionExplanations": [
+      "两书均叙共叔段退鄢并出奔共，京人与段关系变化在先。",
+      "史传叙述由京退至鄢、最后出奔共；此项倒置前后。",
+      "鄢不是段取得郑君名位之地，后续逃奔也不是继位安排。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-yan",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-yan",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-ying",
+    "sectionTitle": "从两篇之间读传文的重点",
+    "studyKind": "evidence",
+    "question": "阅读颍考叔劝郑庄公见母的记载时，哪项是稳妥的理解？",
+    "options": [
+      "颍考叔通过解释誓言帮助母子和解，但会面的具体年代、地点仍需辨析",
+      "传世叙事和考古已共同证实相见隧道的精确位置",
+      "黄泉誓言被公开废除，可以据此确定武姜重新掌握全部政权"
+    ],
+    "answer": 0,
+    "explanation": "《郑世家》记颍考叔掘地相见建议，和解的具体纪年在不同材料间仍有差异。",
+    "optionExplanations": [
+      "《郑世家》记颍考叔掘地相见建议，和解的具体纪年在不同材料间仍有差异。",
+      "传世记载不能独立定位隧道遗址。",
+      "故事重点是誓言与亲情的处理，并不能据此推定政治权力全部恢复。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-ying",
+        "claimId": "claim-2"
+      },
+      {
+        "eventId": "event-sp-ying",
+        "claimId": "scope-boundary"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-zhi",
+    "sectionTitle": "交质本来想担保什么",
+    "studyKind": "institution",
+    "question": "周郑交换王子狐和郑公子忽作质，为什么仍未消除冲突？",
+    "options": [
+      "交质已经确定虢公为郑国下一任君主，后来只发生礼节争议",
+      "人质提高违约代价，但未解决由谁掌握和分配王廷政务的争议",
+      "人质交换本来就是周将温、成周两地正式封给郑的程序"
+    ],
+    "answer": 1,
+    "explanation": "史书记交换亲属，平王死后政务分配争议仍在，郑又取周田收成。",
+    "optionExplanations": [
+      "虢公涉及王廷政务安排，而非郑国继承。",
+      "史书记交换亲属，平王死后政务分配争议仍在，郑又取周田收成。",
+      "取温麦与成周禾是后来具体行动，并非原交质仪式的封地内容。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-zhi",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-zhi",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-zhouyu",
+    "sectionTitle": "陈国何以进入事件",
+    "studyKind": "person",
+    "question": "州吁弑卫桓公后的继承危机中，石碏和陈国的关系如何体现列国政治？",
+    "options": [
+      "陈国帮助州吁获得卫国正式君位并长期扶植他",
+      "陈国召集诸侯册立卫国新君，石碏只负责回国办理继位仪式",
+      "石碏与陈国方面合作制止卫乱，陈人拘执州吁、石厚"
+    ],
+    "answer": 2,
+    "explanation": "《左传》与《卫康叔世家》均记石碏借助陈方处理州吁政变。",
+    "optionExplanations": [
+      "陈并非在这一阶段扶植州吁。",
+      "陈人拘执州吁、石厚，史载石碏参与制止政变；这并不是仅办理册立程序。",
+      "《左传》与《卫康叔世家》均记石碏借助陈方处理州吁政变。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-zhouyu",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-zhouyu",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-ge",
+    "sectionTitle": "争车发生在攻许以前",
+    "studyKind": "institution",
+    "question": "颍考叔与公孙阏在伐许前争车的史事，最适合用来理解什么？",
+    "options": [
+      "许已正式并入齐国，郑国不再参与战争",
+      "出征资格、指挥资源与大夫间竞争即使在同一联盟中仍会形成矛盾",
+      "出征车乘属于纯粹私人财物，因此与军政职分无关"
+    ],
+    "answer": 1,
+    "explanation": "《左传》记二人先因车乘结怨，提示国内资源与荣誉竞争并不随外战消失。",
+    "optionExplanations": [
+      "争车发生在攻许之前，不能据此判断许归属齐。",
+      "《左传》记二人先因车乘结怨，提示国内资源与荣誉竞争并不随外战消失。",
+      "车乘在此关系出征资源与身份，不仅是私人财物。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-ge",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-zhengtu",
+    "sectionTitle": "祭仲何以成为要紧的承诺者",
+    "studyKind": "cause",
+    "question": "宋国为什么要以控制祭仲的方式支持公子突成为郑君？",
+    "options": [
+      "祭仲有权落实继位，宋借他推动郑国内部拥立",
+      "祭仲自己是郑庄公之子，宋准备直接立他为君",
+      "宋已经完全占领郑国，无须依靠郑国内部参与者"
+    ],
+    "answer": 0,
+    "explanation": "宋方控制祭仲并强迫接受改立，祭仲随后拥立公子突，体现外援需通过国内政治力量。",
+    "optionExplanations": [
+      "宋方控制祭仲并强迫接受改立，祭仲随后拥立公子突，体现外援需通过国内政治力量。",
+      "祭仲并非争位公子。",
+      "史记载宋胁迫祭仲，并非宋已直接控制整个郑国。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-zhengtu",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-qilu",
+    "sectionTitle": "区分经文事实与传文因果",
+    "studyKind": "evidence",
+    "question": "鲁桓公在齐国死亡，齐国随后杀彭生。依据现有史料，怎样理解最严谨？",
+    "options": [
+      "此结局可作为邦交危机的证据；具体施害过程和私人动机仍应区分史书叙述层次",
+      "彭生被杀后，两国已经一致承认事件全部责任",
+      "鲁桓公死后齐国宣布支持鲁庄公继位，因此鲁方不再追究彭生责任"
+    ],
+    "answer": 0,
+    "explanation": "左传及齐世家均叙齐境车中死亡和彭生相关经过，私人动机、实施细节须按传世文本阅读。",
+    "optionExplanations": [
+      "左传及齐世家均叙齐境车中死亡和彭生相关经过，私人动机、实施细节须按传世文本阅读。",
+      "齐方杀彭生回应鲁方，不等于双方就全部责任达成一致。",
+      "史书记鲁方向齐追责，齐方杀彭生；无法从后来鲁庄公继位推定责任争议完全结束。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-qilu",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-qilu",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-wuzhi",
+    "sectionTitle": "葵丘同名和原文时间",
+    "studyKind": "cause",
+    "question": "齐襄公遇害为何不能只用“瓜期失信”一种原因解释？",
+    "options": [
+      "瓜期约定本身就是齐君正式退位仪式",
+      "戍守人员与公孙无知无关，事件完全是国外入侵造成",
+      "失信引发戍守者不满，并与公孙无知失宠、宗室争权汇合"
+    ],
+    "answer": 2,
+    "explanation": "两部史书均记代换未获许及连称等与无知谋乱，显示多方矛盾交汇。",
+    "optionExplanations": [
+      "换防期限是军事安排，不是君位交接程序。",
+      "史书记戍守者与无知谋乱，属于国内政治冲突。",
+      "两部史书均记代换未获许及连称等与无知谋乱，显示多方矛盾交汇。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-wuzhi",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-wuzhi",
+        "claimId": "claim-2"
+      }
+    ]
+  }
+]

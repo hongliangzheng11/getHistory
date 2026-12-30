@@ -1,0 +1,569 @@
+[
+  {
+    "eventId": "event-yongjia",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "永嘉五年311、313愍帝即位、316终局",
+      "people": "晋怀帝、愍帝、刘曜等",
+      "background": "洛阳中枢危机",
+      "course": "洛阳陷落、长安重建",
+      "outcome": "西晋中央终结",
+      "evidence": "怀愍纪核前两个节点，末段仍待核"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "三支汉军怎样进入都城",
+        "claim": "刘曜王弥等入洛阳，晋怀帝被送平阳",
+        "disposition": "verified",
+        "reason": "怀帝纪永嘉五年记失京与怀帝结局。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷005",
+            "title": "《晋书·怀帝纪》",
+            "locator": "永嘉五年，网页第253行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "长安为什么还能重建朝廷",
+        "claim": "司马邺赴长安后立为皇太子，又于建兴元年即帝位",
+        "disposition": "verified",
+        "reason": "愍帝纪记奉秦王为太子及建兴改元。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷005",
+            "title": "《晋书·愍帝纪》",
+            "locator": "永嘉六年、建兴元年，网页第308、313行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "316年长安为何失守",
+        "claim": "316长安投降及愍帝具体结局",
+        "disposition": "insufficient",
+        "reason": "本次未定位建兴四年终局具体段，不将前文代替该项核对。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷005",
+        "disposition": "verified",
+        "reason": "刘曜王弥等入洛阳，晋怀帝被送平阳；司马邺赴长安后立为皇太子，又于建兴元年即帝位",
+        "locator": "永嘉五年，网页第253行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷006",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“永嘉之乱与西晋覆亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷102",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“永嘉之乱与西晋覆亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷103",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“永嘉之乱与西晋覆亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷104",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“永嘉之乱与西晋覆亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷087",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“永嘉之乱与西晋覆亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷088",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“永嘉之乱与西晋覆亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷089",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“永嘉之乱与西晋覆亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-zu-ti",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "东晋初，祖逖去世321通行",
+      "people": "祖逖、司马睿、石勒",
+      "background": "中原危机与江南政权",
+      "course": "祖逖任豫州刺史、经营地方",
+      "outcome": "与地方力量联系、死后变化",
+      "evidence": "祖逖传记政治任命、互市、典故"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "祖逖与江南政权",
+        "claim": "司马睿任祖逖奋威将军、豫州刺史并给有限支持",
+        "disposition": "verified",
+        "reason": "祖逖传记录任命及物资给予。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷062",
+            "title": "《晋书·祖逖传》",
+            "locator": "网页第199行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "政治组织与民生",
+        "claim": "祖逖允许与石勒方面互市",
+        "disposition": "verified",
+        "reason": "祖逖传记通使请求与实际互市。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷062",
+            "title": "《晋书·祖逖传》",
+            "locator": "网页第204行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "史料与后世记忆",
+        "claim": "击楫誓的典故见祖逖传",
+        "disposition": "verified",
+        "reason": "传记确有这一叙事，但言辞并非现代现场记录。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷062",
+            "title": "《晋书·祖逖传》",
+            "locator": "网页第199行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷062",
+        "disposition": "verified",
+        "reason": "司马睿任祖逖奋威将军、豫州刺史并给有限支持；祖逖允许与石勒方面互市；击楫誓的典故见祖逖传",
+        "locator": "网页第199行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷088",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“祖逖北上与东晋地方治理”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-eastern-jin",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "317称晋王，318称帝须独立定位",
+      "people": "司马睿、王导",
+      "background": "西晋中央覆亡、江南重建",
+      "course": "王位、官署和礼制",
+      "outcome": "建康政治中心形成",
+      "evidence": "元帝纪核建武元年称王及宗庙"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "317年为什么只是晋王",
+        "claim": "司马睿受群臣推举为晋王、备百官立宗庙于建康",
+        "disposition": "verified",
+        "reason": "元帝纪记即王位、改元及建设官署。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷006",
+            "title": "《晋书·元帝纪》",
+            "locator": "网页第152行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "317年为什么只是晋王",
+        "claim": "317与318为王、帝两个不同制度节点",
+        "disposition": "insufficient",
+        "reason": "本轮仅定位称王原文，称帝纪事及精确公历年另需再核。",
+        "sources": []
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "南来人口如何在江南登记",
+        "claim": "迁徙户口、侨置与土断的政策",
+        "disposition": "insufficient",
+        "reason": "元帝纪此段仅核朝廷重建，具体侨籍需宋书州郡志等逐项材料。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷006",
+        "disposition": "verified",
+        "reason": "司马睿受群臣推举为晋王、备百官立宗庙于建康",
+        "locator": "网页第152行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷062",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“司马睿在建康重建晋廷”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷065",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“司马睿在建康重建晋廷”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷098",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“司马睿在建康重建晋廷”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷026",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“司马睿在建康重建晋廷”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷090",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“司马睿在建康重建晋廷”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷091",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“司马睿在建康重建晋廷”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hant/宋書_(維基文庫點校本)/卷54",
+        "disposition": "verified",
+        "reason": "保留上轮已核证的具体结论：描绘南朝荆扬农业与经济发展，不证明东晋建立即完成全国重心转移。",
+        "locator": "史臣曰，荆扬富庶"
+      }
+    ]
+  },
+  {
+    "eventId": "event-former-qin-unified",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "357苻坚掌权，370灭燕、376北方主要并立政权归并",
+      "people": "苻坚、王猛、前燕慕容氏",
+      "background": "北方多个政权",
+      "course": "整顿政务、扩张",
+      "outcome": "北方主要势力整合",
+      "evidence": "苻坚载记核王猛任职和伐燕阶段，376细节需另核"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "苻坚怎样夺取帝位",
+        "claim": "苻坚任王猛侍中、中书令、京兆尹",
+        "disposition": "verified",
+        "reason": "苻坚载记明列官职任用。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷113",
+            "title": "《晋书·苻坚载记》",
+            "locator": "网页第138行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "前燕何时败亡，慕容氏去哪了",
+        "claim": "王猛参与前秦征燕",
+        "disposition": "verified",
+        "reason": "苻坚载记太和五年记苻坚遣王猛攻燕，并叙及慕容评。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷113",
+            "title": "《晋书·苻坚载记》",
+            "locator": "太和五年，网页第159行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "从河西到代国，376年的格局怎样",
+        "claim": "376前秦灭前凉、代的具体年代与范围",
+        "disposition": "insufficient",
+        "reason": "该年份及疆域需进一步定位各载记；不能从王猛伐燕单独推出北方统一。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷098",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“苻坚与王猛，前秦统一北方”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷112",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“苻坚与王猛，前秦统一北方”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷113",
+        "disposition": "verified",
+        "reason": "苻坚任王猛侍中、中书令、京兆尹；王猛参与前秦征燕",
+        "locator": "网页第138行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷114",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“苻坚与王猛，前秦统一北方”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷123",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“苻坚与王猛，前秦统一北方”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷099",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“苻坚与王猛，前秦统一北方”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷102",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“苻坚与王猛，前秦统一北方”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷104",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“苻坚与王猛，前秦统一北方”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-lanting",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "永和九年353",
+      "people": "王羲之与会稽士人",
+      "background": "东晋士人交游",
+      "course": "兰亭雅集与作序",
+      "outcome": "文化传播",
+      "evidence": "晋书及序文，现存书法原迹需鉴定"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "永和九年的活动",
+        "claim": "王羲之与同志在会稽山阴兰亭雅集，作序",
+        "disposition": "verified",
+        "reason": "王羲之传直接记会集及序。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷080",
+            "title": "《晋书·王羲之传》",
+            "locator": "网页第169行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "永和九年的活动",
+        "claim": "序文纪永和九年癸丑暮春",
+        "disposition": "verified",
+        "reason": "传记保存兰亭序首段。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷080",
+            "title": "《晋书·王羲之传》",
+            "locator": "网页第170行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "书法风格与传承",
+        "claim": "现存图像是后世摹刻而非无争议原迹",
+        "disposition": "insufficient",
+        "reason": "晋书只是传记文本，实际作品需藏品及递藏证据。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷080",
+        "disposition": "verified",
+        "reason": "王羲之与同志在会稽山阴兰亭雅集，作序；序文纪永和九年癸丑暮春",
+        "locator": "网页第169行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/蘭亭集序",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“兰亭雅集与东晋书法文化”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-jin-tuduan",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "庚戌土断通行364",
+      "people": "桓温、东晋侨户",
+      "background": "移民与地方户籍",
+      "course": "调整登记及赋役",
+      "outcome": "治理影响存在差异",
+      "evidence": "晋书哀帝纪、资治通鉴及宋书州郡志已核政策和后期地方例"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "庚戌土断为何重要",
+        "claim": "兴宁二年庚戌朔大阅户人，称庚戌制",
+        "disposition": "verified",
+        "reason": "晋书哀帝纪记该政策日期及严法禁；资治通鉴进一步明示令所在土断。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷008",
+            "title": "《晋书·哀帝纪》",
+            "locator": "兴宁二年三月，网页第561行"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/資治通鑑/卷101",
+            "title": "《资治通鉴》",
+            "locator": "兴宁二年三月，网页第263行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "长期意义",
+        "claim": "东晋后期仍有土断行政区设置",
+        "disposition": "verified",
+        "reason": "宋书州郡志记晋安帝义熙年间土断立淮阳、角城及山阳等，证明制度变化非一次完成。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/宋書/卷35",
+            "title": "《宋书·州郡志》",
+            "locator": "网页第547—548、629行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "政策执行的局限",
+        "claim": "土断执行的地域差别及全部侨户具体统计",
+        "disposition": "insufficient",
+        "reason": "本轮原典明确若干政策和具体地方，但不能重建全部迁入人口统计。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷098",
+        "disposition": "insufficient",
+        "reason": "该桓温传网页未定位庚戌条文，现以晋书哀帝纪、资治通鉴补证。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/宋書/卷035",
+        "disposition": "insufficient",
+        "reason": "前导零卷035本轮未成功读取；卷35州郡志的义熙土断实例已核，见新增来源。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-fei-river",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "383淝水之战",
+      "people": "苻坚、苻融、谢石、谢玄、朱序",
+      "background": "前秦北方扩展与东晋对抗",
+      "course": "战事与秦败",
+      "outcome": "政治格局变化",
+      "evidence": "苻坚载记核主要结果，具体人数及典故不能当精确实证"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "洛涧之战怎样改变前线态势",
+        "claim": "朱序见晋军并传达有关前秦情况",
+        "disposition": "verified",
+        "reason": "苻坚载记记苻坚遣朱序、朱序对谢石说话；言辞不可独证。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷114",
+            "title": "《晋书·苻坚载记》",
+            "locator": "网页第153行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "秦军同意后退为何反而大败",
+        "claim": "交战中前秦败，苻融身亡、苻坚退回淮北",
+        "disposition": "verified",
+        "reason": "苻坚载记记战争结局。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/晉書/卷114",
+            "title": "《晋书·苻坚载记》",
+            "locator": "网页第153行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "苻坚战败后北方为何再次分裂",
+        "claim": "前秦败后各后继政权成立的具体年与因果",
+        "disposition": "insufficient",
+        "reason": "本次已核战事结局，后续慕容姚氏政权的具体年份须继续核载记。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷008",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“淝水之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷035",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“淝水之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷079",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“淝水之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷084",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“淝水之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷113",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“淝水之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷114",
+        "disposition": "verified",
+        "reason": "朱序见晋军并传达有关前秦情况；交战中前秦败，苻融身亡、苻坚退回淮北",
+        "locator": "网页第153行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷105",
+        "disposition": "verified",
+        "reason": "保留上轮已核证的具体结论：史籍记前秦军在肥水交战中溃败，东晋军重新取得寿阳；战场数字宜审慎处理。",
+        "locator": "太元八年肥水段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷077",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“淝水之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  }
+]

@@ -15,6 +15,8 @@ import { recoverLocalState } from './learningRecovery';
 import { migratePersonAliases, personMigrationArchiveKey } from './personAliasMigration';
 import { canonicalPersonId } from '../data/personIdentity';
 import { applyLearningUpdates, type LearningUpdate } from './learningWrites';
+import { recordPilot } from './pilotState';
+import { setTimelineMembership, renameTimeline as renameCollection, deleteTimeline as deleteCollection } from './personalKnowledge';
 import { LearningWriteNotice } from './LearningWriteNotice';
 import { RESTORE_POINT_KEY, parseLearningBackup, restoreState, serializeLearningBackup, type LearningBackup, type RestoreMode } from './learningBackup';
 import { eventHeading, migrateEventHeadings, readingPositions } from '../data/readingPositions';
@@ -33,6 +35,12 @@ type AppContextValue = LearningState & {
   getRestorePoint: () => Promise<LearningBackup | null>;
   restoreLearningBackup: (backup: LearningBackup, mode: RestoreMode) => Promise<void>;
   toggleFavorite: (id: string) => void;
+  saveNote: (key: string, text: string) => void;
+  setPlan: (plan: NonNullable<LearningState['plan']>) => void;
+  answerPilot: (id: string, stage: number, index: number, choice: number) => void;
+  changeTimeline: (name: string, eventId: string, include: boolean) => void;
+  renameTimeline: (oldName: string, newName: string) => void;
+  deleteTimeline: (name: string) => void;
   markRead: (id: string) => void;
   toggleRead: (id: string) => void;
   recordVisit: (id: string) => void;
@@ -171,6 +179,23 @@ export function AppProvider({ children }: React.PropsWithChildren) {
     });
   }, []);
 
+  const answerPilot = useCallback((id: string, stage: number, index: number, choice: number) => {
+    const day = localDay();
+    change(() => state => recordPilot(state, id, stage, index, choice, day));
+  }, [change]);
+  const setPlan = useCallback((plan: NonNullable<LearningState['plan']>) => change(() => state => ({ ...state, plan })), [change]);
+  const saveNote = useCallback((key: string, text: string) => change(() => state => {
+    const notes = { ...state.notes };
+    if (text.trim()) notes[key] = text.trim();
+    else delete notes[key];
+    return { ...state, notes };
+  }), [change]);
+  const changeTimeline = useCallback((name: string, eventId: string, include: boolean) =>
+    change(() => state => setTimelineMembership(state,name,eventId,include)), [change]);
+  const renameTimeline = useCallback((oldName: string, newName: string) =>
+    change(() => state => renameCollection(state,oldName,newName)), [change]);
+  const deleteTimeline = useCallback((name: string) =>
+    change(() => state => deleteCollection(state,name)), [change]);
   const toggleFavorite = useCallback(
     (id: string) => change((s) => membership('favorites', id, !s.favorites.includes(canonicalPersonId(id)))),
     [change],
@@ -284,6 +309,12 @@ export function AppProvider({ children }: React.PropsWithChildren) {
       exportLearningBackup,
       getRestorePoint,
       restoreLearningBackup,
+      saveNote,
+      setPlan,
+      answerPilot,
+      changeTimeline,
+      renameTimeline,
+      deleteTimeline,
       toggleFavorite,
       markRead,
       toggleRead,
@@ -305,6 +336,12 @@ export function AppProvider({ children }: React.PropsWithChildren) {
       exportLearningBackup,
       getRestorePoint,
       restoreLearningBackup,
+      saveNote,
+      setPlan,
+      answerPilot,
+      changeTimeline,
+      renameTimeline,
+      deleteTimeline,
       toggleFavorite,
       markRead,
       toggleRead,

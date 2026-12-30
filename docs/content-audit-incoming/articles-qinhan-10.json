@@ -1,0 +1,734 @@
+[
+  {
+    "eventId": "event-dongzhuo-crisis",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "189—192年",
+      "people": "董卓、何进、刘辩刘协、王允",
+      "background": "灵帝死后宫廷权力冲突",
+      "course": "董卓介入、废立、迁都、被诛",
+      "outcome": "朝廷控制权转移",
+      "evidence": "董卓传核主要权变；时间与对话细部须再核"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "三千人怎样控制京师",
+        "claim": "董卓接收何进何苗旧部并兼并丁原部，随后议废立",
+        "disposition": "verified",
+        "reason": "董卓传载入京后兵势扩张及提出废立。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷72",
+            "title": "《后汉书·董卓列传》",
+            "locator": "网页第144行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "孙坚赢了仗，军粮却断了",
+        "claim": "孙坚进入洛阳并修护陵墓",
+        "disposition": "verified",
+        "reason": "孙破虏传记入洛后修诸陵、平塞董卓所掘。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+            "title": "《三国志·孙破虏传》",
+            "locator": "网页第139行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "何太后和兄长为何各有打算",
+        "claim": "何进与蹇硕、何太后具体争执",
+        "disposition": "insufficient",
+        "reason": "董卓传只核后段，尚未逐条定位各宫廷人物纪传。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“董卓入京与群雄讨董”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷9",
+        "disposition": "verified",
+        "reason": "保留上轮已核证的具体结论：山东州郡起兵讨董卓，随后朝廷迁长安，董卓驱徙洛阳百姓入关。",
+        "locator": "初平元年春正月至三月"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“董卓入京与群雄讨董”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“董卓入京与群雄讨董”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷72",
+        "disposition": "verified",
+        "reason": "董卓接收何进何苗旧部并兼并丁原部，随后议废立",
+        "locator": "网页第144行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷66",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“董卓入京与群雄讨董”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“董卓入京与群雄讨董”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“董卓入京与群雄讨董”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+        "disposition": "verified",
+        "reason": "孙坚进入洛阳并修护陵墓",
+        "locator": "网页第139行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“董卓入京与群雄讨董”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-xuzhou",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "194领徐州、196易手、198吕布败亡",
+      "people": "陶谦、刘备、吕布、陈登",
+      "background": "曹操东征和州郡危机",
+      "course": "刘备接州、吕布夺下邳、曹操征讨",
+      "outcome": "徐州归属再次改变",
+      "evidence": "先主传及吕布传互证；演义仅文学"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "替徐州打仗的客军，怎么接下了全州",
+        "claim": "陶谦举荐刘备，麋竺迎之，刘备接受徐州",
+        "disposition": "verified",
+        "reason": "先主传记陶谦病重及麋竺陈登等。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+            "title": "《三国志·先主传》",
+            "locator": "网页第135行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "刘备在淮水边打仗，谁替他守下邳",
+        "claim": "刘备对袁术用兵之时吕布夺下邳，刘备回归后屯小沛",
+        "disposition": "verified",
+        "reason": "吕布传明确记该政治变动。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷07",
+            "title": "《三国志·吕布传》",
+            "locator": "网页第144行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "水灌下邳，白门楼上还剩谁",
+        "claim": "建安三年曹操亲征吕布，吕布与陈宫对是否降曹有分歧",
+        "disposition": "verified",
+        "reason": "吕布传记高顺攻刘备、曹军至城及吕布欲降。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷07",
+            "title": "《三国志·吕布传》",
+            "locator": "网页第148行"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "替徐州打仗的客军，怎么接下了全州",
+        "claim": "演义所谓三让徐州",
+        "disposition": "literary",
+        "reason": "小说铺陈非史书实证；先主传仅记刘备初不敢当及与陈登交谈。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+            "title": "《三国志·先主传》",
+            "locator": "网页第135行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“吕布、刘备与徐州易主”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷07",
+        "disposition": "verified",
+        "reason": "刘备对袁术用兵之时吕布夺下邳，刘备回归后屯小沛；建安三年曹操亲征吕布，吕布与陈宫对是否降曹有分歧",
+        "locator": "网页第144行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷08",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“吕布、刘备与徐州易主”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "disposition": "verified",
+        "reason": "陶谦举荐刘备，麋竺迎之，刘备接受徐州；演义所谓三让徐州",
+        "locator": "网页第135行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“吕布、刘备与徐州易主”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷38",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“吕布、刘备与徐州易主”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷9",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“吕布、刘备与徐州易主”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷061",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“吕布、刘备与徐州易主”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷062",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“吕布、刘备与徐州易主”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑考異/卷03",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“吕布、刘备与徐州易主”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國演義/第012回",
+        "disposition": "literary",
+        "reason": "《三国演义》第十二回为小说，不能独立确认徐州交接具体次数和对话。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/讀史方輿紀要/卷二十九",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“吕布、刘备与徐州易主”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://www.jsjc.gov.cn/zl/6736/202406/t20240611_189265.shtml",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“吕布、刘备与徐州易主”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/下邳之戰",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“吕布、刘备与徐州易主”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sun-jiangdong",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "194后江东经营、200孙策身亡",
+      "people": "孙坚、孙策、孙权、袁术",
+      "background": "孙坚旧部与江东政治",
+      "course": "孙策经营诸郡、孙权承袭",
+      "outcome": "孙氏地方体系延续",
+      "evidence": "吴主传、郭嘉传核关键变化，渡江纪年争议另查"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "父亲留下的兵，为何要向袁术讨还",
+        "claim": "孙坚受袁术任用并在攻刘表过程中身亡",
+        "disposition": "verified",
+        "reason": "孙破虏传载袁术表官及征刘表身亡。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+            "title": "《三国志·孙破虏传》",
+            "locator": "网页第138、140行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "谁来发文书，谁带兵赴丧",
+        "claim": "孙策死于许贡旧客，孙权早年受孙策任用",
+        "disposition": "verified",
+        "reason": "郭嘉传记策被许贡客杀；吴主传记孙权十五任阳羡长。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷14",
+            "title": "《三国志·郭嘉传》",
+            "locator": "网页第161行"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+            "title": "《三国志·吴主传》",
+            "locator": "网页第132行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "从历阳到曲阿，船和粮从哪里来",
+        "claim": "孙策渡江纪年存在不同史料版本",
+        "disposition": "insufficient",
+        "reason": "本轮未逐项定位文中193、194及后世判断的三条记录，暂保留待查。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+        "disposition": "verified",
+        "reason": "孙坚受袁术任用并在攻刘表过程中身亡",
+        "locator": "网页第138、140行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+        "disposition": "verified",
+        "reason": "孙策死于许贡旧客，孙权早年受孙策任用",
+        "locator": "网页第132行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷52",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孙策经营江东与孙权接掌”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孙策经营江东与孙权接掌”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孙策经营江东与孙权接掌”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷9",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孙策经营江东与孙权接掌”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷061",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孙策经营江东与孙权接掌”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷062",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孙策经营江东与孙权接掌”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷063",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孙策经营江东与孙权接掌”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑考異/卷03",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孙策经营江东与孙权接掌”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國演義/第015回",
+        "disposition": "literary",
+        "reason": "《三国演义》第十五回不能作为渡江纪年或对话证据。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-emperor-xu",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "建安元年196",
+      "people": "献帝、曹操、董昭、杨奉韩暹",
+      "background": "洛阳朝廷残破、各部争权",
+      "course": "还洛阳、曹操录尚书事、迁许",
+      "outcome": "朝廷制度重建",
+      "evidence": "武帝纪核核心节点，周边人物传记仍需逐项查阅"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "回到洛阳，百官为什么还要出门找粮",
+        "claim": "献帝还洛阳，居赵忠故宅，八月迁修复宫殿",
+        "disposition": "verified",
+        "reason": "武帝纪及注引献帝春秋明确载。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+            "title": "《三国志·武帝纪》",
+            "locator": "建安元年秋，网页第169行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "荀彧主张迎帝，董昭谋划迁许",
+        "claim": "董昭等劝迁许，曹操录尚书事",
+        "disposition": "verified",
+        "reason": "武帝纪记曹至洛阳、得录尚书事及迁都建议。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+            "title": "《三国志·武帝纪》",
+            "locator": "建安元年，网页第169行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "朝廷安顿下来，谁能让诏令生效",
+        "claim": "迁许后宗庙、社稷制度重新建立",
+        "disposition": "verified",
+        "reason": "武帝纪同条记迁都后制度。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+            "title": "《三国志·武帝纪》",
+            "locator": "建安元年九月，网页第169行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷9",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉献帝移都许县”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+        "disposition": "verified",
+        "reason": "献帝还洛阳，居赵忠故宅，八月迁修复宫殿；董昭等劝迁许，曹操录尚书事；迁许后宗庙、社稷制度重新建立",
+        "locator": "建安元年秋，网页第169行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷10",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉献帝移都许县”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷14",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉献帝移都许县”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷062",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉献帝移都许县”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷061",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉献帝移都许县”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-xu-tuntian",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "建安元年196，官渡200",
+      "people": "枣祗、任峻、曹操",
+      "background": "饥荒军粮不足",
+      "course": "招募屯田、制度讨论",
+      "outcome": "国家粮食来源增加",
+      "evidence": "任峻传及注引魏武故事，实际租佃统计仍不清楚"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "枣祗、韩浩、任峻，各做了什么",
+        "claim": "枣祗建设屯田，任峻参与具体组织",
+        "disposition": "verified",
+        "reason": "任峻传直接记枣祗建议屯田与任峻任用。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷16",
+            "title": "《三国志·任峻传》",
+            "locator": "网页第136行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "按牛定额，还是按收成分谷",
+        "claim": "枣祗反对计牛输谷、提出改法",
+        "disposition": "verified",
+        "reason": "任峻传裴注魏武故事录曹操回顾制度讨论。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷16",
+            "title": "《三国志·任峻传》",
+            "locator": "裴注引魏武故事，网页第137行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "从许下的粮仓到官渡的军营",
+        "claim": "屯田成果与军粮保障有关",
+        "disposition": "verified",
+        "reason": "任峻传称军国之饶起于枣祗而成于任峻。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷16",
+            "title": "《三国志·任峻传》",
+            "locator": "网页第137行"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "仓里有粮，耕户就肯留下吗",
+        "claim": "耕户实际收入、各户愿意程度及全国分成比例",
+        "disposition": "insufficient",
+        "reason": "任峻传没有完整农户收支资料，不可据军粮总量推断。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+        "disposition": "verified",
+        "reason": "保留上轮已核证的具体结论：正文记曹操采纳枣祗、韩浩建议兴屯田；裴注引《魏书》记募民屯田许下、州郡设置田官。",
+        "locator": "建安元年"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷09",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“许下屯田与军民生计”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷16",
+        "disposition": "verified",
+        "reason": "枣祗建设屯田，任峻参与具体组织；枣祗反对计牛输谷、提出改法；屯田成果与军粮保障有关",
+        "locator": "网页第136行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷11",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“许下屯田与军民生计”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷047",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“许下屯田与军民生计”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷026",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“许下屯田与军民生计”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://ygx.sxu.edu.cn/db/%E6%9C%9F%E5%88%8A/heiljsz/heil2010/1017pdf/101704.pdf#page=2",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“许下屯田与军民生计”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-guandu",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "建安五年200，河北后续数年",
+      "people": "曹操、袁绍、田丰等",
+      "background": "许县政权与河北势力矛盾",
+      "course": "对峙和战局转折",
+      "outcome": "袁军败后继续守河北",
+      "evidence": "魏书本纪、袁绍传对照；兵数有裴注质疑"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "田丰为何先催出兵，后来又劝缓战",
+        "claim": "袁绍兼四州，曹操此前已守官渡",
+        "disposition": "verified",
+        "reason": "武帝纪建安四年记两方局势。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+            "title": "《三国志·武帝纪》",
+            "locator": "建安四年，网页第187行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "在官渡，谁更经得起等",
+        "claim": "曹军兵数不满万的说法有裴松之质疑",
+        "disposition": "disputed",
+        "reason": "裴松之明确提出史书兵数与长期对峙不相吻合。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+            "title": "《三国志·武帝纪》",
+            "locator": "建安五年，网页第193行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "从官渡到邺城，胜者还要走四年",
+        "claim": "袁绍败后仍重新平定部分叛离城邑，建安七年病死",
+        "disposition": "verified",
+        "reason": "袁绍传有此连续记载。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+            "title": "《三国志·袁绍传》",
+            "locator": "网页第173行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+        "disposition": "verified",
+        "reason": "袁绍兼四州，曹操此前已守官渡；曹军兵数不满万的说法有裴松之质疑",
+        "locator": "建安四年，网页第187行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "disposition": "verified",
+        "reason": "袁绍败后仍重新平定部分叛离城邑，建安七年病死",
+        "locator": "网页第173行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷10",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“官渡之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷17",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“官渡之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷16",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“官渡之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“官渡之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷74上",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“官渡之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-yuan-hebei",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "202袁绍死、204邺城等",
+      "people": "袁谭、袁尚、曹操、郭嘉",
+      "background": "袁绍死后继承争议",
+      "course": "兄弟争权与曹操北进",
+      "outcome": "河北转入曹操控制",
+      "evidence": "袁绍传和武帝纪各年具体证据待继续定位"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "长子在青州，谁接管邺城",
+        "claim": "袁绍建安七年病死，冀州曾有反叛又定",
+        "disposition": "verified",
+        "reason": "袁绍传明确记败后政治局势及七年死。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+            "title": "《三国志·袁绍传》",
+            "locator": "网页第173行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "袁尚肯救哥哥，却不肯把兵交给他",
+        "claim": "袁谭与袁尚在继承和调兵方面争执",
+        "disposition": "insufficient",
+        "reason": "网页本轮只有袁绍传卒前段，尚未定位其子继承和兵争的具体段。",
+        "sources": []
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "盟约破裂，战火从南皮烧到壶关",
+        "claim": "204、205、207各次易手的精确日期",
+        "disposition": "insufficient",
+        "reason": "需要武帝纪各年和袁绍后代附传逐项核查，而非以袁绍死年概括。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“袁氏分立与河北易手”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "disposition": "verified",
+        "reason": "袁绍建安七年病死，冀州曾有反叛又定",
+        "locator": "网页第173行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷10",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“袁氏分立与河北易手”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷14",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“袁氏分立与河北易手”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷74上",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“袁氏分立与河北易手”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“袁氏分立与河北易手”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國演義/第033回",
+        "disposition": "literary",
+        "reason": "《三国演义》第33回不是独立史实证据。"
+      }
+    ]
+  }
+]

@@ -9,6 +9,18 @@ import { reviewedQuizDrafts } from './p3QuizReview';
 // For debated chronology, the question tests the source boundary, not a fabricated year.
 type FactDraft = [slug: string, kind: QuizKind, prompt: string, correct: string, wrong1: string, wrong2: string];
 const facts: FactDraft[] = [
+  ["audit-qing-jiaqing","cause","嘉庆初年白莲教起事为什么进一步加重清廷财政压力？","长期战事增加支出且军需监管存在问题","朝廷取消全部赋税且全国停止征收","所有地区都不需征集物资"],
+  ["audit-daoguang-silver","cause","银贵钱贱给以铜钱取得收入、以银两缴税的家庭带来什么影响？","同样银两税额需要更多铜钱兑换","税额会自动变成零","银两购买力在所有地区完全相同"],
+  ["audit-song-south-economy","cause","北宋经济重心南移为什么使漕运更加重要？","南方经济资源与北方政治中心之间需要运输","漕运只用于皇帝私人旅游","北方从未形成市场"],
+  ["audit-tusi","fact","改土归流主要改变地方官员产生方式的哪一方面？","由部分世袭土官管理转为中央任命的流官治理","所有地方官员永久改为世袭","取消中央对地方行政的参与"],
+  ["audit-gold-yuan","cause","金圆券改革为什么未能稳定货币购买力？","财政与供应压力持续且信用受损","兑换比例本身就能阻止任何通货膨胀","货币发行和物价从来没有关联"],
+  ["audit-liangzhu","evidence","良渚古城的大型坝体与城址说明什么？","存在组织大型公共工程的社会能力","证明了尧的准确生卒年","表明整个中国已有统一书写制度"],
+  ["audit-taosi-shimao","evidence","陶寺和石峁年代有重叠，比较两处城址最能说明什么？","早期区域文明可以同时发展且有不同特点","两城必然是同一国都","石峁一定早于所有新石器时代聚落"],
+  ["audit-erlitou","evidence","二里头遗址的道路、宫殿和作坊属于哪类证据？","早期都邑与专业生产的考古实物","夏王每年起居记录","对所有传说人物身份的直接证明"],
+  ["audit-sanxingdui","evidence","三星堆祭祀坑的埋藏年代如何理解？","器物制造时间可能早于埋藏","与遗址最早形成的时间完全相同","每件铜像均可对应某位有姓名的蜀王"],
+  ["audit-nanchang-august","cause","南昌起义与八七会议分别体现什么变化？","武装行动与组织政治方针调整","两者都是在同一地点签署国共合作协定","先建立井冈山根据地再举行两次会议"],
+  ["audit-jinggangshan","cause","井冈山根据地为何不仅是驻军地点？","基层组织、土地政策与经济供给也属根据地建设","所有地方政权都没有变化","因它在南京国民政府成立前已完成所有统一工作"],
+  ["audit-long-march","cause","遵义会议在长征中解决的核心问题是什么？","军事领导和组织决策问题","划分1937年抗战战区","制定1935年法币兑换制度"],
   ["xia-end","cause","传世史书把夏商更替主要叙述为哪一种变化？","夏末失政与商汤兴起","周厉王出奔与共和行政","西周诸侯转为七国称王"],
   ["zhou-start","cause","为什么不能把武王克商仅仅理解为一次战争？","新王朝还要处理旧商人群、封地及东方秩序","新王朝无需安排地方治理","此后一直沿用商朝都城与王统"],
   ["zz-republic","fact","传统所称共和行政发生在周厉王出奔之后，它是什么性质？","王室危机中的过渡政治安排","现代意义上的共和政体","周王正式废除诸侯国"],
@@ -104,7 +116,7 @@ const facts: FactDraft[] = [
   ["zhang-reform","person","考成法与一条鞭法的整顿推广主要与哪位明代执政者相关？","张居正","朱元璋","严嵩"],
   ["ae-qin-law","evidence","睡虎地秦简能够帮助研究哪些具体治理事项？","法律、官吏职责及基层行政","晚清铁路国有政策","宋朝书院学规"],
   ["later-jin","person","1616年建立后金的重要政治人物是谁？","努尔哈赤","皇太极","康熙帝"],
-  ["qing-enters-beijing","fact","1644年进入北京并建立大顺政权的是谁？","李自成","朱棣","洪秀全"],
+  ["qing-enters-beijing","fact","1644年，谁先在西安建立大顺政权，随后进入北京？","李自成","朱棣","洪秀全"],
   ["southern-ming","fact","北京明廷覆亡后南方出现的弘光、隆武、永历政权属于什么历史现象？","明宗室在南方延续政治组织","西周王室迁至洛邑","宋朝开始纸币发行"],
   ["three-feudatories","cause","三藩之乱的直接政治背景包括什么？","清廷撤藩与地方藩王权力冲突","科举殿试制度建立","汉代太学设置"],
   ["ae-canton-trade","fact","怎样理解1757年广州一口通商政策的适用范围？","限制西洋商人的通商地点","关闭所有港口的一切海外贸易","禁止任何中国商人参与国内贸易"],
@@ -220,6 +232,8 @@ function optionsFor(id: string, correct: string, wrong1: string, wrong2: string)
 function anchorFor(event: Event, correct: string): string {
   const article = eventArticles[event.id.slice(6)];
   if (!article) return '';
+  // Preserve the established reading destination for the inheritance-crisis question after the article was enriched.
+  if(event.id==='event-ae-han-wugu') return '太子刘据的处境';
   // Only deep-link to a matching section title or a paragraph containing the
   // answer. Otherwise return to the complete article, never a fabricated anchor.
   return article.sections.find(section => section.title.includes(correct) ||

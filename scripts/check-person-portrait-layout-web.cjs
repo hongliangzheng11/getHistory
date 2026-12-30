@@ -21,7 +21,7 @@ const screenshotDir=process.env.GUANSHI_PORTRAIT_UI_SCREENSHOT_DIR;
  await input.fill('\u5b59\u4e2d\u5c71');await page.getByTestId('person-image-person-sun-yat-sen-search').waitFor();await page.getByTestId('portrait-label-person-sun-yat-sen-search').getByText('\u5386\u53f2\u7167\u7247',{exact:true}).waitFor();
  assert.deepEqual(errors,[]);assert.deepEqual(remote,[]);await ctx.close();console.log('P3 portrait layout',width,dark,fontScale,'compact header height',rect.height);}
  const blocked=await browser.newContext({viewport:{width:390,height:844}});
- await blocked.route('**/*',r=>{const u=r.request().url();if(u.includes('person-confucius.jpg'))return r.abort();return u.startsWith(base+'/')||u.startsWith('data:')?r.continue():r.abort();});
+ await blocked.route('**/*',r=>{const u=r.request().url();if(/\/person-confucius(?:\.[a-f0-9]+)?\.jpg(?:[?#]|$)/i.test(u))return r.abort();return u.startsWith(base+'/')||u.startsWith('data:')?r.continue():r.abort();});
  const fallback=await blocked.newPage();await fallback.goto(base+'/search');await fallback.locator('input:visible').first().fill('\u5b54\u5b50');
  await fallback.getByTestId('person-seal-person-confucius-search').waitFor();assert.equal(await fallback.getByTestId('person-image-person-confucius-search').count(),0);await blocked.close();console.log('Search blocked image gracefully returns to name seal.');
  }finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

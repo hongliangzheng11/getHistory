@@ -30,7 +30,7 @@ for(const width of (process.env.GUANSHI_P3_QUICK ? [320] : [320,390,480])) for(c
   if(route==='search'){await page.locator('input:visible').first().fill('关羽');await page.locator('a[href*="/detail/person-guanyu"]').first().waitFor();}
   if(route==='person')await page.getByTestId('relationship-module').waitFor();
   if(route==='review')await page.getByRole('radio').first().waitFor();
-  if(route==='me'){const b=process.env.GUANSHI_TEST_BACKUP_UI==='1'?page.getByRole('button',{name:/导出学习记录/}):page.getByRole('switch',{name:'夜间阅读'});await b.waitFor();await b.scrollIntoViewIfNeeded();}
+  if(route==='me'){await page.getByRole('button',{name:'阅读设置',exact:true}).click();const b=process.env.GUANSHI_TEST_BACKUP_UI==='1'?page.getByRole('button',{name:/导出学习记录/}):page.getByRole('switch',{name:'夜间阅读'});await b.waitFor();await b.scrollIntoViewIfNeeded();}
   if(route==='timeline'){
    await target('timeline search',page.getByRole('link',{name:/搜索人物、事件、篇目/}).first());
    await target('timeline period',page.getByRole('button',{name:/春秋.*收起/}).first());

@@ -23,7 +23,7 @@ for (const row of PERSON_DOSSIERS) {
   }
   assert.equal(personDossier(row.id),row);
 }
-assert.equal(PEOPLE.length,1205);
+assert.equal(PEOPLE.length,1209);
 const ledger=require('../docs/person-dossiers-review-016.json');
 const ledgerIds=new Set();
 let retained=0;
@@ -34,5 +34,5 @@ for(const row of ledger){
   assert.ok(!d,row.id);assert.ok((p.biography??[]).join('').length>=100,row.id);retained++;
  } else {assert.equal(row.status,'new-profile-key-facts-reviewed');assert.ok(d,row.id);assert.equal(d.profile.length,row.newChars,row.id);assert.equal(d.evidence.length,row.sourceCount,row.id);}
 }
-assert.equal(ledgerIds.size,1205);assert.equal(ids.size,990);assert.equal(retained,215);assert.ok(PEOPLE.every(p=>ledgerIds.has(p.id)));
+assert.equal(ledgerIds.size,1209);assert.equal(ids.size,994);assert.equal(retained,215);assert.ok(PEOPLE.every(p=>ledgerIds.has(p.id)));
 console.log(JSON.stringify({newDossiers:ids.size,retainedReviewedProfiles:retained,totalReviewed:ledgerIds.size,unaccounted:0}));

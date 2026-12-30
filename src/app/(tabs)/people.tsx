@@ -1,6 +1,6 @@
 import { useAppRouter as useRouter } from '../../navigation';
 import React, { memo, useMemo, useState } from 'react';
-import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { FlatList, Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import {
   FavoriteButton,
@@ -11,8 +11,14 @@ import {
   Tag,
   useColors,
 } from '../../components/AppUI';
-import { serif } from '../../components/Ink';
+import { PaperTexture } from '../../components/PaperArt';
+import { art, Artwork, Shortcuts } from '../../components/ModuleUI';
+import { eventContractById } from '../../data/eventContract';
+import { historyAt } from '../../data/historyAxis';
+import { Icon, serif } from '../../components/Ink';
 import { PersonAvatar } from '../../components/PersonPortrait';
+import { orderedUnits } from '../../data/topicOrder';
+import { topicFrames } from '../../data/topics/atlas';
 import { useApp } from '../../context/AppContext';
 import { normalizeSearch } from '../../data/normalize';
 import { PERSON_PERIODS, personPeriods, type PersonPeriod } from '../../data/personPeriods';
@@ -22,7 +28,11 @@ const periods = ['所有时期', ...PERSON_PERIODS] as const;
 const periodIndex = new Map(PEOPLE.map((person) => [person.id, personPeriods(person)]));
 
 export default function PeopleScreen() {
+  const router = useRouter();
+  const {darkMode} = useApp();
   const colors = useColors();
+  const wide = useWindowDimensions().width >= 960;
+  const [panel, setPanel] = useState<'index'|'map'|null>(null);
   const [category, updateCategory] = useState<string>('全部');
   const [query, updateQuery] = useState('');
   const [period, updatePeriod] = useState<'所有时期' | PersonPeriod>('所有时期');
@@ -48,15 +58,68 @@ export default function PeopleScreen() {
   // Keep the existing forty-at-a-time access rule, but do not keep every
   // progressively revealed row mounted. FlatList windows only visible rows;
   // identifiers/order/counts still come from the same filtered PEOPLE array.
+  const featured = eventContractById.get('event-anshi-rebellion')?.event;
+  const related = historyAt(755).events.flatMap(row=>row.personIds);
+  const sameYear = [...new Set(related)].map(id=>PEOPLE.find(person=>person.id===id)).filter(person=>person!==undefined).slice(0,2);
   const loaded = useMemo(() => people.slice(0, limit), [people, limit]);
+  const controls = <View style={{gap:3}}>
+            <Pressable accessibilityRole="button" onPress={()=>router.push("/search")}
+              style={{flexDirection:"row",gap:10,alignItems:"center",backgroundColor:colors.paper,paddingHorizontal:12,minHeight:44,borderWidth:1,borderColor:colors.line,borderRadius:8}}>
+              <Icon name="search" size={18} color={colors.muted}/>
+              <Text style={{fontSize:15,color:colors.muted}}>{panel==="index" ? "全局搜索　›" : "搜索人物、事件、篇目"}</Text>
+            </Pressable>
+            <Shortcuts items={[
+              {label:"人物索引",icon:"me",active:panel==="index",action:()=>setPanel(panel==="index"?null:"index")},
+              {label:"关系网",icon:"network",action:()=>router.push({pathname:"/relations",params:{id:"person-liubei",peer:"person-sunquan"}})},
+              {label:"同一刻",icon:"clock",action:()=>router.push("/history")},
+              {label:"史料问答",icon:"chapters",action:()=>router.push("/ask")},
+              {label:"历史地图",icon:"map",active:panel==="map",action:()=>setPanel(panel==="map"?null:"map")},
+            ]}/>
+            {panel==="map" && <View style={{marginTop:12,flexDirection:"row",flexWrap:"wrap"}}>
+              {orderedUnits.filter(u=>topicFrames[u.id]?.length).map(u=><Pill key={u.id} label={u.title} onPress={()=>router.push({pathname:"/unit",params:{topic:u.id,view:u.id==="tang"?"early-map":"map"}})}/>)}
+            </View>}
+            {panel==='index' && <View style={{marginTop:14}}>
+              <SearchField placeholder="姓名、别称、时代" value={query} onChangeText={setQuery} onClear={()=>setQuery('')}/>
+              <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{marginTop:10}}>
+                {CATEGORIES.map(item=><Pill key={item} label={item} active={category===item} onPress={()=>setCategory(item)}/>)}
+              </ScrollView>
+            </View>}
+  </View>;
+  const featuredCard = panel!=="index" && period==="所有时期" && !needle && category==="全部" && featured &&
+              <View style={{minWidth:0,marginTop:wide?0:10,borderWidth:1,borderColor:colors.line,borderRadius:8,backgroundColor:colors.paper,overflow:"hidden"}}>
+                <Pressable accessibilityRole="button" onPress={()=>router.push({pathname:"/detail/[id]",params:{id:featured.id}})}
+                  style={{backgroundColor:colors.accentSoft,position:"relative",overflow:"hidden"}}>
+                  <View style={{width:"67%",gap:4,padding:12}}>
+                    <Text style={{color:colors.accent,fontSize:12}}>今日历史同一刻 · 755 年</Text>
+                    <Text style={{color:colors.ink,fontFamily:serif,fontWeight:"700",fontSize:20}}>{featured.title}　›</Text>
+                    <Text numberOfLines={2} style={{color:colors.muted,fontSize:13,lineHeight:19}}>{featured.summary}</Text>
+                  </View>
+                  <View pointerEvents="none" style={{position:"absolute",right:0,top:0,bottom:0,width:"33%"}}>
+                    <Artwork source={art.gateway} cover style={{width:"100%",height:"100%"}}/>
+                  </View>
+                </Pressable>
+                <View style={{paddingHorizontal:12,borderTopWidth:1,borderColor:colors.line,flexDirection:"row",alignItems:"center",justifyContent:"space-between",flexWrap:"wrap"}}>
+                  <Text style={{color:colors.muted,fontSize:12}}>同刻人物 · {sameYear.map(person=>person.name).join("、")}</Text>
+                  <Pressable accessibilityRole="button" onPress={()=>router.push({pathname:"/history",params:{year:"755"}})} style={{minHeight:44,justifyContent:"center"}}>
+                    <Text style={{color:colors.accent,fontSize:13,fontWeight:"600"}}>进入 755 年全景　›</Text>
+                  </Pressable>
+                </View>
+              </View>;
   return (
     <SafeAreaView edges={['top']} style={[styles.safe, { backgroundColor: colors.background }]}>
+      <PaperTexture dark={darkMode}/>
+      {wide && <View style={styles.desktopHeading}><PageHeading title="探索" action={<Artwork source={art.fan} style={{width:53,height:42}}/>}/></View>}
+      <View style={wide ? styles.desktop : styles.mobile}>
+      {wide && <ScrollView style={styles.rail} contentContainerStyle={{gap:12,paddingBottom:96}} keyboardShouldPersistTaps="handled">
+        {controls}
+        {featuredCard}
+      </ScrollView>}
       <FlatList
         testID="people-virtual-list"
         data={loaded}
         keyExtractor={(person) => person.id}
         style={styles.pageScroll}
-        contentContainerStyle={[styles.pageContent, { backgroundColor: colors.background }]}
+        contentContainerStyle={[styles.pageContent, wide && {maxWidth:"100%",paddingTop:0,paddingHorizontal:0}]}
         keyboardShouldPersistTaps="handled"
         initialNumToRender={12}
         maxToRenderPerBatch={12}
@@ -64,24 +127,18 @@ export default function PeopleScreen() {
         windowSize={5}
         ListHeaderComponent={(
           <View testID={'people-list-summary-'+loaded.length+'-of-'+people.length}>
-            <PageHeading eyebrow="人物志" title="历史人物" />
-            <SearchField
-              placeholder="姓名、别称、时代"
-              value={query}
-              onChangeText={setQuery}
-              onClear={() => setQuery('')}
-            />
-            <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, marginTop: 14 }}>
+            {!wide && <PageHeading title="探索" action={<Artwork source={art.fan} style={{width:53,height:42}}/>}/>}
+            {!wide && controls}
+            {!wide && featuredCard}
+            <SectionHeading title="人物索引" note={people.length + " 位"} />
+            <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, marginBottom: 8 }}>
               {periods.map((g) => (
                 <Pill key={g} label={g} active={period === g} onPress={() => setPeriod(g)} />
               ))}
             </ScrollView>
-            <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, marginTop: 6 }}>
-              {CATEGORIES.map((item) => (
-                <Pill key={item} label={item} active={category === item} onPress={() => setCategory(item)} />
-              ))}
-            </ScrollView>
-            <SectionHeading title="人物索引" note={people.length + ' 位'} />
+            {(category!=='全部'||!!needle) && <Pressable onPress={()=>{setQuery('');setCategory('全部')}}>
+              <Text style={{color:colors.accent,paddingVertical:12}}>清除筛选 · {query || category}　×</Text>
+            </Pressable>}
           </View>
         )}
         ListEmptyComponent={(
@@ -109,6 +166,7 @@ export default function PeopleScreen() {
           </View>
         )}
       />
+      </View>
     </SafeAreaView>
   );
 }
@@ -142,31 +200,24 @@ const PersonListRow = memo(function PersonListRow({person,first,last}:{person:Pe
                       <Text style={[styles.personEra, { color: colors.accent }]}>{person.era}</Text>
                     ) : null}
                   </View>
-                  <Text style={[styles.personSummary, { color: colors.muted, fontSize: 14 * fontScale, lineHeight: 22 * fontScale }]}>{person.summary}</Text>
+                  <Text numberOfLines={2} style={[styles.personSummary, { color: colors.muted, fontSize: 14 * fontScale, lineHeight: 22 * fontScale }]}>{person.summary}</Text>
+                  <Text style={[styles.imageNote, { color: colors.muted }]}>{person.eventIds.length} 个事件{person.chapterIds.length ? " · " + person.chapterIds.length + " 篇古文" : ""}</Text>
                 </View>
               </Pressable>
               <FavoriteButton id={person.id} size={18} />
             </View>
-            <Pressable
-              accessibilityRole="button"
-              onPress={() => router.push({ pathname: '/detail/[id]', params: { id: person.id } })}
-              style={[styles.cardFoot, { borderTopColor: colors.line }]}
-            >
-              <Text style={[styles.imageNote, { color: colors.muted }]}>
-                {person.eventIds.length} 个事件
-                {person.chapterIds.length ? '　·　' + person.chapterIds.length + ' 篇古文' : ''}
-              </Text>
-              <Text style={{ color: colors.accent }}>读生平　→</Text>
-            </Pressable>
           </View>
   );
 });
 const styles = StyleSheet.create({
-  filters: { flexDirection: 'row', flexWrap: 'wrap', marginBottom: 12 },
   safe: { flex: 1, width: '100%', alignItems: 'center' },
+  desktopHeading: {width:"100%",maxWidth:1160,paddingHorizontal:18,paddingTop:13},
+  desktop: {flex:1,flexDirection:"row",width:"100%",maxWidth:1160,gap:22,paddingHorizontal:18},
+  mobile: {flex:1,width:"100%"},
+  rail: {width:360,flexGrow:0,flexShrink:0},
   pageScroll: { flex: 1, width: '100%' },
-  pageContent: { width: '100%', maxWidth: 480, alignSelf: 'center', flexGrow: 1, paddingHorizontal: 18, paddingTop: 17, paddingBottom: 112 },
-  personCard: { paddingHorizontal: 13, paddingTop: 14, paddingBottom: 4, borderLeftWidth: 1, borderRightWidth: 1, overflow: 'hidden' },
+  pageContent: { width: '100%', maxWidth: 480, alignSelf: 'center', flexGrow: 1, paddingHorizontal: 18, paddingTop: 13, paddingBottom: 112 },
+  personCard: { paddingHorizontal: 13, paddingTop: 14, paddingBottom: 12, borderLeftWidth: 1, borderRightWidth: 1, overflow: 'hidden' },
   personTop: { flexDirection: 'row', alignItems: 'flex-start', gap: 6 },
   personLink: { flex: 1, flexDirection: 'row', alignItems: 'flex-start', gap: 12 },
   personText: { flex: 1, minWidth: 0 },
@@ -176,18 +227,6 @@ const styles = StyleSheet.create({
   personEra: { fontSize: 12, fontWeight: '600' },
   courtesy: { fontSize: 11 },
   personSummary: { fontSize: 14, lineHeight: 22, marginTop: 8 },
-  cardFoot: {
-    borderTopWidth: 1,
-    marginTop: 9,
-    minHeight: 44,
-    gap: 8,
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-  },
   imageNote: { fontSize: 12, flex: 1, lineHeight: 19 },
-  arrow: { fontSize: 15, fontWeight: '700' },
   note: { borderRadius: 16, padding: 15 },
-  noteTitle: { fontSize: 13, fontWeight: '700', marginBottom: 6 },
-  noteText: { fontSize: 12, lineHeight: 19 },
 });

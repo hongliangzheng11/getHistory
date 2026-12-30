@@ -1,0 +1,754 @@
+[
+  {
+    "eventId": "event-qin-unification",
+    "links": [
+      {
+        "eventId": "event-ae-qin-counties",
+        "relation": "context",
+        "note": "统一之后秦廷讨论分封与郡县，最终采纳李斯方案，并确定皇帝名号；由兼并王国进入统一帝国制度建设。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-unification",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-ae-qin-counties",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-qin-counties",
+            "claimId": "qh-4"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-qin-standards",
+        "relation": "context",
+        "note": "统一法度、衡石丈尺与书写规范是兼并完成后治理各地的制度安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-unification",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-ae-qin-standards",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-qin-counties",
+    "links": [
+      {
+        "eventId": "event-qin-unification",
+        "relation": "background",
+        "note": "秦并六国后需要决定新征服区域的行政组织，始皇称帝与郡县制由此成为统一后的治理议题。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-unification",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-ae-qin-counties",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-han-founded",
+        "relation": "context",
+        "note": "汉初保留郡县却重新分封诸侯王，理解郡县与郡国并行的不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-qin-counties",
+            "claimId": "qh-5"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-qin-standards",
+    "links": [
+      {
+        "eventId": "event-qin-unification",
+        "relation": "background",
+        "note": "始皇本纪将法度、计量和文字规则的统一置于并六国后的制度安排中。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-unification",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-ae-qin-standards",
+            "claimId": "qh-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-qin-law",
+        "relation": "context",
+        "note": "秦简《工律》《内史杂》有关计量管理，睡虎地法律材料可帮助比较统一政策与基层实际行政。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-qin-standards",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-qin-law",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-qin-law",
+    "links": [
+      {
+        "eventId": "event-ae-qin-standards",
+        "relation": "context",
+        "note": "秦简法律条目和官府计量规定相互补充，展示统一时期基层文书、仓储和标准化如何联系。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-qin-law",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-qin-standards",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-han-founded",
+        "relation": "context",
+        "note": "萧何接收秦律令图书，说明秦代行政材料与汉初制度继承可对读；不等于汉照搬全部秦律。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-qin-law",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-qin-books",
+    "links": [
+      {
+        "eventId": "event-ae-qin-counties",
+        "relation": "context",
+        "note": "淳于越主张分封、李斯反对，是秦统一后政治制度和典籍管理讨论的共同背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-qin-books",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-ae-qin-counties",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qin-unification",
+        "relation": "background",
+        "note": "先有统一帝国及其制度安排，后出现对部分私学典籍的限制；两者属不同政策阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-unification",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-ae-qin-books",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-chen-she",
+    "links": [
+      {
+        "eventId": "event-qin-death",
+        "relation": "background",
+        "note": "陈胜吴广起事发生于二世统治时期，秦廷法令及征役仍严；具体误期处罚适用范围存在争议。",
+        "claimRefs": [
+          {
+            "eventId": "event-qin-death",
+            "claimId": "qh-4"
+          },
+          {
+            "eventId": "event-qin-death",
+            "claimId": "qh-5"
+          },
+          {
+            "eventId": "event-chen-she",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-xiangliang",
+        "relation": "sequence",
+        "note": "陈涉起事后，项梁项羽在会稽组织反秦力量，这是史书明载的响应与发展。",
+        "claimRefs": [
+          {
+            "eventId": "event-xiangliang",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-chen-she",
+            "claimId": "qh-5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-entry",
+    "links": [
+      {
+        "eventId": "event-xiangliang",
+        "relation": "background",
+        "note": "楚怀王派宋义项羽北援赵、刘邦西入关并设先入关中者为王之约，构成此次行动的直接政治约定。",
+        "claimRefs": [
+          {
+            "eventId": "event-xiangliang",
+            "claimId": "qh-5"
+          },
+          {
+            "eventId": "event-entry",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-hongmen",
+        "relation": "consequence",
+        "note": "刘邦先入关并控制关中后，原先王关中约定成为项刘冲突焦点，鸿门宴处置了这一政治矛盾。",
+        "claimRefs": [
+          {
+            "eventId": "event-entry",
+            "claimId": "qh-6"
+          },
+          {
+            "eventId": "event-hongmen",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-chu-partition",
+    "links": [
+      {
+        "eventId": "event-entry",
+        "relation": "background",
+        "note": "刘邦先入关与关中王约在分封前已引发分歧；项羽实际将其改封巴蜀汉中。",
+        "claimRefs": [
+          {
+            "eventId": "event-entry",
+            "claimId": "qh-6"
+          },
+          {
+            "eventId": "event-chu-partition",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sanqin",
+        "relation": "context",
+        "note": "三秦本是此次分封设置的雍、塞、翟王；刘邦后来进兵关中面对的正是这三个政权。",
+        "claimRefs": [
+          {
+            "eventId": "event-chu-partition",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-sanqin",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sanqin",
+    "links": [
+      {
+        "eventId": "event-chu-partition",
+        "relation": "background",
+        "note": "项羽分封章邯、司马欣、董翳为三王，是刘邦后来控制关中时需要调整的政治格局。",
+        "claimRefs": [
+          {
+            "eventId": "event-chu-partition",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-sanqin",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-xingyang",
+        "relation": "context",
+        "note": "萧何经由关中和巴蜀组织供应；荥阳成皋相持中，关中的持续粮食补充是汉军后方的一环。",
+        "claimRefs": [
+          {
+            "eventId": "event-sanqin",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-xingyang",
+            "claimId": "qh-4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-gaixia",
+    "links": [
+      {
+        "eventId": "event-honggou",
+        "relation": "background",
+        "note": "鸿沟议和并未使战争结束；固陵失利后的封地承诺使韩信、彭越随后会兵，与垓下诸侯合军相衔接。",
+        "claimRefs": [
+          {
+            "eventId": "event-honggou",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-honggou",
+            "claimId": "qh-4"
+          },
+          {
+            "eventId": "event-gaixia",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-han-founded",
+        "relation": "sequence",
+        "note": "垓下战争终局之后，诸侯推尊刘邦为帝；军事结束与帝国建立是前后两个节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-gaixia",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-han-founded",
+    "links": [
+      {
+        "eventId": "event-gaixia",
+        "relation": "background",
+        "note": "垓下战事中韩信、彭越等诸侯力量已参与合军，新朝成立时其封授安排成为治理的一部分。",
+        "claimRefs": [
+          {
+            "eventId": "event-gaixia",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-qin-counties",
+        "relation": "context",
+        "note": "汉初保留地方郡县并分封王国，既承接秦制度，也改变了秦郡县独立统辖的安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-qin-counties",
+            "claimId": "qh-5"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-capital",
+    "links": [
+      {
+        "eventId": "event-han-founded",
+        "relation": "background",
+        "note": "刘邦称帝后处理新朝都城选择，史书记刘敬与张良支持入都关中。",
+        "claimRefs": [
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-5"
+          },
+          {
+            "eventId": "event-ae-han-capital",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-entry",
+        "relation": "context",
+        "note": "秦亡时刘邦先入关、萧何接收秦律令图书；汉都迁关中是之后不同阶段的政治中心安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-entry",
+            "claimId": "qh-5"
+          },
+          {
+            "eventId": "event-ae-han-capital",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-capital",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-kings",
+    "links": [
+      {
+        "eventId": "event-han-founded",
+        "relation": "background",
+        "note": "汉帝国初建时分封韩信、彭越等诸侯，后续异姓王地位调整、宗室王国再设是对此前结构的变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-han-founded",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-kings",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-ae-han-kings",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-seven-states",
+        "relation": "context",
+        "note": "早期诸侯封授经历变化，后来的七国之乱发生在另一阶段的宗室王国问题之中；可比较不同对象的中央地方关系。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-kings",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-seven-states",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-baiden",
+    "links": [
+      {
+        "eventId": "event-zhaojun-heqin",
+        "relation": "context",
+        "note": "高祖白登事件后采用和亲，西汉末呼韩邪单于主动结亲是后来的另一段汉匈关系。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-baiden",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-zhaojun-heqin",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-wen-jing",
+        "relation": "context",
+        "note": "文帝延续和亲但边境仍有冲突，印证和亲不是永久终止双方政治矛盾。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-baiden",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-wen-jing",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-punishment",
+    "links": [
+      {
+        "eventId": "event-wen-jing",
+        "relation": "context",
+        "note": "文景治理总体包含司法调整；文帝十三年缇萦上书后的除肉刑诏是其中一个可独立核实的制度节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-wen-jing",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-punishment",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-ae-han-punishment",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-qin-law",
+        "relation": "context",
+        "note": "秦简展示此前法律条目，汉文帝改变部分刑罚；对照法律的长期继承和调整，不将两者视为制度断裂。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-qin-law",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-punishment",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-seven-states",
+    "links": [
+      {
+        "eventId": "event-ae-han-kings",
+        "relation": "context",
+        "note": "汉初异姓王格局重整和景帝时宗室诸侯起兵属于不同阶段的中央地方权力问题。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-kings",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-seven-states",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-han-fief",
+        "relation": "context",
+        "note": "主父偃明确引用前日削地引发的冲突作为政策论证，提出以分封其他子弟的方式减少王国集中领地。",
+        "claimRefs": [
+          {
+            "eventId": "event-seven-states",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-han-fief",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-han-fief",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-han-fief",
+    "links": [
+      {
+        "eventId": "event-seven-states",
+        "relation": "background",
+        "note": "此前削地导致七国冲突；主父偃建言直接拿晁错削地作为风险实例，推恩采用不同手段削弱集中领地。",
+        "claimRefs": [
+          {
+            "eventId": "event-seven-states",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-han-fief",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-han-fief",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-han-kings",
+        "relation": "context",
+        "note": "从早期异姓王改封到后来允许王子继承部分封地，可比较中央在分封制度中采用的不同方式。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-kings",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-han-fief",
+            "claimId": "qh-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-taixue",
+    "links": [
+      {
+        "eventId": "event-ae-han-shiqu",
+        "relation": "context",
+        "note": "博士弟子是进入官方经典教育和仕宦的渠道；石渠阁议经是较晚的经学讨论，不是同一种教育制度。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-taixue",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-ae-han-taixue",
+            "claimId": "qh-2"
+          },
+          {
+            "eventId": "event-ae-han-shiqu",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-wudi",
+        "relation": "context",
+        "note": "太学相关制度与武帝时期国家人才组织相连，可与其对财政和诸侯制度等政策并读。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-taixue",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-wudi",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-wudi",
+            "claimId": "qh-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-taichu-calendar-event",
+    "links": [
+      {
+        "eventId": "event-wudi",
+        "relation": "context",
+        "note": "太初改历与唐都、落下闳历算参与，属于武帝时期制度调整的一条独立文化和行政时间线。",
+        "claimRefs": [
+          {
+            "eventId": "event-wudi",
+            "claimId": "qh-4"
+          },
+          {
+            "eventId": "event-taichu-calendar-event",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-taichu-calendar-event",
+            "claimId": "qh-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-han-taixue",
+        "relation": "context",
+        "note": "官方经典教育制度与国家历法均在武帝时期受到重视，但分别属于人才培养和时间标准。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-taixue",
+            "claimId": "qh-1"
+          },
+          {
+            "eventId": "event-taichu-calendar-event",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-wugu",
+    "links": [
+      {
+        "eventId": "event-han-huo-regency",
+        "relation": "context",
+        "note": "太子刘据事件及昭宣时期废立，都是西汉皇位承续的不同危机；不能把具体废立动机直接归于同一案件。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-han-wugu",
+            "claimId": "qh-3"
+          },
+          {
+            "eventId": "event-han-huo-regency",
+            "claimId": "qh-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-wudi",
+        "relation": "context",
+        "note": "武帝长期统治还包含制度和边疆政策；晚年太子事件展示其末期另一个政治问题。",
+        "claimRefs": [
+          {
+            "eventId": "event-wudi",
+            "claimId": "qh-4"
+          },
+          {
+            "eventId": "event-ae-han-wugu",
+            "claimId": "qh-1"
+          }
+        ]
+      }
+    ]
+  }
+]

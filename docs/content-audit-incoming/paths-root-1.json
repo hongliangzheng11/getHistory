@@ -1,0 +1,267 @@
+[
+  {
+    "eventId": "event-opium-war",
+    "links": [
+      {
+        "eventId": "event-second-opium",
+        "relation": "sequence",
+        "note": "两次战争之间相隔十余年；从首次通商条约到后来条约权益扩展，可比较清廷在两次战争中的外交处境。",
+        "claimRefs": [
+          {
+            "eventId": "event-opium-war",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-second-opium",
+            "claimId": "root-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-self-strengthening",
+        "relation": "context",
+        "note": "从开港与条约体系转向清末近代企业、军事工业的探索；两者并非单线因果。",
+        "claimRefs": [
+          {
+            "eventId": "event-opium-war",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-self-strengthening",
+            "claimId": "root-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-shimonoseki",
+    "links": [
+      {
+        "eventId": "event-jiawu",
+        "relation": "cause",
+        "note": "甲午战争陆海战场失利之后，清日进入议和，条约改变朝鲜、辽东、台湾与贸易安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-jiawu",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-shimonoseki",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-shimonoseki",
+            "claimId": "root-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-reform-1898",
+        "relation": "consequence",
+        "note": "甲午战败及条约冲击后，维新与革命活动继续发展；戊戌变法是其中一条政治改革路径。",
+        "claimRefs": [
+          {
+            "eventId": "event-shimonoseki",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-reform-1898",
+            "claimId": "root-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-reform-1898",
+    "links": [
+      {
+        "eventId": "event-shimonoseki",
+        "relation": "background",
+        "note": "《马关条约》改变领土、财政和通商处境，甲午战后改革活动成为重要政治背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-shimonoseki",
+            "claimId": "root-2"
+          },
+          {
+            "eventId": "event-shimonoseki",
+            "claimId": "root-6"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qing-new-policy",
+        "relation": "sequence",
+        "note": "1898年变法终止后，1901年清廷又在庚子危机背景下启动新政；两次改革的政治条件不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-reform-1898",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-qing-new-policy",
+            "claimId": "root-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-constitutional",
+    "links": [
+      {
+        "eventId": "event-qing-new-policy",
+        "relation": "background",
+        "note": "清末新政中的机构、教育与军政调整，与后续立宪考察和改革相衔接。",
+        "claimRefs": [
+          {
+            "eventId": "event-qing-new-policy",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-constitutional",
+            "claimId": "root-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-wuchang-xinhai",
+        "relation": "context",
+        "note": "武昌起义后清廷以十九信条调整君权与国会安排：这是起义冲击下的宪制应对，不等于立宪方案导致了起义。",
+        "claimRefs": [
+          {
+            "eventId": "event-constitutional",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-wuchang-xinhai",
+            "claimId": "root-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-railway-protection",
+    "links": [
+      {
+        "eventId": "event-constitutional",
+        "relation": "context",
+        "note": "四川咨议局等参与保路，反映原有新式议政组织与地方铁路权益交织。",
+        "claimRefs": [
+          {
+            "eventId": "event-railway-protection",
+            "claimId": "root-3"
+          },
+          {
+            "eventId": "event-constitutional",
+            "claimId": "root-4"
+          }
+        ]
+      },
+      {
+        "eventId": "event-wuchang-xinhai",
+        "relation": "consequence",
+        "note": "保路争议引发清廷调兵入川，湖北的军政环境随之变化，为武昌起义提供一个重要条件，而非唯一原因。",
+        "claimRefs": [
+          {
+            "eventId": "event-railway-protection",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-wuchang-xinhai",
+            "claimId": "root-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-wuchang-xinhai",
+    "links": [
+      {
+        "eventId": "event-railway-protection",
+        "relation": "cause",
+        "note": "四川保路运动引发调兵入川，改变湖北军政形势；革命组织自身的准备仍是重要因素。",
+        "claimRefs": [
+          {
+            "eventId": "event-wuchang-xinhai",
+            "claimId": "root-2"
+          },
+          {
+            "eventId": "event-railway-protection",
+            "claimId": "root-5"
+          }
+        ]
+      },
+      {
+        "eventId": "event-republic-start",
+        "relation": "consequence",
+        "note": "各省响应与南北战争、议和推进，最终形成南京临时政府并促成清廷退位。",
+        "claimRefs": [
+          {
+            "eventId": "event-wuchang-xinhai",
+            "claimId": "root-4"
+          },
+          {
+            "eventId": "event-wuchang-xinhai",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-wuchang-xinhai",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-republic-start",
+            "claimId": "root-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-republic-start",
+    "links": [
+      {
+        "eventId": "event-wuchang-xinhai",
+        "relation": "cause",
+        "note": "武昌起义及各省响应推动党政力量形成，随后通过建政与南北谈判衔接共和安排。",
+        "claimRefs": [
+          {
+            "eventId": "event-wuchang-xinhai",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-republic-start",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-republic-start",
+            "claimId": "root-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-republic-parliament",
+        "relation": "sequence",
+        "note": "《临时约法》划定初步制度框架，随后在议会选举、二次革命、护国运动中出现制度冲突。",
+        "claimRefs": [
+          {
+            "eventId": "event-republic-start",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-republic-parliament",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-republic-parliament",
+            "claimId": "root-4"
+          }
+        ]
+      }
+    ]
+  }
+]

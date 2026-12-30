@@ -214,7 +214,7 @@ const links: Record<string,[number,string,string]>={
     "qinshihuang"
   ],
   "ae-qin-books": [
-    3,
+    2,
     "李斯提出限制部分典籍",
     "lisi"
   ],
@@ -255,12 +255,12 @@ const links: Record<string,[number,string,string]>={
   ],
   "ae-han-taixue": [
     2,
-    "公孙弘等参与制度建设",
+    "公孙弘等建议设置博士弟子，后获武帝批准",
     "ae-gongsunhong"
   ],
   "ae-han-wugu": [
     3,
-    "太子刘据的政治处境发生变化",
+    "太子刘据难以向武帝申辩，长安冲突扩大",
     "liu-ju"
   ],
   "ae-han-shiqu": [

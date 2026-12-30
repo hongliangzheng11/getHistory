@@ -1,0 +1,586 @@
+[
+  {
+    "eventId": "event-me-wu-capital",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "黄龙元年229",
+      "people": "孙权、孙登、陆逊",
+      "background": "江东政权长期经营",
+      "course": "称帝、迁都",
+      "outcome": "武昌仍保留事务",
+      "evidence": "吴主传明确帝号、迁都和留事"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "称帝与外交地位",
+        "claim": "孙权黄龙元年南郊即帝位",
+        "disposition": "verified",
+        "reason": "吴主传明记四月即帝位。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+            "title": "《三国志·吴主传》",
+            "locator": "黄龙元年，网页第172行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "与三国建立总览的区别",
+        "claim": "孙权秋九月迁都建业，陆逊辅孙登掌武昌留事",
+        "disposition": "verified",
+        "reason": "吴主传明载迁都及武昌仍有行政事务。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+            "title": "《三国志·吴主传》",
+            "locator": "黄龙元年九月，网页第175行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "东南地区的行政资源",
+        "claim": "建业经济与地方大族关系的具体因果",
+        "disposition": "insufficient",
+        "reason": "本纪只核迁都与留事，不证明选择都城的全部私人动机和经济条件。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+        "disposition": "verified",
+        "reason": "孙权黄龙元年南郊即帝位；孙权秋九月迁都建业，陆逊辅孙登掌武昌留事",
+        "locator": "黄龙元年，网页第172行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷59",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孙吴称帝与迁都建业”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-shu-late-rule",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "234—263后期政局，253费祎死",
+      "people": "蒋琬、费祎、姜维",
+      "background": "诸葛亮去世与政府延续",
+      "course": "各执政者政策不同",
+      "outcome": "后期军事压力",
+      "evidence": "蒋琬费祎传可核政务与分歧，其余需补"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "接掌朝政的人为什么先稳住汉中",
+        "claim": "蒋琬拟改变出兵安排但有朝臣反对",
+        "disposition": "verified",
+        "reason": "蒋琬传具体记朝议和其后奉命上疏。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷44",
+            "title": "《三国志·蒋琬传》",
+            "locator": "网页第137、139行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "费祎为什么限制姜维的兵力",
+        "claim": "费祎参与汉中防务并取得魏军撤退结果",
+        "disposition": "verified",
+        "reason": "蒋琬传后附刘敏记大将军费祎到汉中，魏军退。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷44",
+            "title": "《三国志·蒋琬传附刘敏》",
+            "locator": "网页第144行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "253年的宴会改变了指挥格局",
+        "claim": "延熙十六年费祎为魏降人郭循所害",
+        "disposition": "verified",
+        "reason": "费祎传明确载郭循及延熙十六年岁首，别传具体拼写尚待另核。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷44",
+            "title": "《三国志·费祎传》",
+            "locator": "网页第153行"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "为什么要把边关敌人引进汉中",
+        "claim": "姜维后期汉中守备安排与263结局之间的因果",
+        "disposition": "insufficient",
+        "reason": "本次未核姜维传防务及预警各段，不宜把亡国单独归因于该政策。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷33",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“蜀汉后期的执政与姜维北上”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“蜀汉后期的执政与姜维北上”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷40",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“蜀汉后期的执政与姜维北上”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷44",
+        "disposition": "verified",
+        "reason": "蒋琬拟改变出兵安排但有朝臣反对；费祎参与汉中防务并取得魏军撤退结果；延熙十六年费祎为魏降人郭循所害",
+        "locator": "网页第137、139行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷28",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“蜀汉后期的执政与姜维北上”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷09",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“蜀汉后期的执政与姜维北上”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷073",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“蜀汉后期的执政与姜维北上”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷075",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“蜀汉后期的执政与姜维北上”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷077",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“蜀汉后期的执政与姜维北上”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷04",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“蜀汉后期的执政与姜维北上”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-wu-succession",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "孙登卒后，孙和立太子、孙霸为鲁王，250前后改变",
+      "people": "孙和、孙霸、陆逊、孙权",
+      "background": "储位继承",
+      "course": "二宫与朝中集团相争",
+      "outcome": "人员处分及继承重定",
+      "evidence": "孙和、孙霸传有叙事，派别归类非固定身份"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "孙和与孙霸的政治关系",
+        "claim": "孙和为太子，孙霸为鲁王，宠爱接近",
+        "disposition": "verified",
+        "reason": "孙霸传载其名号与待遇。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷59",
+            "title": "《三国志·孙霸传》",
+            "locator": "网页第158行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "臣僚与继承制度",
+        "claim": "陆逊等陈述嫡庶名分，另有支持鲁王者",
+        "disposition": "verified",
+        "reason": "孙和传记陆逊等人意见与鲁王支持网络。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷59",
+            "title": "《三国志·孙和传》",
+            "locator": "网页第151行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "孙权重定储位",
+        "claim": "二宫争议影响继承安排与官员处置",
+        "disposition": "verified",
+        "reason": "孙和传记吾粲、顾谭处分及裴注引通语叙述改嗣。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷59",
+            "title": "《三国志·孙和传》",
+            "locator": "正文及通语注，网页第151行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孙吴二宫之争及继承政治”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“孙吴二宫之争及继承政治”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷59",
+        "disposition": "verified",
+        "reason": "孙和为太子，孙霸为鲁王，宠爱接近；陆逊等陈述嫡庶名分，另有支持鲁王者；二宫争议影响继承安排与官员处置",
+        "locator": "网页第158行"
+      }
+    ]
+  },
+  {
+    "eventId": "event-gaopingling",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "魏正始十年249",
+      "people": "曹爽、曹芳、司马懿",
+      "background": "顾命辅政与权力冲突",
+      "course": "罢免曹爽集团",
+      "outcome": "司马氏取得更强控制",
+      "evidence": "曹爽传有政变官方奏文；所列罪名须独立审视"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "皇帝出了洛阳，城门落到谁手里",
+        "claim": "曹芳朝高平陵时曹爽兄弟同行，司马懿在京实施政变",
+        "disposition": "verified",
+        "reason": "曹爽传明确记车驾朝陵与司马懿政治行动。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷09",
+            "title": "《三国志·曹爽传》",
+            "locator": "正始十年正月，网页第205行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "罢官之后为什么又被诛杀",
+        "claim": "司马懿奏曹爽背弃顾命、专断军政",
+        "disposition": "verified",
+        "reason": "同段保留奏文，可以确认公开指控内容但非罪名均成立。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷09",
+            "title": "《三国志·曹爽传》",
+            "locator": "正始十年正月，网页第205行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "探病的人为什么相信司马懿",
+        "claim": "李胜探病细节及曹爽实际推断",
+        "disposition": "insufficient",
+        "reason": "目前未定位晋书相关传记具体段；不能推断真实内心。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷04",
+        "disposition": "disputed",
+        "reason": "保留上轮已核证的具体结论：魏帝谒高平陵，司马懿奏免曹爽兄弟官职，后来有司奏报曹爽一派谋不轨并处置；奏报性质与客观事实须区分。",
+        "locator": "嘉平元年正月"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷09",
+        "disposition": "verified",
+        "reason": "曹芳朝高平陵时曹爽兄弟同行，司马懿在京实施政变；司马懿奏曹爽背弃顾命、专断军政",
+        "locator": "正始十年正月，网页第205行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷001",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“高平陵之变”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷002",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“高平陵之变”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷075",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“高平陵之变”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-huainan-rebellions",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "251、255、257—258三阶段",
+      "people": "王凌、令狐愚、毌丘俭、文钦、诸葛诞",
+      "background": "魏廷司马氏权力增强",
+      "course": "淮南各次冲突",
+      "outcome": "中央权力更集中",
+      "evidence": "三人传和文钦材料须分阶段阅读"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "251年，王凌想换掉谁",
+        "claim": "王凌和令狐愚谋，司马懿赴寿春后追究相关人员",
+        "disposition": "verified",
+        "reason": "王凌传记通谋和司马懿到寿春后的处置。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷28",
+            "title": "《三国志·王凌传》",
+            "locator": "正文及魏略注，网页第143行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "255年，毌丘俭与文钦为何发兵",
+        "claim": "毌丘俭与文钦共同起兵，文钦败后赴吴",
+        "disposition": "verified",
+        "reason": "文钦传及其降吴表直接记录行动与归吴。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷28",
+            "title": "《三国志·文钦传》",
+            "locator": "网页第159行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "诸葛诞为什么既怕被召又求助孙吴",
+        "claim": "诸葛诞被征为司空后据地反叛并向吴求救",
+        "disposition": "verified",
+        "reason": "诸葛诞传甘露二年明确记征召、反叛及求援。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷28",
+            "title": "《三国志·诸葛诞传》",
+            "locator": "甘露二年，网页第168行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷04",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“淮南三次动荡与魏廷权力变化”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷28",
+        "disposition": "verified",
+        "reason": "王凌和令狐愚谋，司马懿赴寿春后追究相关人员；毌丘俭与文钦共同起兵，文钦败后赴吴；诸葛诞被征为司空后据地反叛并向吴求救",
+        "locator": "正文及魏略注，网页第143行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷001",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“淮南三次动荡与魏廷权力变化”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷002",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“淮南三次动荡与魏廷权力变化”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷075",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“淮南三次动荡与魏廷权力变化”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷076",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“淮南三次动荡与魏廷权力变化”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷077",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“淮南三次动荡与魏廷权力变化”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-cao-mao",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "254曹髦立，260遇害及曹奂继位",
+      "people": "曹髦、曹奂、司马昭、成济",
+      "background": "曹魏皇位及司马氏权力表现",
+      "course": "冲突与重新拥立",
+      "outcome": "曹氏名义政权延续",
+      "evidence": "三少帝纪正文、引书及官方文书立场不同"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "从废曹芳到立曹髦",
+        "claim": "曹髦为曹丕孙，被迎立明帝嗣",
+        "disposition": "verified",
+        "reason": "齐王纪末记太后令和诸臣奏。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷04",
+            "title": "《三国志·三少帝纪·齐王》",
+            "locator": "网页第170行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "贾充和成济分别做了什么",
+        "claim": "曹髦在司马昭掌权期间遭成济伤害身亡",
+        "disposition": "verified",
+        "reason": "高贵乡公纪与裴注汉晋春秋记事件；司马昭奏称成济伤公。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷04",
+            "title": "《三国志·三少帝纪·高贵乡公》",
+            "locator": "网页第221、227行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "曹奂是谁，皇位如何继续",
+        "claim": "群臣迎常道乡公曹璜即后来的曹奂",
+        "disposition": "verified",
+        "reason": "三少帝纪载奉命迎曹璜为明帝后。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷04",
+            "title": "《三国志·三少帝纪·陈留王》",
+            "locator": "网页第224行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷04",
+        "disposition": "verified",
+        "reason": "曹髦为曹丕孙，被迎立明帝嗣；曹髦在司马昭掌权期间遭成济伤害身亡；群臣迎常道乡公曹璜即后来的曹奂",
+        "locator": "网页第170行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷002",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“曹髦遇害与曹奂即位”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷040",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“曹髦遇害与曹奂即位”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷077",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“曹髦遇害与曹奂即位”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-shu-fall",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "263蜀亡，264后续魏军内争",
+      "people": "钟会、邓艾、刘禅、姜维",
+      "background": "魏进攻蜀汉",
+      "course": "蜀军防御、成都请降",
+      "outcome": "蜀汉结束",
+      "evidence": "邓艾传可核刘禅降，后续姜维钟会需另查"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "邓艾走阴平之后还有几道关",
+        "claim": "魏军进入江油、绵竹，诸葛瞻败亡",
+        "disposition": "verified",
+        "reason": "邓艾传载马邈降、诸葛瞻败亡。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷28",
+            "title": "《三国志·邓艾传》",
+            "locator": "网页第195行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "刘禅为何没有组织另一轮抵抗",
+        "claim": "刘禅遣使向邓艾请降",
+        "disposition": "verified",
+        "reason": "邓艾传明确记奉玺绶请降。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷28",
+            "title": "《三国志·邓艾传》",
+            "locator": "网页第195行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "为什么魏军胜利后又在成都流血",
+        "claim": "魏军内部争执的具体过程及姜维动机",
+        "disposition": "insufficient",
+        "reason": "当前证据只核蜀降，尚需钟会传、姜维传及两方记录。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷28",
+        "disposition": "verified",
+        "reason": "魏军进入江油、绵竹，诸葛瞻败亡；刘禅遣使向邓艾请降",
+        "locator": "网页第195行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷33",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“魏灭蜀汉”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“魏灭蜀汉”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷44",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“魏灭蜀汉”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷078",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“魏灭蜀汉”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  }
+]

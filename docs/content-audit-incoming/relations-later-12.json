@@ -1,0 +1,350 @@
+[
+  {
+    "a": "guangxu",
+    "b": "kang-youwei",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "康有为上书主张变法，光绪帝召见并令其在总理衙门章京上行走，允许条陈政事。",
+    "reason": "本传明载召见、任职和奏事，不把全部维新诏令都归功于个人。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷473",
+        "title": "清史稿/卷473",
+        "locator": "康有为传，光绪二十四年"
+      }
+    ],
+    "forwardLabel": "受召陈述变法建议的官员",
+    "reverseLabel": "采纳部分变法建议的光绪帝"
+  },
+  {
+    "a": "kang-youwei",
+    "b": "liang-qichao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "梁启超师从康有为，在万木草堂学习；后来两人在政治问题上逐渐产生分歧。",
+    "reason": "明确早期师承、晚年仍感念教诲与1917年政治决裂，以避免把师生关系视为立场始终一致。",
+    "sources": [
+      {
+        "url": "https://www.tsinghua.edu.cn/info/1661/109045.htm",
+        "title": "清华大学：暮年梁启超",
+        "locator": "清华大学，暮年梁启超"
+      }
+    ],
+    "forwardLabel": "学生、后来政治分歧者",
+    "reverseLabel": "老师、早期思想导师"
+  },
+  {
+    "a": "tan-sitong",
+    "b": "liang-qichao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "梁启超与谭嗣同在强学会相识并讨论学术，后来均参与湖南维新活动。",
+    "reason": "当事人自述共同交往，带有悼亡笔调，不直接采纳褒贬性评价。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/譚嗣同傳",
+        "title": "譚嗣同傳",
+        "locator": "梁启超撰，追忆强学会相识及湖南新政"
+      }
+    ],
+    "forwardLabel": "维新同事、传记作者",
+    "reverseLabel": "维新同事、被记述者"
+  },
+  {
+    "a": "yan-fu",
+    "b": "liang-qichao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "严复曾把《天演论》译稿寄梁启超，梁启超回信谈其阅读感受及康有为的评价。",
+    "reason": "学术研究引用具体往来信件，支持交流关系而非仅同倡西学。",
+    "sources": [
+      {
+        "url": "https://bnuhh.bnu.edu.cn/zgsxs/3560957bb92843cb8e47f1efc7edb62f.html",
+        "title": "北京师范大学史学理论与史学史研究中心",
+        "locator": "北京师范大学史学理论与史学史研究中心，严复译稿、梁启超书信相关段"
+      }
+    ],
+    "forwardLabel": "收阅译稿、回信交流者",
+    "reverseLabel": "寄送译稿的思想家"
+  },
+  {
+    "a": "cixi",
+    "b": "guangxu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "慈禧参与决定光绪帝承继大统，光绪亲政后在戊戌政变中再度训政。",
+    "reason": "继位决定有明文，慈禧为其生母之姊及礼制上的皇太后；训政另见荣禄传。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷23",
+        "title": "清史稿/卷23",
+        "locator": "德宗本纪，篇首，承继文宗为子"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷437",
+        "title": "清史稿/卷437",
+        "locator": "荣禄传，光绪二十四年再度训政"
+      }
+    ],
+    "forwardLabel": "被拥立、后受训政的光绪帝",
+    "reverseLabel": "参与拥立且再度训政的皇太后"
+  },
+  {
+    "a": "cixi",
+    "b": "ronglu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "慈禧在戊戌政变后任荣禄为军机大臣并使其掌军政事务，两人构成重要政治任用关系。",
+    "reason": "多次任命及政务往来有明文，避免虚构私人密议。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷437",
+        "title": "清史稿/卷437",
+        "locator": "荣禄传，光绪二十四年至二十六年"
+      }
+    ],
+    "forwardLabel": "受重用的军政大臣",
+    "reverseLabel": "任用荣禄的皇太后"
+  },
+  {
+    "a": "seymour",
+    "b": "nie-shicheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "insufficient",
+    "claim": "西摩尔率早期联军行动，聂士成任清军前军统帅并在京津地区与联军对抗。",
+    "reason": "本传证实聂对联军作战但没有直接点名西摩尔，未找到能明确二人直接交涉或指挥对抗的资料。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷467",
+        "title": "清史稿/卷467",
+        "locator": "聂士成传，光绪二十六年"
+      }
+    ]
+  },
+  {
+    "a": "yi-kuang",
+    "b": "li-hongzhang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "庚子事变后，奕劻与李鸿章共同受命担任全权大臣，与各国交涉议和。",
+    "reason": "清廷原谕直接列双方姓名及共同命令。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/光緒二十六年十二月二十六日諭",
+        "title": "光緒二十六年十二月二十六日諭",
+        "locator": "谕旨，关于议和全权大臣段"
+      }
+    ],
+    "forwardLabel": "共同议和的全权大臣",
+    "reverseLabel": "共同议和的全权大臣"
+  },
+  {
+    "a": "cixi",
+    "b": "liu-kunyi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "慈禧主导训政期间，刘坤一作为两江总督反对废立光绪，并与张之洞提出新政建议。",
+    "reason": "直接记刘对废立的意见，反映中央与督抚在政局中的分歧；新政另见卷437。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷473",
+        "title": "清史稿/卷473",
+        "locator": "康有为传，庚子事变前废立争议"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷437",
+        "title": "清史稿/卷437",
+        "locator": "张之洞传，与刘坤一合奏变法三疏"
+      }
+    ],
+    "forwardLabel": "参与新政且反对废立的督臣",
+    "reverseLabel": "训政的皇太后"
+  },
+  {
+    "a": "yuan-shikai",
+    "b": "zhang-zhidong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "庚子事变中袁世凯与张之洞、刘坤一等督抚参与东南互保相关协调。",
+    "reason": "本传直接载袁等请张参与对外交涉，不只因二人同办新政。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷437",
+        "title": "清史稿/卷437",
+        "locator": "张之洞传，光绪二十六年"
+      }
+    ],
+    "forwardLabel": "参与东南互保协调的湖广总督",
+    "reverseLabel": "参与东南互保协调的山东巡抚"
+  },
+  {
+    "a": "zaize",
+    "b": "duanfang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "载泽和端方都奉清廷命令参加出洋考察政治，属同一考察任务的同僚。",
+    "reason": "明确同列受命人员；二人并非上下级，不称为同一旅行路线。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史紀事本末/卷七十三",
+        "title": "清史紀事本末/卷七十三",
+        "locator": "光绪三十一年，出洋考察政治"
+      }
+    ],
+    "forwardLabel": "同受命考察政治的大臣",
+    "reverseLabel": "同受命考察政治的大臣",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "zaize",
+    "b": "yi-kuang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宣统三年新设内阁，以奕劻为内阁总理大臣，载泽为度支大臣。",
+    "reason": "原始政纪明确内阁共同任职及职位，不只因两人同属宗室。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宣统政纪/卷52",
+        "title": "宣统政纪/卷52",
+        "locator": "宣统三年，内阁及各部行政长官任命谕"
+      }
+    ],
+    "forwardLabel": "内阁总理大臣",
+    "reverseLabel": "同一内阁的度支大臣"
+  },
+  {
+    "a": "zhang-jian",
+    "b": "pu-dianjun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张謇联络各省咨议局开展国会请愿；蒲殿俊作为四川咨议局议长，任各省咨议局联合会副会长。",
+    "reason": "资料明确邀请各省议长与蒲殿俊当选职务，存在共同组织活动，不推断私交。",
+    "sources": [
+      {
+        "url": "https://gj.bpglunyang.com/home/devent/detail.html?id=1676",
+        "title": "古籍知识服务：咨议局联合会成立",
+        "locator": "古籍保护相关知识服务，咨议局联合会成立"
+      }
+    ],
+    "forwardLabel": "咨议局联合会副会长",
+    "reverseLabel": "联络各省议局的江苏议长"
+  },
+  {
+    "a": "pu-dianjun",
+    "b": "luo-lun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "蒲殿俊任四川咨议局议长、罗纶任副议长，随后二人分别任保路同志会会长、副会长。",
+    "reason": "明确两次组织内的合作职务，参考档案馆保存文献与照片。",
+    "sources": [
+      {
+        "url": "https://www.hljzx.gov.cn/contents/68/7111.html",
+        "title": "人民政协报：川北三杰传奇",
+        "locator": "政协报，川北三杰传奇，四川咨议局与保路同志会相关段"
+      }
+    ],
+    "forwardLabel": "副议长、保路同僚",
+    "reverseLabel": "议长、保路同僚"
+  },
+  {
+    "a": "zhao-erfeng",
+    "b": "pu-dianjun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "四川总督赵尔丰拘捕保路运动代表蒲殿俊等人，随后清廷命释放相关人士。",
+    "reason": "档案馆资料明确拘捕人和被拘捕代表，属地方当局与请愿者之间冲突。",
+    "sources": [
+      {
+        "url": "https://archives.scu.edu.cn/info/1015/3034.htm",
+        "title": "四川大学档案馆：四川保路先锋胡良辅",
+        "locator": "四川大学档案馆，四川保路先锋胡良辅"
+      }
+    ],
+    "forwardLabel": "被扣押的保路代表",
+    "reverseLabel": "下令拘捕的四川总督"
+  },
+  {
+    "a": "sheng-xuanhuai",
+    "b": "zhao-erfeng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "盛宣怀主持推行铁路国有，相关指令需由邮传部与四川等督抚共同办理；赵尔丰任川督时处理地方保路冲突。",
+    "reason": "原件含督部堂转述邮传部咨文，并请赵代奏纠劾盛；直接行政关联可证，非只同时任官。",
+    "sources": [
+      {
+        "url": "https://zhanglan.nstc.edu.cn/Main/Index/detail/id/870.html",
+        "title": "请赵尔丰代奏纠劾盛宣怀李稷勋文",
+        "locator": "1911年《请赵尔丰代奏纠劾盛宣怀李稷勋文》"
+      }
+    ],
+    "forwardLabel": "执行政策并面对地方反对的川督",
+    "reverseLabel": "推动铁路国有的邮传大臣"
+  },
+  {
+    "a": "duanfang",
+    "b": "zhao-erfeng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "端方奉命参与处理四川保路局势，随后清廷免赵尔丰职，命端方署四川总督。",
+    "reason": "明载免任及署任，表明接替关系，不属于两人固定上下级。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷25",
+        "title": "清史稿/卷25",
+        "locator": "宣统本纪，宣统三年十月相关任免"
+      }
+    ],
+    "forwardLabel": "被免职的前任四川总督",
+    "reverseLabel": "获命署任的继任者",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "sun-yat-sen",
+    "b": "huang-xing",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙中山与黄兴合作创建中国同盟会，孙任总理，黄任执行部庶务；后来共同参与组建民国临时政府。",
+    "reason": "明确首次相见、共同筹建、职务及民国初年合作，不引用不同来源所载成立日期分歧。",
+    "sources": [
+      {
+        "url": "https://sdaj.hunan.gov.cn/sdaj/wszt/xxsl/xxrw/200609/t20060928_1977842.html",
+        "title": "湖南省档案局：黄兴",
+        "locator": "湖南省档案局，黄兴"
+      }
+    ],
+    "forwardLabel": "共同创会的执行部负责人",
+    "reverseLabel": "共同创会的同盟会总理"
+  },
+  {
+    "a": "sun-wu-revolution",
+    "b": "xiong-bingkun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "insufficient",
+    "claim": "孙武任湖北革命团体联合组织的参谋长，熊秉坤参与工程营革命组织并发动武昌起义。",
+    "reason": "来源核实二人在同一组织运动中承担不同职务，不过未直接记二人个人联系，暂不认定直接关系。",
+    "sources": [
+      {
+        "url": "https://www.1911museum.cn/list_31.html",
+        "title": "辛亥革命博物院：武昌起义大事记",
+        "locator": "辛亥革命博物院，武昌起义大事记，1911年9月至10月"
+      }
+    ]
+  },
+  {
+    "a": "peng-chufan",
+    "b": "liu-fuji",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "彭楚藩与刘复基在起义前革命机关被清方查办时同被拘捕，后均遇害。",
+    "reason": "明确同一处被捕、同案遇害，非仅分别死于同一轮政治事件。",
+    "sources": [
+      {
+        "url": "https://www.1911museum.cn/list_31.html",
+        "title": "辛亥革命博物院：武昌起义大事记",
+        "locator": "辛亥革命博物院，武昌起义大事记，1911年10月"
+      }
+    ],
+    "forwardLabel": "同案被捕的革命同伴",
+    "reverseLabel": "同案被捕的革命同伴"
+  }
+]

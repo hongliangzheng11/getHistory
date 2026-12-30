@@ -47,8 +47,8 @@ const { mapLabels } = require('../src/data/suitang/mapLabels.ts');
 const { HISTORY_SOURCES } = require('../src/data/history.ts');
 const { eventArticles } = require('../src/data/eventArticles.ts');
 const { eventContracts, validateEventContract } = require('../src/data/eventContract.ts');
-const { articleCitations } = require('../src/data/articleCitations.ts');
-const { directRelations, personRelationRows } = require('../src/data/personRelations.ts');
+const { auditedArticleCitations } = require('../src/data/articleCitations.ts');
+const { directRelations, auditedPersonRelationRows } = require('../src/data/personRelations.ts');
 
 const all = new Map(LIBRARY.map((item) => [item.id, item]));
 assert.equal(all.size, LIBRARY.length, 'Duplicate library ID');
@@ -155,16 +155,16 @@ function populate(db) {
     for(const period of row.periodIds) insert('event_periods',row.id,period);
     for(const stage of row.topicStages) insert('event_topic_stages',row.id,stage.topicId,stage.stageIndex,stage.stageTitle);
   }
-  for (const event of EVENTS) for(const row of articleCitations(event))
-    insert('event_evidence',event.id,row.url,JSON.stringify(row.evidence));
+  for (const event of EVENTS) for(const row of auditedArticleCitations(event))
+    insert('event_evidence',event.id,row.url,JSON.stringify({...row.evidence,...(row.auditClaims.length?{auditClaims:row.auditClaims}:{}),...(row.citationAudit?{auditAssessment:row.citationAudit}:{})}));
   const relationRows=new Map();
   for(const [a,b] of directRelations){
     const [first,second]=['person-'+a,'person-'+b].sort();
     for(const person of [first,second]) if(!relationRows.has(person))
-      relationRows.set(person,new Map(personRelationRows(person).map(row=>[row.id,row])));
+      relationRows.set(person,new Map(auditedPersonRelationRows(person).map(row=>[row.id,row])));
     const forward=relationRows.get(first).get(second),reverse=relationRows.get(second).get(first);
     assert.ok(forward&&reverse,'Missing reciprocal relation '+first+'/'+second);
-    insert('person_relation_evidence',first,second,forward.label,reverse.label,JSON.stringify([forward.evidence,reverse.evidence]));
+    insert('person_relation_evidence',first,second,forward.label,reverse.label,JSON.stringify([forward.evidence,reverse.evidence].map(e=>({...e,...(forward.audit?{audit:forward.audit}:{})}))));
   }
   for (const [slug, study] of Object.entries(topicStudies))
     insert('event_studies', 'event-' + slug, study.turn, study.impact, study.question, study.focus);

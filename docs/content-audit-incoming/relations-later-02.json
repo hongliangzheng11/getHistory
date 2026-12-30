@@ -1,0 +1,458 @@
+[
+  {
+    "a": "li-yu",
+    "b": "tian-chengsi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "安史乱平后，代宗授降将田承嗣魏州刺史、魏博等州都防御使。",
+    "reason": "本纪明确任命；此前、此后地方军权变化须区分。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷11",
+        "title": "《旧唐书》卷11 代宗本纪",
+        "locator": "宝应二年降将授职段",
+        "quote": "魏博等州都防禦使"
+      }
+    ]
+  },
+  {
+    "a": "li-yu",
+    "b": "li-baochen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "代宗授降将李宝臣恒州刺史、成德军节度使。",
+    "reason": "本纪记名与成德军职，可确认中央任命。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷11",
+        "title": "《旧唐书》卷11 代宗本纪",
+        "locator": "宝应二年降将授职段",
+        "quote": "充成德軍節度使"
+      }
+    ]
+  },
+  {
+    "a": "li-yu",
+    "b": "li-huaixian",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "安史乱平后李怀仙归唐，代宗授幽州节度使。",
+    "reason": "本纪与李怀仙传明确授职，其后仍有地方自主军事势力。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷143",
+        "title": "《旧唐书》卷143 李怀仙传",
+        "locator": "篇首归唐后",
+        "quote": "代宗復授幽州大都督府長史"
+      }
+    ]
+  },
+  {
+    "a": "li-yu",
+    "b": "liu-yan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宝应二年代宗任刘晏为平章事，领度支盐铁转运等使；刘晏后来办理漕运。",
+    "reason": "刘晏传明确官职与恢复粮运，而非仅笼统理财。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷123",
+        "title": "《旧唐书》卷123 刘晏传",
+        "locator": "宝应二年及转运段",
+        "quote": "領度支鹽鐵轉運租庸使"
+      }
+    ]
+  },
+  {
+    "a": "liu-yan",
+    "b": "diwu-qi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "至德初第五琦推行榷盐，刘晏接掌后继续调整盐政。",
+    "reason": "刘晏传明记承接职事，不能据此推断私交。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書_(四庫全書本)/卷123",
+        "title": "《旧唐书》 刘晏传",
+        "locator": "榷盐改革段",
+        "quote": "及晏代其任法益精宻"
+      }
+    ]
+  },
+  {
+    "a": "li-yu",
+    "b": "li-kuo",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "德宗李适为代宗长子，曾以天下兵马元帅统军。",
+    "reason": "本纪篇首明确父子身份、排行及前期任命。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷12",
+        "title": "《旧唐书》卷12 德宗上纪",
+        "locator": "篇首",
+        "quote": "代宗長子"
+      }
+    ]
+  },
+  {
+    "a": "li-kuo",
+    "b": "yang-yan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "德宗接受杨炎的两税法建议，下诏施行。",
+    "reason": "杨炎传记其方案与德宗认可，实施效果不可仅据传文断定。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷118",
+        "title": "《旧唐书》卷118 杨炎传",
+        "locator": "两税法奏对段",
+        "quote": "德宗善而行之"
+      }
+    ],
+    "forwardLabel": "提出两税法的杨炎",
+    "reverseLabel": "采纳两税法的唐德宗"
+  },
+  {
+    "a": "li-kuo",
+    "b": "lu-zhi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "德宗召陆贽为翰林学士，奉天危局中陆贽起草诏令。",
+    "reason": "陆贽传明确任职和奉天草诏，对诏书作用的评价属于史书判断。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷139",
+        "title": "《旧唐书》卷139 陆贽传",
+        "locator": "翰林与奉天草诏段",
+        "quote": "故奉天所下書詔"
+      }
+    ]
+  },
+  {
+    "a": "li-kuo",
+    "b": "hun-jian",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "浑瑊在奉天危局中为德宗护驾统兵，后受命领奉天行营。",
+    "reason": "浑瑊传明记护卫及任命，不能把守城功劳归一人。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷134",
+        "title": "《旧唐书》卷134 浑瑊传",
+        "locator": "德宗移幸山南段",
+        "quote": "瑊分布諸軍，以為翼衛"
+      }
+    ]
+  },
+  {
+    "a": "li-kuo",
+    "b": "zhu-ci",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱泚先为德宗所授重职，泾原兵变后拥兵自立并进逼德宗所在奉天。",
+    "reason": "朱泚传明确从君臣任命转为政治军事对立。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷200下",
+        "title": "《旧唐书》 朱泚传",
+        "locator": "建中兵变段",
+        "quote": "泚自領兵侵逼奉天"
+      }
+    ]
+  },
+  {
+    "a": "wei-gao",
+    "b": "yimouxun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "韦皋与南诏异牟寻开展交涉并遣崔佐时前往，最终由异牟寻一方与唐使者会盟。",
+    "reason": "南蛮传记异牟寻致书韦皋及韦皋遣使，实际会盟代表崔佐时，非韦皋亲临。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷197",
+        "title": "《旧唐书》卷197 南诏传",
+        "locator": "贞元九年及十年",
+        "quote": "臯遂命巡官崔佐時"
+      }
+    ],
+    "forwardLabel": "通过使者与韦皋交涉的南诏王异牟寻",
+    "reverseLabel": "遣使促成会盟的韦皋"
+  },
+  {
+    "a": "li-kuo",
+    "b": "li-song",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "顺宗李诵为德宗长子，继德宗帝位。",
+    "reason": "本纪篇首直接记载，非由帝位顺序推断。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷14",
+        "title": "《旧唐书》卷14 顺宗本纪",
+        "locator": "篇首",
+        "quote": "德宗長子"
+      }
+    ]
+  },
+  {
+    "a": "li-song",
+    "b": "wang-shuwen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "王叔文曾参与顺宗东宫政事讨论，顺宗即位后参掌政务。",
+    "reason": "王叔文传明确与太子讨论宫市及即位后决策角色。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷135",
+        "title": "《旧唐书》卷135 王叔文传",
+        "locator": "东宫及顺宗即位段",
+        "quote": "宮中之事，倚之裁決"
+      }
+    ]
+  },
+  {
+    "a": "li-song",
+    "b": "wang-pi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "王伾曾受顺宗东宫亲近，顺宗即位后被授左散骑常侍、翰林学士；负责宫内外沟通。",
+    "reason": "本纪授职与王伾传分工可相证，不以史官贬语当作事实。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷135",
+        "title": "《旧唐书》卷135 王伾传",
+        "locator": "顺宗即位分工段",
+        "quote": "伾主往來傳授"
+      }
+    ]
+  },
+  {
+    "a": "wang-shuwen",
+    "b": "liu-zongyuan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "柳宗元参与王叔文集团谋议，王叔文失势后柳宗元贬永州司马。",
+    "reason": "王叔文传明记其政治协作及被贬，不以史官评价为结论。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷135",
+        "title": "《旧唐书》卷135 王叔文传",
+        "locator": "参与谋议、诸人贬谪段",
+        "quote": "柳宗元、劉禹錫等謀議唱和"
+      }
+    ]
+  },
+  {
+    "a": "liu-zongyuan",
+    "b": "liu-yuxi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "柳宗元和刘禹锡同为王叔文集团成员，事败后分别被贬永州、朗州。",
+    "reason": "旧唐书明记两人被贬，另文献记两人为文章友；不将一致政治见解等同所有私人关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷135",
+        "title": "《旧唐书》卷135 王叔文传",
+        "locator": "叔文失势段",
+        "quote": "柳宗元永州司馬，劉禹錫朗州司馬"
+      }
+    ],
+    "forwardLabel": "同受贬谪的文友刘禹锡",
+    "reverseLabel": "同受贬谪的文友柳宗元"
+  },
+  {
+    "a": "li-song",
+    "b": "li-chun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宪宗李纯为顺宗长子，永贞元年继位。",
+    "reason": "宪宗本纪篇首明确排行。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷14",
+        "title": "《旧唐书》卷14 宪宗上纪",
+        "locator": "篇首",
+        "quote": "順宗長子也"
+      }
+    ]
+  },
+  {
+    "a": "li-chun",
+    "b": "gao-chongwen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "永贞末朝议讨刘辟，宪宗朝诏任高崇文统军赴西川。",
+    "reason": "高崇文传明记任命经过及杜黄裳建议。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷151",
+        "title": "《旧唐书》卷151 高崇文传",
+        "locator": "永贞元年冬至元和元年",
+        "quote": "劉辟阻兵，朝議討伐"
+      }
+    ]
+  },
+  {
+    "a": "gao-chongwen",
+    "b": "liu-pi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "高崇文奉诏平定刘辟据蜀，刘辟败后被押往京师。",
+    "reason": "高崇文传明确对立双方及结局，具体战果另有史料差异。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷151",
+        "title": "《旧唐书》卷151 高崇文传",
+        "locator": "元和元年讨辟段",
+        "quote": "乃檻辟送京師伏法"
+      }
+    ]
+  },
+  {
+    "a": "bai-juyi",
+    "b": "yuan-zhen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "白居易与元稹是同门文友，长期互寄诗作、次韵酬答。",
+    "reason": "元稹向令狐楚自叙交游，明确诗歌往来，不据此断定所有诗篇体式。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷166",
+        "title": "《旧唐书》卷166 元稹传",
+        "locator": "自叙诗体段",
+        "quote": "次韻相酬"
+      }
+    ]
+  },
+  {
+    "a": "bai-juyi",
+    "b": "liu-yuxi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "白居易晚年与刘禹锡交好，整理互相酬答的诗作。",
+    "reason": "刘禹锡传明确诗歌往来并引白氏所作序。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷160",
+        "title": "《旧唐书》卷160 刘禹锡传",
+        "locator": "晚年交游段",
+        "quote": "禹錫晚年與少傅白居易友善"
+      }
+    ]
+  },
+  {
+    "a": "li-chun",
+    "b": "pei-du",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "元和十二年宪宗任裴度为淮西宣慰处置使，主持讨平淮西的朝廷部署。",
+    "reason": "裴度传明记受命赴淮西及皇帝慰勉，不把部将具体战功归宰相。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷170",
+        "title": "《旧唐书》卷170 裴度传",
+        "locator": "元和十二年赴淮西段",
+        "quote": "上御通化門慰勉之"
+      }
+    ]
+  },
+  {
+    "a": "pei-du",
+    "b": "li-su",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "裴度受命主持淮西宣慰，李愬作为唐邓节度使先入蔡州擒吴元济。",
+    "reason": "韩愈传记二者相关战功与平淮西碑争议；两人同一军政行动不必推定私交。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷160",
+        "title": "《旧唐书》卷160 韩愈传",
+        "locator": "元和十二年碑文段",
+        "quote": "李愬功第一"
+      }
+    ]
+  },
+  {
+    "a": "pei-du",
+    "b": "han-yu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "裴度任淮西宣慰处置使时，请韩愈担任行军司马；平乱后奉命撰碑。",
+    "reason": "韩愈传明确任用、随行与撰碑。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷160",
+        "title": "《旧唐书》卷160 韩愈传",
+        "locator": "元和十二年八月",
+        "quote": "請愈為行軍司馬"
+      }
+    ],
+    "forwardLabel": "行军司马韩愈",
+    "reverseLabel": "延请韩愈为司马的裴度"
+  },
+  {
+    "a": "li-su",
+    "b": "wu-yuanji",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李愬所统军进取蔡州，吴元济被俘后押解京师。",
+    "reason": "李愬传明记与吴元济双方及事后处置，不采用未经单独核实的具体战况。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷133",
+        "title": "《旧唐书》卷133 李愬传",
+        "locator": "蔡州平定段",
+        "quote": "元濟城上請罪"
+      }
+    ]
+  },
+  {
+    "a": "li-chun",
+    "b": "li-heng-mu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "穆宗李恒是宪宗第三子。",
+    "reason": "穆宗本纪篇首明记父子身份与排行。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷16",
+        "title": "《旧唐书》卷16 穆宗本纪",
+        "locator": "篇首",
+        "quote": "憲宗第三子"
+      }
+    ]
+  },
+  {
+    "a": "li-heng-mu",
+    "b": "tian-hongzheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "穆宗即位后王承宗死，田弘正移任成德军；后遭镇州兵变身亡。",
+    "reason": "王廷湊传明确朝命调任及穆宗事后征兵，未虚构两人会面。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷142",
+        "title": "《旧唐书》卷142 王廷湊传",
+        "locator": "长庆元年镇州事变前",
+        "quote": "田弘正帥成德軍"
+      }
+    ]
+  },
+  {
+    "a": "tian-hongzheng",
+    "b": "wang-tingcou",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "王廷凑发动镇州兵变，田弘正及其家族、将吏等遇害。",
+    "reason": "王廷湊传明记兵变主体与遇害者，不能倒置。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷142",
+        "title": "《旧唐书》卷142 王廷湊传",
+        "locator": "长庆元年七月段",
+        "quote": "廷湊乃結衙兵噪於府署"
+      }
+    ]
+  }
+]

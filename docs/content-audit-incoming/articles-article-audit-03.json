@@ -1,0 +1,1700 @@
+[
+  {
+    "eventId": "event-eastward-move",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "平王东迁洛邑以避戎寇",
+        "disposition": "verified",
+        "reason": "史记周本纪平王条直接记迁都，不把公历年由该句独立推出。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "卷4；原文“東遷于雒邑，辟戎寇”所在段",
+            "quote": "東遷于雒邑，辟戎寇",
+            "chapterId": "shiji-004",
+            "anchor": "東遷于雒邑，辟戎寇"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "秦襄公出兵护送平王",
+        "disposition": "verified",
+        "reason": "秦本纪同段接平王封襄公为诸侯、岐以西地。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷005",
+            "title": "《史记·秦本纪》卷5（观史内置电子文本，未核纸本版本）",
+            "locator": "卷5；原文“襄公以兵送周平王”所在段",
+            "quote": "襄公以兵送周平王",
+            "chapterId": "shiji-005",
+            "anchor": "襄公以兵送周平王"
+          }
+        ]
+      },
+      {
+        "id": "claim-3",
+        "sectionTitle": "摘要",
+        "claim": "晋文侯纪年载周东徙",
+        "disposition": "verified",
+        "reason": "晋世家文侯十年条并记秦襄公列诸侯；不构成完整护送名单。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷039",
+            "title": "《史记·晋世家》卷39（观史内置电子文本，未核纸本版本）",
+            "locator": "卷39；原文“周東徙”所在段",
+            "quote": "周東徙",
+            "chapterId": "shiji-039",
+            "anchor": "周東徙"
+          }
+        ]
+      },
+      {
+        "id": "scope-boundary",
+        "sectionTitle": "摘要",
+        "claim": "携王与平王具体并立过程",
+        "disposition": "disputed",
+        "reason": "清华研究论文原链接虽能取得页面，但本轮暂未核正文对系年具体释读；不可用史记平王条填补，保留争议。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "卷4；原文“東遷于雒邑，辟戎寇”所在段",
+            "quote": "東遷于雒邑，辟戎寇",
+            "chapterId": "shiji-004",
+            "anchor": "東遷于雒邑，辟戎寇"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷005",
+            "title": "《史记·秦本纪》卷5（观史内置电子文本，未核纸本版本）",
+            "locator": "卷5；原文“襄公以兵送周平王”所在段",
+            "quote": "襄公以兵送周平王",
+            "chapterId": "shiji-005",
+            "anchor": "襄公以兵送周平王"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷039",
+            "title": "《史记·晋世家》卷39（观史内置电子文本，未核纸本版本）",
+            "locator": "卷39；原文“周東徙”所在段",
+            "quote": "周東徙",
+            "chapterId": "shiji-039",
+            "anchor": "周東徙"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷004",
+        "disposition": "verified",
+        "reason": "史记周本纪平王条直接记迁都，不把公历年由该句独立推出。",
+        "locator": "卷4；原文“東遷于雒邑，辟戎寇”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷005",
+        "disposition": "verified",
+        "reason": "秦本纪同段接平王封襄公为诸侯、岐以西地。",
+        "locator": "卷5；原文“襄公以兵送周平王”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷039",
+        "disposition": "verified",
+        "reason": "晋世家文侯十年条并记秦襄公列诸侯；不构成完整护送名单。",
+        "locator": "卷39；原文“周東徙”所在段"
+      },
+      {
+        "url": "https://www.rwxy.tsinghua.edu.cn/info/1161/5343.htm",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“平王东迁洛邑以避戎寇”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "具体段落或页码待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前770为通行纪年；两王说法尚需核",
+      "people": "平王秦襄公直接见文献，晋郑护送名单不宜拼合",
+      "background": "西周危机与王室迁移",
+      "course": "秦护送和平王迁往洛邑",
+      "outcome": "王室仍可封爵，但政治能力变化",
+      "evidence": "周秦晋史记叙法不同"
+    }
+  },
+  {
+    "eventId": "event-sp-fengqin",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "秦襄公护送平王后受封诸侯及岐以西地",
+        "disposition": "verified",
+        "reason": "同段明确秦能驱逐侵地者方有其地，受封和实控须区分。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷005",
+            "title": "《史记·秦本纪》卷5（观史内置电子文本，未核纸本版本）",
+            "locator": "卷5；原文“平王封襄公為諸侯，賜之岐以西之地”所在段",
+            "quote": "平王封襄公為諸侯，賜之岐以西之地",
+            "chapterId": "shiji-005",
+            "anchor": "平王封襄公為諸侯，賜之岐以西之地"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "周王避戎寇东迁背景",
+        "disposition": "verified",
+        "reason": "周本纪只记王室东迁，不单独说明秦封爵；作为背景对读。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "卷4；原文“平王立，東遷于雒邑”所在段",
+            "quote": "平王立，東遷于雒邑",
+            "chapterId": "shiji-004",
+            "anchor": "平王立，東遷于雒邑"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷005",
+        "disposition": "verified",
+        "reason": "同段明确秦能驱逐侵地者方有其地，受封和实控须区分。",
+        "locator": "卷5；原文“平王封襄公為諸侯，賜之岐以西之地”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷004",
+        "disposition": "verified",
+        "reason": "周本纪只记王室东迁，不单独说明秦封爵；作为背景对读。",
+        "locator": "卷4；原文“平王立，東遷于雒邑”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前770通行周东迁纪年",
+      "people": "秦襄公平王见秦本纪",
+      "background": "秦西陲经营背景",
+      "course": "护送、封爵和岐以西授权",
+      "outcome": "封土不等于立即占有",
+      "evidence": "秦本纪直接段与周本纪背景分层"
+    }
+  },
+  {
+    "eventId": "event-sp-zhengdong",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "《郑世家》记桓公询问太史伯后迁民雒东，虢郐献邑",
+        "disposition": "verified",
+        "reason": "同段述郑桓公为司徒及太史伯对诸国形势的判断；文献叙述非精确疆域图。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷042",
+            "title": "《史记·郑世家》卷42（观史内置电子文本，未核纸本版本）",
+            "locator": "卷42；原文“卒言王，東徙其民雒東”所在段",
+            "quote": "卒言王，東徙其民雒東",
+            "chapterId": "shiji-042",
+            "anchor": "卒言王，東徙其民雒東"
+          }
+        ]
+      },
+      {
+        "id": "scope-boundary",
+        "sectionTitle": "摘要",
+        "claim": "原文所述安排家属财物及郑东部基业完整过程",
+        "disposition": "insufficient",
+        "reason": "原国语/郑语链接下载返回404；史记足以证东徙、虢郐献邑记载，尚不足以独立核定家属财物与所有迁徙细目。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷042",
+        "disposition": "verified",
+        "reason": "同段述郑桓公为司徒及太史伯对诸国形势的判断；文献叙述非精确疆域图。",
+        "locator": "卷42；原文“卒言王，東徙其民雒東”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/國語/鄭語",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“《郑世家》记桓公询问太史伯后迁民雒东，虢郐献邑”核对；原引用正文或对应年条本轮不可读取。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "國語/鄭語"
+      }
+    ],
+    "dimensions": {
+      "time": "周末东初、无单一迁徙日",
+      "people": "郑桓公、武公、太史伯",
+      "background": "王室局势不安与近虢郐经营",
+      "course": "太史伯建议居雒东",
+      "outcome": "虢郐献邑的传世叙事",
+      "evidence": "郑世家直接支持，国语原URL本轮404"
+    }
+  },
+  {
+    "eventId": "event-sp-jinwenhou",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "《文侯之命》为王向文侯的训告",
+        "disposition": "verified",
+        "reason": "王若曰父义和开篇，接武文受命与王室遭难；不能据传世文告补具体护送路线。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/尚書/文侯之命",
+            "title": "《尚書·文侯之命》（维基文库电子文本）",
+            "locator": "文侯之命；原文“父義和”所在段",
+            "quote": "父義和"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "晋世家文侯十年条记幽王死、周东徙",
+        "disposition": "verified",
+        "reason": "此段明确时代联系，但非晋文侯护送全程记录。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷039",
+            "title": "《史记·晋世家》卷39（观史内置电子文本，未核纸本版本）",
+            "locator": "卷39；原文“文侯十年，周幽王無道”所在段",
+            "quote": "文侯十年，周幽王無道",
+            "chapterId": "shiji-039",
+            "anchor": "文侯十年，周幽王無道"
+          }
+        ]
+      },
+      {
+        "id": "claim-3",
+        "sectionTitle": "摘要",
+        "claim": "周本纪记平王东迁，诸侯势力发展",
+        "disposition": "verified",
+        "reason": "卷4平王段可对照东周初局势，不能直接补晋文侯军事细节。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷004",
+            "title": "《史记·周本纪》卷4（观史内置电子文本，未核纸本版本）",
+            "locator": "卷4；原文“平王立，東遷于雒邑”所在段",
+            "quote": "平王立，東遷于雒邑",
+            "chapterId": "shiji-004",
+            "anchor": "平王立，東遷于雒邑"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/尚書/文侯之命",
+        "disposition": "verified",
+        "reason": "王若曰父义和开篇，接武文受命与王室遭难；不能据传世文告补具体护送路线。",
+        "locator": "文侯之命；原文“父義和”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷039",
+        "disposition": "verified",
+        "reason": "此段明确时代联系，但非晋文侯护送全程记录。",
+        "locator": "卷39；原文“文侯十年，周幽王無道”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷004",
+        "disposition": "verified",
+        "reason": "卷4平王段可对照东周初局势，不能直接补晋文侯军事细节。",
+        "locator": "卷4；原文“平王立，東遷于雒邑”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前8世纪相对阶段",
+      "people": "晋文侯、周王",
+      "background": "王室东迁与诸侯援助",
+      "course": "晋世家叙迁徙，文侯之命保存王命",
+      "outcome": "王室授权政治联系",
+      "evidence": "尚书传世王命与史记王年不同材料"
+    }
+  },
+  {
+    "eventId": "event-sp-qinwen",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "秦文公击退戎人后收周遗民，所得地至岐，岐东献周",
+        "disposition": "verified",
+        "reason": "秦本纪文公十六年条，和四年汧渭营邑同段；可证传统记事，不推断准确边界。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷005",
+            "title": "《史记·秦本纪》卷5（观史内置电子文本，未核纸本版本）",
+            "locator": "卷5；原文“文公遂收周餘民有之，地至岐，岐以東獻之周”所在段",
+            "quote": "文公遂收周餘民有之，地至岐，岐以東獻之周",
+            "chapterId": "shiji-005",
+            "anchor": "文公遂收周餘民有之，地至岐，岐以東獻之周"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷005",
+        "disposition": "verified",
+        "reason": "秦本纪文公十六年条，和四年汧渭营邑同段；可证传统记事，不推断准确边界。",
+        "locator": "卷5；原文“文公遂收周餘民有之，地至岐，岐以東獻之周”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷028",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“秦文公击退戎人后收周遗民，所得地至岐，岐东献周”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷28；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "秦文公王世，前8世纪",
+      "people": "文公与周遗民",
+      "background": "岐以西仍有实际经营任务",
+      "course": "汧渭营邑、败戎、收民",
+      "outcome": "岐以东献周",
+      "evidence": "秦本纪直接记事；封禅书需另取相关礼制段"
+    }
+  },
+  {
+    "eventId": "event-sp-quwo",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "昭侯封成师于曲沃，称桓叔，曲沃邑大于翼",
+        "disposition": "verified",
+        "reason": "晋世家同段记栾宾为相和末强本弱之评论。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷039",
+            "title": "《史记·晋世家》卷39（观史内置电子文本，未核纸本版本）",
+            "locator": "卷39；原文“昭侯元年，封文侯弟成師于曲沃”所在段",
+            "quote": "昭侯元年，封文侯弟成師于曲沃",
+            "chapterId": "shiji-039",
+            "anchor": "昭侯元年，封文侯弟成師于曲沃"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "《左传》追述封桓叔于曲沃，并记师服的本大末小论",
+        "disposition": "verified",
+        "reason": "桓公二年传同段以封邑秩序讨论晋国争端，不等于事发桓二年。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/桓公#桓公二年",
+            "title": "《春秋左氏傳·桓公》（维基文库电子文本）",
+            "locator": "桓公二年；原文“故封桓叔于曲沃”所在段",
+            "quote": "故封桓叔于曲沃"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷039",
+        "disposition": "verified",
+        "reason": "晋世家同段记栾宾为相和末强本弱之评论。",
+        "locator": "卷39；原文“昭侯元年，封文侯弟成師于曲沃”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/桓公#桓公二年",
+        "disposition": "verified",
+        "reason": "桓公二年传同段以封邑秩序讨论晋国争端，不等于事发桓二年。",
+        "locator": "桓公二年；原文“故封桓叔于曲沃”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前745采用昭侯元年框架",
+      "people": "成师即桓叔、晋昭侯与栾宾",
+      "background": "宗支力量失衡形成风险",
+      "course": "昭侯封弟成师曲沃",
+      "outcome": "曲沃邑大于翼",
+      "evidence": "晋世家与左传师服评论对读"
+    }
+  },
+  {
+    "eventId": "event-sp-jing",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "武姜欲立共叔段，向武公请求未获准，庄公即位后再为段请封",
+        "disposition": "verified",
+        "reason": "隐元年传还写请制再请京、祭仲建议；事件为隐元年追叙。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/隱公#隱公元年",
+            "title": "《春秋左氏傳·隱公》（维基文库电子文本）",
+            "locator": "隱公元年；原文“亟請于武公，公弗許”所在段",
+            "quote": "亟請于武公，公弗許"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "郑庄公把弟弟段封于京，祭仲指出京大于国",
+        "disposition": "verified",
+        "reason": "郑世家庄公元年段具体写此封邑，支持正文前半叶叙事。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷042",
+            "title": "《史记·郑世家》卷42（观史内置电子文本，未核纸本版本）",
+            "locator": "卷42；原文“封弟段於京，號太叔”所在段",
+            "quote": "封弟段於京，號太叔",
+            "chapterId": "shiji-042",
+            "anchor": "封弟段於京，號太叔"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/隱公#隱公元年",
+        "disposition": "verified",
+        "reason": "隐元年传还写请制再请京、祭仲建议；事件为隐元年追叙。",
+        "locator": "隱公元年；原文“亟請于武公，公弗許”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷042",
+        "disposition": "verified",
+        "reason": "郑世家庄公元年段具体写此封邑，支持正文前半叶叙事。",
+        "locator": "卷42；原文“封弟段於京，號太叔”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前8世纪后半叶、郑庄公元年传统",
+      "people": "武姜、郑庄公、共叔段、祭仲",
+      "background": "母族偏爱与继承争端",
+      "course": "请求制而拒、改封京",
+      "outcome": "祭仲担心都邑过大",
+      "evidence": "左传与郑世家同载京封背景"
+    }
+  },
+  {
+    "eventId": "event-sp-yan",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "左传记段退鄢，庄公追伐后段出奔共",
+        "disposition": "verified",
+        "reason": "隐元年传接书曰郑伯克段于鄢，说明不言弟、称克的叙事评价。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/隱公#隱公元年",
+            "title": "《春秋左氏傳·隱公》（维基文库电子文本）",
+            "locator": "隱公元年；原文“大叔出奔共”所在段",
+            "quote": "大叔出奔共"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "郑世家记段准备袭郑，京人背离，段奔鄢又出奔共",
+        "disposition": "verified",
+        "reason": "卷42庄公段中亲属与政治冲突相接。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷042",
+            "title": "《史记·郑世家》卷42（观史内置电子文本，未核纸本版本）",
+            "locator": "卷42；原文“京人畔段，段出走鄢”所在段",
+            "quote": "京人畔段，段出走鄢",
+            "chapterId": "shiji-042",
+            "anchor": "京人畔段，段出走鄢"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/隱公#隱公元年",
+        "disposition": "verified",
+        "reason": "隐元年传接书曰郑伯克段于鄢，说明不言弟、称克的叙事评价。",
+        "locator": "隱公元年；原文“大叔出奔共”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷042",
+        "disposition": "verified",
+        "reason": "卷42庄公段中亲属与政治冲突相接。",
+        "locator": "卷42；原文“京人畔段，段出走鄢”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前722隐公元年经传",
+      "people": "郑庄公、段、武姜",
+      "background": "京与边邑政治争端",
+      "course": "京人叛、段入鄢再出奔",
+      "outcome": "《春秋》以克字书之",
+      "evidence": "两部文献同载，后世道德评价属叙事解释"
+    }
+  },
+  {
+    "eventId": "event-sp-ying",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "颍考叔献食而留肉给母亲，询知庄公悔意",
+        "disposition": "verified",
+        "reason": "隐公元年传紧接黄泉之誓，叙母子和解的办法与治述。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/隱公#隱公元年",
+            "title": "《春秋左氏傳·隱公》（维基文库电子文本）",
+            "locator": "隱公元年；原文“潁考叔為潁谷封人”所在段",
+            "quote": "潁考叔為潁谷封人"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "《郑世家》记颍考叔掘地相见的建议",
+        "disposition": "verified",
+        "reason": "史记庄公段写遷母后居岁余悔思，与左传叙事没有同样历时；不应限定和解日。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷042",
+            "title": "《史记·郑世家》卷42（观史内置电子文本，未核纸本版本）",
+            "locator": "卷42；原文“穿地至黃泉，則相見矣”所在段",
+            "quote": "穿地至黃泉，則相見矣",
+            "chapterId": "shiji-042",
+            "anchor": "穿地至黃泉，則相見矣"
+          }
+        ]
+      },
+      {
+        "id": "scope-boundary",
+        "sectionTitle": "摘要",
+        "claim": "母子和解一定发生在前722年内",
+        "disposition": "disputed",
+        "reason": "《左传》把故事置于隐元年；史记另有居岁余，时间细节应保留不同传统，勿声称绝对发生日。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/隱公#隱公元年",
+            "title": "《春秋左氏傳·隱公》（维基文库电子文本）",
+            "locator": "隱公元年；原文“潁考叔為潁谷封人”所在段",
+            "quote": "潁考叔為潁谷封人"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷042",
+            "title": "《史记·郑世家》卷42（观史内置电子文本，未核纸本版本）",
+            "locator": "卷42；原文“穿地至黃泉，則相見矣”所在段",
+            "quote": "穿地至黃泉，則相見矣",
+            "chapterId": "shiji-042",
+            "anchor": "穿地至黃泉，則相見矣"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/隱公#隱公元年",
+        "disposition": "verified",
+        "reason": "隐公元年传紧接黄泉之誓，叙母子和解的办法与治述。",
+        "locator": "隱公元年；原文“潁考叔為潁谷封人”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前722左传隐元年叙事，史记写居岁余",
+      "people": "颍考叔、庄公、武姜",
+      "background": "郑庄公对母发誓后后悔",
+      "course": "献食请遗母、隧道见母",
+      "outcome": "儒家道德评价属叙事",
+      "evidence": "两书叙述时间细节有别"
+    }
+  },
+  {
+    "eventId": "event-sp-zhi",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "周郑交换王子狐、公子忽作质；平王崩后郑夺温麦和成周禾",
+        "disposition": "verified",
+        "reason": "同年传紧接王崩、取温之麦和秋取成周之禾，提出双方交恶。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/隱公#隱公三年",
+            "title": "《春秋左氏傳·隱公》（维基文库电子文本）",
+            "locator": "隱公三年；原文“王子狐為質於鄭，鄭公子忽為質於周”所在段",
+            "quote": "王子狐為質於鄭，鄭公子忽為質於周"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "郑世家庄公二十四年记郑侵周取禾",
+        "disposition": "verified",
+        "reason": "卷42记取禾及桓王怒，支持郑周关系变化；未详交质两人。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷042",
+            "title": "《史记·郑世家》卷42（观史内置电子文本，未核纸本版本）",
+            "locator": "卷42；原文“鄭侵周地，取禾”所在段",
+            "quote": "鄭侵周地，取禾",
+            "chapterId": "shiji-042",
+            "anchor": "鄭侵周地，取禾"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/隱公#隱公三年",
+        "disposition": "verified",
+        "reason": "同年传紧接王崩、取温之麦和秋取成周之禾，提出双方交恶。",
+        "locator": "隱公三年；原文“王子狐為質於鄭，鄭公子忽為質於周”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷042",
+        "disposition": "verified",
+        "reason": "卷42记取禾及桓王怒，支持郑周关系变化；未详交质两人。",
+        "locator": "卷42；原文“鄭侵周地，取禾”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前720隐公三年",
+      "people": "王子狐、公子忽、祭足",
+      "background": "周卿士任命争议",
+      "course": "周郑交质、取温麦与成周禾",
+      "outcome": "君子评信不由中质无益",
+      "evidence": "两文叙事详略不同"
+    }
+  },
+  {
+    "eventId": "event-sp-zhouyu",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "陈人拘捕州吁和石厚，卫使人处置州吁、石碏使宰处置石厚",
+        "disposition": "verified",
+        "reason": "隐四年传给出两处刑罚并君子评价，不移花接木到单方。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/隱公#隱公四年",
+            "title": "《春秋左氏傳·隱公》（维基文库电子文本）",
+            "locator": "隱公四年；原文“陳人執之，而請涖於衛”所在段",
+            "quote": "陳人執之，而請涖於衛"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "卫康叔世家记州吁杀桓公自立、石碏与陈侯共谋",
+        "disposition": "verified",
+        "reason": "卷37记杀州吁于濮，并迎宣公；石厚细节主要以左传补。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷037",
+            "title": "《史记·卫康叔世家》卷37（观史内置电子文本，未核纸本版本）",
+            "locator": "卷37；原文“石碏與陳侯共謀”所在段",
+            "quote": "石碏與陳侯共謀",
+            "chapterId": "shiji-037",
+            "anchor": "石碏與陳侯共謀"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/隱公#隱公四年",
+        "disposition": "verified",
+        "reason": "隐四年传给出两处刑罚并君子评价，不移花接木到单方。",
+        "locator": "隱公四年；原文“陳人執之，而請涖於衛”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷037",
+        "disposition": "verified",
+        "reason": "卷37记杀州吁于濮，并迎宣公；石厚细节主要以左传补。",
+        "locator": "卷37；原文“石碏與陳侯共謀”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前719隐公四年",
+      "people": "州吁、桓公、石碏石厚、陈侯",
+      "background": "国内不服与外战",
+      "course": "陈拘二人，卫陈行刑",
+      "outcome": "大义灭亲评价见左传",
+      "evidence": "卫康叔世家与左传细节不同"
+    }
+  },
+  {
+    "eventId": "event-sp-ge",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "伐许前颍考叔与公孙阏争车",
+        "disposition": "verified",
+        "reason": "左传隐十一年传同段叙子都射颍考叔及瑕叔盈接旗；不用演绎填补细节。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/隱公#隱公十一年",
+            "title": "《春秋左氏傳·隱公》（维基文库电子文本）",
+            "locator": "隱公十一年；原文“公孫閼與潁考叔爭車”所在段",
+            "quote": "公孫閼與潁考叔爭車"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/隱公#隱公十一年",
+        "disposition": "verified",
+        "reason": "左传隐十一年传同段叙子都射颍考叔及瑕叔盈接旗；不用演绎填补细节。",
+        "locator": "隱公十一年；原文“公孫閼與潁考叔爭車”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷042",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“伐许前颍考叔与公孙阏争车”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷42；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前712隐公十一年",
+      "people": "颍考叔、公孙阏（子都）、瑕叔盈",
+      "background": "联合伐许前内部争车",
+      "course": "子都射考叔、瑕叔盈继持旗",
+      "outcome": "战争胜利未消除内部积怨",
+      "evidence": "左传直接详载，郑世家此次未核相应争车段"
+    }
+  },
+  {
+    "eventId": "event-sp-xuge",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "繻葛之战王卒败，祝聃射王中肩；郑伯止追",
+        "disposition": "verified",
+        "reason": "桓公五年传直接写王亦能军与夜祭足劳王；不据此绘精确阵地。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/桓公#桓公五年",
+            "title": "《春秋左氏傳·桓公》（维基文库电子文本）",
+            "locator": "桓公五年；原文“祝聃射王中肩”所在段",
+            "quote": "祝聃射王中肩"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "《郑世家》记祝聃射中王臂，庄公不许追赶",
+        "disposition": "verified",
+        "reason": "两书记载伤处所用词肩与臂不同，文章可说明史源差别。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷042",
+            "title": "《史记·郑世家》卷42（观史内置电子文本，未核纸本版本）",
+            "locator": "卷42；原文“祝聸射中王臂”所在段",
+            "quote": "祝聸射中王臂",
+            "chapterId": "shiji-042",
+            "anchor": "祝聸射中王臂"
+          }
+        ]
+      },
+      {
+        "id": "scope-boundary",
+        "sectionTitle": "摘要",
+        "claim": "伤处必为精准肩部",
+        "disposition": "disputed",
+        "reason": "左传写中肩，史记写王臂，不能用一书替另一书作无异说的解剖定位。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/桓公#桓公五年",
+            "title": "《春秋左氏傳·桓公》（维基文库电子文本）",
+            "locator": "桓公五年；原文“祝聃射王中肩”所在段",
+            "quote": "祝聃射王中肩"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷042",
+            "title": "《史记·郑世家》卷42（观史内置电子文本，未核纸本版本）",
+            "locator": "卷42；原文“祝聸射中王臂”所在段",
+            "quote": "祝聸射中王臂",
+            "chapterId": "shiji-042",
+            "anchor": "祝聸射中王臂"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/桓公#桓公五年",
+        "disposition": "verified",
+        "reason": "桓公五年传直接写王亦能军与夜祭足劳王；不据此绘精确阵地。",
+        "locator": "桓公五年；原文“祝聃射王中肩”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷042",
+        "disposition": "verified",
+        "reason": "两书记载伤处所用词肩与臂不同，文章可说明史源差别。",
+        "locator": "卷42；原文“祝聸射中王臂”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前707桓公五年",
+      "people": "周桓王、郑庄公、祝聃、祭足",
+      "background": "周郑争权导致出兵",
+      "course": "王卒败、祝聃中肩，郑不追",
+      "outcome": "夜遣祭足问候",
+      "evidence": "两书伤处写肩/王臂，应保留字面差异"
+    }
+  },
+  {
+    "eventId": "event-sp-zhengtu",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "宋庄公诱执祭仲威胁不立突则死，后祭仲立突",
+        "disposition": "verified",
+        "reason": "郑世家庄公后继承段明写雍氏有宠于宋、祭仲与宋盟、忽出奔，支持主线。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷042",
+            "title": "《史记·郑世家》卷42（观史内置电子文本，未核纸本版本）",
+            "locator": "卷42；原文“不立突，將死”所在段",
+            "quote": "不立突，將死",
+            "chapterId": "shiji-042",
+            "anchor": "不立突，將死"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/桓公#桓公十一年",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“宋庄公诱执祭仲威胁不立突则死，后祭仲立突”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "春秋左氏傳/桓公 · 桓公十一年"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷042",
+        "disposition": "verified",
+        "reason": "郑世家庄公后继承段明写雍氏有宠于宋、祭仲与宋盟、忽出奔，支持主线。",
+        "locator": "卷42；原文“不立突，將死”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前701庄公后继承",
+      "people": "忽、突、祭仲、宋庄公",
+      "background": "母族雍氏与宋国介入",
+      "course": "宋拘祭仲，迫立突",
+      "outcome": "忽奔卫，突称厉公",
+      "evidence": "郑世家详载此段；左传待核同年具体段落"
+    }
+  },
+  {
+    "eventId": "event-sp-qilu",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "《左传》记齐享鲁桓公后使彭生乘公，公薨于车；齐人杀彭生",
+        "disposition": "verified",
+        "reason": "传载鲁人要求除彭生，未写独立现场证词；保留古籍叙述。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/桓公#桓公十八年",
+            "title": "《春秋左氏傳·桓公》（维基文库电子文本）",
+            "locator": "桓公十八年；原文“使公子彭生乘公，公薨于車”所在段",
+            "quote": "使公子彭生乘公，公薨于車"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "齐太公世家写彭生受命使鲁桓公死于车中",
+        "disposition": "verified",
+        "reason": "卷32叙齐鲁婚姻纠葛及齐襄公谢罪，细节属史书叙述。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷032",
+            "title": "《史记·齐太公世家》卷32（观史内置电子文本，未核纸本版本）",
+            "locator": "卷32；原文“因拉殺魯桓公”所在段",
+            "quote": "因拉殺魯桓公",
+            "chapterId": "shiji-032",
+            "anchor": "因拉殺魯桓公"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/桓公#桓公十八年",
+        "disposition": "verified",
+        "reason": "传载鲁人要求除彭生，未写独立现场证词；保留古籍叙述。",
+        "locator": "桓公十八年；原文“使公子彭生乘公，公薨于車”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷032",
+        "disposition": "verified",
+        "reason": "卷32叙齐鲁婚姻纠葛及齐襄公谢罪，细节属史书叙述。",
+        "locator": "卷32；原文“因拉殺魯桓公”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷033",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“《左传》记齐享鲁桓公后使彭生乘公，公薨于车；齐人杀彭生”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷33；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前694桓公十八年",
+      "people": "鲁桓公、文姜、齐襄公、公子彭生",
+      "background": "婚姻外交夹杂个人冲突",
+      "course": "鲁君在车中薨，齐杀彭生",
+      "outcome": "鲁齐关系恶化",
+      "evidence": "齐世家与左传均记，具体杀害过程为史籍叙述"
+    }
+  },
+  {
+    "eventId": "event-sp-wuzhi",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "连称、管至父戍葵丘，约瓜熟替班未获许而谋乱",
+        "disposition": "verified",
+        "reason": "庄八年传紧接无知失宠，不能化为瓜熟一事是唯一原因。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公八年",
+            "title": "《春秋左氏傳·莊公》（维基文库电子文本）",
+            "locator": "莊公八年；原文“及瓜而代”所在段",
+            "quote": "及瓜而代"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "齐世家记请求代换未获允，连称等因无知谋乱",
+        "disposition": "verified",
+        "reason": "卷32齐襄公十二年段同叙无知袭宫自立。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷032",
+            "title": "《史记·齐太公世家》卷32（观史内置电子文本，未核纸本版本）",
+            "locator": "卷32；原文“往戍一歲，卒瓜時而公弗為發代”所在段",
+            "quote": "往戍一歲，卒瓜時而公弗為發代",
+            "chapterId": "shiji-032",
+            "anchor": "往戍一歲，卒瓜時而公弗為發代"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公八年",
+        "disposition": "verified",
+        "reason": "庄八年传紧接无知失宠，不能化为瓜熟一事是唯一原因。",
+        "locator": "莊公八年；原文“及瓜而代”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷032",
+        "disposition": "verified",
+        "reason": "卷32齐襄公十二年段同叙无知袭宫自立。",
+        "locator": "卷32；原文“往戍一歲，卒瓜時而公弗為發代”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前686庄公八年",
+      "people": "齐襄公、连称、管至父、公孙无知",
+      "background": "驻守替班失信与宗室失宠",
+      "course": "两人因无知作乱",
+      "outcome": "襄公遇害，无知自立",
+      "evidence": "齐太公世家及左传同线索"
+    }
+  },
+  {
+    "eventId": "event-sp-xiaobai",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "齐小白入齐，鲁纳子纠而在乾时败绩",
+        "disposition": "verified",
+        "reason": "庄九年经明确事件与齐鲁战争，带钩细节不见这句。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公九年",
+            "title": "《春秋左氏傳·莊公》（维基文库电子文本）",
+            "locator": "莊公九年；原文“齊小白入于齊”所在段",
+            "quote": "齊小白入于齊"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "史记写管仲射中小白带钩，小白佯死导致鲁方行迟",
+        "disposition": "verified",
+        "reason": "齐世家明确该传统过程，人物动机与现场细节不能独立确认。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷032",
+            "title": "《史记·齐太公世家》卷32（观史内置电子文本，未核纸本版本）",
+            "locator": "卷32；原文“小白詳死，管仲使人馳報魯”所在段",
+            "quote": "小白詳死，管仲使人馳報魯",
+            "chapterId": "shiji-032",
+            "anchor": "小白詳死，管仲使人馳報魯"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公九年",
+        "disposition": "verified",
+        "reason": "庄九年经明确事件与齐鲁战争，带钩细节不见这句。",
+        "locator": "莊公九年；原文“齊小白入于齊”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷032",
+        "disposition": "verified",
+        "reason": "齐世家明确该传统过程，人物动机与现场细节不能独立确认。",
+        "locator": "卷32；原文“小白詳死，管仲使人馳報魯”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷062",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“齐小白入齐，鲁纳子纠而在乾时败绩”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷62；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前685庄公九年",
+      "people": "小白、子纠、管仲、鲍叔牙",
+      "background": "齐君位空缺，各支争立",
+      "course": "小白入齐先于鲁送纠，齐鲁战",
+      "outcome": "小白为桓公，纠被杀",
+      "evidence": "左传经传主线，带钩故事史记特有"
+    }
+  },
+  {
+    "eventId": "event-sp-bao",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "召忽死、管仲请囚，鲍叔受之并荐相",
+        "disposition": "verified",
+        "reason": "庄公九年传紧接堂阜释囚和公从之。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公九年",
+            "title": "《春秋左氏傳·莊公》（维基文库电子文本）",
+            "locator": "莊公九年；原文“管仲請囚，鮑叔受之”所在段",
+            "quote": "管仲請囚，鮑叔受之"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "《管晏列传》记管仲称知己鲍叔，并追述买卖、三仕等故事",
+        "disposition": "verified",
+        "reason": "卷62传记表达鲍叔理解与提拔；不等同同时代个人自述实录。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷062",
+            "title": "《史记·管晏列传》卷62（观史内置电子文本，未核纸本版本）",
+            "locator": "卷62；原文“知我者鮑子也”所在段",
+            "quote": "知我者鮑子也",
+            "chapterId": "shiji-062",
+            "anchor": "知我者鮑子也"
+          }
+        ]
+      },
+      {
+        "id": "claim-3",
+        "sectionTitle": "摘要",
+        "claim": "《论语》以管仲辅桓公霸诸侯评价其政治作用",
+        "disposition": "verified",
+        "reason": "宪问孔子答子贡段说明后世对管仲评价，不能确证荐举过程。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/論語/憲問第十四",
+            "title": "《論語·憲問第十四》（维基文库电子文本）",
+            "locator": "憲問第十四；原文“管仲相桓公，霸諸侯”所在段",
+            "quote": "管仲相桓公，霸諸侯"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷062",
+        "disposition": "verified",
+        "reason": "卷62传记表达鲍叔理解与提拔；不等同同时代个人自述实录。",
+        "locator": "卷62；原文“知我者鮑子也”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公九年",
+        "disposition": "verified",
+        "reason": "庄公九年传紧接堂阜释囚和公从之。",
+        "locator": "莊公九年；原文“管仲請囚，鮑叔受之”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/論語/憲問第十四",
+        "disposition": "verified",
+        "reason": "宪问孔子答子贡段说明后世对管仲评价，不能确证荐举过程。",
+        "locator": "憲問第十四；原文“管仲相桓公，霸諸侯”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前685庄九年",
+      "people": "鲍叔、管仲、召忽、桓公",
+      "background": "争位败方臣属处置",
+      "course": "杀纠召忽死，鲍叔受管仲后荐相",
+      "outcome": "鲍叔知人，管仲任相",
+      "evidence": "左传、管晏列传、论语三种记载互参"
+    }
+  },
+  {
+    "eventId": "event-sp-guan",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "管晏列传称管仲任政齐国通货积财富国彊兵",
+        "disposition": "verified",
+        "reason": "史记以相齐、海滨、因俗施政联结经济治理，不能把所有管子条文归其亲自执行。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷062",
+            "title": "《史记·管晏列传》卷62（观史内置电子文本，未核纸本版本）",
+            "locator": "卷62；原文“通貨積財，富國彊兵，與俗同好惡”所在段",
+            "quote": "通貨積財，富國彊兵，與俗同好惡",
+            "chapterId": "shiji-062",
+            "anchor": "通貨積財，富國彊兵，與俗同好惡"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "齐世家记管仲劝桓公勿背柯盟",
+        "disposition": "verified",
+        "reason": "卷32柯盟段可说明诸侯信用在后世记载中的意义。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷032",
+            "title": "《史记·齐太公世家》卷32（观史内置电子文本，未核纸本版本）",
+            "locator": "卷32；原文“棄信於諸侯，失天下之援”所在段",
+            "quote": "棄信於諸侯，失天下之援",
+            "chapterId": "shiji-032",
+            "anchor": "棄信於諸侯，失天下之援"
+          }
+        ]
+      },
+      {
+        "id": "scope-boundary",
+        "sectionTitle": "摘要",
+        "claim": "《管子》各篇均为管仲本人亲颁政策",
+        "disposition": "insufficient",
+        "reason": "管子原总入口主要书目及版本内容；未核定篇目层累，不得从总书名推出实施政策清单。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷062",
+        "disposition": "verified",
+        "reason": "史记以相齐、海滨、因俗施政联结经济治理，不能把所有管子条文归其亲自执行。",
+        "locator": "卷62；原文“通貨積財，富國彊兵，與俗同好惡”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷032",
+        "disposition": "verified",
+        "reason": "卷32柯盟段可说明诸侯信用在后世记载中的意义。",
+        "locator": "卷32；原文“棄信於諸侯，失天下之援”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/管子",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“管晏列传称管仲任政齐国通货积财富国彊兵”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "管子"
+      }
+    ],
+    "dimensions": {
+      "time": "前7世纪前期，非同日改革",
+      "people": "桓公与管仲",
+      "background": "齐海滨商业物产与联盟成本",
+      "course": "通货积财、有信用处理盟约",
+      "outcome": "富国与霸业关联",
+      "evidence": "管晏列传政策总评与后世管子分层"
+    }
+  },
+  {
+    "eventId": "event-sp-changshao",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "左传叙曹刿解释为何鲁军取得长勺胜利",
+        "disposition": "verified",
+        "reason": "庄十年传直接记一鼓作气与望旗靡的判断；不视为精确战场重建。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公十年",
+            "title": "《春秋左氏傳·莊公》（维基文库电子文本）",
+            "locator": "莊公十年；原文“一鼓作氣，再而衰，三而竭”所在段",
+            "quote": "一鼓作氣，再而衰，三而竭"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公十年",
+        "disposition": "verified",
+        "reason": "庄十年传直接记一鼓作气与望旗靡的判断；不视为精确战场重建。",
+        "locator": "莊公十年；原文“一鼓作氣，再而衰，三而竭”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷033",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“左传叙曹刿解释为何鲁军取得长勺胜利”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷33；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前684庄公十年",
+      "people": "曹刿、鲁庄公与齐军",
+      "background": "齐鲁继位冲突背景",
+      "course": "长勺鲁胜，曹刿论政治信用和临场判断",
+      "outcome": "一鼓作气为史传名句",
+      "evidence": "左传经传直接，鲁世家此条待核"
+    }
+  },
+  {
+    "eventId": "event-sp-ke",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "春秋经记鲁公会齐侯盟于柯",
+        "disposition": "verified",
+        "reason": "庄十三年传言始及齐平，未写史记中索地故事。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公十三年",
+            "title": "《春秋左氏傳·莊公》（维基文库电子文本）",
+            "locator": "莊公十三年；原文“公會齊侯盟于柯”所在段",
+            "quote": "公會齊侯盟于柯"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "《刺客列传》叙曹沫要齐桓公归还鲁侵地",
+        "disposition": "verified",
+        "reason": "卷86为传记叙述，和经简记详略不同；不确认所有现场言辞。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷086",
+            "title": "《史记·刺客列传》卷86（观史内置电子文本，未核纸本版本）",
+            "locator": "卷86；原文“曹沫執匕首劫齊桓公”所在段",
+            "quote": "曹沫執匕首劫齊桓公",
+            "chapterId": "shiji-086",
+            "anchor": "曹沫執匕首劫齊桓公"
+          }
+        ]
+      },
+      {
+        "id": "claim-3",
+        "sectionTitle": "摘要",
+        "claim": "齐世家记管仲劝桓公勿背盟",
+        "disposition": "verified",
+        "reason": "卷32柯盟段支持信用的政治解释，曹沫与曹刿是否同人须别考。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷032",
+            "title": "《史记·齐太公世家》卷32（观史内置电子文本，未核纸本版本）",
+            "locator": "卷32；原文“棄信於諸侯，失天下之援”所在段",
+            "quote": "棄信於諸侯，失天下之援",
+            "chapterId": "shiji-032",
+            "anchor": "棄信於諸侯，失天下之援"
+          }
+        ]
+      },
+      {
+        "id": "scope-boundary",
+        "sectionTitle": "摘要",
+        "claim": "曹刿与曹沫为同一人",
+        "disposition": "disputed",
+        "reason": "本轮原典分别称曹刿、曹沫，未获得可独立确认同人身份的考据；保留不同名号。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公十三年",
+            "title": "《春秋左氏傳·莊公》（维基文库电子文本）",
+            "locator": "莊公十三年；原文“公會齊侯盟于柯”所在段",
+            "quote": "公會齊侯盟于柯"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷086",
+            "title": "《史记·刺客列传》卷86（观史内置电子文本，未核纸本版本）",
+            "locator": "卷86；原文“曹沫執匕首劫齊桓公”所在段",
+            "quote": "曹沫執匕首劫齊桓公",
+            "chapterId": "shiji-086",
+            "anchor": "曹沫執匕首劫齊桓公"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷032",
+            "title": "《史记·齐太公世家》卷32（观史内置电子文本，未核纸本版本）",
+            "locator": "卷32；原文“棄信於諸侯，失天下之援”所在段",
+            "quote": "棄信於諸侯，失天下之援",
+            "chapterId": "shiji-032",
+            "anchor": "棄信於諸侯，失天下之援"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公十三年",
+        "disposition": "verified",
+        "reason": "庄十三年传言始及齐平，未写史记中索地故事。",
+        "locator": "莊公十三年；原文“公會齊侯盟于柯”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷086",
+        "disposition": "verified",
+        "reason": "卷86为传记叙述，和经简记详略不同；不确认所有现场言辞。",
+        "locator": "卷86；原文“曹沫執匕首劫齊桓公”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷032",
+        "disposition": "verified",
+        "reason": "卷32柯盟段支持信用的政治解释，曹沫与曹刿是否同人须别考。",
+        "locator": "卷32；原文“棄信於諸侯，失天下之援”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前681庄公十三年",
+      "people": "齐桓公、鲁庄公、曹沫、管仲",
+      "background": "两国议和",
+      "course": "左传只记柯盟，史记加曹沫索地",
+      "outcome": "守盟信用是史记评价",
+      "evidence": "曹刿曹沫身份关系仍有争议"
+    }
+  },
+  {
+    "eventId": "event-sp-bei",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "齐国等于北杏会，以平宋乱；遂人不参加后齐灭遂",
+        "disposition": "verified",
+        "reason": "庄十三年经列参与诸方，传说明会议目的和遂国处理。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公十三年",
+            "title": "《春秋左氏傳·莊公》（维基文库电子文本）",
+            "locator": "莊公十三年；原文“會於北杏，以平宋亂”所在段",
+            "quote": "會於北杏，以平宋亂"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公十三年",
+        "disposition": "verified",
+        "reason": "庄十三年经列参与诸方，传说明会议目的和遂国处理。",
+        "locator": "莊公十三年；原文“會於北杏，以平宋亂”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷032",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“齐国等于北杏会，以平宋乱；遂人不参加后齐灭遂”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷32；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前681庄十三年",
+      "people": "齐侯宋陈蔡邾等方",
+      "background": "宋国内乱的周边协调",
+      "course": "北杏会，遂人不至，齐灭遂",
+      "outcome": "会盟和压力并行",
+      "evidence": "左传经传明确，齐世家只作齐霸背景待细核"
+    }
+  },
+  {
+    "eventId": "event-qihuan",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "齐侯等会北杏平宋乱",
+        "disposition": "verified",
+        "reason": "庄十三年传叙遂国不至、灭遂及柯盟，支持早期主持联盟背景。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公十三年",
+            "title": "《春秋左氏傳·莊公》（维基文库电子文本）",
+            "locator": "莊公十三年；原文“會於北杏，以平宋亂”所在段",
+            "quote": "會於北杏，以平宋亂"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "鄄会被左传视为齐始霸",
+        "disposition": "verified",
+        "reason": "庄十五年传记录复会及齐始霸评价，说明霸业渐进形成。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公十五年",
+            "title": "《春秋左氏傳·莊公》（维基文库电子文本）",
+            "locator": "莊公十五年；原文“復會焉，齊始霸也”所在段",
+            "quote": "復會焉，齊始霸也"
+          }
+        ]
+      },
+      {
+        "id": "claim-3",
+        "sectionTitle": "摘要",
+        "claim": "齐太公世家以甄会记桓公始霸",
+        "disposition": "verified",
+        "reason": "卷32叙柯盟履信后诸侯信齐，史家关联政治信用与霸权。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷032",
+            "title": "《史记·齐太公世家》卷32（观史内置电子文本，未核纸本版本）",
+            "locator": "卷32；原文“諸侯會桓公於甄，而桓公於是始霸焉”所在段",
+            "quote": "諸侯會桓公於甄，而桓公於是始霸焉",
+            "chapterId": "shiji-032",
+            "anchor": "諸侯會桓公於甄，而桓公於是始霸焉"
+          }
+        ]
+      },
+      {
+        "id": "claim-4",
+        "sectionTitle": "摘要",
+        "claim": "《论语》记录管仲辅桓公称霸的评价",
+        "disposition": "verified",
+        "reason": "宪问为孔子政治人物评价，不意味着所有盟会都由其筹划。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/論語/憲問第十四",
+            "title": "《論語·憲問第十四》（维基文库电子文本）",
+            "locator": "憲問第十四；原文“管仲相桓公，霸諸侯”所在段",
+            "quote": "管仲相桓公，霸諸侯"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公十三年",
+        "disposition": "verified",
+        "reason": "庄十三年传叙遂国不至、灭遂及柯盟，支持早期主持联盟背景。",
+        "locator": "莊公十三年；原文“會於北杏，以平宋亂”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公十五年",
+        "disposition": "verified",
+        "reason": "庄十五年传记录复会及齐始霸评价，说明霸业渐进形成。",
+        "locator": "莊公十五年；原文“復會焉，齊始霸也”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/僖公#僖公九年",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“齐侯等会北杏平宋乱”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "春秋左氏傳/僖公 · 僖公九年"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷032",
+        "disposition": "verified",
+        "reason": "卷32叙柯盟履信后诸侯信齐，史家关联政治信用与霸权。",
+        "locator": "卷32；原文“諸侯會桓公於甄，而桓公於是始霸焉”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/論語/憲問第十四",
+        "disposition": "verified",
+        "reason": "宪问为孔子政治人物评价，不意味着所有盟会都由其筹划。",
+        "locator": "憲問第十四；原文“管仲相桓公，霸諸侯”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前7世纪前期，鄄会与葵丘有具体年条",
+      "people": "齐桓公、管仲、各国诸侯",
+      "background": "北杏与齐鲁议和",
+      "course": "北杏、鄄、霸业形成",
+      "outcome": "霸主与王室名分仍不同",
+      "evidence": "左传、齐世家、论语分别提供政治关系与后世评价"
+    }
+  },
+  {
+    "eventId": "event-sp-quwudai",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "周王使虢公命曲沃伯为晋侯",
+        "disposition": "verified",
+        "reason": "庄十六年传书王命，未详细记献宝器。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公十六年",
+            "title": "《春秋左氏傳·莊公》（维基文库电子文本）",
+            "locator": "莊公十六年；原文“王使虢公命曲沃伯以一軍爲晉侯”所在段",
+            "quote": "王使虢公命曲沃伯以一軍爲晉侯"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "晋世家记曲沃武公灭晋侯缗后以宝器献王并列诸侯",
+        "disposition": "verified",
+        "reason": "战胜和王命两个部分均见卷39，不应写作同一政治动作。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷039",
+            "title": "《史记·晋世家》卷39（观史内置电子文本，未核纸本版本）",
+            "locator": "卷39；原文“釐王命曲沃武公爲晉君，列爲諸侯”所在段",
+            "quote": "釐王命曲沃武公爲晉君，列爲諸侯",
+            "chapterId": "shiji-039",
+            "anchor": "釐王命曲沃武公爲晉君，列爲諸侯"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公十六年",
+        "disposition": "verified",
+        "reason": "庄十六年传书王命，未详细记献宝器。",
+        "locator": "莊公十六年；原文“王使虢公命曲沃伯以一軍爲晉侯”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷039",
+        "disposition": "verified",
+        "reason": "战胜和王命两个部分均见卷39，不应写作同一政治动作。",
+        "locator": "卷39；原文“釐王命曲沃武公爲晉君，列爲諸侯”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前678庄公十六年",
+      "people": "曲沃武公、晋侯缗、周僖王",
+      "background": "曲沃和晋大宗争位",
+      "course": "灭晋侯后献宝器得王命",
+      "outcome": "武公列诸侯并晋",
+      "evidence": "左传王命与晋世家事件互参"
+    }
+  },
+  {
+    "eventId": "event-sp-wan",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "陈国御寇被杀，陈公子完奔齐",
+        "disposition": "verified",
+        "reason": "庄二十二年传还载齐侯欲为卿而陈完辞之，提供身份线索。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公二十二年",
+            "title": "《春秋左氏傳·莊公》（维基文库电子文本）",
+            "locator": "莊公二十二年；原文“陳人殺其大子禦寇”所在段",
+            "quote": "陳人殺其大子禦寇"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "田敬仲完世家称陈完辞卿而任工正",
+        "disposition": "verified",
+        "reason": "卷46随后记录婚姻占辞；占辞是传统叙事，不能事前证明后代兴盛。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷046",
+            "title": "《史记·田敬仲完世家》卷46（观史内置电子文本，未核纸本版本）",
+            "locator": "卷46；原文“桓公使爲工正”所在段",
+            "quote": "桓公使爲工正",
+            "chapterId": "shiji-046",
+            "anchor": "桓公使爲工正"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公#莊公二十二年",
+        "disposition": "verified",
+        "reason": "庄二十二年传还载齐侯欲为卿而陈完辞之，提供身份线索。",
+        "locator": "莊公二十二年；原文“陳人殺其大子禦寇”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷036",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“陈国御寇被杀，陈公子完奔齐”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷36；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷046",
+        "disposition": "verified",
+        "reason": "卷46随后记录婚姻占辞；占辞是传统叙事，不能事前证明后代兴盛。",
+        "locator": "卷46；原文“桓公使爲工正”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前672庄公二十二年",
+      "people": "陈完、御寇、齐桓公",
+      "background": "陈太子被杀后的政治危机",
+      "course": "陈完奔齐，辞卿任工正",
+      "outcome": "其在齐家族发展",
+      "evidence": "左传与田敬仲完世家相合，预言非史实证明"
+    }
+  }
+]

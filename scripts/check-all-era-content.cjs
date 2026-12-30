@@ -30,7 +30,8 @@ for(const d of allEraDrafts){
  assert.ok(a.sections.flatMap(section=>section.paragraphs).join('').length>=590,id+' body too short');
  assert.ok(a.sections.some(section=>section.title===s.focus),id+' unmatched answer');
  assert.ok(d.sources.length&&d.sources.every(src=>srcIds.has(src.id)&&src.url.startsWith('https://')&&src.title),id+' source');
- assert.ok(e.personIds.length&&e.personIds.every(p=>findLibraryItem(p)?.type==='person'),id+' people');
+ assert.ok(e.personIds.every(p=>findLibraryItem(p)?.type==='person'),id+' people');
+ if(!e.personIds.length)assert.ok(['audit-liangzhu','audit-taosi-shimao','audit-erlitou','audit-sanxingdui'].includes(d.id),id+' unexplained empty people');
  assert.ok(a.next.length&&a.next.every(([,next])=>all.has(next)&&next!==id),id+' next');
  assert.ok(UNITS.find(u=>u.id===periodUnit[d.period]).eventIds.includes(id),id+' topic');
 }

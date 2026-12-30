@@ -1,0 +1,508 @@
+[
+  {
+    "a": "zhaokuangyin",
+    "b": "zhao-pu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "赵普曾为赵匡胤幕僚，参与陈桥政变，宋朝建立后任枢密使、宰相，参与政权建设。",
+    "reason": "列传直接记辟为掌书记、参与陈桥与入相。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷256",
+        "title": "宋史/卷256",
+        "locator": "赵普列传建隆、乾德年间"
+      }
+    ],
+    "forwardLabel": "幕僚、宰相",
+    "reverseLabel": "任用赵普的宋太祖"
+  },
+  {
+    "a": "zhaokuangyin",
+    "b": "shi-shouxin",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "石守信与赵匡胤均曾在后周任军职，宋初石守信任宿卫主将，太祖随后调整高级军将兵权。",
+    "reason": "传文记任官及解兵权；饮酒谈话细节属后世史书记述，不宜视同逐字实录。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷250",
+        "title": "宋史/卷250",
+        "locator": "石守信列传"
+      }
+    ],
+    "forwardLabel": "宋初宿卫将领",
+    "reverseLabel": "调整兵权的宋太祖"
+  },
+  {
+    "a": "zhaokuangyin",
+    "b": "zhao-guangyi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "赵光义是赵匡胤弟弟，太祖死后继位。继位过程存在历史争议，不以传闻作定论。",
+    "reason": "本纪记父系及太祖死后继位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷004",
+        "title": "宋史/卷004",
+        "locator": "太宗本纪开篇、开宝九年"
+      }
+    ],
+    "forwardLabel": "弟弟、宋太宗",
+    "reverseLabel": "兄长、宋太祖"
+  },
+  {
+    "a": "zhaokuangyin",
+    "b": "meng-chang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋太祖派军攻后蜀，孟昶向宋军奉表投降，后蜀灭亡，孟昶入宋。",
+    "reason": "记孟昶降表及受封秦国公。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷479",
+        "title": "宋史/卷479",
+        "locator": "孟昶世家乾德三年"
+      }
+    ],
+    "forwardLabel": "后蜀末主",
+    "reverseLabel": "派军灭后蜀的宋太祖"
+  },
+  {
+    "a": "cao-bin",
+    "b": "li-yu-nantang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "曹彬率宋军攻南唐，金陵陷落后李煜向其投降，南唐灭亡。",
+    "reason": "直接记李煜至军门请罪及曹彬接纳。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷258",
+        "title": "宋史/卷258",
+        "locator": "曹彬列传开宝八年"
+      }
+    ],
+    "forwardLabel": "南唐末主、出降者",
+    "reverseLabel": "灭南唐的宋军主将"
+  },
+  {
+    "a": "zhaokuangyin",
+    "b": "pan-mei-song",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋太祖任潘美为南征统军将领，潘美率军平定南汉，刘鋹归降。",
+    "reason": "传文明载潘美受命统军征岭南。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷258",
+        "title": "宋史/卷258",
+        "locator": "潘美列传开宝三至四年"
+      }
+    ],
+    "forwardLabel": "征南汉的宋军主将",
+    "reverseLabel": "派将南征的宋太祖"
+  },
+  {
+    "a": "zhao-guangyi",
+    "b": "qian-chu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋太宗即位后，吴越国王钱俶于太平兴国三年献所辖州县，太宗接受其请求，吴越归宋。",
+    "reason": "保存献地表和宋太宗答诏。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷480",
+        "title": "宋史/卷480",
+        "locator": "钱俶世家太平兴国三年"
+      }
+    ],
+    "forwardLabel": "吴越国王、纳土者",
+    "reverseLabel": "接受纳土的宋太宗"
+  },
+  {
+    "a": "liaoshengzong",
+    "b": "xiao-chuo",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "萧绰为辽圣宗母亲；圣宗十二岁即位，萧绰奉遗诏摄政。",
+    "reason": "本纪直接记母亲与摄政。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/遼史/卷10",
+        "title": "遼史/卷10",
+        "locator": "圣宗本纪开篇"
+      }
+    ],
+    "forwardLabel": "母亲、摄政太后",
+    "reverseLabel": "儿子、辽圣宗"
+  },
+  {
+    "a": "songzhenzong",
+    "b": "kou-zhun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "辽军南下时，寇准主张宋真宗赴澶州亲征，真宗接受建议，最终促成议和局面。",
+    "reason": "列传明确记寇准请亲征及真宗采纳。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷281",
+        "title": "宋史/卷281",
+        "locator": "寇准列传景德元年"
+      }
+    ],
+    "forwardLabel": "主张亲征的宰相",
+    "reverseLabel": "采纳建议的宋帝"
+  },
+  {
+    "a": "liaoshengzong",
+    "b": "xiao-talin",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "萧挞凛为辽圣宗朝南京统军使，随辽南征，与宋军交战，在澶渊身亡。",
+    "reason": "本纪明确记其南征、在澶渊死亡。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/遼史/卷14",
+        "title": "遼史/卷14",
+        "locator": "圣宗统和二十二年"
+      }
+    ],
+    "forwardLabel": "前线统军将领",
+    "reverseLabel": "辽圣宗"
+  },
+  {
+    "a": "songzhenzong",
+    "b": "cao-liyong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋真宗选曹利用赴辽议和，曹利用参与谈判并带回约书。",
+    "reason": "传文直接记出使、议和及奉约书而归。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷290",
+        "title": "宋史/卷290",
+        "locator": "曹利用列传景德元年"
+      }
+    ],
+    "forwardLabel": "议和使者",
+    "reverseLabel": "派遣使者的宋帝"
+  },
+  {
+    "a": "li-jiqian",
+    "b": "li-deming",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李德明为李继迁之子，继父掌握党项政权，后与宋议和。",
+    "reason": "记德明柩前即位、追尊继迁及后续归顺。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷485",
+        "title": "宋史/卷485",
+        "locator": "夏国传继迁死后、德明即位"
+      }
+    ],
+    "forwardLabel": "儿子、继位者",
+    "reverseLabel": "父亲"
+  },
+  {
+    "a": "li-deming",
+    "b": "yuanhao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李元昊为李德明与卫慕氏之子，继德明之后掌权，后正式称帝。",
+    "reason": "传文明记母子关系、父死继位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷485",
+        "title": "宋史/卷485",
+        "locator": "夏国传德明、元昊"
+      }
+    ],
+    "forwardLabel": "儿子、后称帝",
+    "reverseLabel": "父亲"
+  },
+  {
+    "a": "yuanhao",
+    "b": "yeli-renrong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "元昊推行西夏文字，命野利仁荣参与整理和推演，仁荣主管蕃学；创制过程不宜归功于单一个人。",
+    "reason": "明确记命野利仁荣演绎蕃书、主管蕃学。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷485",
+        "title": "宋史/卷485",
+        "locator": "夏国传元昊建官及文字"
+      }
+    ],
+    "forwardLabel": "参与整理西夏文字的官员",
+    "reverseLabel": "推动文字创制的君主"
+  },
+  {
+    "a": "song-renzong",
+    "b": "fan-zhongyan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋仁宗任范仲淹参知政事，范仲淹提出十项改革主张，形成庆历新政。",
+    "reason": "记仁宗命条对及范仲淹十事。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷314",
+        "title": "宋史/卷314",
+        "locator": "范仲淹列传庆历三年"
+      }
+    ],
+    "forwardLabel": "提出庆历新政的执政",
+    "reverseLabel": "任用范仲淹的宋帝"
+  },
+  {
+    "a": "fan-zhongyan",
+    "b": "han-qi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "范仲淹与韩琦分领陕西边防，商议协同应对西夏；具体方略并非总一致。",
+    "reason": "记范上书议与韩同经略及朝廷任命。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷314",
+        "title": "宋史/卷314",
+        "locator": "范仲淹列传西北防务"
+      }
+    ]
+  },
+  {
+    "a": "fan-zhongyan",
+    "b": "fu-bi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "范仲淹赏识并荐举富弼，二人在庆历时期同受任用、分别提出施政建议，意见并非完全一致。",
+    "reason": "奏疏明确说明范、富分别提出政策及边备意见有别，且《宋史》卷313记范赏识富弼。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/歐陽修集/卷107",
+        "title": "歐陽修集/卷107",
+        "locator": "论杜衍等罢政奏议"
+      }
+    ]
+  },
+  {
+    "a": "fan-zhongyan",
+    "b": "ouyang-xiu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "欧阳修在庆历时期任谏官，曾建议任用范仲淹，范等被罢后上疏为其辩护。",
+    "reason": "具体记欧阳修建议任范；卷319另记为范等辩护。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷314",
+        "title": "宋史/卷314",
+        "locator": "范仲淹列传改参知政事"
+      }
+    ],
+    "forwardLabel": "荐举并支持改革的谏官",
+    "reverseLabel": "获荐举的改革大臣"
+  },
+  {
+    "a": "wang-anshi",
+    "b": "sima-guang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "王安石与司马光在理财、青苗法等新法问题上发生政策争论，司马光反对多项新法。",
+    "reason": "传文具体记录财政主张与新法争论。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷336",
+        "title": "宋史/卷336",
+        "locator": "司马光列传熙宁年间"
+      }
+    ],
+    "forwardLabel": "反对多项新法者",
+    "reverseLabel": "推行新法者"
+  },
+  {
+    "a": "wang-anshi",
+    "b": "su-shi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "苏轼对王安石新法的若干政策与实施方式持异议，曾针对科举、学校改革上议。",
+    "reason": "传文直接记录苏轼针对新法建议提出反对。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷338",
+        "title": "宋史/卷338",
+        "locator": "苏轼列传熙宁四年"
+      }
+    ],
+    "forwardLabel": "对部分新法持异议者",
+    "reverseLabel": "推行新法者"
+  },
+  {
+    "a": "aguda",
+    "b": "jin-taizong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "金太宗完颜吴乞买为金太祖完颜阿骨打的同母弟，太祖死后继位。",
+    "reason": "明记太祖母弟及继位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/金史/卷3",
+        "title": "金史/卷3",
+        "locator": "太宗本纪开篇"
+      }
+    ],
+    "forwardLabel": "同母弟、金太宗",
+    "reverseLabel": "兄长、金太祖"
+  },
+  {
+    "a": "jin-taizong",
+    "b": "tianzuo",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "金太宗在位期间继续攻辽，辽天祚帝被金将俘获，降封海滨王，辽朝原政权灭亡。",
+    "reason": "本纪明记俘获辽主、降封海滨王。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/金史/卷3",
+        "title": "金史/卷3",
+        "locator": "太宗天会三年"
+      }
+    ],
+    "forwardLabel": "辽末帝、被俘者",
+    "reverseLabel": "在位时灭辽的金帝"
+  },
+  {
+    "a": "tianzuo",
+    "b": "yelu-dashi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "耶律大石早年为辽官，天祚帝流亡后参与拥立耶律淳，与天祚产生政治分歧，后率部西迁创建西辽。",
+    "reason": "传文明记拥立北辽、天祚责问、离开及西行。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/遼史/卷30",
+        "title": "遼史/卷30",
+        "locator": "耶律大石传"
+      }
+    ],
+    "forwardLabel": "建立西辽的辽宗室",
+    "reverseLabel": "曾效力而后分立的辽帝"
+  },
+  {
+    "a": "zhaohuan",
+    "b": "li-gang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "钦宗在金军攻汴时任李纲参与京城防御，李纲在主战与主和争议中数次进退。",
+    "reason": "列传明记其辅佐钦宗、守御京城。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷358",
+        "title": "宋史/卷358",
+        "locator": "李纲列传靖康元年"
+      }
+    ],
+    "forwardLabel": "京城守御大臣",
+    "reverseLabel": "任用李纲的皇帝"
+  },
+  {
+    "a": "zhaohuan",
+    "b": "zonghan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "完颜宗翰在靖康年间率金军攻宋，与宗望会师攻汴，钦宗降金并被北迁。",
+    "reason": "列传直接记宗翰攻汴、宋少帝出降。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/金史/卷74",
+        "title": "金史/卷74",
+        "locator": "宗翰列传天会四至五年"
+      }
+    ],
+    "forwardLabel": "攻宋的金军统帅",
+    "reverseLabel": "被迫出降的宋帝"
+  },
+  {
+    "a": "zhaohuan",
+    "b": "zhang-bangchang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张邦昌在钦宗朝任少宰，靖康之变后被金方扶立为楚帝，取代被废的钦宗政权。",
+    "reason": "记钦宗任命及金方威逼推立张邦昌。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷475",
+        "title": "宋史/卷475",
+        "locator": "张邦昌列传靖康末"
+      }
+    ],
+    "forwardLabel": "原宰相、被金扶立为楚帝",
+    "reverseLabel": "被金废黜的宋帝"
+  },
+  {
+    "a": "zhaogou",
+    "b": "zong-ze",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宗泽曾任高宗在康王时期的副元帅，南宋建政后坚持恢复汴京，屡次上疏请求高宗还都。",
+    "reason": "传文保存其要求回汴京奏议。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷360",
+        "title": "宋史/卷360",
+        "locator": "宗泽列传建炎初"
+      }
+    ],
+    "forwardLabel": "主张还都汴京的重臣",
+    "reverseLabel": "宗泽上疏劝还都的皇帝"
+  },
+  {
+    "a": "zhaogou",
+    "b": "zhang-jun-song",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张浚参加平定苗刘兵变并支持高宗复位，随后成为南宋重要军政大臣。",
+    "reason": "明确记高宗任用、苗刘兵变时张浚起兵。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷361",
+        "title": "宋史/卷361",
+        "locator": "张浚列传建炎三年"
+      }
+    ],
+    "forwardLabel": "支持复位的军政重臣",
+    "reverseLabel": "任用张浚的宋帝"
+  },
+  {
+    "a": "han-shizhong",
+    "b": "zongbi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "韩世忠与金将完颜宗弼（兀术）在南宋初黄天荡交战，阻滞金军撤退。",
+    "reason": "传文直接记两军相持及交战。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷364",
+        "title": "宋史/卷364",
+        "locator": "韩世忠列传黄天荡"
+      }
+    ],
+    "forwardLabel": "交战的金军统帅",
+    "reverseLabel": "交战的宋军统帅"
+  },
+  {
+    "a": "zongbi",
+    "b": "yue-fei",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "完颜宗弼与岳飞在绍兴十年宋金交战中对抗，包括郾城、颍昌等地。",
+    "reason": "传文直接记兀术军与岳飞所部交战。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷365",
+        "title": "宋史/卷365",
+        "locator": "岳飞列传绍兴十年"
+      }
+    ],
+    "forwardLabel": "抵抗金军的宋军统帅",
+    "reverseLabel": "交战的金军统帅"
+  }
+]

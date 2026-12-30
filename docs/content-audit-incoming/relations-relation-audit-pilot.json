@@ -1,0 +1,759 @@
+[
+  {
+    "a": "shun",
+    "b": "yao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "tradition",
+    "claim": "《五帝本纪》叙述尧选拔舜，命其摄政，尧死后朝觐者归于舜。",
+    "reason": "传世上古叙事有明确记载，但缺同时期文字验证具体禅让过程。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷001",
+        "title": "《史记》卷1《五帝本纪》",
+        "locator": "尧授舜以天下段",
+        "quote": "而卒授舜以天下",
+        "chapterId": "shiji-001",
+        "anchor": "而卒授舜以天下"
+      }
+    ],
+    "forwardLabel": "传说中授位者尧",
+    "reverseLabel": "传说中受位者舜",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "shun",
+    "b": "yu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "tradition",
+    "claim": "《五帝本纪》《夏本纪》叙述舜命禹治理水土，后荐举禹为继承人。",
+    "reason": "治水与继承属于上古传世叙述，不能直接定为已证实政治关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷002",
+        "title": "《史记》卷2《夏本纪》",
+        "locator": "帝舜命禹段",
+        "quote": "命禹：「女平水土，維是勉之。」",
+        "chapterId": "shiji-002",
+        "anchor": "命禹：「女平水土，維是勉之。」"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷001",
+        "title": "《史记》卷1《五帝本纪》",
+        "locator": "舜禹传承段",
+        "quote": "舜乃豫薦禹於天",
+        "chapterId": "shiji-001",
+        "anchor": "舜乃豫薦禹於天"
+      }
+    ],
+    "forwardLabel": "传说中受命治水",
+    "reverseLabel": "传说中命禹治水",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "yu",
+    "b": "qi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "tradition",
+    "claim": "《夏本纪》记载启为禹之子，禹死后启取得王位。",
+    "reason": "父子传承有清楚传世记载，但未有同时代文字证实具体身份。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷002",
+        "title": "《史记》卷2《夏本纪》",
+        "locator": "夏后帝启段",
+        "quote": "夏后帝啓，禹之子",
+        "chapterId": "shiji-002",
+        "anchor": "夏后帝啓，禹之子"
+      }
+    ],
+    "forwardLabel": "传说中的儿子",
+    "reverseLabel": "传说中的父亲",
+    "category": "血缘"
+  },
+  {
+    "a": "tang",
+    "b": "jie",
+    "reviewedAt": "2026-12-28",
+    "disposition": "tradition",
+    "claim": "《殷本纪》记载商汤率诸侯伐桀，夏师失败，汤继得王位。",
+    "reason": "夏商交替的具体人物及战事细节仍依赖先秦以后传世记载，不能据此确证全部史实。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷003",
+        "title": "《史记》卷3《殷本纪》",
+        "locator": "桀败于鸣条段",
+        "quote": "桀犇於鳴條，夏師敗績",
+        "chapterId": "shiji-003",
+        "anchor": "桀犇於鳴條，夏師敗績"
+      }
+    ],
+    "forwardLabel": "传统叙事中败于商汤",
+    "reverseLabel": "传统叙事中取代夏桀",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "zhou-wuwang",
+    "b": "zhouwang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "周武王率军与商末王帝辛交战，牧野胜利后商朝覆灭。",
+    "reason": "《周本纪》明确武王与帝纣对阵；中国国家博物馆利簋铭文记录武征商，可与传世文献互证。具体年与战斗细节不在本次核证范围。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷004",
+        "title": "《史记》卷4《周本纪》",
+        "locator": "甲子之战段",
+        "quote": "武王使師尚父與百夫致師",
+        "chapterId": "shiji-004",
+        "anchor": "武王使師尚父與百夫致師"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202108/t20210802_250931.shtml",
+        "title": "中国国家博物馆《“利”青铜簋》",
+        "locator": "铭文释读与武王征商",
+        "quote": "珷（武）征商，隹（唯）甲"
+      }
+    ],
+    "forwardLabel": "商王帝辛，败于周军",
+    "reverseLabel": "周武王，克商夺取政权",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "zhouping",
+    "b": "sp-664b-6587-4faf",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "传世《尚书·文侯之命》褒奖晋文侯捍卫王室，《尚书正义》解释为晋文侯迎立周平王并受赏。",
+    "reason": "先秦传世文本与传统注疏支持辅佐关系；具体东迁纪年、立王过程与清华简研究另有讨论，本条不固定东迁或受命年份。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/尚書/文侯之命",
+        "title": "《尚书·文侯之命》",
+        "locator": "王告父义和段",
+        "quote": "汝多修（休），捍我于艱"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hant/尚書正義/卷二十",
+        "title": "《尚书正义》卷二十",
+        "locator": "文侯之命疏",
+        "quote": "晉文侯與鄭武公迎宜臼立之"
+      }
+    ],
+    "forwardLabel": "迎立并辅佐平王",
+    "reverseLabel": "受晋文侯辅佐的周王",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "jinwen",
+    "b": "sp-5b63-9697",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "重耳在狄时娶季隗，生伯鯈、叔刘，离狄前约定长期不归始可改嫁。",
+    "reason": "《左传》僖公二十三年明确称季隗，《晋世家》记载娶咎如女子但未直称其名。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/僖公",
+        "title": "《春秋左氏传》",
+        "locator": "僖公二十三年传",
+        "quote": "公子取季隗"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷039",
+        "title": "《史记》卷39《晋世家》",
+        "locator": "流亡狄地段",
+        "quote": "以長女妻重耳",
+        "chapterId": "shiji-039",
+        "anchor": "以長女妻重耳"
+      }
+    ],
+    "forwardLabel": "妻子，狄地伴侣",
+    "reverseLabel": "丈夫重耳，后为晋文公",
+    "category": "婚姻·宫廷"
+  },
+  {
+    "a": "jinwen",
+    "b": "sp-9f50-59dc",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "重耳流亡齐国时娶齐桓公所予姜氏，姜氏与从者合谋促重耳离开齐国继续寻求复位。",
+    "reason": "《左传》僖二十三年明确姜氏，《晋世家》记载宗女嫁重耳和劝行过程。须区分晋献公妻、申生母亦称齐姜。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/僖公",
+        "title": "《春秋左氏传》",
+        "locator": "僖公二十三年传",
+        "quote": "姜與子犯謀，醉而遣之"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷039",
+        "title": "《史记》卷39《晋世家》",
+        "locator": "重耳至齐段",
+        "quote": "齊桓公厚禮，而以宗女妻之",
+        "chapterId": "shiji-039",
+        "anchor": "齊桓公厚禮，而以宗女妻之"
+      }
+    ],
+    "forwardLabel": "妻子姜氏，劝其继续求复位",
+    "reverseLabel": "丈夫重耳",
+    "category": "婚姻·宫廷"
+  },
+  {
+    "a": "jinwen",
+    "b": "sp-6000-5b34",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "秦穆公以包括怀嬴在内的宗女与重耳成婚；怀嬴此前为晋太子圉之妻，婚事服务于重耳复国前的秦晋结亲。",
+    "reason": "《左传》僖二十三年具名怀嬴；《晋世家》记故子圉妻随婚嫁重耳，不能将怀嬴与其余秦女混为一人。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/僖公",
+        "title": "《春秋左氏传》",
+        "locator": "僖公二十三年传",
+        "quote": "秦伯納女五人，懷嬴與焉"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷039",
+        "title": "《史记》卷39《晋世家》",
+        "locator": "重耳至秦段",
+        "quote": "故子圉妻與往",
+        "chapterId": "shiji-039",
+        "anchor": "故子圉妻與往"
+      }
+    ],
+    "forwardLabel": "妻子怀嬴，原为太子圉妻",
+    "reverseLabel": "继任丈夫重耳",
+    "category": "婚姻·宫廷"
+  },
+  {
+    "a": "sp-79e6-7a46-516c",
+    "b": "sp-664b-60e0-516c",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "秦穆公出兵扶夷吾入晋，夷吾继位后背约；秦晋韩原交战，穆公获晋惠公，又与之盟并释归。",
+    "reason": "《秦本纪》先后明确支援、背约与韩原俘获，原关系双向标签仅各述一段，需表现关系由支援转向战争。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷005",
+        "title": "《史记》卷5《秦本纪》",
+        "locator": "夷吾求入晋段",
+        "quote": "使百里傒將兵送夷吾",
+        "chapterId": "shiji-005",
+        "anchor": "使百里傒將兵送夷吾"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷005",
+        "title": "《史记》卷5《秦本纪》",
+        "locator": "韩原之战段",
+        "quote": "與晉惠公夷吾合戰於韓地",
+        "chapterId": "shiji-005",
+        "anchor": "與晉惠公夷吾合戰於韓地"
+      }
+    ],
+    "forwardLabel": "曾受秦助而背约，韩原被俘",
+    "reverseLabel": "先助其入晋，后于韩原俘释之",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "sp-79e6-7a46-516c",
+    "b": "sp-7a46-59ec",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "秦穆姬为秦穆公夫人、晋献公之女。《秦本纪》记韩原战后夫人为被俘的兄弟夷吾忧求，促穆公释放晋惠公。",
+    "reason": "《晋世家》《秦本纪》明确秦穆公夫人的家族身份以及在韩原危机中的作用。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷039",
+        "title": "《史记》卷39《晋世家》",
+        "locator": "晋献公诸子母族段",
+        "quote": "申生同母女弟爲秦穆公夫人",
+        "chapterId": "shiji-039",
+        "anchor": "申生同母女弟爲秦穆公夫人"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷005",
+        "title": "《史记》卷5《秦本纪》",
+        "locator": "韩原之战后段",
+        "quote": "夷吾姊亦為繆公夫人",
+        "chapterId": "shiji-005",
+        "anchor": "夷吾姊亦為繆公夫人"
+      }
+    ],
+    "forwardLabel": "妻子穆姬，曾为晋惠公求情",
+    "reverseLabel": "丈夫秦穆公",
+    "category": "婚姻·宫廷"
+  },
+  {
+    "a": "sp-695a-5e84-738b",
+    "b": "sp-5b59-53d4-6556",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "楚庄王任命经虞丘推荐的孙叔敖为楚相；孙叔敖参与楚国政务治理。",
+    "reason": "《循吏列传》明确任相过程，执政成绩为史书叙述，不据此推断一切楚庄王政绩归孙叔敖。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷119",
+        "title": "《史记》卷119《循吏列传》",
+        "locator": "孙叔敖段",
+        "quote": "虞丘相進之於楚莊王，以自代也",
+        "chapterId": "shiji-119",
+        "anchor": "虞丘相進之於楚莊王，以自代也"
+      }
+    ],
+    "forwardLabel": "经推荐任为楚相的孙叔敖",
+    "reverseLabel": "任命孙叔敖为相的楚王",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "sp-695a-5e84-738b",
+    "b": "sp-738b-5b59-6ee1",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "楚庄王陈兵周郊，周定王派大夫王孙满慰劳，楚王询问九鼎，王孙满答以德与周命。",
+    "reason": "《楚世家》明确外交互动，不将问鼎直接说成武力夺鼎。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷040",
+        "title": "《史记》卷40《楚世家》",
+        "locator": "庄王八年问鼎段",
+        "quote": "周定王使王孫滿勞楚王",
+        "chapterId": "shiji-040",
+        "anchor": "周定王使王孫滿勞楚王"
+      }
+    ],
+    "forwardLabel": "奉周命劳军、答问九鼎",
+    "reverseLabel": "询问九鼎的楚王",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "sp-534e-5143",
+    "b": "sp-5b50-53cd",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋国被楚军围困时华元夜入子反营中谈判，子反与之盟并向楚王报告，楚军退三十里。",
+    "reason": "《左传》宣公十五年传明确双方的直接交涉和退兵条件。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/宣公",
+        "title": "《春秋左氏传》",
+        "locator": "宣公十五年传",
+        "quote": "子反懼，與之盟"
+      }
+    ],
+    "forwardLabel": "夜访谈判后同意退兵的楚将",
+    "reverseLabel": "夜入楚营求和的宋臣",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "sp-5411-620c",
+    "b": "sp-8d75-6b66",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "向戌与赵武相善，赴晋游说弭兵；赵武在咨询晋卿大夫后代表晋国赴宋与会。",
+    "reason": "《左传》襄公二十七年具体记录友好和外交斡旋，不应把弭兵视作永久和平。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/襄公",
+        "title": "《春秋左氏传》",
+        "locator": "襄公二十七年传",
+        "quote": "宋向戌善於趙文子"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/襄公",
+        "title": "《春秋左氏传》",
+        "locator": "襄公二十七年传",
+        "quote": "晉趙武至於宋"
+      }
+    ],
+    "forwardLabel": "晋国友人，代表晋国赴宋",
+    "reverseLabel": "宋国弭兵斡旋者",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "sp-5411-620c",
+    "b": "sp-5b50-6728",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "向戌与楚令尹子木相善，赴楚游说弭兵，后转达子木向晋方提出的从国交相见要求。",
+    "reason": "《左传》襄公二十七年明确向戌与子木的个人相善及交涉；同盟仍有争先与矛盾。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/襄公",
+        "title": "《春秋左氏传》",
+        "locator": "襄公二十七年传",
+        "quote": "又善於令尹子木"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/襄公",
+        "title": "《春秋左氏传》",
+        "locator": "襄公二十七年传",
+        "quote": "子木謂向戌"
+      }
+    ],
+    "forwardLabel": "楚国令尹，参与弭兵交涉",
+    "reverseLabel": "宋国弭兵斡旋者",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "sp-5b50-4ea7",
+    "b": "sp-53d4-5411",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "郑国铸刑书后，叔向致信质疑；子产回信为当世施政辩解。",
+    "reason": "《左传》昭公六年完整记录书信往返；不是子产与叔向长期政治敌对的证据。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公",
+        "title": "《春秋左氏传》",
+        "locator": "昭公六年传",
+        "quote": "叔向使詒子產書曰"
+      }
+    ],
+    "forwardLabel": "致书质疑铸刑书",
+    "reverseLabel": "回书申明施政用意",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "sp-664f-5a74",
+    "b": "sp-53d4-5411",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "晏婴使晋，与叔向讨论齐国陈氏和晋公室权力的消长。",
+    "reason": "《左传》昭公三年明确交谈双方各自分析本国局势；《齐太公世家》亦有晏婴使晋与叔向私语记录。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公",
+        "title": "《春秋左氏传》",
+        "locator": "昭公三年传",
+        "quote": "相與語"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷032",
+        "title": "《史记》卷32《齐太公世家》",
+        "locator": "景公九年段",
+        "quote": "與叔向私語曰",
+        "chapterId": "shiji-032",
+        "anchor": "與叔向私語曰"
+      }
+    ],
+    "forwardLabel": "晋臣叔向，与之讨论齐晋政局",
+    "reverseLabel": "使晋的齐臣晏婴",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "sp-664f-5a74",
+    "b": "sp-9f50-666f-516c",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "晏婴历事齐灵公、庄公、景公，在景公时期出使晋，讨论齐国政局。",
+    "reason": "《管晏列传》《齐太公世家》明确任事与使晋，不能据此笼统推断两人所有私下互动。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷062",
+        "title": "《史记》卷62《管晏列传》",
+        "locator": "晏婴段",
+        "quote": "事齊靈公、莊公、景公",
+        "chapterId": "shiji-062",
+        "anchor": "事齊靈公、莊公、景公"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷032",
+        "title": "《史记》卷32《齐太公世家》",
+        "locator": "景公九年段",
+        "quote": "景公使晏嬰之晉",
+        "chapterId": "shiji-032",
+        "anchor": "景公使晏嬰之晉"
+      }
+    ],
+    "forwardLabel": "任用晏婴的齐君",
+    "reverseLabel": "历事三君的齐国大夫",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "wuzixu",
+    "b": "sp-9616-95fe",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "阖闾即位后召伍员为行人，与之谋国，伍员随后参与吴国伐楚谋略。",
+    "reason": "《伍子胥列传》明确君臣任用及咨询；不等于所有复仇叙事细节均具同代证据。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷066",
+        "title": "《史记》卷66《伍子胥列传》",
+        "locator": "阖闾即位段",
+        "quote": "乃召伍員以為行人，而與謀國事",
+        "chapterId": "shiji-066",
+        "anchor": "乃召伍員以為行人，而與謀國事"
+      }
+    ],
+    "forwardLabel": "召伍员为行人的吴王",
+    "reverseLabel": "受命谋国的行人伍员",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "sp-9616-95fe",
+    "b": "sunwu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "disputed",
+    "claim": "《史记·孙子吴起列传》明确叙述孙武以兵法见吴王阖闾、后受命为将；《伍子胥列传》也写其参与议伐楚。",
+    "reason": "可核对的是《史记》记载；孙武生平、成书年代和亲身事迹的实际历史性仍有史料限制，本条不将后世叙事定作确证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷065",
+        "title": "《史记》卷65《孙子吴起列传》",
+        "locator": "孙武见吴王段",
+        "quote": "以兵法見於吳王闔廬",
+        "chapterId": "shiji-065",
+        "anchor": "以兵法見於吳王闔廬"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷066",
+        "title": "《史记》卷66《伍子胥列传》",
+        "locator": "阖闾九年伐楚前段",
+        "quote": "吳王闔廬謂子胥、孫武曰",
+        "chapterId": "shiji-066",
+        "anchor": "吳王闔廬謂子胥、孫武曰"
+      }
+    ],
+    "forwardLabel": "据《史记》献兵法、受任为将",
+    "reverseLabel": "据《史记》任孙武为将",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "wuzixu",
+    "b": "sp-592b-5dee",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "吴王夫差即位后，伍子胥劝其先防越国而不应先攻齐，最终被夫差赐剑自杀。",
+    "reason": "《伍子胥列传》明确赐剑；不把谗言原因概括为单纯私人恩怨。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷066",
+        "title": "《史记》卷66《伍子胥列传》",
+        "locator": "夫差用伯嚭计与越平段",
+        "quote": "後必悔之",
+        "chapterId": "shiji-066",
+        "anchor": "後必悔之"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷066",
+        "title": "《史记》卷66《伍子胥列传》",
+        "locator": "夫差赐剑段",
+        "quote": "乃使使賜伍子胥屬鏤之劍",
+        "chapterId": "shiji-066",
+        "anchor": "乃使使賜伍子胥屬鏤之劍"
+      }
+    ],
+    "forwardLabel": "不听防越之谏，赐死伍员",
+    "reverseLabel": "劝其先防越，后被赐死",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "fanli",
+    "b": "sp-6587-79cd",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "范蠡与文种同事越王，分别参与军事和内政；越灭吴后范蠡离国并从齐致书劝文种离开。",
+    "reason": "《越王句践世家》明确分工及书信，文种后来自杀的背景亦见同篇。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷041",
+        "title": "《史记》卷41《越王句践世家》",
+        "locator": "句践反国段",
+        "quote": "兵甲之事，種不如蠡",
+        "chapterId": "shiji-041",
+        "anchor": "兵甲之事，種不如蠡"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷041",
+        "title": "《史记》卷41《越王句践世家》",
+        "locator": "范蠡去越致书段",
+        "quote": "自齊遺大夫種書曰",
+        "chapterId": "shiji-041",
+        "anchor": "自齊遺大夫種書曰"
+      }
+    ],
+    "forwardLabel": "共同辅越，收到退隐劝告",
+    "reverseLabel": "共同辅越，离越后致书劝退",
+    "category": "同僚"
+  },
+  {
+    "a": "sp-8d75-6b66",
+    "b": "sp-97e9-53a5",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "韩厥曾向晋君进言恢复赵氏后人赵武的地位和田邑。",
+    "reason": "《左传》成公八年和《赵世家》均记韩厥介入复立赵武；《史记》下宫孤儿故事与《左传》过程不同，本条不核定藏孤等具体情节。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/成公",
+        "title": "《春秋左氏传》",
+        "locator": "成公八年传",
+        "quote": "韓厥言於晉侯曰"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷043",
+        "title": "《史记》卷43《赵世家》",
+        "locator": "景公复立赵武段",
+        "quote": "景公乃與韓厥謀立趙孤兒",
+        "chapterId": "shiji-043",
+        "anchor": "景公乃與韓厥謀立趙孤兒"
+      }
+    ],
+    "forwardLabel": "进言恢复赵武田邑地位",
+    "reverseLabel": "经韩厥进言恢复赵氏地位",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "sp-8d75-7b80-5b50",
+    "b": "sp-8d75-8944-5b50",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "赵简子之子毋恤后来成为赵襄子；简子改立毋恤为太子，简子死后其继位。",
+    "reason": "《赵世家》明确父子和继承过程，不将相术、神异情节当作史实依据。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷043",
+        "title": "《史记》卷43《赵世家》",
+        "locator": "简子选太子段",
+        "quote": "乃廢太子伯魯，而以毋卹爲太子",
+        "chapterId": "shiji-043",
+        "anchor": "乃廢太子伯魯，而以毋卹爲太子"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷043",
+        "title": "《史记》卷43《赵世家》",
+        "locator": "简子死毋恤立段",
+        "quote": "太子毋卹代立，是爲襄子",
+        "chapterId": "shiji-043",
+        "anchor": "太子毋卹代立，是爲襄子"
+      }
+    ],
+    "forwardLabel": "儿子毋恤，后继位",
+    "reverseLabel": "父亲赵简子，改立自己为太子",
+    "category": "血缘"
+  },
+  {
+    "a": "sp-8d75-8944-5b50",
+    "b": "sp-667a-4f2f",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "智伯向赵襄子求地未果，率韩魏攻晋阳；赵襄子与韩魏合谋反灭智氏。",
+    "reason": "《赵世家》直接记录由求地到围城、倒戈的政治军事关系，不将其中神话情节当作证据。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷043",
+        "title": "《史记》卷43《赵世家》",
+        "locator": "智伯求地段",
+        "quote": "知伯怒，遂率韓、魏攻趙",
+        "chapterId": "shiji-043",
+        "anchor": "知伯怒，遂率韓、魏攻趙"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷043",
+        "title": "《史记》卷43《赵世家》",
+        "locator": "晋阳反灭智氏段",
+        "quote": "韓、魏與合謀",
+        "chapterId": "shiji-043",
+        "anchor": "韓、魏與合謀"
+      }
+    ],
+    "forwardLabel": "围攻晋阳，后败于赵韩魏",
+    "reverseLabel": "联合韩魏反灭智氏",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "zhanghan",
+    "b": "sima-xin",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "章邯派长史司马欣赴秦廷请示，司马欣返军陈说赵高用事风险；章邯降楚后司马欣被项羽任为前行上将军。",
+    "reason": "《项羽本纪》明确司马欣作为长史参与章邯军务及归楚后的任命；非平级普通同僚。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷007",
+        "title": "《史记》卷7《项羽本纪》",
+        "locator": "章邯遣长史请事段",
+        "quote": "使長史欣請事",
+        "chapterId": "chapter-xiangyu",
+        "anchor": "使長史欣請事"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷007",
+        "title": "《史记》卷7《项羽本纪》",
+        "locator": "章邯盟降段",
+        "quote": "使長史欣為上將軍",
+        "chapterId": "chapter-xiangyu",
+        "anchor": "使長史欣為上將軍"
+      }
+    ],
+    "forwardLabel": "长史司马欣，参与降楚决策",
+    "reverseLabel": "所属秦将章邯，后同降楚",
+    "category": "同僚"
+  },
+  {
+    "a": "xiangyu",
+    "b": "xiangzhuang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "insufficient",
+    "claim": "《项羽本纪》明确项庄受范增授意，在项羽允许下于鸿门宴舞剑；原标签族兄、族弟的具体亲属等级并未见该段明确证据。",
+    "reason": "已核到同一事件直接互动，未核到足以判定族兄弟具体等级的同时期文献，不能保留‘已证实族亲’的印象；建议后续按鸿门宴直接关联而非未证血缘解释。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷007",
+        "title": "《史记》卷7《项羽本纪》",
+        "locator": "鸿门宴项庄舞剑段",
+        "quote": "項莊拔劍起舞",
+        "chapterId": "chapter-xiangyu",
+        "anchor": "項莊拔劍起舞"
+      }
+    ]
+  },
+  {
+    "a": "xiangbo",
+    "b": "zhangliang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "项伯秦时杀人，曾由张良帮助躲避；鸿门宴前项伯私见张良报讯，张良转告刘邦。",
+    "reason": "《留侯世家》及《项羽本纪》明确双方直接交往、庇护与回报；原标签方向容易误读。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷055",
+        "title": "《史记》卷55《留侯世家》",
+        "locator": "张良居下邳段",
+        "quote": "項伯嘗殺人，從良匿",
+        "chapterId": "chapter-liuhou",
+        "anchor": "項伯嘗殺人，從良匿"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷007",
+        "title": "《史记》卷7《项羽本纪》",
+        "locator": "鸿门宴前项伯见张良段",
+        "quote": "項伯殺人，臣活之",
+        "chapterId": "chapter-xiangyu",
+        "anchor": "項伯殺人，臣活之"
+      }
+    ],
+    "forwardLabel": "曾助项伯藏匿、后获报讯",
+    "reverseLabel": "曾受张良庇护、后夜报急讯",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "deng-sui",
+    "b": "han-he",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "邓绥永元八年为贵人，十四年冬立为汉和帝皇后；和帝崩后尊皇太后并临朝。",
+    "reason": "《后汉书·和熹邓皇后》明确入宫、封后及临朝，原标签若以邓绥为当前主体应显示和帝为丈夫而非皇后。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷10上",
+        "title": "《后汉书》卷10上《和熹邓皇后》",
+        "locator": "永元十四年封后至元兴元年段",
+        "quote": "至冬，立爲皇后"
+      }
+    ],
+    "forwardLabel": "丈夫汉和帝",
+    "reverseLabel": "皇后邓绥，后临朝",
+    "category": "婚姻·宫廷"
+  }
+]

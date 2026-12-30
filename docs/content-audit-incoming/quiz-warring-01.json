@@ -1,0 +1,322 @@
+[
+  {
+    "eventId": "event-ws-wei-hui-king",
+    "sectionTitle": "为什么迁都",
+    "studyKind": "evidence",
+    "question": "魏国迁都大梁的时间及原因，以下哪种理解更符合现有史料？",
+    "options": [
+      "鸿沟记载可以确定迁都的准确年份和唯一原因",
+      "迁都反映政治重心、交通和地缘变化，具体纪年仍需比较",
+      "迁都主要是一次更改国名的礼仪，和地理条件无关"
+    ],
+    "answer": 1,
+    "explanation": "魏国由安邑转向大梁有长期地缘、经济等背景，迁都的精确年份存在不同史料重建方案，鸿沟的水利记载不能独立确定年份和唯一动机。",
+    "optionExplanations": [
+      "《河渠书》反映交通水利，不能直接确定迁都纪年与唯一动机。",
+      "正确。应把迁都看作多重条件下的政治中心调整，并保留纪年争议。",
+      "国都变化使政治与交通条件发生变化，不能简化为礼仪或国名变化。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-ws-wei-hui-king",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-ws-wei-hui-king",
+        "claimId": "scope-boundary"
+      }
+    ]
+  },
+  {
+    "eventId": "event-qi-wei-wars",
+    "sectionTitle": "为何十余年后还有马陵之战",
+    "studyKind": "chronology",
+    "question": "桂陵与马陵两次战争的起因有什么关键区别？",
+    "options": [
+      "桂陵与韩国受攻有关，马陵则源于魏围邯郸",
+      "两次都直接源于魏围邯郸，只是战场不同",
+      "桂陵与赵都受围相关，马陵与魏赵攻韩、齐国介入相关"
+    ],
+    "answer": 2,
+    "explanation": "两次战争相隔多年，前一场与魏赵争端和齐国救赵有关；传世列传记后一场冲突前魏赵攻韩。区分发生背景和参与者才能理解齐魏竞争的长期变化。",
+    "optionExplanations": [
+      "把两次战事的背景对调了。",
+      "桂陵后魏仍有军事实力，马陵是另一轮冲突，不是同一围城延续。",
+      "正确。桂陵与赵国危机相关，马陵与韩受到攻击、向齐求援相关。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-qi-wei-wars",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-qi-wei-wars",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-guiling",
+    "sectionTitle": "魏赵冲突为何重要",
+    "studyKind": "institution",
+    "question": "从魏国围攻赵都、齐国随后介入的经过看，三晋之间的关系应怎样理解？",
+    "options": [
+      "三国已经独立形成利益，旧同源关系并不保证长期结盟",
+      "三晋仍由一个统一政权支配，围邯郸属于其内部叛乱",
+      "魏赵之间一直保持稳定同盟，齐国介入与列国竞争无关"
+    ],
+    "answer": 0,
+    "explanation": "魏赵均由晋国历史基础发展而来，却有各自的政治中心与国家利益，魏围赵、齐干预体现多边制衡而非晋国内部冲突。",
+    "optionExplanations": [
+      "正确。旧同源不等于统一政权或固定联盟。",
+      "魏赵当时已发展为各自诸侯国，应从国与国关系理解。",
+      "魏已对赵展开冲突，齐国介入正是列国竞争的一部分。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-ws-guiling",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-story-zhangyi",
+    "sectionTitle": "土地承诺怎样影响楚怀王决策",
+    "studyKind": "cause",
+    "question": "张仪以商於土地为条件促使楚国疏离齐国，楚方决策为何面临较大风险？",
+    "options": [
+      "楚齐未有外交联系，楚方无法改变既有关系",
+      "楚先改变与齐的关系，却未先确认秦方履行土地承诺",
+      "楚方已实际取得全部土地，主要风险在于土地管理"
+    ],
+    "answer": 1,
+    "explanation": "《张仪列传》与《楚世家》记土地承诺和齐楚断交的关联；陈轸等人的疑虑在于履约次序。楚先失去外交支持而土地承诺出现争议，外交处境受到影响。",
+    "optionExplanations": [
+      "原有齐楚联系正是谈判试图改变的对象。",
+      "正确。先履行断交条件而未确认对方割地，形成重要外交风险。",
+      "楚没有获得所期待的大面积土地，不能以已经完成交割为前提。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-story-zhangyi",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-story-quyuan",
+    "sectionTitle": "放逐与文学表达有什么关系",
+    "studyKind": "evidence",
+    "question": "阅读《屈原列传》和《楚辞》时，怎样使用这两类材料更严谨？",
+    "options": [
+      "文学作品可以逐句对应楚廷外交事件并确定具体年月",
+      "屈原纪念传统能独立证实列传中所有放逐经过",
+      "以列传、列国纪年理解政治事件，并区分文学叙事"
+    ],
+    "answer": 2,
+    "explanation": "列传记载屈原遭疏远及投江传统；《楚辞》的部分作者、写作年代仍有讨论。文学表达可帮助理解政治情感，但不是外交纪年或全部传记细节的直接证据。",
+    "optionExplanations": [
+      "作品形成和创作时间存在讨论，诗句不能直接用作外交纪年。",
+      "纪念活动反映历史记忆，不能单独证明具体传记情节。",
+      "正确。把文学、传世记载与可核实的政治史证据分层使用。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-story-quyuan",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-story-quyuan",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-danyang",
+    "sectionTitle": "丹阳节点的政治结果",
+    "studyKind": "cause",
+    "question": "丹阳之战以后，秦楚力量对比发生了怎样的变化？",
+    "options": [
+      "楚方面受挫，秦取得汉中部分控制，但楚仍是重要政治力量",
+      "楚收回汉中并取得秦方承诺土地，外交危机随即消失",
+      "楚怀王当年被秦扣留，楚国随即结束独立政权"
+    ],
+    "answer": 0,
+    "explanation": "前312年丹阳交战楚败，秦取得汉中，楚对西北边缘地带的影响被削弱；楚仍拥有广阔土地和资源，怀王被留及楚国最终灭亡均是以后不同节点。",
+    "optionExplanations": [
+      "正确。影响体现在领地和地缘关系变化，并非楚立即灭亡。",
+      "实际是楚败，秦取得汉中，不能反置战果。",
+      "楚怀王入秦遭扣留是后来的事件，且楚国随后仍延续。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-ws-danyang",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-ws-danyang",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-story-mengchang",
+    "sectionTitle": "鸡鸣狗盗故事为何流传",
+    "studyKind": "evidence",
+    "question": "怎样从《史记》所载孟尝君脱身函谷关的故事理解战国养士？",
+    "options": [
+      "故事的每个细节都已由当时行政档案独立确认",
+      "传记借门客故事表现养士观念，具体情节尚无独立证实",
+      "它说明战国贵族的门客制度只依赖传记所描述的特殊技能"
+    ],
+    "answer": 1,
+    "explanation": "《孟尝君列传》有出秦经过及鸡鸣过关故事，现有审查将二者列为传世传统。故事体现广纳人才的观念，门客亦参与外交、谋议、文书等，不能将传记情节概括为全部制度事实。",
+    "optionExplanations": [
+      "现有核查仅支持传世列传叙述，没有同时代完整档案独立确认这些细节。",
+      "正确。区分传记叙事及其所反映的养士观念，与可独立确认的史实。",
+      "门客活动包含多种角色和长期庇护关系，不能用个别故事概括整个制度。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-story-mengchang",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-story-mengchang",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-chu-huai-detained",
+    "sectionTitle": "楚国王位问题",
+    "studyKind": "institution",
+    "question": "楚怀王被留在秦国期间，楚另立新王反映了什么政治需求？",
+    "options": [
+      "楚国已放弃独立行政，改由秦王负责国内政务",
+      "楚国已经解除对秦的一切外交争议",
+      "楚国需在原君未能回国时维持行政和对外代表的连续性"
+    ],
+    "answer": 2,
+    "explanation": "《楚世家》记录秦留楚怀王以求割地，其后怀王在秦去世。国君久不在国内，楚王室需要维持官僚、财政、政务及外交代表，另立顷襄王体现应对非常状态的制度需求。",
+    "optionExplanations": [
+      "楚并未因此失去独立政权，另立新王反而说明政务需要延续。",
+      "另立王不能解除领土与外交冲突，秦楚关系仍复杂。",
+      "正确。维持政治序列和实际行政与解决外交危机是不同问题。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-ws-chu-huai-detained",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-ws-chu-huai-detained",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-yan-qi-war",
+    "sectionTitle": "莒与即墨的抵抗如何继续",
+    "studyKind": "cause",
+    "question": "五国伐齐重创齐国后，齐为何仍具备恢复政权的条件？",
+    "options": [
+      "莒、即墨等地保有抵抗组织及齐王名号，形成政治与地方基础",
+      "临淄失守以前，各国已经同意齐国设立新的统一政权",
+      "燕取得齐地后立即停止管理，所以齐国不需继续抵抗"
+    ],
+    "answer": 0,
+    "explanation": "五国联军胜齐后燕掌握多数齐地，但莒、即墨仍有抵抗，齐襄王在莒等地被拥立。田单后来组织反攻并迎齐襄王，说明政权恢复需要保留下来的组织和政治连续性。",
+    "optionExplanations": [
+      "正确。地方抵抗和齐王名号延续为后续恢复提供基础。",
+      "齐国的恢复是在遭受严重打击后逐步实现，并非破城前既定的列国协议。",
+      "燕曾控制多数齐地，恢复经历长期抵抗和反攻，不是燕立即放弃管理。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-yan-qi-war",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-yan-qi-war",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-fan-ju",
+    "sectionTitle": "权力重新分配",
+    "studyKind": "institution",
+    "question": "范雎在秦昭王时期成为相国，和商鞅早期变法相比，其作用主要有何不同？",
+    "options": [
+      "范雎重新创建秦国郡县、军功爵等全部基本制度",
+      "范雎在秦既有制度内参与外交决策及权力重新分配",
+      "范雎仅是受封爵位的宗室，无相国任职或政治影响"
+    ],
+    "answer": 1,
+    "explanation": "史传核实范雎受封应侯、担任秦相。其活动发生于已有长期制度建设的秦昭王时期，重点是决策、人事和权力关系调整，不宜等同商鞅时期制度改革。",
+    "optionExplanations": [
+      "秦的许多军政制度早于范雎，不能把既有制度全归于他。",
+      "正确。范雎是在既有制度中上升的决策官僚，与商鞅改革阶段不同。",
+      "范雎曾任秦相，不只是获封爵位且没有政治职务。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-ws-fan-ju",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-ws-fan-ju",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-story-pingyuan",
+    "sectionTitle": "楚国和魏国援军怎样发挥作用",
+    "studyKind": "cause",
+    "question": "邯郸最终解围，为什么不能仅用毛遂的个人故事解释？",
+    "options": [
+      "平原君没有争取楚方支持，邯郸完全靠赵国单独守住",
+      "魏国与楚国只是口头约定，均未实际参与救赵",
+      "外交、楚魏援军与赵国自身抵抗共同发挥作用"
+    ],
+    "answer": 2,
+    "explanation": "列传记毛遂自荐，属传世叙事；楚春申君和魏公子参与救赵则有史料核查。邯郸解围需要多方外交、外援和赵国的实际抵抗，并非单一人物说服即自动实现。",
+    "optionExplanations": [
+      "平原君赴楚正是外交求援的一部分，不能否认楚魏外部力量。",
+      "史料所载楚、魏援救说明不只是口头表态。",
+      "正确。区分人物叙事、外交承诺和实际军事政治条件。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-story-pingyuan",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-jingke",
+    "sectionTitle": "行动失败后燕国怎样变化",
+    "studyKind": "chronology",
+    "question": "荆轲入秦失败、蓟失守和燕国最终灭亡之间的时间关系，哪项正确？",
+    "options": [
+      "刺秦失败后蓟失守，燕王退辽东，政权后来才告终",
+      "刺秦失败当年燕国即告终，辽东从未延续燕的政治组织",
+      "燕王在荆轲入秦以前已退往辽东，秦军随后才占蓟"
+    ],
+    "answer": 0,
+    "explanation": "《秦始皇本纪》及《刺客列传》支持刺秦计划失败这一节点；原文区分前226年蓟失守、燕王退辽东和前222年燕最终覆亡。一次政治行动的失败不是燕国全部政治组织当即消失。",
+    "optionExplanations": [
+      "正确。三个事件是彼此相关但不同的时间节点。",
+      "刺秦失败后燕在辽东仍存在数年。",
+      "燕王退往辽东发生在秦军攻蓟之后，并非刺秦前。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-jingke",
+        "claimId": "claim-1"
+      }
+    ]
+  }
+]

@@ -1439,13 +1439,18 @@
     "status": "new-profile-key-facts-reviewed",
     "newChars": 117,
     "existingChars": 430,
-    "sourceCount": 1,
+    "sourceCount": 2,
     "offlineSourceAnchors": 0,
     "sourceLocators": [
       {
         "title": "《三国志》卷10",
         "locator": "荀攸传下邳段",
         "url": "https://zh.wikisource.org/zh-hant/三國志/卷10"
+      },
+      {
+        "title": "《三国志》卷07",
+        "locator": "吕布传附张邈、陈宫；迎吕布入兖州及下邳败亡",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷07"
       }
     ],
     "portrait": "seal"
@@ -4661,7 +4666,7 @@
     "name": "何应钦",
     "era": "民国",
     "status": "new-profile-key-facts-reviewed",
-    "newChars": 134,
+    "newChars": 140,
     "existingChars": 127,
     "sourceCount": 1,
     "offlineSourceAnchors": 0,
@@ -20156,15 +20161,20 @@
     "name": "徐晃",
     "era": "东汉末—曹魏",
     "status": "new-profile-key-facts-reviewed",
-    "newChars": 119,
+    "newChars": 137,
     "existingChars": 415,
-    "sourceCount": 1,
+    "sourceCount": 2,
     "offlineSourceAnchors": 0,
     "sourceLocators": [
       {
         "title": "《三国志》卷36",
-        "locator": "关羽传樊城救援段",
+        "locator": "关羽传建安二十四年；裴松之注引《蜀记》关、徐旧交段",
         "url": "https://zh.wikisource.org/zh-hant/三國志/卷36"
+      },
+      {
+        "title": "《三国志》卷17",
+        "locator": "徐晃传首段、官渡及樊城解围段",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷17"
       }
     ],
     "portrait": "seal"
@@ -20228,7 +20238,7 @@
     "name": "徐永昌",
     "era": "民国",
     "status": "new-profile-key-facts-reviewed",
-    "newChars": 128,
+    "newChars": 134,
     "existingChars": 140,
     "sourceCount": 1,
     "offlineSourceAnchors": 0,
@@ -24354,6 +24364,93 @@
         "locator": "内置《史记》卷4原文块序33",
         "chapterId": "shiji-004",
         "blockSeq": 33
+      }
+    ],
+    "portrait": "seal"
+  },
+  {
+    "id": "person-audit-jiaqing",
+    "name": "嘉庆帝",
+    "era": "清",
+    "status": "new-profile-key-facts-reviewed",
+    "newChars": 157,
+    "existingChars": 0,
+    "sourceCount": 1,
+    "offlineSourceAnchors": 0,
+    "sourceLocators": [
+      {
+        "title": "故宫博物院·嘉庆皇帝",
+        "locator": "颙琰即位、亲政、在位政治事件与道光继位。",
+        "url": "https://www.dpm.org.cn/court/lineage/226238.html"
+      }
+    ],
+    "portrait": "seal"
+  },
+  {
+    "id": "person-audit-zhu-de",
+    "name": "朱德",
+    "era": "近现代",
+    "status": "new-profile-key-facts-reviewed",
+    "newChars": 161,
+    "existingChars": 0,
+    "sourceCount": 2,
+    "offlineSourceAnchors": 0,
+    "sourceLocators": [
+      {
+        "title": "从云南陆军讲武堂到南昌起义的朱德",
+        "locator": "朱德早年军事教育、南昌起义、湘南及井冈山衔接。",
+        "url": "https://www.ynds.yn.gov.cn/html/dangshirenwu/2017/7/3/fa488460-bfac-4cd3-a656-62f49a6c7dd5.html"
+      },
+      {
+        "title": "中国共产党一百年大事记",
+        "locator": "1927—1936年相关条目",
+        "url": "https://www.ccdi.gov.cn/special/jdybzn/yaowen_jdybn/202106/t20210628_244895.html"
+      }
+    ],
+    "portrait": "seal"
+  },
+  {
+    "id": "person-audit-he-long",
+    "name": "贺龙",
+    "era": "近现代",
+    "status": "new-profile-key-facts-reviewed",
+    "newChars": 145,
+    "existingChars": 0,
+    "sourceCount": 2,
+    "offlineSourceAnchors": 0,
+    "sourceLocators": [
+      {
+        "title": "贺龙生平",
+        "locator": "生卒、北伐、南昌起义、后续军政经历。",
+        "url": "https://www.bjwmb.gov.cn/kz2025/yxsj/10100297.html"
+      },
+      {
+        "title": "见证初心的党员登记表",
+        "locator": "1938年贺龙党员登记表及对起义经历的回顾。",
+        "url": "https://www.mod.gov.cn/gfbw/gfjy_index/js_214151/4884522.html?big=fan"
+      }
+    ],
+    "portrait": "seal"
+  },
+  {
+    "id": "person-audit-zhang-wentian",
+    "name": "张闻天",
+    "era": "近现代",
+    "status": "new-profile-key-facts-reviewed",
+    "newChars": 170,
+    "existingChars": 0,
+    "sourceCount": 2,
+    "offlineSourceAnchors": 0,
+    "sourceLocators": [
+      {
+        "title": "张闻天",
+        "locator": "生卒、党内经历、遵义会议、外交工作。",
+        "url": "https://www.wxlx.gov.cn/doc/2016/08/22/1956992.shtml"
+      },
+      {
+        "title": "中国共产党一百年大事记（1921—1977）",
+        "locator": "1927—1936年相关条目",
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html"
       }
     ],
     "portrait": "seal"

@@ -1,0 +1,488 @@
+[
+  {
+    "eventId": "event-me-nine-ranks",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "曹丕即王位至践阼前后",
+      "people": "陈群、曹丕",
+      "background": "汉末选官体系",
+      "course": "创九品官人法",
+      "outcome": "成为魏代官员选用制度",
+      "evidence": "陈群传明确创制，实际制度变化须晋书再核"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "陈群与曹丕",
+        "claim": "陈群所建九品官人之法",
+        "disposition": "verified",
+        "reason": "陈群传明言曹丕即王位后所建。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷22",
+            "title": "《三国志·陈群传》",
+            "locator": "网页第148行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "门第影响如何加深",
+        "claim": "制度为地方品评到中央任官的渠道",
+        "disposition": "insufficient",
+        "reason": "本传一句只能核创制，具体中正品评程序需要晋书职官及相关专题。",
+        "sources": []
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "与察举及科举区别",
+        "claim": "后期士族控制程度逐渐变化",
+        "disposition": "insufficient",
+        "reason": "需要不同阶段晋代材料区分实际运行变化。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷22",
+        "disposition": "verified",
+        "reason": "陈群所建九品官人之法",
+        "locator": "网页第148行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷045",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“曹魏九品官人法”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-dianlun",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "建安后期至魏初，成篇日不可定",
+      "people": "曹丕及建安文人",
+      "background": "文学创作与文体观念",
+      "course": "《典论·论文》论文学",
+      "outcome": "文学史影响",
+      "evidence": "文选保留篇名；具体文本观点仍应定位"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "文体与作家评价",
+        "claim": "《典论·论文》作为后世文选收录篇目",
+        "disposition": "verified",
+        "reason": "昭明文选卷52列典论论文。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/昭明文選/卷52",
+            "title": "《昭明文选·典论论文》",
+            "locator": "网页第156行篇名"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "曹丕的双重身份",
+        "claim": "文章确切成篇时间",
+        "disposition": "insufficient",
+        "reason": "所查篇目没有成篇年份，不宜断言精确时点。",
+        "sources": []
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "文学的长期价值",
+        "claim": "作品关于作家才性及文体公共价值的具体观点",
+        "disposition": "insufficient",
+        "reason": "本次只定位篇名，尚未核全篇论述。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷02",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“曹丕《典论》与建安文学”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/昭明文選/卷52",
+        "disposition": "verified",
+        "reason": "《典论·论文》作为后世文选收录篇目",
+        "locator": "网页第156行篇名"
+      }
+    ]
+  },
+  {
+    "eventId": "event-yiling",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "黄武元年222",
+      "people": "刘备、孙权、陆逊",
+      "background": "荆州失守后吴蜀冲突",
+      "course": "双方交战",
+      "outcome": "吴胜、刘备退永安",
+      "evidence": "陆逊传核战争与任命，后续结局需先主传"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "为什么刘备要走长江东征",
+        "claim": "刘备率军东进，孙权任陆逊督众将拒战",
+        "disposition": "verified",
+        "reason": "陆逊传黄武元年记任命与战争。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+            "title": "《三国志·陆逊传》",
+            "locator": "黄武元年，网页第140行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "孙权要同时看西边和北边",
+        "claim": "陆逊重视夷陵在荆州政治地理中的重要性",
+        "disposition": "verified",
+        "reason": "陆逊传记其上疏论夷陵地位。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+            "title": "《三国志·陆逊传》",
+            "locator": "网页第141行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "黄权为何向北投降魏国",
+        "claim": "具体胜败、刘备永安和后续停止追击",
+        "disposition": "insufficient",
+        "reason": "本次只定位陆逊早期相关段落，结果尚需对照先主、陆逊后文。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“夷陵之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“夷陵之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷43",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“夷陵之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“夷陵之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷52",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“夷陵之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+        "disposition": "verified",
+        "reason": "刘备率军东进，孙权任陆逊督众将拒战；陆逊重视夷陵在荆州政治地理中的重要性",
+        "locator": "黄武元年，网页第140行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷069",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“夷陵之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷070",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“夷陵之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國演義/第084回",
+        "disposition": "literary",
+        "reason": "演义第84回为文学叙事。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-baidi-reunion",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "章武三年223",
+      "people": "刘备、诸葛亮、刘禅、李严、邓芝",
+      "background": "夷陵后储位与政权承续",
+      "course": "托孤、辅政、复交",
+      "outcome": "蜀汉延续、吴蜀恢复交往",
+      "evidence": "诸葛亮传记托孤；有关对白评价见裴注且非逐字独证"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "刘备为什么没有直接回成都",
+        "claim": "刘备在永安病重，召诸葛亮属以后事",
+        "disposition": "verified",
+        "reason": "诸葛亮传章武三年直载。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+            "title": "《三国志·诸葛亮传》",
+            "locator": "章武三年，网页第138行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "托孤时为什么还有李严",
+        "claim": "托孤叙事中关于君可自取的评判存在不同解释",
+        "disposition": "disputed",
+        "reason": "裴注引孙盛批评这一命辞，说明后世评价不同；不可据对话断言真实内心。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+            "title": "《三国志·诸葛亮传》",
+            "locator": "章武三年裴注，网页第138行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "邓芝怎样说服仍在犹豫的孙权",
+        "claim": "李严辅政与邓芝使吴逐项核实",
+        "disposition": "insufficient",
+        "reason": "本次仅定位诸葛亮托孤，李严及邓芝传具体段尚待核。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“白帝托孤与蜀吴复交”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷33",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“白帝托孤与蜀吴复交”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+        "disposition": "verified",
+        "reason": "刘备在永安病重，召诸葛亮属以后事；托孤叙事中关于君可自取的评判存在不同解释",
+        "locator": "章武三年，网页第138行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷40",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“白帝托孤与蜀吴复交”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷45",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“白帝托孤与蜀吴复交”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“白帝托孤与蜀吴复交”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷57",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“白帝托孤与蜀吴复交”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷070",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“白帝托孤与蜀吴复交”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷071",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“白帝托孤与蜀吴复交”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-me-shu-governance",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "223—234治理时期",
+      "people": "诸葛亮、刘禅等",
+      "background": "刘备去世后政府承继",
+      "course": "执政、恢复官僚组织",
+      "outcome": "蜀政权延续",
+      "evidence": "诸葛亮传记托孤及后代评价；政策细节须独立具体材料"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "白帝托孤之后",
+        "claim": "刘备属诸葛亮以后事、刘禅奉其辅政",
+        "disposition": "verified",
+        "reason": "诸葛亮传章武三年记托付并诏后主。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+            "title": "《三国志·诸葛亮传》",
+            "locator": "网页第138行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "用人与程序",
+        "claim": "后代著作评价诸葛亮掌政用法严而民服",
+        "disposition": "verified",
+        "reason": "裴注引袁子为历史评价，不应当作全蜀民意证据。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+            "title": "《三国志·诸葛亮传》",
+            "locator": "裴注引袁子，网页第204行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "与吴重新建立关系",
+        "claim": "各地财政治理和政策实际效果",
+        "disposition": "insufficient",
+        "reason": "传记评价不能推出具体经济数目和全部地区效果，须补充其他史料。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+        "disposition": "verified",
+        "reason": "刘备属诸葛亮以后事、刘禅奉其辅政；后代著作评价诸葛亮掌政用法严而民服",
+        "locator": "网页第138行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷33",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“诸葛亮执政与蜀汉治理”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-northern-expeditions",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "228、231等北伐阶段，234结束",
+      "people": "诸葛亮、马谡、李严、司马懿",
+      "background": "蜀汉北部政治与地理条件",
+      "course": "多次北上与撤回",
+      "outcome": "长期国家动员",
+      "evidence": "诸葛亮传明确分别年份，各方战果数字仍需对照"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "第一次北伐为什么从街亭败退",
+        "claim": "建兴六年诸葛亮出祁山，马谡街亭失利，蜀军回汉中",
+        "disposition": "verified",
+        "reason": "诸葛亮传记录相关事件及撤军。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+            "title": "《三国志·诸葛亮传》",
+            "locator": "建兴六年，网页第147行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "粮道又如何改变231年的战况",
+        "claim": "建兴九年诸葛亮再次出祁山",
+        "disposition": "verified",
+        "reason": "本传与裴注记该次活动及不同叙述。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+            "title": "《三国志·诸葛亮传》",
+            "locator": "建兴九年，网页第151行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "五丈原能不能长久留下来",
+        "claim": "小说中的木像细节不能视作史实",
+        "disposition": "literary",
+        "reason": "《三国演义》104回为小说，其他叙事应分别查原史料，不当拼合。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷17",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“诸葛亮北伐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷33",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“诸葛亮北伐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+        "disposition": "verified",
+        "reason": "建兴六年诸葛亮出祁山，马谡街亭失利，蜀军回汉中；建兴九年诸葛亮再次出祁山",
+        "locator": "建兴六年，网页第147行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“诸葛亮北伐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷39",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“诸葛亮北伐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷40",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“诸葛亮北伐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷44",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“诸葛亮北伐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷45",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“诸葛亮北伐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷071",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“诸葛亮北伐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷072",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“诸葛亮北伐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國演義/第104回",
+        "disposition": "literary",
+        "reason": "演义第104回非历史事件实证。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷43",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“诸葛亮北伐”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  }
+]

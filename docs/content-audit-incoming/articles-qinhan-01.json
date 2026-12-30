@@ -1,0 +1,1518 @@
+[
+  {
+    "eventId": "event-qin-unification",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "秦王政十七年至二十六年与前230—221年相应，赵都失陷与代被灭有间隔。",
+      "people": "内史腾、王翦、王贲、李斯、蒙恬分别为军事或治国人物。",
+      "background": "商鞅重农战与县制属此前累积，尚不可直接量化作用。",
+      "course": "本纪分别记灭韩赵魏楚燕代齐及统一号令。",
+      "outcome": "统一后郡县及度量文字标准确有传世记录，政策与实施不同。",
+      "evidence": "本纪、列传交叉；六国年表本地仅序，不用序替代逐年表格。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "秦国为何能连续用兵",
+        "claim": "孝公接受商鞅内务耕稼、外劝战功的变法，后来秦兼并六国并非始皇个人一时之功",
+        "disposition": "verified",
+        "reason": "秦本纪记录卫鞅变法内容，支持国家动员背景，不能量化单项因素贡献。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷005",
+            "title": "《史记·秦本纪》",
+            "locator": "卷5，内置原文第89段",
+            "quote": "三年，衛鞅說孝公變法修刑，內務耕稼，外勸戰死之賞罰，孝公善之。甘龍、杜摯等弗然，相與爭之。卒用鞅法，百姓苦之；",
+            "chapterId": "shiji-005",
+            "anchor": "三年，衛鞅說孝公變法修刑，內務耕稼，外勸"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "先灭韩、赵、魏的战略过程",
+        "claim": "秦王政十七年至二十六年间攻韩赵魏楚燕代齐；邯郸失陷后代王嘉仍存至二十五年",
+        "disposition": "verified",
+        "reason": "本纪逐年记载，日期为传统王年换算。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第15段",
+            "quote": "十五年，大興兵，一軍至鄴，一軍至太原，取狼孟。地動。十六年九月，發卒受地韓南陽假守騰。初令男子書年。魏獻地於秦",
+            "chapterId": "shiji-006",
+            "anchor": "十五年，大興兵，一軍至鄴，一軍至太原，取"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第16段",
+            "quote": "十八年，大興兵攻趙，王翦將上地，下井陘，端和將河內，羌瘣伐趙，端和圍邯鄲城。十九年，王翦、羌瘣盡定取趙地東陽，",
+            "chapterId": "shiji-006",
+            "anchor": "十八年，大興兵攻趙，王翦將上地，下井陘，"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第18段",
+            "quote": "二十二年，王賁攻魏，引河溝灌大梁，大梁城壞，其王請降，盡取其地。",
+            "chapterId": "shiji-006",
+            "anchor": "二十二年，王賁攻魏，引河溝灌大梁，大梁城"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第19段",
+            "quote": "二十三年，秦王復召王翦，彊起之，使將擊荊。取陳以南至平輿，虜荊王。秦王游至郢陳。荊將項燕立昌平君為荊王，反秦於",
+            "chapterId": "shiji-006",
+            "anchor": "二十三年，秦王復召王翦，彊起之，使將擊荊"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第20段",
+            "quote": "二十五年，大興兵，使王賁將，攻燕遼東，得燕王喜。還攻代，虜代王嘉。王翦遂定荊江南地；降越君，置會稽郡。五月，天",
+            "chapterId": "shiji-006",
+            "anchor": "二十五年，大興兵，使王賁將，攻燕遼東，得"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第21段",
+            "quote": "二十六年，齊王建與其相后勝發兵守其西界，不通秦。秦使將軍王賁從燕南攻齊，得齊王建。",
+            "chapterId": "shiji-006",
+            "anchor": "二十六年，齊王建與其相后勝發兵守其西界，"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷073",
+            "title": "《史记·白起王翦列传》",
+            "locator": "卷73，内置原文第14段",
+            "quote": "王翦果代李信擊荊。荊聞王翦益軍而來，乃悉國中兵以拒秦。王翦至，堅壁而守之，不肯戰。荊兵數出挑戰，終不出。王翦日",
+            "chapterId": "shiji-073",
+            "anchor": "王翦果代李信擊荊。荊聞王翦益軍而來，乃悉"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "怎样治理新帝国",
+        "claim": "统一后秦王采用皇帝号、接受李斯郡县意见并颁统一法度衡石丈尺及书同文字",
+        "disposition": "verified",
+        "reason": "本纪帝号、廷议及诏令三段互证。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第22段",
+            "quote": "秦王初并天下，令丞相、御史曰：「異日韓王納地效璽，請為藩臣，已而倍約，與趙、魏合從畔秦，故興兵誅之，虜其王。寡",
+            "chapterId": "shiji-006",
+            "anchor": "秦王初并天下，令丞相、御史曰：「異日韓王"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第24段",
+            "quote": "丞相綰等言：「諸侯初破，燕、齊、荊地遠，不為置王，毋以填之。請立諸子，唯上幸許。」始皇下其議於群臣，群臣皆以為",
+            "chapterId": "shiji-006",
+            "anchor": "丞相綰等言：「諸侯初破，燕、齊、荊地遠，"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第25段",
+            "quote": "分天下以為三十六郡，郡置守、尉、監。更名民曰「黔首」。大酺。收天下兵，聚之咸陽，銷以為鐘鐻，金人十二，重各千石",
+            "chapterId": "shiji-006",
+            "anchor": "分天下以為三十六郡，郡置守、尉、監。更名"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷087",
+            "title": "《史记·李斯列传》",
+            "locator": "卷87，内置原文第10段",
+            "quote": "秦王乃除逐客之令，復李斯官，卒用其計謀。官至廷尉。二十餘年，竟并天下，尊主為皇帝，以斯為丞相。夷郡縣城，銷其兵",
+            "chapterId": "shiji-087",
+            "anchor": "秦王乃除逐客之令，復李斯官，卒用其計謀。"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "统一的成就与代价",
+        "claim": "蒙恬统一后北逐戎狄、收河南；秦南方另置郡",
+        "disposition": "verified",
+        "reason": "蒙恬列传及本纪记南越置郡，不能由此断定地方治理整齐一致。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷088",
+            "title": "《史记·蒙恬列传》",
+            "locator": "卷88，内置原文第3段",
+            "quote": "始皇二十六年，蒙恬因家世得為秦將，攻齊，大破之，拜為內史。秦已并天下，乃使蒙恬將三十萬眾北逐戎狄，收河南。筑長",
+            "chapterId": "shiji-088",
+            "anchor": "始皇二十六年，蒙恬因家世得為秦將，攻齊，"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第46段",
+            "quote": "三十三年，發諸嘗逋亡人、贅婿、賈人略取陸梁地，為桂林、象郡、南海，以適遣戍。西北斥逐匈奴。自榆中并河以東，屬之",
+            "chapterId": "shiji-006",
+            "anchor": "三十三年，發諸嘗逋亡人、贅婿、賈人略取陸"
+          }
+        ]
+      },
+      {
+        "id": "qh-5",
+        "sectionTitle": "战争终点与秦亡为何相隔短暂",
+        "claim": "秦统一后迅速亡于继承争议及众多社会因素",
+        "disposition": "insufficient",
+        "reason": "本纪及贾谊《过秦论》可支持部分叙事和后世分析，尚不能以单个文本证明综合因果权重。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷005",
+        "disposition": "verified",
+        "reason": "孝公接受商鞅内务耕稼、外劝战功的变法，后来秦兼并六国并非始皇个人一时之功",
+        "locator": "卷5，内置原文第89段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷006",
+        "disposition": "verified",
+        "reason": "秦王政十七年至二十六年间攻韩赵魏楚燕代齐；邯郸失陷后代王嘉仍存至二十五年；统一后秦王采用皇帝号、接受李斯郡县意见并颁统一法度衡石丈尺及书同文字；蒙恬统一后北逐戎狄、收河南；秦南方另置郡",
+        "locator": "卷6，内置原文第15段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷015",
+        "disposition": "insufficient",
+        "reason": "六国年表本地可读序文，但详细逐年表格并未在该来源段定位；本轮使用秦始皇本纪逐年条。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷073",
+        "disposition": "verified",
+        "reason": "秦王政十七年至二十六年间攻韩赵魏楚燕代齐；邯郸失陷后代王嘉仍存至二十五年",
+        "locator": "卷73，内置原文第14段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷087",
+        "disposition": "verified",
+        "reason": "统一后秦王采用皇帝号、接受李斯郡县意见并颁统一法度衡石丈尺及书同文字",
+        "locator": "卷87，内置原文第10段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷088",
+        "disposition": "verified",
+        "reason": "蒙恬统一后北逐戎狄、收河南；秦南方另置郡",
+        "locator": "卷88，内置原文第3段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-qin-counties",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "前221年为秦统一后二十六年，廷议在其后叙述。",
+      "people": "王绾提封王，李斯主郡县；秦王作出选择。",
+      "background": "郡县前秦统一已存在，本纪记秦先置三川、东郡。",
+      "course": "名号、地方官制及守尉监各记一段。",
+      "outcome": "《史记》三十六郡为统一之初记述，不代表末年数目。",
+      "evidence": "传世本纪记录政策，地方实施需出土行政资料。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "统一后的制度选择",
+        "claim": "郡县设置统一前已经存在",
+        "disposition": "verified",
+        "reason": "《史记》卷六始皇五年置东郡，可证郡的制度非统一才开始。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第7段",
+            "quote": "五年，將軍驁攻魏，定酸棗、燕、虛、長平、雍丘、山陽城，皆拔之，取二十城。初置東郡。冬雷。",
+            "chapterId": "shiji-006",
+            "anchor": "五年，將軍驁攻魏，定酸棗、燕、虛、長平、"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "廷议中对地方秩序的不同设想",
+        "claim": "王绾等请立诸子，李斯主张郡县而始皇采纳",
+        "disposition": "verified",
+        "reason": "本纪廷议有清楚叙述，不视作录音。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第24段",
+            "quote": "丞相綰等言：「諸侯初破，燕、齊、荊地遠，不為置王，毋以填之。請立諸子，唯上幸許。」始皇下其議於群臣，群臣皆以為",
+            "chapterId": "shiji-006",
+            "anchor": "丞相綰等言：「諸侯初破，燕、齊、荊地遠，"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "郡县制度如何理解",
+        "claim": "《史记》载分三十六郡、郡置守尉监",
+        "disposition": "verified",
+        "reason": "本纪直接列举，但不能把数字推广至整个秦代。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第25段",
+            "quote": "分天下以為三十六郡，郡置守、尉、監。更名民曰「黔首」。大酺。收天下兵，聚之咸陽，銷以為鐘鐻，金人十二，重各千石",
+            "chapterId": "shiji-006",
+            "anchor": "分天下以為三十六郡，郡置守、尉、監。更名"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "皇帝名号的建立",
+        "claim": "秦王去泰著皇并采上古帝位号，称皇帝",
+        "disposition": "verified",
+        "reason": "本纪帝号廷议直接记载。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第22段",
+            "quote": "秦王初并天下，令丞相、御史曰：「異日韓王納地效璽，請為藩臣，已而倍約，與趙、魏合從畔秦，故興兵誅之，虜其王。寡",
+            "chapterId": "shiji-006",
+            "anchor": "秦王初并天下，令丞相、御史曰：「異日韓王"
+          }
+        ]
+      },
+      {
+        "id": "qh-5",
+        "sectionTitle": "后代延续与变化",
+        "claim": "汉代郡国并行并非秦原制无变化",
+        "disposition": "verified",
+        "reason": "高祖本纪记立诸侯王和都洛阳后关中安排，可与秦制比较。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第55段",
+            "quote": "皇帝曰義帝無後。齊王韓信習楚風俗，徙為楚王，都下邳。立建成侯彭越為梁王，都定陶。故韓王信為韓王，都陽翟。徙衡山",
+            "chapterId": "chapter-gaozu",
+            "anchor": "皇帝曰義帝無後。齊王韓信習楚風俗，徙為楚"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第59段",
+            "quote": "高祖欲長都雒陽，齊人劉敬說，及留侯勸上入都關中，高祖是日駕，入都關中。六月，大赦天下。",
+            "chapterId": "chapter-gaozu",
+            "anchor": "高祖欲長都雒陽，齊人劉敬說，及留侯勸上入"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷006",
+        "disposition": "verified",
+        "reason": "郡县设置统一前已经存在；王绾等请立诸子，李斯主张郡县而始皇采纳；《史记》载分三十六郡、郡置守尉监；秦王去泰著皇并采上古帝位号，称皇帝",
+        "locator": "卷6，内置原文第7段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-qin-standards",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "始皇二十六年对应前221年，铜权与陶量均刻诏。",
+      "people": "秦始皇颁布规范，官府有校正职责。",
+      "background": "统一不同地域计量及书写标准是政策目标。",
+      "course": "器物铭文、秦律中工律内史杂记述校正。",
+      "outcome": "单件器物不能推算全国无差异。",
+      "evidence": "国博实物说明＋本纪原文直接证据。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "统一诏书的实物依据",
+        "claim": "国博藏八斤铜权、陶量表面有秦始皇二十六年统一度量衡四十字诏书",
+        "disposition": "verified",
+        "reason": "国博两件藏品说明明确铭文及器物类型。",
+        "sources": [
+          {
+            "url": "https://www.chnmuseum.cn/zp/zpml/csp/202008/t20200826_247418.shtml",
+            "title": "中国国家博物馆：八斤铜权",
+            "locator": "藏品说明第40行"
+          },
+          {
+            "url": "https://www.chnmuseum.cn/zp/zpml/csp/202010/t20201028_247941.shtml",
+            "title": "中国国家博物馆：陶量",
+            "locator": "藏品说明第38行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "标准如何进入日常",
+        "claim": "秦简《工律》涉及官府定期校正度量器具，《内史杂》规定仓谷官府计量器具配置",
+        "disposition": "verified",
+        "reason": "国博陶量说明引用两篇秦律；此为制度规范不等同每处执行无差异。",
+        "sources": [
+          {
+            "url": "https://www.chnmuseum.cn/zp/zpml/csp/202010/t20201028_247941.shtml",
+            "title": "中国国家博物馆：陶量",
+            "locator": "藏品说明第39行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "书写制度与文字演变",
+        "claim": "《秦始皇本纪》记一法度衡石丈尺、车同轨、书同文字",
+        "disposition": "verified",
+        "reason": "本纪诏令直接可查。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第25段",
+            "quote": "分天下以為三十六郡，郡置守、尉、監。更名民曰「黔首」。大酺。收天下兵，聚之咸陽，銷以為鐘鐻，金人十二，重各千石",
+            "chapterId": "shiji-006",
+            "anchor": "分天下以為三十六郡，郡置守、尉、監。更名"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷006",
+        "disposition": "verified",
+        "reason": "《秦始皇本纪》记一法度衡石丈尺、车同轨、书同文字",
+        "locator": "卷6，内置原文第25段"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/zp/zpml/csp/202008/t20200826_247418.shtml",
+        "disposition": "verified",
+        "reason": "国博藏八斤铜权、陶量表面有秦始皇二十六年统一度量衡四十字诏书",
+        "locator": "藏品说明第40行"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/zp/zpml/csp/202010/t20201028_247941.shtml",
+        "disposition": "verified",
+        "reason": "国博藏八斤铜权、陶量表面有秦始皇二十六年统一度量衡四十字诏书；秦简《工律》涉及官府定期校正度量器具，《内史杂》规定仓谷官府计量器具配置",
+        "locator": "藏品说明第38行"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-qin-law",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "出土年份为1975年，简牍内容跨战国末至秦。",
+      "people": "墓主身份与抄写用途属于考古推断，不能直接认定每日职务日志。",
+      "background": "秦基层行政除刑罚还涉及土地、仓储和任官。",
+      "course": "睡虎地11号墓文献类型及秦律篇名有实物支撑。",
+      "outcome": "法律条文说明目标，不能等同所有地区执行。",
+      "evidence": "湖北省博物馆实物来源、复旦出土文献研究可参照。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "出土的文献线索",
+        "claim": "1975年湖北云梦睡虎地秦墓出土法律等秦简",
+        "disposition": "verified",
+        "reason": "湖北省博物馆藏品资料与复旦出土文献研究一致。",
+        "sources": [
+          {
+            "url": "https://www.hbww.org.cn/zhujian/p/5370.html",
+            "title": "湖北省博物馆：秦律十八种",
+            "locator": "1975年云梦睡虎地11号墓出土及篇名"
+          },
+          {
+            "url": "https://www.hbww.org.cn/zgzb/p/6912.html",
+            "title": "湖北省博物馆：云梦睡虎地秦简",
+            "locator": "藏品说明：出土情况"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "法律涉及多类问题",
+        "claim": "《秦律十八种》有田律、仓律、金布律、司空律、置吏律等",
+        "disposition": "verified",
+        "reason": "湖北省博物馆秦律十八种原藏品介绍；国博陶量说明亦援引秦律工律。",
+        "sources": [
+          {
+            "url": "https://www.hbww.org.cn/zhujian/p/5370.html",
+            "title": "湖北省博物馆：秦律十八种",
+            "locator": "篇目说明"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "证据的时间范围",
+        "claim": "秦简写成时间与具体法律制定时间不可混为前221年",
+        "disposition": "verified",
+        "reason": "复旦出土文献研究孔德超文章将之界定为战国晚期至始皇时期并提醒二世法适用性有别。",
+        "sources": [
+          {
+            "url": "https://www.fdgwz.org.cn/Web/Show/2435",
+            "title": "孔德超：睡虎地秦简对传世文献的参证举例",
+            "locator": "摘要及第一节第53、57、65—67行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://www.hbww.org.cn/zhujian/p/5370.html",
+        "disposition": "verified",
+        "reason": "1975年湖北云梦睡虎地秦墓出土法律等秦简；《秦律十八种》有田律、仓律、金布律、司空律、置吏律等",
+        "locator": "1975年云梦睡虎地11号墓出土及篇名"
+      },
+      {
+        "url": "https://www.hbww.org.cn/zgzb/p/6912.html",
+        "disposition": "verified",
+        "reason": "1975年湖北云梦睡虎地秦墓出土法律等秦简",
+        "locator": "藏品说明：出土情况"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-qin-books",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "始皇三十四年为前213，次年为前212。",
+      "people": "周青臣、淳于越、李斯、扶苏及侯生卢生见本纪。",
+      "background": "廷议涉及师古或当今制度合法性。",
+      "course": "明确区分禁书政策及次年案件。",
+      "outcome": "具体有多少人、方士还是诸生的认定不作额外扩大。",
+      "evidence": "本纪对政策内容直接，但传世文本不等于所有历史细节实证。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "始皇三十四年廷议",
+        "claim": "始皇三十四年淳于越议分封，李斯请禁部分私学典籍",
+        "disposition": "verified",
+        "reason": "本纪宴饮廷议细述主张与反对。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第48段",
+            "quote": "始皇置酒咸陽宮，博士七十人前為壽。仆射周青臣進頌曰：「他時秦地不過千里，賴陛下神靈明聖，平定海內，放逐蠻夷，日",
+            "chapterId": "shiji-006",
+            "anchor": "始皇置酒咸陽宮，博士七十人前為壽。仆射周"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "政策范围与例外",
+        "claim": "李斯意见中医药卜筮种树之书不在销毁范围，博士官及秦记亦有例外",
+        "disposition": "verified",
+        "reason": "本纪具体政策及例外可定位,不可概括为全部焚书。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第48段",
+            "quote": "始皇置酒咸陽宮，博士七十人前為壽。仆射周青臣進頌曰：「他時秦地不過千里，賴陛下神靈明聖，平定海內，放逐蠻夷，日",
+            "chapterId": "shiji-006",
+            "anchor": "始皇置酒咸陽宮，博士七十人前為壽。仆射周"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "次年案件与史料争议",
+        "claim": "次年本纪另载侯卢逃亡、御史案问诸生及扶苏进谏；涉案身份和人数不能脱离传世叙事独证",
+        "disposition": "disputed",
+        "reason": "前后属于两件事，本纪次年记载可证文本内容，但事件细节仍非同期独立证实。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第51段",
+            "quote": "侯生盧生相與謀曰：「始皇為人，天性剛戾自用，起諸侯，并天下，意得欲從，以為自古莫及己。專任獄吏，獄吏得親幸。博",
+            "chapterId": "shiji-006",
+            "anchor": "侯生盧生相與謀曰：「始皇為人，天性剛戾自"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷006",
+        "disposition": "verified",
+        "reason": "始皇三十四年淳于越议分封，李斯请禁部分私学典籍；李斯意见中医药卜筮种树之书不在销毁范围，博士官及秦记亦有例外；次年本纪另载侯卢逃亡、御史案问诸生及扶苏进谏；涉案身份和人数不能脱离传世叙事独证",
+        "locator": "卷6，内置原文第48段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-qin-death",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "始皇三十七年七月崩于沙丘，二世元年七月陈胜起。",
+      "people": "扶苏、胡亥、赵高、李斯、蒙恬蒙毅各有不同身份。",
+      "background": "出巡死亡和秘密不发丧见本纪；政权信息差属解释。",
+      "course": "本纪与李斯蒙恬列传记更诏与胡亥继位，有细节差异。",
+      "outcome": "二世时期政务危机与反秦战争扩展，不能仅据继承阴谋断言亡国唯一原因。",
+      "evidence": "《史记》同书多篇并非三份互相独立同时代记录。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "巡行中的突然变故",
+        "claim": "始皇三十七年行巡，七月卒沙丘；李斯等秘密不发丧",
+        "disposition": "verified",
+        "reason": "《秦始皇本纪》和《李斯列传》均记这一传世叙述。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第56段",
+            "quote": "至平原津而病。始皇惡言死，群臣莫敢言死事。上病益甚，乃為璽書賜公子扶蘇曰：「與喪會咸陽而葬。」書已封，在中車府",
+            "chapterId": "shiji-006",
+            "anchor": "至平原津而病。始皇惡言死，群臣莫敢言死事"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷087",
+            "title": "《史记·李斯列传》",
+            "locator": "卷87，内置原文第14段",
+            "quote": "其年七月，始皇帝至沙丘，病甚，令趙高為書賜公子扶蘇曰：「以兵屬蒙恬，與喪會咸陽而葬。」書已封，未授使者，始皇崩",
+            "chapterId": "shiji-087",
+            "anchor": "其年七月，始皇帝至沙丘，病甚，令趙高為書"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "扶苏与胡亥",
+        "claim": "《史记》载赵高等更改诏书，胡亥继位，扶苏蒙恬被赐死",
+        "disposition": "disputed",
+        "reason": "本纪和李斯、蒙恬列传为后出的同书叙述；具体遗诏密谋非同期文书，不强作确证。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第56段",
+            "quote": "至平原津而病。始皇惡言死，群臣莫敢言死事。上病益甚，乃為璽書賜公子扶蘇曰：「與喪會咸陽而葬。」書已封，在中車府",
+            "chapterId": "shiji-006",
+            "anchor": "至平原津而病。始皇惡言死，群臣莫敢言死事"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷087",
+            "title": "《史记·李斯列传》",
+            "locator": "卷87，内置原文第17段",
+            "quote": "於是乃相與謀，詐為受始皇詔丞相，立子胡亥為太子。更為書賜長子扶蘇曰：「朕巡天下，禱祠名山諸神以延壽命。今扶蘇與",
+            "chapterId": "shiji-087",
+            "anchor": "於是乃相與謀，詐為受始皇詔丞相，立子胡亥"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷088",
+            "title": "《史记·蒙恬列传》",
+            "locator": "卷88，内置原文第7段",
+            "quote": "始皇至沙丘崩，祕之，群臣莫知。是時丞相李斯、公子胡亥、中車府令趙高常從。高雅得幸於胡亥，欲立之，又怨蒙毅法治之",
+            "chapterId": "shiji-088",
+            "anchor": "始皇至沙丘崩，祕之，群臣莫知。是時丞相李"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "蒙氏兄弟与军政力量",
+        "claim": "蒙恬负责北方军务，蒙毅任上卿近侍；二世后先后遭处置",
+        "disposition": "verified",
+        "reason": "列传直接记恬任外事、毅为内谋及其后逮捕、处置。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷088",
+            "title": "《史记·蒙恬列传》",
+            "locator": "卷88，内置原文第3段",
+            "quote": "始皇二十六年，蒙恬因家世得為秦將，攻齊，大破之，拜為內史。秦已并天下，乃使蒙恬將三十萬眾北逐戎狄，收河南。筑長",
+            "chapterId": "shiji-088",
+            "anchor": "始皇二十六年，蒙恬因家世得為秦將，攻齊，"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷088",
+            "title": "《史记·蒙恬列传》",
+            "locator": "卷88，内置原文第8段",
+            "quote": "毅還至，趙高因為胡亥忠計，欲以滅蒙氏，乃言曰：「臣聞先帝欲舉賢立太子久矣，而毅諫曰『不可』。若知賢而俞弗立，則",
+            "chapterId": "shiji-088",
+            "anchor": "毅還至，趙高因為胡亥忠計，欲以滅蒙氏，乃"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷088",
+            "title": "《史记·蒙恬列传》",
+            "locator": "卷88，内置原文第10段",
+            "quote": "胡亥不聽。而遣御史曲宮乘傳之代，令蒙毅曰：「先主欲立太子而卿難之。今丞相以卿為不忠，罪及其宗。朕不忍，乃賜卿死",
+            "chapterId": "shiji-088",
+            "anchor": "胡亥不聽。而遣御史曲宮乘傳之代，令蒙毅曰"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷088",
+            "title": "《史记·蒙恬列传》",
+            "locator": "卷88，内置原文第11段",
+            "quote": "二世又遣使者之陽周，令蒙恬曰：「君之過多矣，而卿弟毅有大罪，法及內史。」恬曰：「自吾先人，及至子孫，積功信於秦",
+            "chapterId": "shiji-088",
+            "anchor": "二世又遣使者之陽周，令蒙恬曰：「君之過多"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "二世朝政怎样恶化",
+        "claim": "二世任赵高、法令及征役继续严密，李斯遭处置",
+        "disposition": "verified",
+        "reason": "《李斯列传》记法令刻深、赵高治李斯；属史书记述，不作刑法量化。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷087",
+            "title": "《史记·李斯列传》",
+            "locator": "卷87，内置原文第22段",
+            "quote": "法令誅罰日益刻深，羣臣人人自危，欲畔者眾。又作阿房之宮，治直、馳道，賦斂愈重，戍徭無已。於是楚戍卒陳勝、吳廣等",
+            "chapterId": "shiji-087",
+            "anchor": "法令誅罰日益刻深，羣臣人人自危，欲畔者眾"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷087",
+            "title": "《史记·李斯列传》",
+            "locator": "卷87，内置原文第34段",
+            "quote": "二世二年七月，具斯五刑，論腰斬咸陽市。斯出獄，與其中子俱執，顧謂其中子曰：「吾欲與若復牽黃犬俱出上蔡東門逐狡兔",
+            "chapterId": "shiji-087",
+            "anchor": "二世二年七月，具斯五刑，論腰斬咸陽市。斯"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷087",
+            "title": "《史记·李斯列传》",
+            "locator": "卷87，内置原文第36段",
+            "quote": "李斯已死，二世拜趙高為中丞相，事無大小輒決於高。高自知權重，乃獻鹿，謂之馬。二世問左右：「此乃鹿也？」左右皆曰",
+            "chapterId": "shiji-087",
+            "anchor": "李斯已死，二世拜趙高為中丞相，事無大小輒"
+          }
+        ]
+      },
+      {
+        "id": "qh-5",
+        "sectionTitle": "从朝廷危机到地方起事",
+        "claim": "二世时陈胜吴广起事，随后秦廷再有君主更替",
+        "disposition": "verified",
+        "reason": "陈涉世家大泽乡记载及秦始皇本纪二世三年。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷048",
+            "title": "《史记·陈涉世家》",
+            "locator": "卷48，内置原文第2段",
+            "quote": "二世元年七月，發閭左適戍漁陽，九百人屯大澤鄉。陳勝、吳廣皆次當行，為屯長。會天大雨，道不通，度已失期。失期，法",
+            "chapterId": "shiji-048",
+            "anchor": "二世元年七月，發閭左適戍漁陽，九百人屯大"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第68段",
+            "quote": "高前數言「關東盜毋能為也」，及項羽虜秦將王離等鉅鹿下而前，章邯等軍數卻，上書請益助，燕、趙、齊、楚、韓、魏皆立",
+            "chapterId": "shiji-006",
+            "anchor": "高前數言「關東盜毋能為也」，及項羽虜秦將"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第69段",
+            "quote": "閻樂歸報趙高，趙高乃悉召諸大臣公子，告以誅二世之狀。曰：「秦故王國，始皇君天下，故稱帝。今六國復自立，秦地益小",
+            "chapterId": "shiji-006",
+            "anchor": "閻樂歸報趙高，趙高乃悉召諸大臣公子，告以"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷006",
+        "disposition": "verified",
+        "reason": "始皇三十七年行巡，七月卒沙丘；李斯等秘密不发丧；《史记》载赵高等更改诏书，胡亥继位，扶苏蒙恬被赐死；二世时陈胜吴广起事，随后秦廷再有君主更替",
+        "locator": "卷6，内置原文第56段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷087",
+        "disposition": "verified",
+        "reason": "始皇三十七年行巡，七月卒沙丘；李斯等秘密不发丧；《史记》载赵高等更改诏书，胡亥继位，扶苏蒙恬被赐死；二世任赵高、法令及征役继续严密，李斯遭处置",
+        "locator": "卷87，内置原文第14段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷088",
+        "disposition": "verified",
+        "reason": "《史记》载赵高等更改诏书，胡亥继位，扶苏蒙恬被赐死；蒙恬负责北方军务，蒙毅任上卿近侍；二世后先后遭处置",
+        "locator": "卷88，内置原文第3段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷048",
+        "disposition": "verified",
+        "reason": "二世时陈胜吴广起事，随后秦廷再有君主更替",
+        "locator": "卷48，内置原文第2段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-chen-she",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "二世元年七月是前209的传统纪年对应；古历非现代公历七月。",
+      "people": "陈胜吴广为屯长，章邯、周文、田臧、庄贾等分属各阶段。",
+      "background": "服役误期的法律性质有争议，不能把传世说辞当普遍秦律。",
+      "course": "大泽乡起事、攻陈称王、各路出征及内部冲突顺序可核。",
+      "outcome": "陈胜死后吕臣等仍反秦，张楚瓦解不等于反秦终止。",
+      "evidence": "核对本纪、世家、月表序及出土秦律比较研究。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "戍卒为何走向反抗",
+        "claim": "《陈涉世家》载二世元年七月戍卒屯大泽乡遇雨，《徭律》出土文本与误期皆斩叙述适用范围不同",
+        "disposition": "disputed",
+        "reason": "孔德超研究逐条对照并说明二世时适用问题待厘清。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷048",
+            "title": "《史记·陈涉世家》",
+            "locator": "卷48，内置原文第2段",
+            "quote": "二世元年七月，發閭左適戍漁陽，九百人屯大澤鄉。陳勝、吳廣皆次當行，為屯長。會天大雨，道不通，度已失期。失期，法",
+            "chapterId": "shiji-048",
+            "anchor": "二世元年七月，發閭左適戍漁陽，九百人屯大"
+          },
+          {
+            "url": "https://www.fdgwz.org.cn/Web/Show/2435",
+            "title": "孔德超：睡虎地秦简对传世文献的参证举例",
+            "locator": "第一节第60—67行：失期处罚与秦二世适用问题"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "大泽乡的行动",
+        "claim": "陈胜吴广借扶苏、项燕名义动员并率部攻蕲、陈",
+        "disposition": "verified",
+        "reason": "《陈涉世家》直接叙述其动员与攻城，帛书狐鸣细节仍属于传记。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷048",
+            "title": "《史记·陈涉世家》",
+            "locator": "卷48，内置原文第2段",
+            "quote": "二世元年七月，發閭左適戍漁陽，九百人屯大澤鄉。陳勝、吳廣皆次當行，為屯長。會天大雨，道不通，度已失期。失期，法",
+            "chapterId": "shiji-048",
+            "anchor": "二世元年七月，發閭左適戍漁陽，九百人屯大"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷048",
+            "title": "《史记·陈涉世家》",
+            "locator": "卷48，内置原文第3段",
+            "quote": "吳廣素愛人，士卒多為用者。將尉醉，廣故數言欲亡，忿恚尉，令辱之，以激怒其眾。尉果笞廣。尉劍挺，廣起，奪而殺尉。",
+            "chapterId": "shiji-048",
+            "anchor": "吳廣素愛人，士卒多為用者。將尉醉，廣故數"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "张楚政权如何建立",
+        "claim": "攻陈称张楚，武臣在赵地自立，周文西攻",
+        "disposition": "verified",
+        "reason": "陈涉世家称王、周文及武臣分段记载；本纪亦记录张楚。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷048",
+            "title": "《史记·陈涉世家》",
+            "locator": "卷48，内置原文第3段",
+            "quote": "吳廣素愛人，士卒多為用者。將尉醉，廣故數言欲亡，忿恚尉，令辱之，以激怒其眾。尉果笞廣。尉劍挺，廣起，奪而殺尉。",
+            "chapterId": "shiji-048",
+            "anchor": "吳廣素愛人，士卒多為用者。將尉醉，廣故數"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷048",
+            "title": "《史记·陈涉世家》",
+            "locator": "卷48，内置原文第6段",
+            "quote": "周文，陳之賢人也，嘗為項燕軍視日，事春申君，自言習兵，陳王與之將軍印，西擊秦。行收兵至關，車千乘，卒數十萬，至",
+            "chapterId": "shiji-048",
+            "anchor": "周文，陳之賢人也，嘗為項燕軍視日，事春申"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷048",
+            "title": "《史记·陈涉世家》",
+            "locator": "卷48，内置原文第7段",
+            "quote": "武臣到邯鄲，自立為趙王，陳餘為大將軍，張耳、召騷為左右丞相。陳王怒，捕系武臣等家室，欲誅之。柱國曰：「秦未亡而",
+            "chapterId": "shiji-048",
+            "anchor": "武臣到邯鄲，自立為趙王，陳餘為大將軍，張"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第64段",
+            "quote": "七月，戍卒陳勝等反故荊地，為「張楚」。勝自立為楚王，居陳，遣諸將徇地。山東郡縣少年苦秦吏，皆殺其守尉令丞反，以",
+            "chapterId": "shiji-006",
+            "anchor": "七月，戍卒陳勝等反故荊地，為「張楚」。勝"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "秦军反击如何改变战局",
+        "claim": "周文失败、田臧杀吴广、陈胜遭庄贾杀害",
+        "disposition": "verified",
+        "reason": "世家分别记周文、田臧、庄贾事件。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷048",
+            "title": "《史记·陈涉世家》",
+            "locator": "卷48，内置原文第6段",
+            "quote": "周文，陳之賢人也，嘗為項燕軍視日，事春申君，自言習兵，陳王與之將軍印，西擊秦。行收兵至關，車千乘，卒數十萬，至",
+            "chapterId": "shiji-048",
+            "anchor": "周文，陳之賢人也，嘗為項燕軍視日，事春申"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷048",
+            "title": "《史记·陈涉世家》",
+            "locator": "卷48，内置原文第10段",
+            "quote": "將軍田臧等相與謀曰：「周章軍已破矣，秦兵旦暮至，我圍滎陽城弗能下，秦軍至，必大敗。不如少遺兵，足以守熒一作「滎",
+            "chapterId": "shiji-048",
+            "anchor": "將軍田臧等相與謀曰：「周章軍已破矣，秦兵"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷048",
+            "title": "《史记·陈涉世家》",
+            "locator": "卷48，内置原文第14段",
+            "quote": "臘月，陳王之汝陰，還至下城父，其御莊賈殺以降秦。陳勝葬碭，謚曰隱王。",
+            "chapterId": "shiji-048",
+            "anchor": "臘月，陳王之汝陰，還至下城父，其御莊賈殺"
+          }
+        ]
+      },
+      {
+        "id": "qh-5",
+        "sectionTitle": "地方力量为何继续增长",
+        "claim": "陈胜死后吕臣等仍反秦",
+        "disposition": "verified",
+        "reason": "世家吕臣复攻陈；月表序把陈涉、项氏、汉家分别列为三阶段。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷048",
+            "title": "《史记·陈涉世家》",
+            "locator": "卷48，内置原文第15段",
+            "quote": "陳王故涓人將軍呂臣為倉頭軍，起新陽，攻陳下之，殺莊賈，復以陳為楚。",
+            "chapterId": "shiji-048",
+            "anchor": "陳王故涓人將軍呂臣為倉頭軍，起新陽，攻陳"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷048",
+            "title": "《史记·陈涉世家》",
+            "locator": "卷48，内置原文第18段",
+            "quote": "秦左右校復攻陳，下之。呂將軍走，收兵復聚。鄱盜當陽君黥布之兵相收，復擊秦左右校，破之青波，復以陳為楚。會項梁立",
+            "chapterId": "shiji-048",
+            "anchor": "秦左右校復攻陳，下之。呂將軍走，收兵復聚"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷016",
+            "title": "《史记·秦楚之际月表》",
+            "locator": "卷16，内置原文第1段",
+            "quote": "太史公讀秦楚之際，曰：初作難，發於陳涉；虐戾滅秦，自項氏；撥亂誅暴，平定海內，卒踐帝祚，成於漢家。五年之閒，號",
+            "chapterId": "shiji-016",
+            "anchor": "太史公讀秦楚之際，曰：初作難，發於陳涉；"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷006",
+        "disposition": "verified",
+        "reason": "攻陈称张楚，武臣在赵地自立，周文西攻",
+        "locator": "卷6，内置原文第64段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷016",
+        "disposition": "verified",
+        "reason": "陈胜死后吕臣等仍反秦",
+        "locator": "卷16，内置原文第1段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷048",
+        "disposition": "verified",
+        "reason": "《陈涉世家》载二世元年七月戍卒屯大泽乡遇雨，《徭律》出土文本与误期皆斩叙述适用范围不同；陈胜吴广借扶苏、项燕名义动员并率部攻蕲、陈；攻陈称张楚，武臣在赵地自立，周文西攻；周文失败、田臧杀吴广、陈胜遭庄贾杀害；陈胜死后吕臣等仍反秦",
+        "locator": "卷48，内置原文第2段"
+      },
+      {
+        "url": "https://www.fdgwz.org.cn/Web/Show/2435",
+        "disposition": "disputed",
+        "reason": "《陈涉世家》载二世元年七月戍卒屯大泽乡遇雨，《徭律》出土文本与误期皆斩叙述适用范围不同",
+        "locator": "第一节第60—67行：失期处罚与秦二世适用问题"
+      },
+      {
+        "url": "https://law.synu.edu.cn/_upload/article/files/30/09/5520b9cd4cbc895f2155753dd148/fb990e96-ca3b-4707-9eb8-a41a2aecb623.pdf#page=3",
+        "disposition": "insufficient",
+        "reason": "沈阳师范大学链接为PDF特定页，当前未能读取完整该页；不作为本轮《徭律》结论证据。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-xiangliang",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "二世二年为前208传统换算；东阿胜后定陶败。",
+      "people": "项梁、项羽、景驹、范增、熊心、宋义的身份区分。",
+      "background": "陈王死后楚王名义与实际军事组织争夺。",
+      "course": "项羽本纪记拥立、定陶败与怀王重新分军。",
+      "outcome": "巨鹿救赵、刘邦西入关是后续分线；不把政治争议混同。",
+      "evidence": "传世本纪、世家证实叙事，月表序未提供该具体事件记录。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "项氏怎样进入反秦战争",
+        "claim": "陈涉起后项梁项羽杀会稽守，渡江并集反秦力量",
+        "disposition": "verified",
+        "reason": "项羽本纪分别记会稽、渡江。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第4段",
+            "quote": "秦二世元年七月，陳涉等起大澤中。其九月，會稽守通謂梁曰：「江西皆反，此亦天亡秦之時也。吾聞先即制人，後則為人所",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "秦二世元年七月，陳涉等起大澤中。其九月，"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第5段",
+            "quote": "廣陵人召平於是為陳王徇廣陵，未能下。聞陳王敗走，秦兵又且至，乃渡江矯陳王命，拜梁為楚王上柱國。曰：「江東已定，",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "廣陵人召平於是為陳王徇廣陵，未能下。聞陳"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "张楚败亡后的楚地局势",
+        "claim": "秦嘉立景驹，项梁击败并其军",
+        "disposition": "verified",
+        "reason": "项羽本纪详细记景驹及秦嘉，世家亦载秦嘉立景驹。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第6段",
+            "quote": "當是時，秦嘉已立景駒為楚王，軍彭城東，欲距項梁。項梁謂軍吏曰：「陳王先首事，戰不利，未聞所在。今秦嘉倍陳王而立",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "當是時，秦嘉已立景駒為楚王，軍彭城東，欲"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷048",
+            "title": "《史记·陈涉世家》",
+            "locator": "卷48，内置原文第17段",
+            "quote": "秦嘉等聞陳王軍破出走，乃立景駒為楚王，引兵之方與，欲擊秦軍定陶下。使公孫慶使齊王，欲與并力俱進。齊王曰：「聞陳",
+            "chapterId": "shiji-048",
+            "anchor": "秦嘉等聞陳王軍破出走，乃立景駒為楚王，引"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "为什么奉熊心为楚怀王",
+        "claim": "范增建议恢复楚王室名义，项梁拥立怀王孙心",
+        "disposition": "verified",
+        "reason": "项羽本纪载范增建议和熊心身份；区别战国楚怀王。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第7段",
+            "quote": "居鄛人范增，年七十，素居家，好奇計，往說項梁曰：「陳勝敗固當。夫秦滅六國，楚最無罪。自懷王入秦不反，楚人憐之至",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "居鄛人范增，年七十，素居家，好奇計，往說"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "东阿胜利后为何败于定陶",
+        "claim": "东阿等地胜利后秦益章邯兵，定陶项梁战死",
+        "disposition": "verified",
+        "reason": "项羽本纪记宋义劝阻及秦军增援，不只解释为个人骄傲。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第8段",
+            "quote": "居數月，引兵攻亢父，與齊田榮、司馬龍且軍救東阿，大破秦軍於東阿。田榮即引兵歸，逐其王假。假亡走楚。假相田角亡走",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "居數月，引兵攻亢父，與齊田榮、司馬龍且軍"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第9段",
+            "quote": "項梁起東阿，西，（北）［比］至定陶，再破秦軍，項羽等又斬李由，益輕秦，有驕色。宋義乃諫項梁曰：「戰勝而將驕卒惰",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "項梁起東阿，西，（北）［比］至定陶，再破"
+          }
+        ]
+      },
+      {
+        "id": "qh-5",
+        "sectionTitle": "楚怀王怎样重新组织军队",
+        "claim": "楚怀王迁彭城合军，以宋义、项羽救赵，别遣刘邦西入关",
+        "disposition": "verified",
+        "reason": "项羽本纪和高祖本纪互证；先入关之约载于高祖本纪。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第11段",
+            "quote": "楚兵已破於定陶，懷王恐，從盱台之彭城，并項羽、呂臣軍自將之。以呂臣為司徒，以其父呂青為令尹。以沛公為碭郡長，封",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "楚兵已破於定陶，懷王恐，從盱台之彭城，并"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第12段",
+            "quote": "初，宋義所遇齊使者高陵君顯在楚軍，見楚王曰：「宋義論武信君之軍必敗，居數日，軍果敗。兵未戰而先見敗徵，此可謂知",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "初，宋義所遇齊使者高陵君顯在楚軍，見楚王"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第18段",
+            "quote": "趙數請救，懷王乃以宋義為上將軍，項羽為次將，范增為末將，北救趙。令沛公西略地入關。與諸將約，先入定關中者王之。",
+            "chapterId": "chapter-gaozu",
+            "anchor": "趙數請救，懷王乃以宋義為上將軍，項羽為次"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "disposition": "verified",
+        "reason": "陈涉起后项梁项羽杀会稽守，渡江并集反秦力量；秦嘉立景驹，项梁击败并其军；范增建议恢复楚王室名义，项梁拥立怀王孙心；东阿等地胜利后秦益章邯兵，定陶项梁战死；楚怀王迁彭城合军，以宋义、项羽救赵，别遣刘邦西入关",
+        "locator": "卷7，内置原文第4段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷016",
+        "disposition": "insufficient",
+        "reason": "内置秦楚之际月表序只提示秦楚汉大势，具体定陶、拥立的月表格需另核。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷048",
+        "disposition": "verified",
+        "reason": "秦嘉立景驹，项梁击败并其军",
+        "locator": "卷48，内置原文第17段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-julu",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "秦二世三年十二月传统纪月，公历换算约前207。",
+      "people": "章邯与王离承担不同军务、赵王歇张耳城内、陈余在外。",
+      "background": "王离围城、章邯供给；宋义与项羽行动时机分歧。",
+      "course": "项羽取得指挥权、解围、章邯议降分别发生。",
+      "outcome": "联军领导地位变化不代表全国政治名义。",
+      "evidence": "项羽本纪、张耳陈余列传、王翦传及黥布列传互校。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "为什么各路军队来到巨鹿",
+        "claim": "赵王歇张耳入巨鹿，王离围城、章邯驻南，陈余驻北",
+        "disposition": "verified",
+        "reason": "张耳陈余列传明确各部部署和赵军困境。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第10段",
+            "quote": "章邯已破項梁軍，則以為楚地兵不足憂，乃渡河擊趙，大破之。當此時，趙歇為王，陳餘為將，張耳為相，皆走入鉅鹿城。章",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "章邯已破項梁軍，則以為楚地兵不足憂，乃渡"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷089",
+            "title": "《史记·张耳陈馀列传》",
+            "locator": "卷89，内置原文第16段",
+            "quote": "章邯引兵至邯鄲，皆徙其民河内，夷其城郭。張耳與趙王歇走入鉅鹿城，王離圍之。陳餘北收常山兵，得數萬人，軍鉅鹿北。",
+            "chapterId": "shiji-089",
+            "anchor": "章邯引兵至邯鄲，皆徙其民河内，夷其城郭。"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷073",
+            "title": "《史记·白起王翦列传》",
+            "locator": "卷73，内置原文第17段",
+            "quote": "秦二世之時，王翦及其子賁皆已死，而又滅蒙氏。陳勝之反秦，秦使王翦之孫王離擊趙，圍趙王及張耳鉅鹿城。或曰：「王離",
+            "chapterId": "shiji-073",
+            "anchor": "秦二世之時，王翦及其子賁皆已死，而又滅蒙"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "项羽怎样取得指挥权",
+        "claim": "楚怀王以宋义为上将、项羽为次将；项羽杀宋义后取得指挥",
+        "disposition": "verified",
+        "reason": "项羽本纪详细叙述双方意见与随后行动，非对话逐字实录。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第12段",
+            "quote": "初，宋義所遇齊使者高陵君顯在楚軍，見楚王曰：「宋義論武信君之軍必敗，居數日，軍果敗。兵未戰而先見敗徵，此可謂知",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "初，宋義所遇齊使者高陵君顯在楚軍，見楚王"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷091",
+            "title": "《史记·黥布列传》",
+            "locator": "卷91，内置原文第4段",
+            "quote": "項梁涉淮而西，擊景駒、秦嘉等，布常冠軍。項梁至薛，聞陳王定死，迺立楚懷王。項梁號為武信君，英布為當陽君。項梁敗",
+            "chapterId": "shiji-091",
+            "anchor": "項梁涉淮而西，擊景駒、秦嘉等，布常冠軍。"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "渡河与切断秦军粮道",
+        "claim": "巨鹿解围由楚军主导，诸侯随后参战",
+        "disposition": "verified",
+        "reason": "项羽本纪及张耳陈余列传明确先楚后众；不附会后世典故。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第13段",
+            "quote": "項羽已殺卿子冠軍，威震楚國，名聞諸侯。乃遣當陽君、蒲將軍將卒二萬渡河，救鉅鹿。戰少利，陳餘復請兵。項羽乃悉引兵",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "項羽已殺卿子冠軍，威震楚國，名聞諸侯。乃"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷089",
+            "title": "《史记·张耳陈馀列传》",
+            "locator": "卷89，内置原文第17段",
+            "quote": "當是時，燕、齊、楚聞趙急，皆來救。張敖亦北收代兵，得萬餘人，來，皆壁餘旁，未敢撃秦。項羽兵數絶章邯甬道，王離軍",
+            "chapterId": "shiji-089",
+            "anchor": "當是時，燕、齊、楚聞趙急，皆來救。張敖亦"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷091",
+            "title": "《史记·黥布列传》",
+            "locator": "卷91，内置原文第4段",
+            "quote": "項梁涉淮而西，擊景駒、秦嘉等，布常冠軍。項梁至薛，聞陳王定死，迺立楚懷王。項梁號為武信君，英布為當陽君。項梁敗",
+            "chapterId": "shiji-091",
+            "anchor": "項梁涉淮而西，擊景駒、秦嘉等，布常冠軍。"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "战场胜负与秦军分裂",
+        "claim": "王离被俘与章邯议降发生在不同阶段",
+        "disposition": "verified",
+        "reason": "王翦列传及本纪将王离俘获和章邯议降分开。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷073",
+            "title": "《史记·白起王翦列传》",
+            "locator": "卷73，内置原文第17段",
+            "quote": "秦二世之時，王翦及其子賁皆已死，而又滅蒙氏。陳勝之反秦，秦使王翦之孫王離擊趙，圍趙王及張耳鉅鹿城。或曰：「王離",
+            "chapterId": "shiji-073",
+            "anchor": "秦二世之時，王翦及其子賁皆已死，而又滅蒙"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第14段",
+            "quote": "章邯軍棘原，項羽軍漳南，相持未戰。秦軍數卻，二世使人讓章邯。章邯恐，使長史欣請事。至咸陽，留司馬門三日，趙高不",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "章邯軍棘原，項羽軍漳南，相持未戰。秦軍數"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第15段",
+            "quote": "章邯使人見項羽，欲約。項羽召軍吏謀曰：「糧少，欲聽其約。」軍吏皆曰：「善。」項羽乃與期洹水南殷虛上。已盟，章邯",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "章邯使人見項羽，欲約。項羽召軍吏謀曰：「"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第67段",
+            "quote": "三年，章邯等將其卒圍鉅鹿，楚上將軍項羽將楚卒往救鉅鹿。冬，趙高為丞相，竟案李斯殺之。夏，章邯等戰數卻，二世使人",
+            "chapterId": "shiji-006",
+            "anchor": "三年，章邯等將其卒圍鉅鹿，楚上將軍項羽將"
+          }
+        ]
+      },
+      {
+        "id": "qh-5",
+        "sectionTitle": "巨鹿之后还有什么",
+        "claim": "巨鹿事件的古历月序及现代历法换算",
+        "disposition": "insufficient",
+        "reason": "本纪与月表序保留古纪年，未核对完整历法研究；保留约前207。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷006",
+        "disposition": "verified",
+        "reason": "王离被俘与章邯议降发生在不同阶段",
+        "locator": "卷6，内置原文第67段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "disposition": "verified",
+        "reason": "赵王歇张耳入巨鹿，王离围城、章邯驻南，陈余驻北；楚怀王以宋义为上将、项羽为次将；项羽杀宋义后取得指挥；巨鹿解围由楚军主导，诸侯随后参战；王离被俘与章邯议降发生在不同阶段",
+        "locator": "卷7，内置原文第10段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷016",
+        "disposition": "insufficient",
+        "reason": "内置月表序未给出巨鹿详细月表单元，古历换算仍待完整表格核对。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷073",
+        "disposition": "verified",
+        "reason": "赵王歇张耳入巨鹿，王离围城、章邯驻南，陈余驻北；王离被俘与章邯议降发生在不同阶段",
+        "locator": "卷73，内置原文第17段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷089",
+        "disposition": "verified",
+        "reason": "赵王歇张耳入巨鹿，王离围城、章邯驻南，陈余驻北；巨鹿解围由楚军主导，诸侯随后参战",
+        "locator": "卷89，内置原文第16段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷091",
+        "disposition": "verified",
+        "reason": "楚怀王以宋义为上将、项羽为次将；项羽杀宋义后取得指挥；巨鹿解围由楚军主导，诸侯随后参战",
+        "locator": "卷91，内置原文第4段"
+      },
+      {
+        "url": "https://wenhui.whb.cn/third/jinri/201906/17/270913.html",
+        "disposition": "insufficient",
+        "reason": "文汇报链接未取得可定位的历法论证，不凭标题认定换算唯一。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-entry",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "汉元年十月为秦汉以十月岁首的纪月，而非公历同名十月。",
+      "people": "楚怀王、刘邦、子婴、张良、萧何、樊哙参与不同阶段。",
+      "background": "巨鹿及秦宫廷变动削弱关中防御。",
+      "course": "郦食其招降陈留、张良武关峣关建议、子婴出降分别见传记。",
+      "outcome": "接受投降、封府库、退霸上与约法三章不等同建立汉帝国。",
+      "evidence": "核对本纪和留侯、萧相国、郦生传；月表序不足以确立公历日期。"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "刘邦为什么走另一条战线",
+        "claim": "怀王遣宋义项羽北救赵，令刘邦西入关，约先入关中者王之",
+        "disposition": "verified",
+        "reason": "高祖本纪作战分线直接叙述。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第18段",
+            "quote": "趙數請救，懷王乃以宋義為上將軍，項羽為次將，范增為末將，北救趙。令沛公西略地入關。與諸將約，先入定關中者王之。",
+            "chapterId": "chapter-gaozu",
+            "anchor": "趙數請救，懷王乃以宋義為上將軍，項羽為次"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第11段",
+            "quote": "楚兵已破於定陶，懷王恐，從盱台之彭城，并項羽、呂臣軍自將之。以呂臣為司徒，以其父呂青為令尹。以沛公為碭郡長，封",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "楚兵已破於定陶，懷王恐，從盱台之彭城，并"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "西进途中怎样争取地方力量",
+        "claim": "郦食其建议招降陈留并协助刘邦下之",
+        "disposition": "verified",
+        "reason": "郦生列传记其与当地守令关系及陈留粮道考虑。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷097",
+            "title": "《史记·郦生陆贾列传》",
+            "locator": "卷97，内置原文第4段",
+            "quote": "沛公至高陽傳舍，使人召酈生。酈生至，入謁，沛公方倨床使兩女子洗足，而見酈生。酈生入，則長揖不拜，曰：「足下欲助",
+            "chapterId": "shiji-097",
+            "anchor": "沛公至高陽傳舍，使人召酈生。酈生至，入謁"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "武关与峣关的关键作用",
+        "claim": "刘邦由武关入秦，张良参与相关建议；在蓝田再战",
+        "disposition": "verified",
+        "reason": "《留侯世家》明确西入武关及后续战事。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷055",
+            "title": "《史记·留侯世家》",
+            "locator": "卷55，内置原文第8段",
+            "quote": "沛公之從雒陽南出轘轅，良引兵從沛公，下韓十餘城，擊破楊熊軍。沛公乃令韓王成留守陽翟，與良俱南，攻下宛，西入武關",
+            "chapterId": "chapter-liuhou",
+            "anchor": "沛公之從雒陽南出轘轅，良引兵從沛公，下韓"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第22段",
+            "quote": "初，項羽與宋義北救趙，及項羽殺宋義，代為上將軍，諸將黥布皆屬，破秦將王離軍，降章邯，諸侯皆附。及趙高已殺二世，",
+            "chapterId": "chapter-gaozu",
+            "anchor": "初，項羽與宋義北救趙，及項羽殺宋義，代為"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "秦朝为什么在此时出降",
+        "claim": "子婴在刘邦先至霸上后出降",
+        "disposition": "verified",
+        "reason": "高祖本纪载汉元年十月、子婴降軹道旁。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第23段",
+            "quote": "漢元年十月，沛公兵遂先諸侯至霸上。秦王子嬰素車白馬，系頸以組，封皇帝璽符節，降軹道旁。諸將或言誅秦王。沛公曰：",
+            "chapterId": "chapter-gaozu",
+            "anchor": "漢元年十月，沛公兵遂先諸侯至霸上。秦王子"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷006",
+            "title": "《史记·秦始皇本纪》",
+            "locator": "卷6，内置原文第69段",
+            "quote": "閻樂歸報趙高，趙高乃悉召諸大臣公子，告以誅二世之狀。曰：「秦故王國，始皇君天下，故稱帝。今六國復自立，秦地益小",
+            "chapterId": "shiji-006",
+            "anchor": "閻樂歸報趙高，趙高乃悉召諸大臣公子，告以"
+          }
+        ]
+      },
+      {
+        "id": "qh-5",
+        "sectionTitle": "入咸阳后为何退军霸上",
+        "claim": "樊哙张良劝退军霸上，萧何收秦律令图书，刘邦宣告约法三章",
+        "disposition": "verified",
+        "reason": "高祖本纪与萧相国世家分别记载。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第23段",
+            "quote": "漢元年十月，沛公兵遂先諸侯至霸上。秦王子嬰素車白馬，系頸以組，封皇帝璽符節，降軹道旁。諸將或言誅秦王。沛公曰：",
+            "chapterId": "chapter-gaozu",
+            "anchor": "漢元年十月，沛公兵遂先諸侯至霸上。秦王子"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷053",
+            "title": "《史记·萧相国世家》",
+            "locator": "卷53，内置原文第5段",
+            "quote": "及高祖起為沛公，何常為丞督事。沛公至咸陽，諸將皆爭走金帛財物之府分之，何獨先入收秦丞相御史律令圖書藏之。沛公為",
+            "chapterId": "shiji-053",
+            "anchor": "及高祖起為沛公，何常為丞督事。沛公至咸陽"
+          }
+        ]
+      },
+      {
+        "id": "qh-6",
+        "sectionTitle": "关中控制为何引发新冲突",
+        "claim": "先入关约定转化为项刘政治分歧",
+        "disposition": "verified",
+        "reason": "高祖本纪十一月后项羽至函谷关并闻刘邦欲王关中。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷008",
+            "title": "《史记·高祖本纪》",
+            "locator": "卷8，内置原文第24段",
+            "quote": "或說沛公曰：「秦富十倍天下，地形彊。今聞章邯降項羽，項羽乃號為雍王，王關中。今則來，沛公恐不得有此。可急使兵守",
+            "chapterId": "chapter-gaozu",
+            "anchor": "或說沛公曰：「秦富十倍天下，地形彊。今聞"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷007",
+            "title": "《史记·项羽本纪》",
+            "locator": "卷7，内置原文第17段",
+            "quote": "行略定秦地。函谷關有兵守關，不得入。又聞沛公已破咸陽，項羽大怒，使當陽君等擊關。項羽遂入，至于戲西。沛公軍霸上",
+            "chapterId": "chapter-xiangyu",
+            "anchor": "行略定秦地。函谷關有兵守關，不得入。又聞"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷006",
+        "disposition": "verified",
+        "reason": "子婴在刘邦先至霸上后出降",
+        "locator": "卷6，内置原文第69段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "disposition": "verified",
+        "reason": "怀王遣宋义项羽北救赵，令刘邦西入关，约先入关中者王之；先入关约定转化为项刘政治分歧",
+        "locator": "卷7，内置原文第11段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷008",
+        "disposition": "verified",
+        "reason": "怀王遣宋义项羽北救赵，令刘邦西入关，约先入关中者王之；刘邦由武关入秦，张良参与相关建议；在蓝田再战；子婴在刘邦先至霸上后出降；樊哙张良劝退军霸上，萧何收秦律令图书，刘邦宣告约法三章；先入关约定转化为项刘政治分歧",
+        "locator": "卷8，内置原文第18段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷016",
+        "disposition": "insufficient",
+        "reason": "内置月表序可供大势参考，未核实此事完整表格的公历换算。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷053",
+        "disposition": "verified",
+        "reason": "樊哙张良劝退军霸上，萧何收秦律令图书，刘邦宣告约法三章",
+        "locator": "卷53，内置原文第5段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷055",
+        "disposition": "verified",
+        "reason": "刘邦由武关入秦，张良参与相关建议；在蓝田再战",
+        "locator": "卷55，内置原文第8段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷095",
+        "disposition": "insufficient",
+        "reason": "樊郦滕灌列传主要有鸿门宴等樊哙活动；本轮未定位其入咸阳劝退的对应独立段，已由卷008核证。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷097",
+        "disposition": "verified",
+        "reason": "郦食其建议招降陈留并协助刘邦下之",
+        "locator": "卷97，内置原文第4段"
+      }
+    ]
+  }
+]

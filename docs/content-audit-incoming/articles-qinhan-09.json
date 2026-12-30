@@ -1,0 +1,358 @@
+[
+  {
+    "eventId": "event-eastern-han-court",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "106后多阶段、159清除梁冀；具体需本纪定位",
+      "people": "邓绥、梁冀、桓帝、单超",
+      "background": "幼帝与内廷权力",
+      "course": "太后、外戚和宦官介入政务",
+      "outcome": "权力重组",
+      "evidence": "安帝纪、顺冲质帝纪与桓帝纪已核关键政治变化及邓绥身份"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "邓太后时期的治理",
+        "claim": "殇帝去世后邓太后与兄邓骘共同决定安帝即位",
+        "disposition": "verified",
+        "reason": "安帝纪延平元年明确记太后与兄定策。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷5",
+            "title": "《后汉书·安帝纪》",
+            "locator": "延平元年八月，网页第130行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "梁冀权力如何扩大",
+        "claim": "梁冀继梁商为大将军，并长期影响宫廷政治",
+        "disposition": "verified",
+        "reason": "顺冲质帝纪记梁商死后梁冀任大将军，并记其与质帝结局。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷6",
+            "title": "《后汉书·顺冲质帝纪》",
+            "locator": "网页第450、581行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "159年的宫廷行动",
+        "claim": "桓帝消除梁氏势力后封单超等五宦官为县侯",
+        "disposition": "verified",
+        "reason": "桓帝纪诏书列单超等的作用及封爵；对梁氏的犯罪评价属于朝廷指控。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷7",
+            "title": "《后汉书·桓帝纪》",
+            "locator": "网页第396行"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "邓太后时期的治理",
+        "claim": "邓太后名绥，属邓禹家族",
+        "disposition": "verified",
+        "reason": "皇后纪上明确记后名及家庭关系。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷10上",
+            "title": "《后汉书·皇后纪上》",
+            "locator": "网页第205行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷5",
+        "disposition": "verified",
+        "reason": "殇帝去世后邓太后与兄邓骘共同决定安帝即位",
+        "locator": "延平元年八月，网页第130行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷6",
+        "disposition": "verified",
+        "reason": "梁冀继梁商为大将军，并长期影响宫廷政治",
+        "locator": "网页第450、581行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷7",
+        "disposition": "verified",
+        "reason": "桓帝消除梁氏势力后封单超等五宦官为县侯",
+        "locator": "网页第396行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷10上",
+        "disposition": "verified",
+        "reason": "邓太后名绥，属邓禹家族",
+        "locator": "网页第205行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“东汉中期的太后临朝、外戚与宦官政治”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷34",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“东汉中期的太后临朝、外戚与宦官政治”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷78",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“东汉中期的太后临朝、外戚与宦官政治”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-zhangheng",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "阳嘉元年132",
+      "people": "张衡",
+      "background": "东汉自然观测传统",
+      "course": "制作候风地动仪",
+      "outcome": "传世地震观测记忆",
+      "evidence": "张衡传有记载；实际技术参数和原器从缺"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "阳嘉元年器物记载",
+        "claim": "张衡传记阳嘉元年造候风地动仪",
+        "disposition": "verified",
+        "reason": "传记直载年份与器名。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷59",
+            "title": "《后汉书·张衡传》",
+            "locator": "阳嘉元年，网页第151行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "历史报告和功能边界",
+        "claim": "史书记一次仪器反应随后收到陇西地震消息",
+        "disposition": "verified",
+        "reason": "传记记这一历史叙事，不等于现代实验报告。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷59",
+            "title": "《后汉书·张衡传》",
+            "locator": "阳嘉元年后相关叙事，网页第151行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "器物复原的限制",
+        "claim": "原器结构的现代复原不能视为考古原件",
+        "disposition": "insufficient",
+        "reason": "现有张衡传描述不能判定复原模型及实际精度；需实物与现代科学史研究。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷59",
+        "disposition": "verified",
+        "reason": "张衡传记阳嘉元年造候风地动仪；史书记一次仪器反应随后收到陇西地震消息",
+        "locator": "阳嘉元年，网页第151行"
+      }
+    ]
+  },
+  {
+    "eventId": "event-partisan-ban",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "166、167、168、169、184等阶段",
+      "people": "李膺、张俭、范滂、窦武等",
+      "background": "清议和宫廷争议",
+      "course": "追捕、禁锢、扩大",
+      "outcome": "黄巾时解除党禁",
+      "evidence": "党锢列传与皇甫嵩传具体记载"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "第一次党锢怎样爆发",
+        "claim": "牢修告李膺等结党，官府追捕，次年赦归却禁锢终身",
+        "disposition": "verified",
+        "reason": "党锢列传记告发及赦禁过程。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷67",
+            "title": "《后汉书·党锢列传》",
+            "locator": "网页第161行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "第二次党锢的范围",
+        "claim": "张俭、李膺等遭追捕，后禁锢扩大到亲友与门生故吏",
+        "disposition": "verified",
+        "reason": "党锢列传记再捕、熹平五年扩大。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷67",
+            "title": "《后汉书·党锢列传》",
+            "locator": "网页第165—166行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "184年为什么解除党禁",
+        "claim": "黄巾起义时皇甫嵩建议解除党禁，灵帝采纳",
+        "disposition": "verified",
+        "reason": "皇甫嵩传记帝从其建议。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+            "title": "《后汉书·皇甫嵩朱儁列传》",
+            "locator": "中平元年，网页第130行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷7",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“党锢之祸：士人清议与东汉政治冲突”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“党锢之祸：士人清议与东汉政治冲突”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷34",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“党锢之祸：士人清议与东汉政治冲突”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷66",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“党锢之祸：士人清议与东汉政治冲突”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷67",
+        "disposition": "verified",
+        "reason": "牢修告李膺等结党，官府追捕，次年赦归却禁锢终身；张俭、李膺等遭追捕，后禁锢扩大到亲友与门生故吏",
+        "locator": "网页第161行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“党锢之祸：士人清议与东汉政治冲突”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷78",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“党锢之祸：士人清议与东汉政治冲突”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+        "disposition": "verified",
+        "reason": "黄巾起义时皇甫嵩建议解除党禁，灵帝采纳",
+        "locator": "中平元年，网页第130行"
+      }
+    ]
+  },
+  {
+    "eventId": "event-yellow-turban",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "中平元年184",
+      "people": "张角、皇甫嵩、朱儁",
+      "background": "太平道和地方危机",
+      "course": "爆发与朝廷应对",
+      "outcome": "主力败亡，其他压力仍在",
+      "evidence": "皇甫嵩传核史书记载，具体各地动因与长期军政影响不能一因概括"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "张角与太平道",
+        "claim": "张角以太平道相关活动组织跨州群体",
+        "disposition": "verified",
+        "reason": "皇甫嵩传记发展弟子及多个州群体，实际人数不可由单一史料精确核定。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+            "title": "《后汉书·皇甫嵩朱儁列传》",
+            "locator": "中平元年起义背景，网页第130行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "从洛阳看危机",
+        "claim": "起义发生后朝廷任命皇甫嵩、朱儁等应对",
+        "disposition": "verified",
+        "reason": "皇甫嵩传明确列出朝廷任命。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+            "title": "《后汉书·皇甫嵩朱儁列传》",
+            "locator": "中平元年，网页第130行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "为什么主力失利",
+        "claim": "张角病逝，主要领袖败亡",
+        "disposition": "verified",
+        "reason": "皇甫嵩传记北方行动及张角先已病死、张梁败亡。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+            "title": "《后汉书·皇甫嵩朱儁列传》",
+            "locator": "网页第132行"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "主力败后，天下仍不安定",
+        "claim": "地方军事化和后续州牧调整并非起义单独造成",
+        "disposition": "insufficient",
+        "reason": "此传不能单独支持188年州牧制度变化与区域层面的因果，需灵帝纪及地方官纪传。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書_(維基文庫點校本)/卷8",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“黄巾起义”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷058",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“黄巾起义”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+        "disposition": "verified",
+        "reason": "张角以太平道相关活动组织跨州群体；起义发生后朝廷任命皇甫嵩、朱儁等应对；张角病逝，主要领袖败亡",
+        "locator": "中平元年起义背景，网页第130行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷64",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“黄巾起义”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  }
+]

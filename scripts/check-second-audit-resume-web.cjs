@@ -10,7 +10,7 @@ const c=await b.newContext({viewport:{width:390,height:844},hasTouch:true,isMobi
 await c.route('**/*',r=>r.request().url().startsWith(base+'/')?r.continue():r.abort());
 await c.addInitScript(({key,blank,id,position})=>{if(!localStorage.getItem(key))localStorage.setItem(key,JSON.stringify({...blank,favorites:[id],recentItems:[id],positions:{[id]:position}}));},{key,blank,id,position});
 const p=await c.newPage();p.setDefaultTimeout(25000);
-await p.goto(base+'/me',{timeout:90000});await p.getByText('\u5728\u8bfb',{exact:true}).click();
+await p.goto(base+'/me',{timeout:90000});await p.getByText('最近浏览 / 在读 / 已读',{exact:true}).click();await p.getByRole('tab',{name:'在读',exact:true}).click();
 await p.getByRole('button',{name:new RegExp(title)}).first().click();
 await p.waitForURL(/\/detail\//);
 if(id.startsWith('event-'))assert.match(p.url(),new RegExp('section='+position));
@@ -19,7 +19,7 @@ assert.match(p.url(),/original=1/);
 await p.getByText('\u6536\u8d77\u53e4\u6587',{exact:false}).first().waitFor();
 if(id==='shiji-016')await p.getByText(new RegExp('\u539f\u8868\u7b2c '+(position+1)+' \u884c')).first().waitFor();
 await p.reload();await p.getByText('\u6536\u8d77\u53e4\u6587',{exact:false}).first().waitFor();
-await p.goto(base+'/me');await p.getByText('\u6211\u7684\u6536\u85cf',{exact:true}).waitFor();await p.getByRole('button',{name:new RegExp(title)}).last().click();
+await p.goto(base+'/me');await p.getByText('我的收藏与时间轴',{exact:true}).click();await p.getByText('\u6211\u7684\u6536\u85cf',{exact:true}).waitFor();await p.getByRole('button',{name:new RegExp(title)}).last().click();
 await p.waitForURL(/\/detail\//);assert.doesNotMatch(p.url(),/original=1/);
 }
 await c.close();console.log('my reading resume',id,position,'passed');

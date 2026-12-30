@@ -1,0 +1,917 @@
+[
+  {
+    "a": "simayan",
+    "b": "jin-hui",
+    "claim": "晋惠帝司马衷是晋武帝司马炎的第二子，曾被立为太子，后继位。",
+    "reason": "本纪明确父子与继承。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷004",
+        "title": "《晉書》卷004《惠帝纪》",
+        "locator": "即位前世系",
+        "quote": "孝惠皇帝諱衷，字正度，武帝第二子也"
+      }
+    ],
+    "forwardLabel": "第二子，继位",
+    "reverseLabel": "父亲，传位",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "jin-hui",
+    "b": "jia-nanfeng",
+    "claim": "贾南风是司马衷的太子妃，后成为晋惠帝皇后。",
+    "reason": "后妃本传记载册立。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷031",
+        "title": "《晉書》卷031《惠贾皇后》",
+        "locator": "泰始年间册太子妃",
+        "quote": "冊拜太子妃"
+      }
+    ],
+    "forwardLabel": "皇后，配偶",
+    "reverseLabel": "皇帝，配偶",
+    "category": "婚姻·宫廷",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "sima-lun",
+    "b": "jia-nanfeng",
+    "claim": "司马伦发动废黜贾后政变，后矫诏毒杀贾南风。",
+    "reason": "后妃传明确司马伦发出伪诏。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷031",
+        "title": "《晉書》卷031《惠贾皇后》",
+        "locator": "永康元年废后",
+        "quote": "倫乃矯詔遣尚書劉弘等持節齎金屑酒賜后死"
+      }
+    ],
+    "forwardLabel": "被政变废杀的皇后",
+    "reverseLabel": "发动废后政变的司马伦",
+    "category": "敌对·竞争",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "sima-lun",
+    "b": "jin-hui",
+    "claim": "司马伦夺晋惠帝帝位，随后王舆等行动迫使伦退位、惠帝复位。",
+    "reason": "两位宗室的政治冲突及结局见晋书宗室列传。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷059",
+        "title": "《晉書》卷059《赵王伦传》",
+        "locator": "伦败时退位",
+        "quote": "其迎太上復位，吾歸老于農畝"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷059",
+        "title": "《晉書》卷059《齐王冏传》",
+        "locator": "惠帝复位",
+        "quote": "及王輿廢倫，惠帝反正"
+      }
+    ],
+    "forwardLabel": "被夺位后复正的惠帝",
+    "reverseLabel": "篡位的宗王司马伦",
+    "category": "敌对·竞争",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "sima-yue",
+    "b": "jin-hui",
+    "claim": "司马越在八王之乱后迎晋惠帝回洛阳。",
+    "reason": "宗室列传明确迎还对象。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷059",
+        "title": "《晉書》卷059《东海王越传》",
+        "locator": "迎惠帝还洛阳",
+        "quote": "迎惠帝反洛陽"
+      }
+    ],
+    "forwardLabel": "被迎返京的皇帝",
+    "reverseLabel": "迎帝回洛阳的宗王",
+    "category": "政治交往",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "liu-yuan",
+    "b": "liu-cong-zhao",
+    "claim": "刘聪是汉赵建立者刘渊的第四子。",
+    "reason": "刘聪载记直接记载父子世系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷102",
+        "title": "《晉書》卷102《刘聪载记》",
+        "locator": "世系",
+        "quote": "元海第四子也"
+      }
+    ],
+    "forwardLabel": "第四子",
+    "reverseLabel": "父亲",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "liu-cong-zhao",
+    "b": "liu-yao",
+    "claim": "刘聪授刘曜车骑大将军等职，派其对晋用兵。",
+    "reason": "载记明确任命与出征，不只是同族。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷102",
+        "title": "《晉書》卷102《刘聪载记》",
+        "locator": "授职及攻长安",
+        "quote": "署劉曜為車騎大將軍"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷102",
+        "title": "《晉書》卷102《刘聪载记》",
+        "locator": "遣军攻长安",
+        "quote": "聰遣劉曜及司隸喬智明、武牙李景年等寇長安"
+      }
+    ],
+    "forwardLabel": "受命征晋的将领",
+    "reverseLabel": "任其征晋的君主",
+    "category": "君臣·上下级",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "liu-yao",
+    "b": "shi-le",
+    "claim": "前赵刘曜败于后赵军，被石堪俘送石勒，后被杀。",
+    "reason": "刘曜载记记录战败被擒、移送，不能写成石勒亲自俘获。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷103",
+        "title": "《晉書》卷103《刘曜载记》",
+        "locator": "刘曜被俘",
+        "quote": "為堪所執，送於勒所"
+      }
+    ],
+    "forwardLabel": "后赵君主、俘押刘曜一方",
+    "reverseLabel": "前赵君主、战败被俘者",
+    "category": "敌对·竞争",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "shi-le",
+    "b": "sima-yue",
+    "claim": "司马越在军中去世；石勒随后追击其护丧军，双方并未在此次战役当面交战。",
+    "reason": "载记先记越死、王衍统军，再记石勒追击。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷104",
+        "title": "《晉書》卷104《石勒载记》",
+        "locator": "追击护丧军",
+        "quote": "越薨于軍，衆推太尉王衍為主"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷104",
+        "title": "《晉書》卷104《石勒载记》",
+        "locator": "追军",
+        "quote": "勒輕騎追及之"
+      }
+    ],
+    "forwardLabel": "死后护丧军被击败的晋宗王",
+    "reverseLabel": "击溃护丧军的将领",
+    "category": "其他史事关联",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "li-xiong",
+    "b": "huan-wen",
+    "claim": "李雄创建的政权后来由李势统治，桓温讨伐的直接对象是李势，而非李雄。",
+    "reason": "本传能确认政权前后关联，不能确认两人存在直接互动。建议移到事件或政权关联而非直接人际关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷121",
+        "title": "《晉書》卷121《李势载记》",
+        "locator": "晋军入蜀",
+        "quote": "大司馬桓溫率水軍伐勢"
+      }
+    ],
+    "disposition": "insufficient",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "wang-dun",
+    "b": "wang-dao",
+    "claim": "王敦与王导为同族兄弟；王导称王敦为从兄。",
+    "reason": "王导本传直接称从兄，二人早期共辅晋室。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷065",
+        "title": "《晉書》卷065《王导传》",
+        "locator": "辅佐琅邪王",
+        "quote": "謂其從兄敦曰"
+      }
+    ],
+    "forwardLabel": "堂弟",
+    "reverseLabel": "堂兄",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "zu-ti",
+    "b": "sima-rui",
+    "claim": "司马睿授祖逖奋威将军、豫州刺史，但不给铠仗，祖逖需自募兵员。",
+    "reason": "其北伐获正式任命，但支持有限。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷062",
+        "title": "《晉書》卷062《祖逖传》",
+        "locator": "祖逖请北伐",
+        "quote": "帝乃以逖爲奮威將軍、豫州刺史"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷062",
+        "title": "《晉書》卷062《祖逖传》",
+        "locator": "北伐准备",
+        "quote": "不給鎧仗，使自招募"
+      }
+    ],
+    "forwardLabel": "任命祖逖北伐的君主",
+    "reverseLabel": "获任命、自募兵北伐的将领",
+    "category": "君臣·上下级",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "fujian",
+    "b": "fu-jian-founder",
+    "claim": "苻健是苻坚伯父，苻坚执政后以伯父苻健为宗祀对象。",
+    "reason": "载记明确亲属名分。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷113",
+        "title": "《晉書》卷113《苻坚载记》",
+        "locator": "宗庙祭祀",
+        "quote": "宗祀其伯健于明堂以配上帝"
+      }
+    ],
+    "forwardLabel": "伯父，前秦建立者",
+    "reverseLabel": "侄子，后继前秦君主",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "fujian",
+    "b": "wang-meng",
+    "claim": "苻坚闻名招用王猛，王猛成为前秦重要军政大臣。",
+    "reason": "王猛载记明确苻坚遣人延揽，并以其治理政务。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷114",
+        "title": "《晉書》卷114《王猛载记》",
+        "locator": "苻坚招贤",
+        "quote": "苻堅將有大志，聞猛名，遣呂婆樓招之"
+      }
+    ],
+    "forwardLabel": "重用的军政大臣",
+    "reverseLabel": "延揽并重用王猛的君主",
+    "category": "君臣·上下级",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "huan-wen",
+    "b": "wang-meng",
+    "claim": "桓温北伐入关时，王猛前往相见，后来未随桓温南归。",
+    "reason": "载记明确见面，不宜由会面推断君臣或师徒关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷114",
+        "title": "《晉書》卷114《王猛载记》",
+        "locator": "桓温入关",
+        "quote": "桓溫入關，猛被褐而詣之"
+      }
+    ],
+    "forwardLabel": "曾相见的关中人士",
+    "reverseLabel": "曾相见的东晋将领",
+    "category": "政治交往",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "fujian",
+    "b": "fu-rong",
+    "claim": "苻融为苻坚的季弟，任前秦重要军政职务。淝水战前，苻融随前秦军进抵颍口，后来兵败身死。",
+    "reason": "载记明确兄弟身份；本次先核亲属及受任用，战役细节另核。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷114",
+        "title": "《晉書》卷114《苻融载记》",
+        "locator": "世系",
+        "quote": "堅之季弟也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷079",
+        "title": "《晉書》卷079《谢玄传》",
+        "locator": "淝水战事",
+        "quote": "先遣苻融、慕容暐、張蠔、苻方等至潁口"
+      }
+    ],
+    "forwardLabel": "季弟，受任军政",
+    "reverseLabel": "兄长，前秦君主",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "xiean",
+    "b": "xie-xuan",
+    "claim": "谢玄是谢安侄子，受谢安重视并获推荐承担军事任务。",
+    "reason": "本传记载叔侄及谢安举荐。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷079",
+        "title": "《晉書》卷079《谢玄传》",
+        "locator": "叔侄与举荐",
+        "quote": "與從兄朗俱為叔父安所器重"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷079",
+        "title": "《晉書》卷079《谢玄传》",
+        "locator": "选将",
+        "quote": "安乃以玄應舉"
+      }
+    ],
+    "forwardLabel": "侄子，受推荐领军",
+    "reverseLabel": "叔父，推荐谢玄",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "xiean",
+    "b": "xie-shi",
+    "claim": "谢石是谢安的弟弟，担任过征讨大都督。",
+    "reason": "本传以安为兄，记有任官。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷079",
+        "title": "《晉書》卷079《谢石传》",
+        "locator": "谢安去世",
+        "quote": "兄安薨"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷079",
+        "title": "《晉書》卷079《谢石传》",
+        "locator": "征讨大都督任命",
+        "quote": "詔石解僕射，以將軍假節征討大都督"
+      }
+    ],
+    "forwardLabel": "弟弟，征讨大都督",
+    "reverseLabel": "兄长",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "xie-xuan",
+    "b": "liu-lao-zhi",
+    "claim": "谢玄派刘牢之率兵攻击洛涧，击败前秦梁成等部。",
+    "reason": "同传明确早期从属关系及洛涧命令，可确认具体军事合作。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷079",
+        "title": "《晉書》卷079《谢玄传》",
+        "locator": "早期对秦战事",
+        "quote": "玄參軍劉牢之攻破浮航及白船"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷079",
+        "title": "《晉書》卷079《谢玄传》",
+        "locator": "洛涧战事",
+        "quote": "玄先遣廣陵相劉牢之五千人直指洛澗"
+      }
+    ],
+    "forwardLabel": "奉命攻洛涧的部将",
+    "reverseLabel": "派刘牢之攻洛涧的将领",
+    "category": "君臣·上下级",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "huan-wen",
+    "b": "huan-xuan",
+    "claim": "桓玄是桓温之子，承袭南郡公。",
+    "reason": "本传明确父子和承爵。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷099",
+        "title": "《晉書》卷099《桓玄传》",
+        "locator": "世系及承爵",
+        "quote": "大司馬溫之孽子也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷099",
+        "title": "《晉書》卷099《桓玄传》",
+        "locator": "桓温临终",
+        "quote": "臨終，命以為嗣，襲爵南郡公"
+      }
+    ],
+    "forwardLabel": "儿子，承袭南郡公",
+    "reverseLabel": "父亲",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "huan-xuan",
+    "b": "liuyu",
+    "claim": "桓玄建立桓楚后，刘裕起兵反桓玄；桓玄派桓谦等拒敌。",
+    "reason": "刘裕本纪有双方直接政治军事冲突。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋書/卷1",
+        "title": "《宋書》卷1《武帝纪》",
+        "locator": "起兵讨桓楚",
+        "quote": "召桓謙、卞範之等謀拒高祖"
+      }
+    ],
+    "forwardLabel": "起兵讨桓玄的将领",
+    "reverseLabel": "刘裕起兵讨伐的桓楚君主",
+    "category": "敌对·竞争",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "tuoba-gui",
+    "b": "tuoba-si",
+    "claim": "拓跋嗣是拓跋珪的长子，继任北魏皇帝。",
+    "reason": "本纪明确父子名分。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷3",
+        "title": "《魏書》卷3《太宗纪》",
+        "locator": "开篇世系",
+        "quote": "太宗明元皇帝，諱嗣，太祖長子也"
+      }
+    ],
+    "forwardLabel": "长子，北魏明元帝",
+    "reverseLabel": "父亲，北魏道武帝",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "tuoba-si",
+    "b": "tuoba-tao",
+    "claim": "拓跋焘是明元帝拓跋嗣的长子。",
+    "reason": "本纪明确父子名分。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷4上",
+        "title": "《魏書》卷4上《世祖纪》",
+        "locator": "开篇世系",
+        "quote": "太宗明元皇帝之長子也"
+      }
+    ],
+    "forwardLabel": "长子，北魏太武帝",
+    "reverseLabel": "父亲，北魏明元帝",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "liuyu",
+    "b": "liu-yi-long",
+    "claim": "刘义隆是刘裕第三子，曾受命镇守京城及地方，后继刘宋帝位。",
+    "reason": "太祖本纪明确父子与生平。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋書/卷5",
+        "title": "《宋書》卷5《文帝纪》",
+        "locator": "世系",
+        "quote": "太祖文皇帝諱義隆，小字車兒，武帝第三子也"
+      }
+    ],
+    "forwardLabel": "第三子，宋文帝",
+    "reverseLabel": "父亲，宋武帝",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "liu-yi-long",
+    "b": "tuoba-tao",
+    "claim": "宋文帝刘义隆在位时，宋魏爆发元嘉北伐与北魏南下，两人为敌对政权的最高统治者。",
+    "reason": "本纪所载北伐与宋魏军事冲突可确认政治对立，不等于两人亲自会战。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋書/卷5",
+        "title": "《宋書》卷5《文帝纪》",
+        "locator": "元嘉二十七年北伐",
+        "quote": "遣寧朔將軍王玄謨北伐"
+      }
+    ],
+    "forwardLabel": "对峙的北魏君主",
+    "reverseLabel": "对峙的刘宋君主",
+    "category": "敌对·竞争",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "xiao-daocheng",
+    "b": "xiao-yan",
+    "claim": "萧衍父亲萧顺之是萧道成的族弟，萧衍与萧道成属于同宗下一辈。",
+    "reason": "梁书谱系明确为父辈族弟，避免误写萧衍和萧道成同辈。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/梁書/卷01",
+        "title": "《梁書》卷01《武帝纪上》",
+        "locator": "世系",
+        "quote": "道賜生皇考諱順之，齊高帝族弟也"
+      }
+    ],
+    "forwardLabel": "族侄辈，梁朝建立者",
+    "reverseLabel": "父亲的族兄，齐朝建立者",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "feng-taihou",
+    "b": "tuoba-hong",
+    "claim": "冯太后是献文帝的法定母辈、孝文帝的祖母辈，她亲自养育孝文帝并曾临朝。",
+    "reason": "后妃传记载其为文成帝皇后，并抚养献文帝所生孝文帝，不宜误称生母或亲生祖母。该卷宋人据北史等补辑。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷13",
+        "title": "《魏書》卷13《文成文明皇后》",
+        "locator": "抚养高祖",
+        "quote": "及高祖生，太后躬親撫養"
+      }
+    ],
+    "forwardLabel": "抚养的孙辈，北魏孝文帝",
+    "reverseLabel": "法定祖母辈，抚养者与摄政者",
+    "category": "婚姻·宫廷",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "erzhu-rong",
+    "b": "gao-huan",
+    "claim": "高欢曾投奔尔朱荣，得到任用，参与其军政谋议。",
+    "reason": "神武纪记载从投奔到参谋的过程。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/北齊書/卷1",
+        "title": "《北齊書》卷1《神武帝上》",
+        "locator": "投奔尔朱荣",
+        "quote": "又亡歸尒朱榮於秀容"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/北齊書/卷1",
+        "title": "《北齊書》卷1《神武帝上》",
+        "locator": "参与军谋",
+        "quote": "自是每參軍謀"
+      }
+    ],
+    "forwardLabel": "曾投奔并受重用的部下",
+    "reverseLabel": "早期任用高欢的军阀",
+    "category": "君臣·上下级",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "gao-huan",
+    "b": "yuwen-tai",
+    "claim": "宇文泰曾与高欢见面，随后二人分掌东西魏，成为政治军事对手。",
+    "reason": "周书记录会见和对立；敌国政治指斥应区别于事实。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷01",
+        "title": "《周書》卷01《文帝纪上》",
+        "locator": "二人会面",
+        "quote": "齊神武問岳軍事，太祖口對雄辯"
+      }
+    ],
+    "forwardLabel": "西魏掌权者，政治对手",
+    "reverseLabel": "东魏掌权者，政治对手",
+    "category": "敌对·竞争",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "gao-huan",
+    "b": "hou-jing",
+    "claim": "侯景早年与高欢交往，后成为东魏大将；高欢死后，侯景据河南反东魏。",
+    "reason": "北齐书明确早期相友、后来反叛。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/北齊書/卷1",
+        "title": "《北齊書》卷1《神武帝上》",
+        "locator": "早期友结",
+        "quote": "外兵史侯景亦相友結"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/北齊書/卷3",
+        "title": "《北齊書》卷3《文襄帝》",
+        "locator": "武定五年",
+        "quote": "司徒侯景據河南反"
+      }
+    ],
+    "forwardLabel": "旧交、东魏大将",
+    "reverseLabel": "旧交、东魏实际掌权者",
+    "category": "君臣·上下级",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "wang-sengbian",
+    "b": "hou-jing",
+    "claim": "王僧辩奉梁宗室命率军抵抗侯景，曾守巴陵，后继续反攻。",
+    "reason": "王僧辩本传明确双方军事交战。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/梁書/卷45",
+        "title": "《梁書》卷45《王僧辩传》",
+        "locator": "巴陵攻守",
+        "quote": "景旣陷郢城，兵衆益廣"
+      }
+    ],
+    "forwardLabel": "军事对手侯景",
+    "reverseLabel": "梁军主将王僧辩",
+    "category": "敌对·竞争",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "wang-sengbian",
+    "b": "chen-baxian",
+    "claim": "王僧辩和陈霸先联兵平侯景；后因接纳萧渊明为帝等分歧，陈霸先袭杀王僧辩。",
+    "reason": "陈书本纪同时记载白茅湾结盟和政变。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/陳書/卷1",
+        "title": "《陳書》卷1《高祖纪》",
+        "locator": "平侯景前盟约",
+        "quote": "會高祖于白茅灣，乃登岸結壇，刑牲盟約"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/陳書/卷1",
+        "title": "《陳書》卷1《高祖纪》",
+        "locator": "绍泰元年前",
+        "quote": "是夜縊僧辯及頠"
+      }
+    ],
+    "forwardLabel": "早期盟友，后政变杀害王僧辩",
+    "reverseLabel": "早期盟友，后来被杀",
+    "category": "敌对·竞争",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "gao-huan",
+    "b": "gao-yang",
+    "claim": "高洋是高欢第二子，后建立北齐。",
+    "reason": "文宣纪明确父子世系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/北齊書/卷4",
+        "title": "《北齊書》卷4《文宣帝纪》",
+        "locator": "世系",
+        "quote": "顯祖文宣皇帝諱洋，字子進，高祖第二子"
+      }
+    ],
+    "forwardLabel": "第二子，北齐建立者",
+    "reverseLabel": "父亲",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "yuwen-tai",
+    "b": "yuwen-jue",
+    "claim": "宇文觉为宇文泰第三子；宇文泰去世后承其权位，并受魏禅建立北周。",
+    "reason": "周书明确父子和继承过程。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷03",
+        "title": "《周書》卷03《孝闵帝纪》",
+        "locator": "开篇世系",
+        "quote": "孝閔皇帝諱覺，字陁羅尼，太祖第三子也"
+      }
+    ],
+    "forwardLabel": "第三子，北周孝闵帝",
+    "reverseLabel": "父亲",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "yuwen-tai",
+    "b": "yuwen-yong",
+    "claim": "宇文邕是宇文泰第四子，后继位为北周武帝。",
+    "reason": "周书明确父子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷05",
+        "title": "《周書》卷05《武帝纪上》",
+        "locator": "开篇世系",
+        "quote": "高祖武皇帝諱邕，字禰羅突，太祖第四子也"
+      }
+    ],
+    "forwardLabel": "第四子，北周武帝",
+    "reverseLabel": "父亲",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "yuwen-yong",
+    "b": "yuwen-chan",
+    "claim": "宇文阐是宇文赟长子，而宇文赟是宇文邕长子，因此宇文邕是宇文阐祖父。",
+    "reason": "两篇帝纪独立核证父系链；并非两人存在直接政治交往。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷08",
+        "title": "《周書》卷08《静帝纪》",
+        "locator": "开篇世系",
+        "quote": "靜皇帝諱衍，後改為闡，宣帝長子也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷07",
+        "title": "《周書》卷07《宣帝纪》",
+        "locator": "开篇世系",
+        "quote": "宣皇帝諱贇，字乾伯，高祖長子也"
+      }
+    ],
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28",
+    "forwardLabel": "孙子，北周静帝",
+    "reverseLabel": "祖父，北周武帝",
+    "category": "血缘"
+  },
+  {
+    "a": "yuchi-jiong",
+    "b": "yangjian",
+    "claim": "楊堅执政期间，尉迟迥起兵不受代；北周朝廷派韦孝宽平定。",
+    "reason": "静帝纪明载起兵、派遣和结果；不能写杨坚亲自领军。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷08",
+        "title": "《周書》卷08《静帝纪》",
+        "locator": "大象二年六月",
+        "quote": "相州總管尉遲迥舉兵不受代"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷08",
+        "title": "《周書》卷08《静帝纪》",
+        "locator": "大象二年八月",
+        "quote": "韋孝寬破尉遲迥於鄴城，迥自殺"
+      }
+    ],
+    "forwardLabel": "执政并派军讨伐的杨坚",
+    "reverseLabel": "起兵抵抗辅政的尉迟迥",
+    "category": "敌对·竞争",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "chen-baxian",
+    "b": "chen-shubao",
+    "claim": "陈叔宝为陈顼长子、陈道谈之孙；陈道谈是陈霸先的兄长，因此陈霸先为陈叔宝叔祖父。",
+    "reason": "陈书三篇本纪及高祖纪校勘证实父系关系。陈霸先并非陈叔宝亲祖父。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/陳書/卷1",
+        "title": "《陳書》卷1《高祖纪》",
+        "locator": "校勘记第23条",
+        "quote": "詔贈高祖兄道談散騎常侍"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/陳書/卷5",
+        "title": "《陳書》卷5《宣帝纪》",
+        "locator": "世系",
+        "quote": "始興昭烈王第二子也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/陳書/卷6",
+        "title": "《陳書》卷6《后主纪》",
+        "locator": "世系",
+        "quote": "高宗嫡長子也"
+      }
+    ],
+    "forwardLabel": "侄孙，陈朝后主",
+    "reverseLabel": "叔祖父，陈朝建立者",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "sima-rui",
+    "b": "wang-dao",
+    "claim": "王导与司马睿在其为琅邪王时即相亲善，受任安东司马，并协助其在江东建立政权。",
+    "reason": "王导传直接记录关系形成、任职、招揽江南士人。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷065",
+        "title": "《晉書》卷065《王导传》",
+        "locator": "元帝南渡",
+        "quote": "時元帝爲琅邪王，與導素相親善"
+      }
+    ],
+    "forwardLabel": "亲信重臣，立足江东",
+    "reverseLabel": "亲近并重用王导的君主",
+    "category": "君臣·上下级",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "xiean",
+    "b": "fujian",
+    "claim": "苻坚大举南下，谢安负责总督东晋军务，谢玄等实施迎击。",
+    "reason": "谢安传记载双方政治军事对立；不意味着谢安在淝水亲自冲锋。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷079",
+        "title": "《晉書》卷079《谢安传》",
+        "locator": "淝水之战",
+        "quote": "加安征討大都督"
+      }
+    ],
+    "forwardLabel": "南下前秦君主",
+    "reverseLabel": "负责晋军防务的大都督",
+    "category": "敌对·竞争",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "tuoba-hong",
+    "b": "tuoba-tao",
+    "claim": "拓跋焘为拓跋晃之父，经拓跋濬、拓跋弘、拓跋宏四代相承；孝文帝是太武帝的玄孙。",
+    "reason": "四份帝纪逐代核证父系谱系，不把同朝代当成直接互动。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷4下",
+        "title": "《魏書》卷4下《世祖纪附景穆帝》",
+        "locator": "世系",
+        "quote": "太武皇帝之長子也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷5",
+        "title": "《魏書》卷5《高宗纪》",
+        "locator": "世系",
+        "quote": "恭宗景穆皇帝之長子也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷6",
+        "title": "《魏書》卷6《显祖纪》",
+        "locator": "世系",
+        "quote": "高宗文成皇帝之長子也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/魏書/卷7上",
+        "title": "《魏書》卷7上《高祖纪》",
+        "locator": "世系",
+        "quote": "顯祖獻文皇帝之長子"
+      }
+    ],
+    "forwardLabel": "高祖父，北魏太武帝",
+    "reverseLabel": "玄孙，北魏孝文帝",
+    "category": "血缘",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  },
+  {
+    "a": "yangjian",
+    "b": "chen-shubao",
+    "claim": "隋文帝命军灭陈，陈后主陈叔宝被隋军拘俘；之后隋廷曾命其修陈氏祭祀。",
+    "reason": "隋、陈双方本纪印证战争、俘获及战后处理。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷02",
+        "title": "《隋書》卷02《高祖纪下》",
+        "locator": "开皇八年出师",
+        "quote": "詔購陳叔寶位上柱國、萬戶公"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/陳書/卷6",
+        "title": "《陳書》卷6《后主纪》",
+        "locator": "祯明三年",
+        "quote": "及夜，為隋軍所執"
+      }
+    ],
+    "forwardLabel": "被隋俘获的陈后主",
+    "reverseLabel": "派军灭陈的隋文帝",
+    "category": "敌对·竞争",
+    "disposition": "verified",
+    "reviewedAt": "2026-12-28"
+  }
+]

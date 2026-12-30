@@ -7,12 +7,13 @@ import { matchRange } from '../data/normalize';
 import { findLibraryItem, nameOf, type Chapter, type Passage } from '../data/shiji';
 import { useColors, FavoriteButton } from './AppUI';
 import { Icon, serif } from './Ink';
+import { PassageGuide } from './PassageGuide';
 
-export function Bar({ title, id }: { title: string; id?: string }) {
+export function Bar({ title, id, action, compact = false }: { title?: string; id?: string; action?: React.ReactNode; compact?: boolean }) {
   const c = useColors(),
     router = useRouter();
   return (
-    <View style={[s.bar, { borderColor: c.line, backgroundColor: c.paper }]}>
+    <View style={[s.bar, compact && {minHeight:52,paddingVertical:0}, { borderColor: c.line, backgroundColor: c.background }]}>
       <Pressable
         accessibilityRole="button"
         accessibilityLabel="返回"
@@ -21,10 +22,8 @@ export function Bar({ title, id }: { title: string; id?: string }) {
       >
         <Icon name="back" color={c.ink} />
       </Pressable>
-      <Text style={[s.label, { color: c.ink }]} numberOfLines={2}>
-        {title}
-      </Text>
-      {id ? <FavoriteButton id={id} /> : <View style={s.backSpacer} />}
+      {title ? <Text style={[s.label, { color: c.ink }]} numberOfLines={2}>{title}</Text> : <View style={{ flex: 1 }} />}
+      {action ?? (id ? <FavoriteButton id={id} /> : <View style={s.backSpacer} />)}
     </View>
   );
 }
@@ -44,7 +43,7 @@ export function Mark({ text, query }: { text: string; query?: string }) {
   );
 }
 
-export function Connections({ title, ids }: { title?: string; ids: string[] }) {
+export function Connections({ title, ids, preserveProfile }: { title?: string; ids: string[]; preserveProfile?: boolean }) {
   const c = useColors();
   if (!ids.length) return null;
   return (
@@ -57,6 +56,7 @@ export function Connections({ title, ids }: { title?: string; ids: string[] }) {
             item && (
               <Link
                 key={id}
+                preserveProfile={preserveProfile}
                 asChild
                 href={{
                   pathname: '/detail/[id]',
@@ -106,6 +106,7 @@ export function Translation({
         </Text>
       ))}
       {!!p.note && !p.note.includes('对读') && <Text style={[s.note, { color: c.muted }]}>{p.note}</Text>}
+      <PassageGuide chapter={chapter} passage={p}/>
       {onOriginal ? (
         <Pressable style={{ minHeight: 44, justifyContent: 'center', paddingVertical: 9 }} onPress={onOriginal} accessibilityRole="button">
           {jump}
@@ -137,12 +138,12 @@ const s = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     paddingHorizontal: 10,
-    minHeight: 58, paddingVertical: 6,
+    minHeight: 64, paddingVertical: 8,
     borderBottomWidth: StyleSheet.hairlineWidth,
   },
-  back: { width: 44, height: 44, borderRadius: 12, borderWidth: 1, alignItems: 'center', justifyContent: 'center' },
+  back: { width: 44, height: 44, borderRadius: 12, borderWidth: 0, alignItems: 'center', justifyContent: 'center' },
   backSpacer: { width: 44, height: 44 },
-  label: { flex: 1, minWidth: 0, textAlign: 'center', fontFamily: serif, fontSize: 18, fontWeight: '700', letterSpacing: 0.5 },
+  label: { flex: 1, minWidth: 0, textAlign: 'center', fontFamily: serif, fontSize: 21, fontWeight: '700', letterSpacing: 0.8 },
   heading: { fontSize: 18, fontWeight: '700', fontFamily: serif },
   note: { fontSize: 13, lineHeight: 22 },
   quote: { borderWidth: 1, padding: 17, borderRadius: 12, gap: 10, marginBottom: 14 },

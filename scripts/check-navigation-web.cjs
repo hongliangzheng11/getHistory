@@ -27,7 +27,7 @@ const findAndOpen=async(p,id,query)=>{await go(p,'/search');await fill(p,query);
   } finally {await context.close();}
  }
  async function personList(p){
-  await go(p,'/people');await fill(p,'舜');
+  await go(p,'/people');await p.getByText('人物索引',{exact:true}).filter({visible:true}).first().click();await fill(p,'舜');
   await p.getByText('舜',{exact:true}).filter({visible:true}).first().click();await route(p,'/detail/person-shun');
  }
  const relation=(p,id)=>visible(p,'[data-testid="relationship-node"][href="/detail/'+id+'"]');
@@ -103,7 +103,7 @@ const findAndOpen=async(p,id,query)=>{await go(p,'/search');await fill(p,query);
    await findAndOpen(p,'event-zz-republic','共和行政');
    await p.getByRole('button',{name:/本文依据/}).filter({visible:true}).first().click();
    await link(p,'/detail/shiji-004?original=1').click();await route(p,'/detail/shiji-004');
-   await p.getByRole('button',{name:/收起古文/}).filter({visible:true}).first().click();
+   await p.getByRole('tab',{name:'导读选译'}).filter({visible:true}).first().click();
    await openDetail(p,'shiji-033');
    await back(p,'/detail/event-zz-republic');await back(p,'/search');
    console.log('Offline original source opens a separate reader, Back retains event and search.');

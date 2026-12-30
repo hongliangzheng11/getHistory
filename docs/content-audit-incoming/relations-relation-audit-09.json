@@ -1,0 +1,679 @@
+[
+  {
+    "a": "liyuan",
+    "b": "li-shimin",
+    "reviewedAt": "2026-12-28",
+    "claim": "李世民为李渊第二子，后来继承唐朝帝位。",
+    "reason": "新唐书太宗纪明确父子排行。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷002",
+        "title": "《新唐书》卷2《太宗纪》",
+        "locator": "开篇世系",
+        "quote": "高祖次子也"
+      }
+    ],
+    "forwardLabel": "第二子，后继位",
+    "reverseLabel": "父亲，唐高祖",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "liyuan",
+    "b": "li-jiancheng",
+    "reviewedAt": "2026-12-28",
+    "claim": "李建成是李渊长子，曾任唐国世子及皇太子。",
+    "reason": "高祖诸子传明确世系，太平御览亦引唐书同句。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷64",
+        "title": "《旧唐书》卷64《隐太子建成传》",
+        "locator": "开篇世系",
+        "quote": "隱太子建成，高祖長子也"
+      }
+    ],
+    "forwardLabel": "长子，原皇太子",
+    "reverseLabel": "父亲，唐高祖",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "liyuan",
+    "b": "li-yuanji",
+    "reviewedAt": "2026-12-28",
+    "claim": "李元吉为李渊第四子，封齐王。",
+    "reason": "高祖诸子列传明确排行。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷64",
+        "title": "《旧唐书》卷64《巢王元吉传》",
+        "locator": "开篇世系",
+        "quote": "巢王元吉，高祖第四子也"
+      }
+    ],
+    "forwardLabel": "第四子，齐王",
+    "reverseLabel": "父亲，唐高祖",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "liyuan",
+    "b": "ouyang-xun",
+    "reviewedAt": "2026-12-28",
+    "claim": "欧阳询撰写开元通宝钱文，货币为唐高祖武德朝所铸。",
+    "reason": "食货志明确制词及书者，馆藏说明亦支持高祖朝铸行，但两者均未证明李渊亲自委托欧阳询。建议保留为制度史关联。",
+    "sources": [
+      {
+        "url": "https://ctext.org/wiki.pl?chapter=956823&if=gb",
+        "title": "《旧唐书》卷48《食货志》",
+        "locator": "开元钱文",
+        "quote": "初，開元錢之文，給事中歐陽詢制詞及書"
+      },
+      {
+        "url": "https://collections.culture.tw/Object?RNO=MjAxNy0wMDEtMDExMw%3D%3D&SYSUID=104",
+        "title": "文化部典藏网·开元通宝",
+        "locator": "藏品说明",
+        "quote": "钱文归欧阳询书写，唐高祖铸行"
+      }
+    ],
+    "disposition": "insufficient"
+  },
+  {
+    "a": "li-shimin",
+    "b": "dou-jiande",
+    "reviewedAt": "2026-12-28",
+    "claim": "唐太宗尚为秦王时率军于虎牢击败并俘获窦建德。",
+    "reason": "唐高祖纪武德四年明确战事和结果。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷1",
+        "title": "《旧唐书》卷1《高祖纪》",
+        "locator": "武德四年五月",
+        "quote": "秦王大破竇建德之眾於武牢，擒建德"
+      }
+    ],
+    "forwardLabel": "战败被俘的夏王",
+    "reverseLabel": "击败窦建德的秦王",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "wang-shichong",
+    "reviewedAt": "2026-12-28",
+    "claim": "李世民领军围攻洛阳，与王世充多次交战；窦建德败后王世充归降。",
+    "reason": "太宗纪有双方对峙、出战与结果；李勣传也记唐军降王世充。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷2",
+        "title": "《旧唐书》卷2《太宗纪上》",
+        "locator": "武德三年九月",
+        "quote": "太宗以五百騎先觀戰地，卒與世充萬餘人相遇"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷67",
+        "title": "《旧唐书》卷67《李勣传》",
+        "locator": "平东都",
+        "quote": "又從太宗平竇建德，降王世充"
+      }
+    ],
+    "forwardLabel": "兵败归降的郑王",
+    "reverseLabel": "领兵攻洛阳的秦王",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "dou-jiande",
+    "b": "wang-shichong",
+    "reviewedAt": "2026-12-28",
+    "claim": "窦建德曾尝试率夏军援救遭唐军围困的王世充，后败于虎牢。",
+    "reason": "太宗纪记李世民因此分军，确认军事联盟；不能说已成功解围。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷2",
+        "title": "《旧唐书》卷2《太宗纪上》",
+        "locator": "武德四年",
+        "quote": "於是留通輔齊王元吉以圍世充，親率步騎三千五百人趣武牢"
+      }
+    ],
+    "forwardLabel": "被夏军相援的郑王",
+    "reverseLabel": "出兵相援的夏王",
+    "category": "政治联盟",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "li-jiancheng",
+    "reviewedAt": "2026-12-28",
+    "claim": "李建成为李世民同母兄长，二人因储位发生冲突，玄武门之变中李建成被李世民杀死。",
+    "reason": "诸子传明确世系和事件。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷64",
+        "title": "《旧唐书》卷64《高祖诸子传》",
+        "locator": "开篇世系",
+        "quote": "太穆皇后生隱太子建成及太宗、衛王玄霸、巢王元吉"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷64",
+        "title": "《旧唐书》卷64《隐太子建成传》",
+        "locator": "武德九年六月",
+        "quote": "太宗乃射之，建成應弦而斃"
+      }
+    ],
+    "forwardLabel": "同母兄长、原太子",
+    "reverseLabel": "同母弟、秦王，夺取储位",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "li-yuanji",
+    "reviewedAt": "2026-12-28",
+    "claim": "李元吉为李世民同母弟，参与储位冲突，在玄武门之变中被尉迟敬德杀死。",
+    "reason": "诸子传明确血缘及不同杀害者，不能错称李世民亲手杀元吉。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷64",
+        "title": "《旧唐书》卷64《高祖诸子传》",
+        "locator": "开篇世系",
+        "quote": "太穆皇后生隱太子建成及太宗、衛王玄霸、巢王元吉"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷64",
+        "title": "《旧唐书》卷64《隐太子建成传》",
+        "locator": "玄武门之变",
+        "quote": "元吉中流矢而走，尉遲敬德殺之"
+      }
+    ],
+    "forwardLabel": "同母弟，齐王",
+    "reverseLabel": "同母兄，秦王",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-jiancheng",
+    "b": "li-yuanji",
+    "reviewedAt": "2026-12-28",
+    "claim": "李建成与李元吉为同母兄弟，储位冲突时共同应对秦王李世民。",
+    "reason": "诸子传明确血缘并记共同政治行动；对史书有关其私德的攻击性评价须审慎。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷64",
+        "title": "《旧唐书》卷64《高祖诸子传》",
+        "locator": "开篇世系",
+        "quote": "太穆皇后生隱太子建成及太宗、衛王玄霸、巢王元吉"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷64",
+        "title": "《旧唐书》卷64《隐太子建成传》",
+        "locator": "武德储位争议",
+        "quote": "乃與齊王元吉潛謀作亂"
+      }
+    ],
+    "forwardLabel": "同母弟，储位斗争盟友",
+    "reverseLabel": "同母兄，皇太子",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-jiancheng",
+    "b": "wei-zheng",
+    "reviewedAt": "2026-12-28",
+    "claim": "魏征受到李建成礼遇，任太子洗马，为其提供建议。",
+    "reason": "魏征传明确东宫任职。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷71",
+        "title": "《旧唐书》卷71《魏征传》",
+        "locator": "武德年间",
+        "quote": "隱太子聞其名，引直洗馬，甚禮之"
+      }
+    ],
+    "forwardLabel": "东宫旧臣、太子洗马",
+    "reverseLabel": "曾任职辅佐的皇太子",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "wei-zheng",
+    "reviewedAt": "2026-12-28",
+    "claim": "玄武门之变后李世民起用魏征为谏臣，魏征多次进谏。",
+    "reason": "魏征传及贞观政要记录君臣交流；避免以单一褒扬替代全部政见历史。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷71",
+        "title": "《旧唐书》卷71《魏征传》",
+        "locator": "贞观君臣问答",
+        "quote": "卿所陳諫，前後二百餘事"
+      }
+    ],
+    "forwardLabel": "多次进谏的重臣",
+    "reverseLabel": "听取魏征进谏的皇帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "fang",
+    "reviewedAt": "2026-12-28",
+    "claim": "房玄龄长期为李世民谋臣，参与秦王府及贞观政务。",
+    "reason": "贞观政要明记太宗自述其平天下之功；房杜共掌政务另见旧唐书。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/貞觀政要/卷02",
+        "title": "《贞观政要》卷2《任贤》",
+        "locator": "贞观十二年",
+        "quote": "貞觀以前，從我平定天下，周旋艱險，玄齡之功無所與讓"
+      }
+    ],
+    "forwardLabel": "亲信宰相，长期参与军政",
+    "reverseLabel": "长期重用房玄龄的皇帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "du",
+    "reviewedAt": "2026-12-28",
+    "claim": "杜如晦为秦王府谋臣，后任宰相，参与朝政及典章制定。",
+    "reason": "杜如晦传记载其受重视及后任。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷66",
+        "title": "《旧唐书》卷66《杜如晦传》",
+        "locator": "贞观三年",
+        "quote": "仍知選事，與房玄齡共掌朝政"
+      }
+    ],
+    "forwardLabel": "亲信宰相，参与军政",
+    "reverseLabel": "重用杜如晦的皇帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "fang",
+    "b": "du",
+    "reviewedAt": "2026-12-28",
+    "claim": "房玄龄、杜如晦同为贞观宰相，共掌朝政，参与台阁制度和典章制定。",
+    "reason": "杜如晦传直接记共同任职。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷66",
+        "title": "《旧唐书》卷66《杜如晦传》",
+        "locator": "共掌朝政",
+        "quote": "至於台閣規模及典章人物，皆二人所定"
+      }
+    ],
+    "forwardLabel": "共同主持朝政的宰相",
+    "reverseLabel": "共同主持朝政的宰相",
+    "category": "同僚",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "yuchi",
+    "reviewedAt": "2026-12-28",
+    "claim": "尉迟敬德原属刘武周，归唐后为李世民部将，参与玄武门之变并杀李元吉。",
+    "reason": "尉迟敬德传与长孙无忌传记录归降、任命和共同事件。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷68",
+        "title": "《旧唐书》卷68《尉迟敬德传》",
+        "locator": "武德三年归降",
+        "quote": "引為右一府統軍"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷64",
+        "title": "《旧唐书》卷64《隐太子建成传》",
+        "locator": "玄武门之变",
+        "quote": "元吉中流矢而走，尉遲敬德殺之"
+      }
+    ],
+    "forwardLabel": "秦王府部将，参与玄武门之变",
+    "reverseLabel": "招纳并重用尉迟敬德的秦王",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "zhangsun-wuji",
+    "reviewedAt": "2026-12-28",
+    "claim": "长孙无忌为唐太宗妻长孙氏的兄长，少与太宗相友善，后成为秦王府及贞观朝重臣。",
+    "reason": "长孙无忌本传明确姻亲、旧交及任用。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷65",
+        "title": "《旧唐书》卷65《长孙无忌传》",
+        "locator": "早年",
+        "quote": "文德皇后即其妹也。少與太宗友善"
+      }
+    ],
+    "forwardLabel": "皇后之兄、亲信重臣",
+    "reverseLabel": "妹夫、重用长孙无忌的皇帝",
+    "category": "婚姻·宫廷",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "queen-zhangsun",
+    "reviewedAt": "2026-12-28",
+    "claim": "长孙氏为李世民妻，武德初册秦王妃，后来成为文德皇后。",
+    "reason": "后妃传明确婚姻。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷51",
+        "title": "《旧唐书》卷51《文德皇后传》",
+        "locator": "武德元年",
+        "quote": "冊為秦王妃"
+      },
+      {
+        "url": "https://www.hanyuguoxue.com/zh-hant/book/jiutangshu/51",
+        "title": "《旧唐书》卷51《文德皇后传》",
+        "locator": "皇后谏言",
+        "quote": "妾與陛下結髮爲夫婦"
+      }
+    ],
+    "forwardLabel": "皇后，配偶",
+    "reverseLabel": "皇帝，配偶",
+    "category": "婚姻·宫廷",
+    "disposition": "verified"
+  },
+  {
+    "a": "zhangsun-wuji",
+    "b": "queen-zhangsun",
+    "reviewedAt": "2026-12-28",
+    "claim": "长孙皇后为长孙无忌妹妹，二人父亲为长孙晟。",
+    "reason": "长孙无忌传明确兄妹名分。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷65",
+        "title": "《旧唐书》卷65《长孙无忌传》",
+        "locator": "世系",
+        "quote": "文德皇后即其妹也"
+      }
+    ],
+    "forwardLabel": "妹妹，文德皇后",
+    "reverseLabel": "兄长，朝廷重臣",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "li-jing",
+    "reviewedAt": "2026-12-28",
+    "claim": "李靖奉唐太宗朝廷命令参与北征东突厥，并取得重要军事成果。",
+    "reason": "太宗纪确证北征与授官；李靖本传记战后太宗赦其过、录其功。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷3",
+        "title": "《旧唐书》卷3《太宗纪下》",
+        "locator": "贞观四年春正月",
+        "quote": "定襄道行軍總管李靖大破突厥"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷67",
+        "title": "《旧唐书》卷67《李靖传》",
+        "locator": "北讨突厥后",
+        "quote": "朕則不然，當赦公之罪，錄公之勳"
+      }
+    ],
+    "forwardLabel": "受命北征的将领",
+    "reverseLabel": "委任李靖的唐太宗",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-jing",
+    "b": "li-ji",
+    "reviewedAt": "2026-12-28",
+    "claim": "李靖与李勣在北征东突厥过程中会师，商议后续战事。",
+    "reason": "李勣传直接称双方会军并议事。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷67",
+        "title": "《旧唐书》卷67《李勣传》",
+        "locator": "贞观北征",
+        "quote": "勣時與定襄道大總管李靖軍會，相與議曰"
+      }
+    ],
+    "forwardLabel": "同征东突厥的将领",
+    "reverseLabel": "同征东突厥的将领",
+    "category": "同僚",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-jing",
+    "b": "jieli",
+    "reviewedAt": "2026-12-28",
+    "claim": "李靖领唐军击败颉利可汗所率东突厥军；颉利本人后来由张宝相擒获。",
+    "reason": "太宗纪辨明战败与实际俘获者。",
+    "sources": [
+      {
+        "url": "https://www.shidianguji.com/zh/book/LS0016/chapter/LS0016_6",
+        "title": "《旧唐书》卷3《太宗纪下》",
+        "locator": "贞观四年",
+        "quote": "李靖又破突厥于陰山，頡利可汗輕騎遠遁"
+      }
+    ],
+    "forwardLabel": "北征的东突厥对手",
+    "reverseLabel": "击败颉利军队的唐军将领",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "hou-junji",
+    "reviewedAt": "2026-12-28",
+    "claim": "唐太宗派侯君集任交河道行军大总管，讨伐高昌。",
+    "reason": "侯君集本传明确任命及缘由。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷69",
+        "title": "《旧唐书》卷69《侯君集传》",
+        "locator": "贞观十三至十四年",
+        "quote": "詔以君集為交河道行軍大總管討之"
+      }
+    ],
+    "forwardLabel": "受命征高昌的将领",
+    "reverseLabel": "命侯君集出征的皇帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "hou-junji",
+    "b": "qu-wentai",
+    "reviewedAt": "2026-12-28",
+    "claim": "侯君集出征本意讨伐麹文泰；其到高昌途中麹文泰已病死，实际攻降的是继位的麹智盛。",
+    "reason": "侯君集传清楚区分征讨对象和直接交战对象；不可写二人直接对战。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷69",
+        "title": "《旧唐书》卷69《侯君集传》",
+        "locator": "军抵碛口",
+        "quote": "及軍至磧口，而文泰卒，其子智盛襲位"
+      }
+    ],
+    "forwardLabel": "原征讨对象，到军前已去世",
+    "reverseLabel": "奉命讨高昌的唐将",
+    "category": "其他史事关联",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "wencheng",
+    "reviewedAt": "2026-12-28",
+    "claim": "唐太宗于贞观十五年将文成公主嫁予吐蕃赞普，命李道宗送亲。",
+    "reason": "吐蕃传明确册嫁安排；不据此断言文成是太宗亲生女。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷196上",
+        "title": "《旧唐书》卷196上《吐蕃传上》",
+        "locator": "贞观十五年",
+        "quote": "太宗以文成公主妻之"
+      }
+    ],
+    "forwardLabel": "获册嫁吐蕃的宗室公主",
+    "reverseLabel": "主导和亲的唐太宗",
+    "category": "政治交往",
+    "disposition": "verified"
+  },
+  {
+    "a": "wencheng",
+    "b": "songtsen",
+    "reviewedAt": "2026-12-28",
+    "claim": "文成公主嫁松赞干布（弄赞）为妻，是唐蕃和亲的一环。",
+    "reason": "旧唐书吐蕃传直接记婚姻，不将后世传说作为事实。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷196上",
+        "title": "《旧唐书》卷196上《吐蕃传上》",
+        "locator": "贞观十五年",
+        "quote": "太宗以文成公主妻之"
+      }
+    ],
+    "forwardLabel": "丈夫，吐蕃赞普",
+    "reverseLabel": "妻子，唐朝公主",
+    "category": "婚姻·宫廷",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "chengqian",
+    "reviewedAt": "2026-12-28",
+    "claim": "李承乾为唐太宗长子，曾立为皇太子；贞观十七年被废。",
+    "reason": "太宗诸子传明确长子及后来的储位变化。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷76",
+        "title": "《旧唐书》卷76《恒山王承乾传》",
+        "locator": "世系",
+        "quote": "恆山王承乾，太宗長子也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷4",
+        "title": "《旧唐书》卷4《高宗纪上》",
+        "locator": "贞观十七年",
+        "quote": "皇太子承乾廢"
+      }
+    ],
+    "forwardLabel": "长子、原太子",
+    "reverseLabel": "父亲，唐太宗",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "li-tai",
+    "reviewedAt": "2026-12-28",
+    "claim": "李泰为唐太宗第四子，曾封魏王，后因储位争议遭贬。",
+    "reason": "李泰本传明确父子排行。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷76",
+        "title": "《旧唐书》卷76《濮王泰传》",
+        "locator": "世系",
+        "quote": "濮王泰，字惠褒，太宗第四子也"
+      }
+    ],
+    "forwardLabel": "第四子、魏王",
+    "reverseLabel": "父亲，唐太宗",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "li-zhi",
+    "reviewedAt": "2026-12-28",
+    "claim": "李治是唐太宗第九子，生母为长孙皇后，贞观十七年立为太子后继位。",
+    "reason": "高宗本纪明确父子排行和继承。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷4",
+        "title": "《旧唐书》卷4《高宗纪上》",
+        "locator": "开篇世系",
+        "quote": "高宗天皇大聖大弘孝皇帝，諱治，太宗第九子也"
+      }
+    ],
+    "forwardLabel": "第九子，后继位",
+    "reverseLabel": "父亲，唐太宗",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-zhi",
+    "b": "chengqian",
+    "reviewedAt": "2026-12-28",
+    "claim": "李治与李承乾同父同母，承乾为太宗长子，李治为第九子；承乾被废后李治成为太子。",
+    "reason": "两篇本纪及同一母系谱系互证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷76",
+        "title": "《旧唐书》卷76《太宗诸子传》",
+        "locator": "世系",
+        "quote": "文德皇后生高宗大帝、恆山王承乾、濮王泰"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷76",
+        "title": "《旧唐书》卷76《恒山王承乾传》",
+        "locator": "世系",
+        "quote": "恆山王承乾，太宗長子也"
+      }
+    ],
+    "forwardLabel": "同母长兄，原太子",
+    "reverseLabel": "同母弟，后继位",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-zhi",
+    "b": "li-tai",
+    "reviewedAt": "2026-12-28",
+    "claim": "李治与李泰系同母兄弟，李泰是太宗第四子，李治为第九子，故李泰为兄。",
+    "reason": "诸子传及高宗纪明载排行和同母。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷76",
+        "title": "《旧唐书》卷76《太宗诸子传》",
+        "locator": "世系",
+        "quote": "文德皇后生高宗大帝、恆山王承乾、濮王泰"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷76",
+        "title": "《旧唐书》卷76《濮王泰传》",
+        "locator": "世系",
+        "quote": "太宗第四子也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷4",
+        "title": "《旧唐书》卷4《高宗纪上》",
+        "locator": "世系",
+        "quote": "太宗第九子也"
+      }
+    ],
+    "forwardLabel": "同母兄长，魏王",
+    "reverseLabel": "同母弟，后为唐高宗",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-zhi",
+    "b": "queen-zhangsun",
+    "reviewedAt": "2026-12-28",
+    "claim": "长孙皇后是李治生母，去世时李治尚年幼。",
+    "reason": "高宗本纪明确母子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷4",
+        "title": "《旧唐书》卷4《高宗纪上》",
+        "locator": "开篇世系",
+        "quote": "母曰文德順聖長孫皇后"
+      }
+    ],
+    "forwardLabel": "生母，文德皇后",
+    "reverseLabel": "儿子，唐高宗",
+    "category": "血缘",
+    "disposition": "verified"
+  }
+]

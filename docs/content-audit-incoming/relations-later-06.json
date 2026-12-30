@@ -1,0 +1,510 @@
+[
+  {
+    "a": "yue-fei",
+    "b": "yue-yun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "disputed",
+    "claim": "岳云为岳飞之子，随军作战；《宋史》明确称其为养子，本轮未找到可解决其血缘身份争议的同时代独立材料。",
+    "reason": "史书清楚支持父子与军旅关系；血缘性质不能仅凭通称确定。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷365",
+        "title": "宋史/卷365",
+        "locator": "岳飞列传、子云"
+      }
+    ],
+    "forwardLabel": "儿子（《宋史》称养子）",
+    "reverseLabel": "父亲（《宋史》称养父）"
+  },
+  {
+    "a": "yue-fei",
+    "b": "zhang-xian-yue",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张宪是岳飞麾下将领，曾参与抗金军事活动，后来在岳飞案中一并受牵连。",
+    "reason": "传文明确记张宪与岳云被牵连的案件始末。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷365",
+        "title": "宋史/卷365",
+        "locator": "岳飞列传绍兴十一年"
+      }
+    ],
+    "forwardLabel": "麾下将领、同案被害",
+    "reverseLabel": "军队主将"
+  },
+  {
+    "a": "yue-fei",
+    "b": "qin-hui",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "秦桧主导岳飞案，岳飞被罢兵权、下狱并被处死；宋高宗的政治决定亦不可忽略。",
+    "reason": "传文记案中证据不足、秦桧推动狱案，并有史家对高宗责任的评价。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷365",
+        "title": "宋史/卷365",
+        "locator": "岳飞列传绍兴十一年"
+      }
+    ],
+    "forwardLabel": "推动岳飞案的宰相",
+    "reverseLabel": "被下狱的抗金将领"
+  },
+  {
+    "a": "song-xiaozong",
+    "b": "yue-fei",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋孝宗即位后恢复岳飞官爵、以礼改葬，推动其平反。",
+    "reason": "传文明记孝宗诏复飞官等。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷365",
+        "title": "宋史/卷365",
+        "locator": "岳飞列传孝宗恢复官爵"
+      }
+    ],
+    "forwardLabel": "被恢复官爵的岳飞",
+    "reverseLabel": "下诏恢复官爵的宋帝"
+  },
+  {
+    "a": "zhaogou",
+    "b": "song-xiaozong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋高宗选宗室赵昚入宫培养并立为皇子、皇太子，绍兴三十二年禅位，孝宗继位。",
+    "reason": "本纪明载高宗立其皇子及禅位，系宗室收养，并非亲生。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷033",
+        "title": "宋史/卷033",
+        "locator": "孝宗本纪绍兴三十至三十二年"
+      }
+    ],
+    "forwardLabel": "养子、宋孝宗",
+    "reverseLabel": "养父、宋高宗"
+  },
+  {
+    "a": "wanyan-liang",
+    "b": "yu-yunwen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "海陵王完颜亮南征，虞允文组织宋军采石等处防御，金军失利，完颜亮随后被部下杀死。",
+    "reason": "传文明确记完颜亮南征及虞允文御敌。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷383",
+        "title": "宋史/卷383",
+        "locator": "虞允文列传绍兴三十一年"
+      }
+    ],
+    "forwardLabel": "组织采石防御的宋臣",
+    "reverseLabel": "发动南征的金主"
+  },
+  {
+    "a": "wanyan-liang",
+    "b": "jin-shizong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "海陵王完颜亮南征期间，完颜雍在辽阳举事即位，是金世宗；海陵随后被杀。",
+    "reason": "本纪记海陵南伐造成国内动荡及完颜雍举事。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/金史/卷6",
+        "title": "金史/卷6",
+        "locator": "世宗本纪开篇"
+      }
+    ],
+    "forwardLabel": "辽阳即位的金世宗",
+    "reverseLabel": "南征期间被取代的金主"
+  },
+  {
+    "a": "song-xiaozong",
+    "b": "zhang-jun-song",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋孝宗任张浚主持军事，支持隆兴北伐；北伐受挫后仍曾支持张浚主持防务。",
+    "reason": "记录帝准许北伐、手书慰劳及战后任用。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷361",
+        "title": "宋史/卷361",
+        "locator": "张浚列传隆兴元年"
+      }
+    ],
+    "forwardLabel": "主持隆兴北伐的重臣",
+    "reverseLabel": "支持北伐的皇帝"
+  },
+  {
+    "a": "jin-shizong",
+    "b": "song-xiaozong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "金世宗与宋孝宗期间双方达成隆兴和议，宋金关系从君臣名义调整为叔侄，并重定岁币。",
+    "reason": "本纪记载宋使国书的叔侄称谓和岁币。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/金史/卷6",
+        "title": "金史/卷6",
+        "locator": "世宗大定五年"
+      }
+    ]
+  },
+  {
+    "a": "genghis-khan",
+    "b": "ogedei",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "窝阔台为成吉思汗第三子，成吉思汗死后经诸王大会依遗命即大汗位。",
+    "reason": "明确记第三子及继位过程。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷002",
+        "title": "元史/卷002",
+        "locator": "太宗本纪开篇"
+      }
+    ],
+    "forwardLabel": "第三子、继任大汗",
+    "reverseLabel": "父亲"
+  },
+  {
+    "a": "genghis-khan",
+    "b": "tolui",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "拖雷为成吉思汗第四子，成吉思汗去世后暂时主持国事，直至窝阔台即位。",
+    "reason": "传文明确记第四子及父死后任国事。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷115",
+        "title": "元史/卷115",
+        "locator": "睿宗列传开篇"
+      }
+    ],
+    "forwardLabel": "第四子、曾监国",
+    "reverseLabel": "父亲"
+  },
+  {
+    "a": "genghis-khan",
+    "b": "li-xian-xia",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "成吉思汗亲征西夏，西夏末主李睍降蒙古，成吉思汗随后在征伐期间病逝。",
+    "reason": "本纪记夏主李晛降及太祖死于行宫；异体字晛、睍须保留检索。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷001",
+        "title": "元史/卷001",
+        "locator": "太祖本纪二十二年"
+      }
+    ],
+    "forwardLabel": "西夏末主、出降者",
+    "reverseLabel": "征灭西夏的蒙古大汗"
+  },
+  {
+    "a": "jin-xuanzong",
+    "b": "jin-aizong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "金哀宗完颜守绪为金宣宗第三子，宣宗去世后奉遗诏即位。",
+    "reason": "本纪明确记第三子及继位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/金史/卷17",
+        "title": "金史/卷17",
+        "locator": "哀宗本纪开篇"
+      }
+    ],
+    "forwardLabel": "第三子、金哀宗",
+    "reverseLabel": "父亲、金宣宗"
+  },
+  {
+    "a": "jin-aizong",
+    "b": "meng-gong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "金哀宗退守蔡州时，南宋孟珙与蒙古军协同攻蔡，金朝覆亡。",
+    "reason": "记蒙古军追金主至蔡州及孟珙奉命参与攻金。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷412",
+        "title": "宋史/卷412",
+        "locator": "孟珙列传绍定末至端平元年"
+      }
+    ],
+    "forwardLabel": "参与攻蔡州的宋军将领",
+    "reverseLabel": "退守蔡州的金主"
+  },
+  {
+    "a": "tolui",
+    "b": "mongke",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "蒙哥为拖雷长子，后来即大汗位。",
+    "reason": "传注明长子是憲宗。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷115",
+        "title": "元史/卷115",
+        "locator": "睿宗列传诸子"
+      }
+    ],
+    "forwardLabel": "长子、蒙古大汗",
+    "reverseLabel": "父亲"
+  },
+  {
+    "a": "tolui",
+    "b": "kublai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "忽必烈为拖雷第四子，后成为蒙古大汗并建立大元国号。",
+    "reason": "本纪明确记睿宗第四子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷004",
+        "title": "元史/卷004",
+        "locator": "世祖本纪开篇"
+      }
+    ],
+    "forwardLabel": "第四子、元世祖",
+    "reverseLabel": "父亲"
+  },
+  {
+    "a": "mongke",
+    "b": "kublai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "忽必烈与蒙哥为同母兄弟，蒙哥即位后授忽必烈漠南汉地军国政务，后两人均参与攻宋。",
+    "reason": "本纪明记同母弟及委付军国政务。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷004",
+        "title": "元史/卷004",
+        "locator": "世祖本纪宪宗即位后"
+      }
+    ],
+    "forwardLabel": "同母弟、元世祖",
+    "reverseLabel": "兄长、蒙古大汗"
+  },
+  {
+    "a": "kublai",
+    "b": "arik-boke",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "忽必烈与弟弟阿里不哥在蒙哥死后发生汗位争夺，阿里不哥最终于1264年归降。",
+    "reason": "本纪记阿里不哥战败后来归。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷005",
+        "title": "元史/卷005",
+        "locator": "世祖本纪至元元年"
+      }
+    ],
+    "forwardLabel": "弟弟、汗位竞争者",
+    "reverseLabel": "兄长、在争位中获胜者"
+  },
+  {
+    "a": "lv-wenhuan",
+    "b": "zhang-shun-song",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "吕文焕守襄阳期间，张顺和张贵参与水路救援；张顺在救援中身亡。",
+    "reason": "记张顺与张贵救援襄阳及吕文焕留张贵共守，支持同一防御事件中的关联。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷450",
+        "title": "宋史/卷450",
+        "locator": "张顺、张贵列传"
+      }
+    ],
+    "forwardLabel": "水军救援将领",
+    "reverseLabel": "襄阳守将"
+  },
+  {
+    "a": "liu-zheng-yuan",
+    "b": "aju",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "刘整归附蒙古后与阿术共同率军围攻襄阳，并参与制定军事方案。",
+    "reason": "明记偕都元帅阿术及后续共事。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷161",
+        "title": "元史/卷161",
+        "locator": "刘整列传至元五至七年"
+      }
+    ],
+    "forwardLabel": "共同围攻襄阳的统帅",
+    "reverseLabel": "共同围攻襄阳的将领"
+  },
+  {
+    "a": "bayan",
+    "b": "jia-sidao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "元军主将伯颜南下时，贾似道曾派使求和，随后率宋军抵抗，在丁家洲战败。",
+    "reason": "直接记贾似道与伯颜议和、交战及宋军溃败。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷127",
+        "title": "元史/卷127",
+        "locator": "伯颜列传至元十二年"
+      }
+    ],
+    "forwardLabel": "宋军都督、战败者",
+    "reverseLabel": "元军南征统帅"
+  },
+  {
+    "a": "bayan",
+    "b": "song-gongdi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "伯颜统领元军进逼临安，宋恭帝在太皇太后主持下向元廷出降。",
+    "reason": "传文纪伯颜进军临安及受宋降。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷127",
+        "title": "元史/卷127",
+        "locator": "伯颜列传至元十三年临安受降"
+      }
+    ],
+    "forwardLabel": "南宋恭帝、出降者",
+    "reverseLabel": "元军受降统帅"
+  },
+  {
+    "a": "song-gongdi",
+    "b": "song-duanzong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋恭帝赵㬎与宋端宗赵昰为度宗之子，端宗较年长；临安降元后，端宗在福州继统。",
+    "reason": "传记明确二王于临安陷落后出走并另立。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷047",
+        "title": "宋史/卷047",
+        "locator": "瀛国公、二王本纪"
+      }
+    ],
+    "forwardLabel": "兄长、宋端宗",
+    "reverseLabel": "弟弟、宋恭帝"
+  },
+  {
+    "a": "song-duanzong",
+    "b": "zhao-bing",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "赵昺为宋端宗赵昰之弟，端宗去世后，宋臣拥立赵昺继位。",
+    "reason": "明确记端宗死后拥立卫王昺。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷047",
+        "title": "宋史/卷047",
+        "locator": "二王本纪祥兴元年"
+      }
+    ],
+    "forwardLabel": "弟弟、继位者",
+    "reverseLabel": "兄长、宋端宗"
+  },
+  {
+    "a": "lu-xiufu",
+    "b": "zhao-bing",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "陆秀夫参与拥立赵昺并任其左丞相，崖山失守后与其同死。",
+    "reason": "本纪明载赵昺继位并以陆秀夫为左丞相。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷047",
+        "title": "宋史/卷047",
+        "locator": "二王本纪祥兴元年"
+      }
+    ],
+    "forwardLabel": "受其辅佐的宋末帝",
+    "reverseLabel": "辅佐自己的左丞相"
+  },
+  {
+    "a": "zhang-shijie",
+    "b": "zhang-hongfan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张世杰统领宋军据守崖山，元将张弘范率军进攻，宋军战败。",
+    "reason": "传文直接记崖山交战及招降张世杰未果。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷156",
+        "title": "元史/卷156",
+        "locator": "张弘范列传至元十六年"
+      }
+    ],
+    "forwardLabel": "崖山元军统帅",
+    "reverseLabel": "崖山宋军统帅"
+  },
+  {
+    "a": "wen-tianxiang",
+    "b": "zhang-hongfan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "文天祥被元军俘获后，张弘范将其送至元朝京师，文天祥拒绝屈服。",
+    "reason": "传文明记获文天祥、送京师。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷156",
+        "title": "元史/卷156",
+        "locator": "张弘范列传至元十五年"
+      }
+    ],
+    "forwardLabel": "俘后送其北归的元军统帅",
+    "reverseLabel": "被俘的南宋丞相"
+  },
+  {
+    "a": "liu-yu-qi",
+    "b": "zongbi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "刘豫的齐政权在金太宗朝获扶立，宗弼南征返北之后金廷议立人选；直接为刘豫求封的是完颜昌（挞懒），非宗弼一人。",
+    "reason": "记金廷议立及挞懒求封，避免将扶立责任错置。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/金史/卷77",
+        "title": "金史/卷77",
+        "locator": "刘豫列传"
+      }
+    ],
+    "forwardLabel": "金朝军将、南征后参与的政治背景",
+    "reverseLabel": "金朝扶立的齐主"
+  },
+  {
+    "a": "kublai",
+    "b": "guo-shoujing",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "忽必烈采纳郭守敬的水利方案，任其领都水监，通州至大都运粮水道建成后赐名通惠河。",
+    "reason": "记帝览奏批准、任郭守敬主持并赐河名。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷164",
+        "title": "元史/卷164",
+        "locator": "郭守敬列传至元二十八至三十年"
+      }
+    ],
+    "forwardLabel": "主持通惠河工程的水利官员",
+    "reverseLabel": "批准水利工程的元世祖"
+  },
+  {
+    "a": "yuan-shundi",
+    "b": "jia-lu-yuan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "元顺帝在黄河决溢后批准治河，贾鲁提出方案并受命为总治河防使，组织工程。",
+    "reason": "记脱脱与贾鲁议定方案、帝批准并授职。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷187",
+        "title": "元史/卷187",
+        "locator": "贾鲁列传至正十一年"
+      }
+    ],
+    "forwardLabel": "受命治河的官员",
+    "reverseLabel": "批准治河的元帝"
+  }
+]

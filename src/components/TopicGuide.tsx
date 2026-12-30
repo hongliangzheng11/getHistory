@@ -1,7 +1,9 @@
+import { darkColors } from '../theme';
+import { PaperTexture } from './PaperArt';
 import { ProgressSummary, EventProgress } from './LearningProgress';
 import { GranularityTag, GranularitySummary } from './Granularity';
 import { orderedUnits } from '../data/topicOrder';
-import { TopicNavigation, TopicToolbar } from './TopicNavigation';
+import { TopicNavigation, TopicHeaderAction, TopicOverview } from './TopicNavigation';
 import { springSnapshots } from '../data/spring/snapshots';
 import { chuSnapshots } from '../data/chuSnapshots';
 import { statesSnapshots, hanSnapshots } from '../data/ancientSnapshots';
@@ -17,13 +19,12 @@ import { ChapterGuide, SpringStories, SpringStates, Journeys } from './Spring';
 import { portraits } from '../data/spring/portraits';
 import { AppLink as Link } from '../navigation';
 import { useMemo, useRef, useState, type ElementRef } from 'react';
-import { Pressable, ScrollView, Text, TextInput, View } from 'react-native';
+import { Pressable, ScrollView, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useApp } from '../context/AppContext';
 import { useColors, SectionHeading } from './AppUI';
 import { Bar, Connections } from './Reading';
 import { serif } from './Ink';
-import { UnitArt } from './UnitArt';
 import { RelationshipTree } from './UnitGuide';
 import { TopicAtlas } from './TopicAtlas';
 import { readingResume } from '../data/readingResume';
@@ -70,6 +71,7 @@ export function TopicGuide({
 }) {
   const c = useColors(),
     { recentItems, readItems, positions, adjustedPositions, fontScale } = useApp();
+  const wide = useWindowDimensions().width >= 960;
   const spring = unit.id === 'spring';
   const division = unit.id === 'division';
   const comparison = spring ? springSnapshots : unit.id === 'chu' ? chuSnapshots : unit.id === 'states' ? statesSnapshots : unit.id === 'han' ? hanSnapshots : division ? divisionSnapshots : unit.id === 'song' ? songSnapshots : unit.id === 'empire' ? empireSnapshots : unit.id === 'qing' ? lateQingSnapshots : unit.id === 'modern' ? republicSnapshots : undefined;
@@ -89,7 +91,7 @@ export function TopicGuide({
     : standardPanels;
   const [limit, setLimit] = useState(24);
   const [tab, setTab] = useState(panels.some((p) => p[0] === view) ? view! : 'path');
-  const [open, setOpen] = useState<number | null>(()=>{ const i=unit.stages.findIndex(stage=>stage.keys.some(key=>!readItems.includes('event-'+key))); return i<0?null:i; });
+  const [open, setOpen] = useState<number | null>(()=>{ const i=unit.stages.findIndex(stage=>stage.keys.some(key=>!readItems.includes('event-'+key))); return i<0?0:i; });
   const [filter, setFilter] = useState(''),
     [subject, setSubject] = useState(royal ?? unit.leaders[0]);
   const [relations, setRelations] = useState('全部');
@@ -141,73 +143,19 @@ export function TopicGuide({
   }
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: c.background }}>
-      <Bar title={unit.title} />
+      <PaperTexture dark={c.background === darkColors.background}/>
+      <Bar title={unit.title} compact action={<TopicHeaderAction topic={unit.id} ids={unit.eventIds} quizCount={quiz.length} map={tab==="map"}/>}/>
       <ScrollView ref={scroll} keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingBottom: 60 }}>
-        <TopicToolbar topic={unit.id} ids={unit.eventIds} quizCount={quiz.length} />
         <TopicNavigation panels={panels.map(([id,label]) => [id,label] as const)} active={tab} onSelect={switchTab} />
         <View style={{ padding: 16, gap: 12 }}>
         {tab === 'states' && <SpringStates anchor={anchor} />}
         {tab === 'stories' && <SpringStories />}
-        {tab === 'path' && (
-          <>
-            <GranularitySummary ids={unit.eventIds} topic={unit.id}/>
-            <View
-              style={{
-                minHeight: 180,
-                backgroundColor: '#203132',
-                borderRadius: 16,
-                overflow: 'hidden',
-                justifyContent: 'flex-end',
-                padding: 17,
-              }}
-            >
-              <UnitArt unit={unit} />
-              <Text style={{ color: '#F1D7AC', fontSize: 12 }}>{unit.range}</Text>
-              <Text
-                style={{
-                  color: '#FFF6DF',
-                  fontSize: 22,
-                  fontFamily: serif,
-                  fontWeight: '700',
-                  lineHeight: 32,
-                  marginTop: 8,
-                }}
-              >
-                {unit.question}
-              </Text>
+        {tab === "path" && (
+          <View style={{flexDirection:wide?"row":"column",gap:wide?20:10}}>
+            <View style={wide && {width:"32%"}}>
+              <TopicOverview unit={unit} onMap={()=>switchTab("map")} onRelations={()=>switchTab("family")}/>
             </View>
-            <Text style={{ color: c.muted, fontSize: 12, lineHeight: 20 }}>
-              意境插画 · {unit.stages.length}
-              {spring ? '章' : '个阶段'} · {unit.eventIds.length}个事件 · {people.length}位关联人物
-            </Text>
-            <View style={{ flexDirection: 'row', gap: 8 }}>
-              {[
-                ['map', '看地名图'],
-                ['family', '理清人物关系'],
-              ].map(([id, label]) => (
-                <Pressable
-                  key={id}
-                  accessibilityRole="button"
-                  onPress={() => switchTab(id)}
-                  style={{
-                    flex: 1,
-                    minHeight: 48,
-                    backgroundColor: c.greenSoft,
-                    borderRadius: 10,
-                    justifyContent: 'center',
-                    padding: 12,
-                  }}
-                >
-                  <Text style={{ color: c.green, fontWeight: '700' }}>{label}　›</Text>
-                </Pressable>
-              ))}
-            </View>
-            {spring && (
-              <Text style={{ color: c.muted, lineHeight: 22 }}>
-                分章循着人物和国家讲述，时间会有回溯。最后几章延伸到战国初年，逐年顺读请看时间线。
-              </Text>
-            )}
-            {comparison && !questions && <DivisionComparison snapshots={comparison} {...(spring ? { title: '同年时局对读', description: '分清同年异地、同事先后与约年', yearLabel: '同年对读' } : unit.id === 'states' ? { title: '同年列国时局', description: '查看同一年各诸侯国的政治与军事变化', yearLabel: '列国年份' } : ['chu', 'han', 'qing', 'modern'].includes(unit.id) ? { title: '同年时局对照', description: '并看当时的战争、改革与政治局势', yearLabel: '时局年份' } : {})} />}
+            <View style={{flex:wide?1:undefined,minWidth:0,gap:8}}>
             {questionMode ? (
               <View style={{ flexDirection: 'row', backgroundColor: c.paper, borderRadius: 12, padding: 4 }}>
                 {[false, true].map(byQuestion => (
@@ -227,7 +175,7 @@ export function TopicGuide({
                   </Pressable>
                 ))}
               </View>
-            ) : <SectionHeading title={spring ? '分章精读' : '按阶段学习'} note="点标题展开" />}
+            ) : <Text style={{color:c.ink,fontFamily:serif,fontWeight:"700",fontSize:18}}>{spring ? "分章精读" : "按阶段学习"}</Text>}
             {!questions && unit.stages.map((stage, i) => (
               <View
                 key={stage.title}
@@ -274,6 +222,8 @@ export function TopicGuide({
                   })}
               </View>
             ))}
+            {comparison && !questions && <DivisionComparison snapshots={comparison} {...(spring ? { title: '同年时局对读', description: '分清同年异地、同事先后与约年', yearLabel: '同年对读' } : unit.id === 'states' ? { title: '同年列国时局', description: '查看同一年各诸侯国的政治与军事变化', yearLabel: '列国年份' } : ['chu', 'han', 'qing', 'modern'].includes(unit.id) ? { title: '同年时局对照', description: '并看当时的战争、改革与政治局势', yearLabel: '时局年份' } : {})} />}
+            <GranularitySummary ids={unit.eventIds} topic={unit.id}/>
             {!questionMode && <SectionHeading title="重点事件精读" note={deep.length + '篇'} />}
             {questions && (
               <Text style={{ fontSize: 13, color: c.muted, lineHeight: 22 }}>点问题直接读相关小节，上一节和下一节可查看前因与后续。</Text>
@@ -295,7 +245,8 @@ export function TopicGuide({
                 <Connections ids={unit.chapters} />
               </OriginalFold>
             )}
-          </>
+            </View>
+          </View>
         )}
         {tab === 'family' && (
           <>

@@ -1,0 +1,538 @@
+[
+  {
+    "a": "yangjian",
+    "b": "yang-liang",
+    "reviewedAt": "2026-12-28",
+    "claim": "杨谅为隋文帝杨坚第五子，后来封汉王。",
+    "reason": "文四子传明确排行。",
+    "sources": [
+      {
+        "url": "https://ctext.org/wiki.pl?chapter=100965&if=gb",
+        "title": "《隋书》卷45《文四子传》",
+        "locator": "开篇世系",
+        "quote": "高祖五男，皆文獻皇后之所生也。長曰房陵王勇，次煬帝，次秦孝王俊，次庶人秀，次庶人諒"
+      }
+    ],
+    "forwardLabel": "第五子，汉王",
+    "reverseLabel": "父亲，隋文帝",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "yang-guang",
+    "b": "lai-huer",
+    "reviewedAt": "2026-12-28",
+    "claim": "来护儿在隋炀帝朝任高级武职，曾率水军征高丽，后奉诏回师。",
+    "reason": "来护儿传列任职、出征与君臣命令。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷64",
+        "title": "《隋书》卷64《来护儿传》",
+        "locator": "炀帝即位",
+        "quote": "煬帝即位，遷右驍衛大將軍，帝甚親重之"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷64",
+        "title": "《隋书》卷64《来护儿传》",
+        "locator": "大业十年",
+        "quote": "帝許之，遣人持節詔護兒旋師"
+      }
+    ],
+    "forwardLabel": "受命征高丽的将领",
+    "reverseLabel": "委任来护儿的隋炀帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "yuwenshu",
+    "b": "eulji",
+    "reviewedAt": "2026-12-28",
+    "claim": "宇文述率隋军攻高丽，与乙支文德指挥的高丽军直接作战。",
+    "reason": "宇文述传明确乙支文德曾至营中，随后双方争战；不将书中兵数直接当作现代精确统计。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書_(四庫全書本)/卷61",
+        "title": "《隋书》卷61《宇文述传》",
+        "locator": "大业征辽东",
+        "quote": "會乙支文徳來詣其營"
+      }
+    ],
+    "forwardLabel": "高丽将领、军事对手",
+    "reverseLabel": "隋军统帅、军事对手",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "yang-xuangan",
+    "b": "fan-zigai",
+    "reviewedAt": "2026-12-28",
+    "claim": "杨玄感攻逼东都时，东都留守樊子盖率军守城，多次阻击。",
+    "reason": "樊子盖传明确双方冲突。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書_(四庫全書本)/卷63",
+        "title": "《隋书》卷63《樊子盖传》",
+        "locator": "大业九年",
+        "quote": "屬楊玄感作逆來逼王城"
+      }
+    ],
+    "forwardLabel": "东都守将",
+    "reverseLabel": "攻逼东都的起事首领",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "liyuan",
+    "b": "liu-wenjing",
+    "reviewedAt": "2026-12-28",
+    "claim": "刘文静曾察觉李渊有起兵之意，自行结纳；又与李世民、裴寂讨论起兵谋划，后成为唐初功臣。",
+    "reason": "刘文静传直接记其向李渊结托，具体密谋也有李世民等参与。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷57",
+        "title": "《旧唐书》卷57《刘文静传》",
+        "locator": "太原起兵前",
+        "quote": "及高祖鎮太原，文靜察高祖有四方之志，深自結托"
+      }
+    ],
+    "forwardLabel": "参与起兵筹划的官员",
+    "reverseLabel": "参与建立唐朝的李渊",
+    "category": "政治联盟",
+    "disposition": "verified"
+  },
+  {
+    "a": "yuwen-huaji",
+    "b": "sima-dekan",
+    "reviewedAt": "2026-12-28",
+    "claim": "司马德戡等谋划江都兵变，推宇文化及为主；后双方因权力冲突反目。",
+    "reason": "隋书宇文化及传明确拥立过程，司马德戡本传详其结局。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷85",
+        "title": "《隋书》卷85《宇文化及传》",
+        "locator": "江都兵变",
+        "quote": "行樞、薛良請以化及為主，相約既定，方告化及"
+      }
+    ],
+    "forwardLabel": "兵变合作者、后反目",
+    "reverseLabel": "被推为主、后反目",
+    "category": "政治交往",
+    "disposition": "verified"
+  },
+  {
+    "a": "liyuan",
+    "b": "li-xiaogong",
+    "reviewedAt": "2026-12-28",
+    "claim": "李渊授李孝恭山南道招慰大使等职，令其经营巴蜀、江南及平萧铣。",
+    "reason": "李孝恭传明确任命，李靖传补充实际军务承担者。",
+    "sources": [
+      {
+        "url": "https://ctext.org/wiki.pl?chapter=803095&if=gb",
+        "title": "《旧唐书》卷60《李孝恭传》",
+        "locator": "唐初招慰",
+        "quote": "尋為山南道招慰大使"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷67",
+        "title": "《旧唐书》卷67《李靖传》",
+        "locator": "平萧铣",
+        "quote": "授靖行軍總管，兼攝孝恭行軍長史"
+      }
+    ],
+    "forwardLabel": "受命经营江南的宗室将领",
+    "reverseLabel": "任命李孝恭的唐高祖",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-xiaogong",
+    "b": "xiao-xian",
+    "reviewedAt": "2026-12-28",
+    "claim": "李孝恭奉唐廷命进军江陵讨萧铣，后萧铣投降。",
+    "reason": "李孝恭传及全唐文萧铣小传明确讨伐和投降；李靖亦为重要指挥者。",
+    "sources": [
+      {
+        "url": "https://www.shidianguji.com/zh/book/NGJ89241200000288715107/chapter/1lvx1lmtu5iqj",
+        "title": "《旧唐书》卷60《李孝恭传》",
+        "locator": "武德四年攻江陵",
+        "quote": "尋授荆湘道行軍總管"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/全唐文/卷0131",
+        "title": "《全唐文》卷131·萧铣",
+        "locator": "萧铣小传",
+        "quote": "銑降於孝恭"
+      }
+    ],
+    "forwardLabel": "战败投降的萧铣",
+    "reverseLabel": "唐军主将李孝恭",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "liu-wuzhou",
+    "reviewedAt": "2026-12-28",
+    "claim": "李世民率军反击刘武周、宋金刚所部，刘武周随后出奔突厥。",
+    "reason": "新唐书太宗纪明确战局，刘武周并非每一场战斗的现场指挥者。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷002",
+        "title": "《新唐书》卷2《太宗纪》",
+        "locator": "武德三年",
+        "quote": "劉武周懼，奔於突厥，其將楊伏念舉幷州降"
+      }
+    ],
+    "forwardLabel": "被唐军击败的河东军阀",
+    "reverseLabel": "率军平河东的秦王",
+    "category": "敌对·竞争",
+    "disposition": "verified"
+  },
+  {
+    "a": "dou-jiande",
+    "b": "liu-heita",
+    "reviewedAt": "2026-12-28",
+    "claim": "刘黑闼曾被窦建德任为将领，负责侦候等军务；窦建德死后其旧部推刘黑闼继续起事。",
+    "reason": "新唐书本传具体记任用及兵变。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷086",
+        "title": "《新唐书》卷86《刘黑闼传》",
+        "locator": "归窦建德",
+        "quote": "建德用為將，封漢東郡公"
+      }
+    ],
+    "forwardLabel": "旧部，后来举兵",
+    "reverseLabel": "早期任用刘黑闼的夏王",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "li-shimin",
+    "b": "wen-yanbo",
+    "reviewedAt": "2026-12-28",
+    "claim": "温彦博向唐太宗提出安置突厥归附部落的主张，太宗采纳，期间与魏征等意见不同。",
+    "reason": "新唐书温彦博传明确政策讨论和结果。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷091",
+        "title": "《新唐书》卷91《温彦博传》",
+        "locator": "突厥降后",
+        "quote": "彥博請如漢置降匈奴五原塞，以為捍蔽，與魏徵廷爭"
+      }
+    ],
+    "forwardLabel": "提出归附部众安置意见的大臣",
+    "reverseLabel": "采纳温彦博部分政策主张的皇帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "qu-wentai",
+    "b": "qu-zhisheng",
+    "reviewedAt": "2026-12-28",
+    "claim": "麹智盛为麹文泰之子；唐军到高昌时文泰病死，智盛继位并随后归降。",
+    "reason": "新唐书高昌传明确父子与继位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷221上",
+        "title": "《新唐书》卷221上《高昌传》",
+        "locator": "贞观十四年",
+        "quote": "發病死，子智盛立"
+      }
+    ],
+    "forwardLabel": "儿子，继位者",
+    "reverseLabel": "父亲，前高昌王",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "songtsen",
+    "b": "gar-tongtsen",
+    "reviewedAt": "2026-12-28",
+    "claim": "松赞干布（弄赞）派禄东赞赴唐迎娶文成公主，后又遣其贺唐。",
+    "reason": "旧唐书吐蕃传明确派遣外交任务。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷196上",
+        "title": "《旧唐书》卷196上《吐蕃传上》",
+        "locator": "迎文成公主",
+        "quote": "贊普使祿東贊來迎"
+      }
+    ],
+    "forwardLabel": "奉命赴唐的重臣",
+    "reverseLabel": "遣其赴唐的吐蕃赞普",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "wencheng",
+    "b": "li-daozong",
+    "reviewedAt": "2026-12-28",
+    "claim": "文成公主于贞观十五年由江夏王李道宗奉命持节护送赴吐蕃。",
+    "reason": "旧唐书吐蕃传明确护送关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷196上",
+        "title": "《旧唐书》卷196上《吐蕃传上》",
+        "locator": "贞观十五年",
+        "quote": "令禮部尚書、江夏郡王道宗主婚，持節送公主於吐蕃"
+      }
+    ],
+    "forwardLabel": "奉命护送公主的宗室",
+    "reverseLabel": "受其护送赴吐蕃的公主",
+    "category": "政治交往",
+    "disposition": "verified"
+  },
+  {
+    "a": "xuanzang",
+    "b": "shilabhadra",
+    "reviewedAt": "2026-12-28",
+    "claim": "玄奘在印度从戒贤学习《瑜伽师地论》，后来准备回国翻译所学。",
+    "reason": "玄奘弟子所撰近同时期传记中记载玄奘本人向戒贤陈述师恩；需与宗教传记神异叙述分开。",
+    "sources": [
+      {
+        "url": "https://cbetaonline.dila.edu.tw/T50n2053_005",
+        "title": "《大唐大慈恩寺三藏法师传》卷5",
+        "locator": "T50n2053_p0246b07–10",
+        "quote": "自到已來，蒙師為說《瑜伽師地論》"
+      }
+    ],
+    "forwardLabel": "授业的佛学导师",
+    "reverseLabel": "受教学习的唐僧",
+    "category": "师徒",
+    "disposition": "verified"
+  },
+  {
+    "a": "xuanzang",
+    "b": "harsha",
+    "reviewedAt": "2026-12-28",
+    "claim": "印度戒日王曾多次邀请并亲自会见玄奘。",
+    "reason": "近同时期佛教传记记载会面及对话；不把宗教赞颂当作可独立确认的政治评价。",
+    "sources": [
+      {
+        "url": "https://cbetaonline.dila.edu.tw/T50n2053_005",
+        "title": "《大唐大慈恩寺三藏法师传》卷5",
+        "locator": "T50n2053_p0247a05–08",
+        "quote": "弟子先時請師，何為不來"
+      }
+    ],
+    "forwardLabel": "接待玄奘的印度国王",
+    "reverseLabel": "获邀请会见的唐朝僧人",
+    "category": "政治交往",
+    "disposition": "verified"
+  },
+  {
+    "a": "yangjian",
+    "b": "dugu",
+    "reviewedAt": "2026-12-28",
+    "claim": "独孤氏为杨坚妻，后被立为隋文帝皇后，曾参与其受禅前决策。",
+    "reason": "后妃传记载婚姻及劝其继续掌权。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷36",
+        "title": "《隋书》卷36《文献独孤皇后传》",
+        "locator": "婚姻",
+        "quote": "信見高祖有奇表，故以后妻焉"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷36",
+        "title": "《隋书》卷36《文献独孤皇后传》",
+        "locator": "受禅",
+        "quote": "高祖受禪，立為皇后"
+      }
+    ],
+    "forwardLabel": "皇后，配偶",
+    "reverseLabel": "皇帝，配偶",
+    "category": "婚姻·宫廷",
+    "disposition": "verified"
+  },
+  {
+    "a": "yangjian",
+    "b": "yuwen-chan",
+    "reviewedAt": "2026-12-28",
+    "claim": "宇文阐年幼即位后，杨坚任左大丞相总揽政务，随后接受禅让。",
+    "reason": "周书静帝纪明确杨坚辅政；禅代是政治权力转移，不能等同于普通亲属关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/周書/卷08",
+        "title": "《周书》卷8《静帝纪》",
+        "locator": "大象二年",
+        "quote": "百官總己以聽於左大丞相"
+      }
+    ],
+    "forwardLabel": "北周幼主，后禅位",
+    "reverseLabel": "辅政大臣，后代周建隋",
+    "category": "政治交往",
+    "disposition": "verified"
+  },
+  {
+    "a": "yangjian",
+    "b": "yang-guang",
+    "reviewedAt": "2026-12-28",
+    "claim": "杨广是杨坚第二子，后继位为隋炀帝。",
+    "reason": "隋书炀帝纪与文四子传明确父子关系。",
+    "sources": [
+      {
+        "url": "https://ctext.org/wiki.pl?chapter=100965&if=gb",
+        "title": "《隋书》卷45《文四子传》",
+        "locator": "开篇世系",
+        "quote": "高祖五男，皆文獻皇后之所生也。長曰房陵王勇，次煬帝，次秦孝王俊，次庶人秀，次庶人諒"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷03",
+        "title": "《隋书》卷03《炀帝纪》",
+        "locator": "世系",
+        "quote": "高祖第二子也"
+      }
+    ],
+    "forwardLabel": "第二子，后继位",
+    "reverseLabel": "父亲，隋文帝",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "yangjian",
+    "b": "yang-yong",
+    "reviewedAt": "2026-12-28",
+    "claim": "杨勇是杨坚长子、原皇太子，后来被废。",
+    "reason": "文四子传明确排行与册立。",
+    "sources": [
+      {
+        "url": "https://ctext.org/wiki.pl?chapter=100965&if=gb",
+        "title": "《隋书》卷45《文四子传》",
+        "locator": "开篇世系",
+        "quote": "高祖五男，皆文獻皇后之所生也。長曰房陵王勇，次煬帝，次秦孝王俊，次庶人秀，次庶人諒"
+      },
+      {
+        "url": "https://ctext.org/wiki.pl?chapter=505260&if=gb",
+        "title": "《隋书》卷45《文四子传》",
+        "locator": "册立太子",
+        "quote": "高祖受禪，立為皇太子"
+      }
+    ],
+    "forwardLabel": "长子、原太子",
+    "reverseLabel": "父亲，隋文帝",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "dugu",
+    "b": "yang-guang",
+    "reviewedAt": "2026-12-28",
+    "claim": "独孤皇后为杨广生母，且在储位调整背景中支持杨广。",
+    "reason": "炀帝纪明确母子身份及父母对其偏爱；废立的多方作用需另作区分。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷03",
+        "title": "《隋书》卷03《炀帝纪》",
+        "locator": "开篇世系",
+        "quote": "母曰文獻獨孤皇后"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷03",
+        "title": "《隋书》卷03《炀帝纪》",
+        "locator": "早年受宠",
+        "quote": "高祖及後於諸子中特所鍾愛"
+      }
+    ],
+    "forwardLabel": "次子，隋炀帝",
+    "reverseLabel": "生母，独孤皇后",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "yang-yong",
+    "b": "yang-guang",
+    "reviewedAt": "2026-12-28",
+    "claim": "杨勇和杨广为同父同母兄弟，分别是杨坚长子、第二子；杨勇被废后杨广成为太子。",
+    "reason": "文四子传明确排行与生母，废立涉及多方政治因素。",
+    "sources": [
+      {
+        "url": "https://ctext.org/wiki.pl?chapter=100965&if=gb",
+        "title": "《隋书》卷45《文四子传》",
+        "locator": "开篇世系",
+        "quote": "高祖五男，皆文獻皇后之所生也。長曰房陵王勇，次煬帝，次秦孝王俊，次庶人秀，次庶人諒"
+      }
+    ],
+    "forwardLabel": "同母弟，后继为太子",
+    "reverseLabel": "同母兄，原太子",
+    "category": "血缘",
+    "disposition": "verified"
+  },
+  {
+    "a": "yangjian",
+    "b": "gaojiong",
+    "reviewedAt": "2026-12-28",
+    "claim": "杨坚掌权时主动延揽高颎，使之参与平尉迟迥等政军事务。",
+    "reason": "高颎传明确初始任用及信任。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷41",
+        "title": "《隋书》卷41《高颎传》",
+        "locator": "入杨坚相府",
+        "quote": "高祖彌屬意於熲，委以心膂"
+      }
+    ],
+    "forwardLabel": "倚重的军政重臣",
+    "reverseLabel": "延揽重用高颎的杨坚",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "yangjian",
+    "b": "suwei",
+    "reviewedAt": "2026-12-28",
+    "claim": "苏威由杨坚延揽，提出减轻赋役与采取宽缓法令的建议，获得采纳。",
+    "reason": "苏威传明确君臣政策交往；本次原文未独立证明全部修律分工，标签仅保留可核事实。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷41",
+        "title": "《隋书》卷41《苏威传》",
+        "locator": "开皇初年",
+        "quote": "奏減賦役，務從輕典，上悉從之"
+      }
+    ],
+    "forwardLabel": "参与政策制定的大臣",
+    "reverseLabel": "采纳苏威建议的隋文帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "yangjian",
+    "b": "changsun-ping",
+    "reviewedAt": "2026-12-28",
+    "claim": "长孙平提出按贫富差等向乡里储存粮食作为义仓，隋文帝朝接受此建议。",
+    "reason": "长孙平传明确义仓方案及其目的。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷46",
+        "title": "《隋书》卷46《长孙平传》",
+        "locator": "义仓倡议",
+        "quote": "儲之閭巷，以備凶年，各曰義倉"
+      }
+    ],
+    "forwardLabel": "建议设义仓的官员",
+    "reverseLabel": "采纳义仓建议的皇帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  },
+  {
+    "a": "yangjian",
+    "b": "yuwenkai",
+    "reviewedAt": "2026-12-28",
+    "claim": "隋文帝营建都城期间由高颎统领大纲，宇文恺负责规划，并受命参与后续工程。",
+    "reason": "宇文恺传明确实际规划分工，非宇文恺独自决策。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/隋書/卷68",
+        "title": "《隋书》卷68《宇文恺传》",
+        "locator": "都城规划",
+        "quote": "高熲雖總大綱，凡所規畫，皆出於愷"
+      }
+    ],
+    "forwardLabel": "参与都城规划的营建官员",
+    "reverseLabel": "委任营建的隋文帝",
+    "category": "君臣·上下级",
+    "disposition": "verified"
+  }
+]

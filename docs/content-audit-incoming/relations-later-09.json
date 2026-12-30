@@ -1,0 +1,516 @@
+[
+  {
+    "a": "chongzhen",
+    "b": "sun-chuanting",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "崇祯帝任命孙传庭经办陕西军务，曾将其下狱，后重新起用并催其出征。",
+    "reason": "传中明确记载先任、获罪和复起，不能只看作持续信任。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷262",
+        "title": "明史/卷262",
+        "locator": "孙传庭传，崇祯九年、十二年至十五年"
+      }
+    ],
+    "forwardLabel": "受命督师的孙传庭",
+    "reverseLabel": "任命及复起孙传庭的崇祯帝"
+  },
+  {
+    "a": "sun-chuanting",
+    "b": "li-zicheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙传庭统率明军与李自成军反复交战，最终明军失败，孙传庭死于军中。",
+    "reason": "传中列明双方直接交战，明确敌对关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷262",
+        "title": "明史/卷262",
+        "locator": "孙传庭传，崇祯十五、十六年"
+      }
+    ],
+    "forwardLabel": "对抗的李自成军领袖",
+    "reverseLabel": "对抗的明军督师"
+  },
+  {
+    "a": "li-zicheng",
+    "b": "zhang-xianzhong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李自成曾试图依附张献忠，却因张方意图加害而离去；二人后来分别建立政权。",
+    "reason": "明确记载相投未成，不能将两者看成统一指挥。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷309",
+        "title": "明史/卷309",
+        "locator": "李自成传，崇祯十二年"
+      }
+    ],
+    "forwardLabel": "曾试图依附的起义领袖",
+    "reverseLabel": "曾前来投附的起义领袖"
+  },
+  {
+    "a": "chongzhen",
+    "b": "li-zicheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李自成率军进入北京，崇祯帝自尽，北京明廷覆亡。",
+    "reason": "本纪明确事件因果，两人属于敌对政治力量，并非君臣。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷24",
+        "title": "明史/卷24",
+        "locator": "庄烈帝本纪，崇祯十七年三月"
+      }
+    ],
+    "forwardLabel": "推翻北京明廷的对手",
+    "reverseLabel": "北京明廷的皇帝",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "wu-sangui",
+    "b": "dorgon",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "吴三桂向清方求援，多尔衮率清军参与山海关战事，吴随后归清。",
+    "reason": "记载双方接触及归附，限定联盟形成的政治背景。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷474",
+        "title": "清史稿/卷474",
+        "locator": "吴三桂传，顺治元年"
+      }
+    ],
+    "forwardLabel": "提供清军援助的摄政王",
+    "reverseLabel": "求援并归清的将领"
+  },
+  {
+    "a": "wu-sangui",
+    "b": "li-zicheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "吴三桂与李自成在山海关战事中处于敌对地位，吴三桂后来归清。",
+    "reason": "两方直接敌对，不能引传说解释动机。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷474",
+        "title": "清史稿/卷474",
+        "locator": "吴三桂传，顺治元年"
+      }
+    ],
+    "forwardLabel": "山海关战事中的大顺领袖",
+    "reverseLabel": "山海关战事中的明军旧将",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "hongguang",
+    "b": "shi-kefa",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "弘光帝即位后，史可法出任兵部尚书兼大学士并督师江北。",
+    "reason": "本传记载正式任命与经略，属于君臣。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷274",
+        "title": "明史/卷274",
+        "locator": "史可法传，福王即位后"
+      }
+    ],
+    "forwardLabel": "江北督师",
+    "reverseLabel": "弘光朝皇帝"
+  },
+  {
+    "a": "longwu",
+    "b": "zheng-chenggong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "隆武帝赐郑森国姓并改名成功，郑成功支持隆武政权。",
+    "reason": "本传明确赐姓改名，身份与政治归属相符。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷224",
+        "title": "清史稿/卷224",
+        "locator": "郑成功传，唐王立"
+      }
+    ],
+    "forwardLabel": "受赐国姓的将领",
+    "reverseLabel": "赐姓的隆武帝"
+  },
+  {
+    "a": "longwu",
+    "b": "lu-wang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "隆武帝在福建称帝，鲁王朱以海在绍兴监国，并拒绝隆武帝使者。",
+    "reason": "直接记载拒使，反映南明内部合法性与政权竞争，而非仅在两地同时存在。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷118",
+        "title": "明史/卷118",
+        "locator": "唐定王桱传，聿键"
+      }
+    ],
+    "forwardLabel": "另立监国并拒使的鲁王",
+    "reverseLabel": "另立朝廷的隆武帝"
+  },
+  {
+    "a": "yongli",
+    "b": "li-dingguo",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "永历帝秘密敕李定国入卫，李定国迎护永历帝，后来受封晋王。",
+    "reason": "直接敕令、迎护及封王证明君臣关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷224",
+        "title": "清史稿/卷224",
+        "locator": "李定国传，顺治十年至十三年"
+      }
+    ],
+    "forwardLabel": "迎护朝廷的晋王",
+    "reverseLabel": "李定国支持的永历帝"
+  },
+  {
+    "a": "sun-kewang",
+    "b": "li-dingguo",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙可望与李定国同为张献忠养子，后来争夺南明军政权力，孙可望失败后降清。",
+    "reason": "从旧部、义亲到争权的变迁均有直接叙述。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷224",
+        "title": "清史稿/卷224",
+        "locator": "李定国传，顺治三年至十四年"
+      }
+    ],
+    "forwardLabel": "原同僚、后政治对手",
+    "reverseLabel": "原同僚、后政治对手"
+  },
+  {
+    "a": "wu-sangui",
+    "b": "yongli",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "吴三桂参与清军攻取西南，向缅方索取永历帝朱由榔，永历帝最终遇害。",
+    "reason": "同传明确在永历政权覆亡中的直接关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷474",
+        "title": "清史稿/卷474",
+        "locator": "吴三桂传，顺治末至康熙元年"
+      }
+    ],
+    "forwardLabel": "被清军控制的永历帝",
+    "reverseLabel": "追索永历帝的清军将领",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "kangxi",
+    "b": "wu-sangui",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "康熙帝同意撤藩后，吴三桂起兵反清，双方由封藩君臣转为敌对。",
+    "reason": "记载康熙同意迁藩及吴随后叛清。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷474",
+        "title": "清史稿/卷474",
+        "locator": "吴三桂传，康熙十二年"
+      }
+    ],
+    "forwardLabel": "原藩王、后反清对手",
+    "reverseLabel": "原君主、后敌对清廷"
+  },
+  {
+    "a": "shang-kexi",
+    "b": "shang-zhixin",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "尚之信是尚可喜之子，原协助军务，三藩之乱期间一度投吴三桂，与父立场不同。",
+    "reason": "明确父子身份及政治分歧。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷474",
+        "title": "清史稿/卷474",
+        "locator": "尚之信传，篇首及康熙十五年"
+      }
+    ],
+    "forwardLabel": "儿子，一度叛清",
+    "reverseLabel": "父亲、平南王"
+  },
+  {
+    "a": "wu-sangui",
+    "b": "geng-jingzhong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "耿精忠在福建响应吴三桂起兵，是三藩之乱中一度合作的政治军事力量。",
+    "reason": "本传记载吴招及耿应，后来归清，联盟非始终稳定。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷474",
+        "title": "清史稿/卷474",
+        "locator": "耿精忠传，康熙十三年"
+      }
+    ],
+    "forwardLabel": "响应起兵的靖南王",
+    "reverseLabel": "起兵并招其响应的吴三桂"
+  },
+  {
+    "a": "wu-sangui",
+    "b": "wu-shifan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "吴世璠为吴三桂之孙，吴应熊之子，吴三桂死后被其部下拥立。",
+    "reason": "明确世系与继位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷474",
+        "title": "清史稿/卷474",
+        "locator": "吴三桂传，康熙十七年"
+      }
+    ],
+    "forwardLabel": "孙子、继承周政权",
+    "reverseLabel": "祖父、周政权创立者"
+  },
+  {
+    "a": "zheng-chenggong",
+    "b": "coyett",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "荷兰在台长官揆一与郑成功方面达成降约后，荷方退出台湾。",
+    "reason": "政府文化史资料明确指出揆一签订条约与投降，避免将荷方全体与个人身份混同。",
+    "sources": [
+      {
+        "url": "https://www.tjnp.gov.tw/ch/sglarticle/zheng-dynasty",
+        "title": "台江国家公园：郑氏时期",
+        "locator": "台江国家公园，郑氏时期"
+      }
+    ],
+    "forwardLabel": "荷兰在台长官、降约方",
+    "reverseLabel": "与其议降的郑氏领袖"
+  },
+  {
+    "a": "zheng-chenggong",
+    "b": "zheng-jing",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "郑经又名郑锦，为郑成功长子，郑成功死后经过内部继承冲突继位。",
+    "reason": "本传直接记载父子和继位，不能把继承解释为毫无争议。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷224",
+        "title": "清史稿/卷224",
+        "locator": "郑成功传，子锦"
+      }
+    ],
+    "forwardLabel": "长子、继任延平王",
+    "reverseLabel": "父亲、延平王"
+  },
+  {
+    "a": "zheng-jing",
+    "b": "chen-yonghua",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "郑经任陈永华为咨议，转入台湾后仍由陈永华综理国政。",
+    "reason": "明确任用与委政，反映郑氏政权治理。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷224",
+        "title": "清史稿/卷224",
+        "locator": "郑成功传，子锦"
+      }
+    ],
+    "forwardLabel": "受任综理国政的陈永华",
+    "reverseLabel": "任用陈永华的郑经"
+  },
+  {
+    "a": "zheng-jing",
+    "b": "zheng-keshuang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "郑克塽为郑经之子，在郑经死后继承郑氏政权，年幼时政务多由冯锡范决定。",
+    "reason": "明确父子及继政，不将其视为完整独立执政。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷224",
+        "title": "清史稿/卷224",
+        "locator": "郑成功传，子锦，子克塽"
+      }
+    ],
+    "forwardLabel": "儿子、继任者",
+    "reverseLabel": "父亲、前任延平王"
+  },
+  {
+    "a": "kangxi",
+    "b": "shi-lang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "康熙帝任命施琅为水师提督，命其经略台湾。",
+    "reason": "记载清廷任命与皇帝催促出征。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷224",
+        "title": "清史稿/卷224",
+        "locator": "郑成功传，子克塽"
+      }
+    ],
+    "forwardLabel": "奉命经略台湾的水师提督",
+    "reverseLabel": "任命施琅的康熙帝"
+  },
+  {
+    "a": "shi-lang",
+    "b": "zheng-keshuang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "施琅率清军取得澎湖后，郑克塽派使请降，施琅奏报并接受降附。",
+    "reason": "明确双方受降与奏报关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷224",
+        "title": "清史稿/卷224",
+        "locator": "郑成功传，子克塽"
+      }
+    ],
+    "forwardLabel": "向清方请降的郑氏末主",
+    "reverseLabel": "接受降附的清军提督"
+  },
+  {
+    "a": "kangxi",
+    "b": "songgotu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "康熙帝派索额图、佟国纲等与俄方商议边界，索额图参加尼布楚交涉。",
+    "reason": "本传直接记载委派议界，指明系外交代表。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷269",
+        "title": "清史稿/卷269",
+        "locator": "索额图传，康熙间议俄界"
+      }
+    ],
+    "forwardLabel": "受命议俄界的大臣",
+    "reverseLabel": "派遣议约的康熙帝"
+  },
+  {
+    "a": "kangxi",
+    "b": "galdan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "康熙帝亲自统军与噶尔丹势力对抗，并向青海诸部发谕要求配合。",
+    "reason": "所载康熙敕谕明确亲征及对抗对象。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷522",
+        "title": "清史稿/卷522",
+        "locator": "青海厄鲁特传，康熙三十五年前后"
+      }
+    ],
+    "forwardLabel": "对抗清廷的噶尔丹",
+    "reverseLabel": "亲征准噶尔的康熙帝",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "galdan",
+    "b": "tsewang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "策妄阿拉布坦是噶尔丹的侄辈，双方交恶并各自争夺准噶尔政治力量。",
+    "reason": "记载亲缘及交恶，不把后继政权视同和平继位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷522",
+        "title": "清史稿/卷522",
+        "locator": "青海厄鲁特传，康熙三十年孙思克奏"
+      }
+    ],
+    "forwardLabel": "侄辈、竞争对手",
+    "reverseLabel": "叔辈、竞争对手"
+  },
+  {
+    "a": "kangxi",
+    "b": "yongzheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "雍正帝胤禛为康熙帝第四子，康熙帝死后即位。",
+    "reason": "帝纪明确父子和继位，未延伸到有争议的继位动机。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷9",
+        "title": "清史稿/卷9",
+        "locator": "世宗本纪，篇首"
+      }
+    ],
+    "forwardLabel": "第四子、继位者",
+    "reverseLabel": "父亲、前任皇帝"
+  },
+  {
+    "a": "yongzheng",
+    "b": "nian-gengyao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "雍正帝曾信任并重用年羹尧，后因其被指专擅等事而处分。",
+    "reason": "皇帝谕令明确早期信任及其后处置，罪名是当时官方指控。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷295",
+        "title": "清史稿/卷295",
+        "locator": "隆科多、年羹尧传，雍正三年相关谕旨"
+      }
+    ],
+    "forwardLabel": "受重用后获处分的重臣",
+    "reverseLabel": "先重用后处分年羹尧的皇帝"
+  },
+  {
+    "a": "yongzheng",
+    "b": "tian-wenjing",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "雍正帝重用田文镜整顿地方吏治；其治理方式受到同僚弹劾，皇帝多予支持。",
+    "reason": "直接任用与弹劾处理可核，不概括为一味善政。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷294",
+        "title": "清史稿/卷294",
+        "locator": "田文镜传，雍正元年至四年"
+      }
+    ],
+    "forwardLabel": "获重用的地方督抚",
+    "reverseLabel": "支持其施政的雍正帝"
+  },
+  {
+    "a": "yongzheng",
+    "b": "zhang-tingyu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "雍正帝任张廷玉为中枢大臣，设军机房时令其与允祥等共同办理。",
+    "reason": "实际记载任命和设军机房，非独自创立。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷288",
+        "title": "清史稿/卷288",
+        "locator": "张廷玉传，世宗即位及雍正八年"
+      }
+    ],
+    "forwardLabel": "参预军机的中枢大臣",
+    "reverseLabel": "任其参预军机的皇帝"
+  },
+  {
+    "a": "yongzheng",
+    "b": "qianlong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "乾隆帝弘历为雍正帝第四子，雍正帝去世后宣示密诏即位。",
+    "reason": "帝纪明确父子与继位，未把密立储位制度推论为无争议。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷10",
+        "title": "清史稿/卷10",
+        "locator": "高宗本纪，篇首及雍正十三年"
+      }
+    ],
+    "forwardLabel": "第四子、继位者",
+    "reverseLabel": "父亲、前任皇帝"
+  }
+]

@@ -1,0 +1,311 @@
+[
+  {
+    "a": "li-dazhao",
+    "b": "chen-duxiu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李大钊、陈独秀先后参与新文化运动，并分别参与北京、上海共产党早期组织的创建。",
+    "reason": "核对二人的组织分工和共同历史背景，不将所有筹备活动归于二人。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1920年各地共产党早期组织"
+      },
+      {
+        "url": "https://www.forestry.gov.cn/c/www/xxyd/145518.jhtml",
+        "title": "国家林草局·历史大视野下的中共建党",
+        "locator": "北京、上海早期组织"
+      }
+    ],
+    "forwardLabel": "上海早期组织的陈独秀",
+    "reverseLabel": "北京早期组织的李大钊"
+  },
+  {
+    "a": "dong-biwu",
+    "b": "li-da",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "董必武代表武汉党组织、李达代表上海党组织参与中共一大。",
+    "reason": "可确认同一会议及代表身份，不表述私人关系。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1921年中共一大代表名单"
+      }
+    ],
+    "forwardLabel": "一大代表李达",
+    "reverseLabel": "一大代表董必武"
+  },
+  {
+    "a": "mao-zedong",
+    "b": "dong-biwu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "毛泽东与董必武分别来自长沙、武汉早期党组织，参加中共一大。",
+    "reason": "一大代表名单支持同一会议关联，不推定当时私人交情。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1921年中共一大代表名单"
+      }
+    ],
+    "forwardLabel": "一大代表董必武",
+    "reverseLabel": "一大代表毛泽东"
+  },
+  {
+    "a": "sun-yat-sen",
+    "b": "liao-zhongkai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙中山领导改组国民党并筹办黄埔军校，廖仲恺担任军校党代表。",
+    "reason": "组织职责明确，不将黄埔筹办只归于二人。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1924年国民党一大及黄埔军校"
+      },
+      {
+        "url": "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202103/t20210329_382243.shtml",
+        "title": "应急管理部·党史学习教育",
+        "locator": "黄埔军校职务段"
+      }
+    ],
+    "forwardLabel": "黄埔军校党代表廖仲恺",
+    "reverseLabel": "主持国民党改组的孙中山"
+  },
+  {
+    "a": "sun-yat-sen",
+    "b": "chiang-kai-shek",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙中山主持筹建黄埔军校并任命蒋介石为校长。",
+    "reason": "明确任命关系，不以古代君臣概念表述民国官职。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1924年黄埔军校"
+      }
+    ],
+    "forwardLabel": "受任黄埔军校校长的蒋介石",
+    "reverseLabel": "任命其为校长的孙中山"
+  },
+  {
+    "a": "chiang-kai-shek",
+    "b": "zhou-enlai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "蒋介石任黄埔军校校长，周恩来曾担任政治部主任。",
+    "reason": "可核对军校内的职务关联，不据此简化二人后来的政治关系。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1924年黄埔军校职务"
+      },
+      {
+        "url": "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202103/t20210329_382243.shtml",
+        "title": "应急管理部·党史学习教育",
+        "locator": "军校职务"
+      }
+    ],
+    "forwardLabel": "军校政治部主任周恩来",
+    "reverseLabel": "军校校长蒋介石"
+  },
+  {
+    "a": "chiang-kai-shek",
+    "b": "ye-ting",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "1926年北伐期间，蒋介石为国民革命军总司令，叶挺领导第四军独立团。",
+    "reason": "核对同一军事体系的不同层级，未断言二人直接指挥联系。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1926年国民革命军北伐"
+      }
+    ],
+    "forwardLabel": "北伐独立团将领叶挺",
+    "reverseLabel": "北伐军总司令蒋介石"
+  },
+  {
+    "a": "ye-ting",
+    "b": "wu-peifu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "叶挺所部参与北伐，对抗吴佩孚控制的北洋军阀势力。",
+    "reason": "核对的是敌对军事集团关系，不能表述两人亲自交手。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1926年北伐对吴佩孚部"
+      }
+    ],
+    "forwardLabel": "北伐军的对手吴佩孚",
+    "reverseLabel": "北伐独立团将领叶挺"
+  },
+  {
+    "a": "chiang-kai-shek",
+    "b": "sun-chuanfang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "蒋介石为北伐军总司令，孙传芳是北伐军在长江中下游的主要军事对手之一。",
+    "reason": "核对政治军事对立，不据此推定个人直接交战。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1926年北伐吴佩孚、孙传芳两部"
+      }
+    ],
+    "forwardLabel": "北伐军对手孙传芳",
+    "reverseLabel": "北伐军总司令蒋介石"
+  },
+  {
+    "a": "zhang-zuolin",
+    "b": "zhang-xueliang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张学良是张作霖之子，父子先后主政东北。",
+    "reason": "张氏帅府馆址及陈列明确父子身份，纠正两端方向。",
+    "sources": [
+      {
+        "url": "https://www.xinhuanet.com/politics/2018-12/12/c_1123843062.htm",
+        "title": "新华社·张氏帅府博物馆",
+        "locator": "馆址及父子两代陈列"
+      }
+    ],
+    "forwardLabel": "儿子张学良",
+    "reverseLabel": "父亲张作霖"
+  },
+  {
+    "a": "zhang-xueliang",
+    "b": "ma-zhanshan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "九一八事变后，张学良任命马占山代理黑龙江省政府主席及军事指挥职务。",
+    "reason": "多个来源证实任命，具体日期记载存在差异，关系标签不写死日期。",
+    "sources": [
+      {
+        "url": "https://www.hljzx.gov.cn/contents/68/7363.html",
+        "title": "黑龙江政协·回望江桥抗战",
+        "locator": "张学良任命马占山段"
+      },
+      {
+        "url": "https://dangshi.people.com.cn/n1/2017/0116/c85037-29027268.html",
+        "title": "人民网党史·江桥抗战",
+        "locator": "1931年10月任命段"
+      }
+    ],
+    "forwardLabel": "受任黑龙江代主席的马占山",
+    "reverseLabel": "任命其为代主席的张学良"
+  },
+  {
+    "a": "zhang-xueliang",
+    "b": "puyi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "insufficient",
+    "claim": "张学良在东北易帜及九一八事变时期任军政要职；溥仪后来出任日本扶植的伪满洲国执政。",
+    "reason": "仅证实东北政局的先后阶段，不能由同一地域推出两人直接来往。",
+    "sources": [
+      {
+        "url": "https://www.chnmuseum.cn/zx/gbxw/202509/t20250918_272757.shtml",
+        "title": "中国国家博物馆·九一八事变相关展览",
+        "locator": "九一八及伪满政权背景"
+      }
+    ],
+    "forwardLabel": "东北政局相关人物溥仪",
+    "reverseLabel": "东北政局相关人物张学良",
+    "contextOnly": true,
+    "category": "其他史事关联"
+  },
+  {
+    "a": "zhang-xueliang",
+    "b": "yang-hucheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张学良和杨虎城共同发动西安事变。",
+    "reason": "共同参与同一政治行动有资料明确记录，未虚构私人关系。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1936年12月西安事变"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211207_252694.shtml",
+        "title": "中国国家博物馆·西安事变手令",
+        "locator": "藏品介绍"
+      }
+    ],
+    "forwardLabel": "共同发动西安事变的杨虎城",
+    "reverseLabel": "共同发动西安事变的张学良"
+  },
+  {
+    "a": "zhang-xueliang",
+    "b": "chiang-kai-shek",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张学良与杨虎城发动西安事变，蒋介石被扣留，事变最后和平解决。",
+    "reason": "区分发动者与被扣留者，不能只归因于二人的私人矛盾。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1936年12月西安事变"
+      }
+    ],
+    "forwardLabel": "西安事变中被扣留的蒋介石",
+    "reverseLabel": "事变发起者之一张学良"
+  },
+  {
+    "a": "song-meiling",
+    "b": "chiang-kai-shek",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋美龄为蒋介石夫人，曾参与西安事变和平解决的交涉。",
+    "reason": "婚姻关系及参与交涉分开表述，不将和平解决归于一人。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1936年西安事变及和平解决"
+      },
+      {
+        "url": "https://www.mh.sinica.edu.tw/MHDocument/PublicationDetail/PublicationDetail_291.pdf#page=12",
+        "title": "《近代中国妇女史研究》第11期",
+        "locator": "蒋宋夫妻关系与1936年12月西安事变交涉"
+      }
+    ],
+    "forwardLabel": "丈夫蒋介石",
+    "reverseLabel": "夫人宋美龄，参与西安交涉"
+  },
+  {
+    "a": "zhou-enlai",
+    "b": "yang-hucheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "周恩来作为中共代表参与西安事变谈判，同张学良、杨虎城等商议解决办法。",
+    "reason": "可确认事变中的谈判关联，不推定长期私人关系。",
+    "sources": [
+      {
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285248.html",
+        "title": "中国共产党一百年大事记",
+        "locator": "1936年12月西安事变"
+      },
+      {
+        "url": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/dqcs/201903/P020240924425873465361.pdf#page=143",
+        "title": "陕西省地方志办公室《陕西故事》",
+        "locator": "西安事变谈判参与者"
+      }
+    ],
+    "forwardLabel": "事变发动者之一杨虎城",
+    "reverseLabel": "参与和平谈判的周恩来"
+  }
+]

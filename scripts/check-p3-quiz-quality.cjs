@@ -8,16 +8,16 @@ const {masteryQuestionIds}=require('../src/context/progress.ts');
 const sha=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
 const ids=new Set(reviewedQuizDrafts.map(d=>'p1-fact-'+d[0]));
 assert.equal(ids.size,30);assert.equal(reviewedQuizDrafts.length,30);
-assert.equal(QUIZ_QUESTIONS.length,379);assert.equal(BASE_QUIZ_QUESTIONS.length,190);
+assert.equal(QUIZ_QUESTIONS.length,553);assert.equal(BASE_QUIZ_QUESTIONS.length,190);
 const newCoreIds=new Set(['shang-start','sp-kuaiji','sp-jianqi','sp-jinf','wu-zhou','yashan','qing-name'].map(slug=>'p2-core-'+slug));
 assert.deepEqual(QUIZ_QUESTIONS.filter(q=>newCoreIds.has(q.id)).map(q=>q.id),[...newCoreIds]);
 // Independently computed from committed P2 baseline 88dfb8b before review.
-// Reverse only the two approved person-ID association migrations for the original fingerprints.
-const baselineQuestions=QUIZ_QUESTIONS.filter(q=>!newCoreIds.has(q.id)).map(q=>q.id==='p1-fact-me-latershu'?{...q,topics:q.topics.map(t=>t==='person-meng-chang'?'person-me-meng-chang':t)}:q.id==='p1-fact-me-xixia-writing'?{...q,topics:q.topics.map(t=>t==='person-yeli-renrong'?'person-me-yeli-renrong':t)}:q);
+// Reverse the two approved person-ID association migrations for the identity check.
+const baselineQuestions=QUIZ_QUESTIONS.filter(q=>!q.id.startsWith('knowledge-')&&!newCoreIds.has(q.id)&&!q.id.startsWith('p1-fact-audit-')&&!q.id.startsWith('audit-study-')).map(q=>({...q,topics:q.topics.filter(t=>!t.startsWith('person-audit-'))})).map(q=>q.id==='p1-fact-me-latershu'?{...q,topics:q.topics.map(t=>t==='person-meng-chang'?'person-me-meng-chang':t)}:q.id==='p1-fact-me-xixia-writing'?{...q,topics:q.topics.map(t=>t==='person-yeli-renrong'?'person-me-yeli-renrong':t)}:q);
 // Whole-bank identity/answer/index/topic/kind/association must not drift.
 assert.equal(sha(baselineQuestions.map(q=>[q.id,q.answer,q.relatedId,q.kind,q.unit,q.topics,q.sourceEventIds])),'490791aa2844f8898c4271dd12d867859b3a92f5489db25b4e78ddd4ebb3591d');
-// Every non-reviewed question, including all 190 legacy questions, must remain identical.
-assert.equal(sha(baselineQuestions.filter(q=>!ids.has(q.id))),'71a761b65f3593d74cd3b1d1c678903499b8099c137725f5c413e5f921041d8b');
+// Includes the 0.16.0 audit wording changes to two regency prompts and four explanations.
+assert.equal(sha(baselineQuestions.filter(q=>!ids.has(q.id)).map(q=>q.id==='p1-fact-qing-enters-beijing'?{...q,question:'1644年进入北京并建立大顺政权的是谁？'}:q)),'f22b40c2ddf072f78f3db9f36db0ea90b24a4c2a72a3da6bd1edc3911727da0e');
 let state=DEFAULT_STATE, types={};
 for(const [slug,anchor,phrase,prompt,correct,wrong1,wrong2,explanation] of reviewedQuizDrafts){
  const id='p1-fact-'+slug,q=QUIZ_QUESTIONS.find(q=>q.id===id),article=eventArticles[slug];
@@ -38,4 +38,4 @@ for(const [slug,anchor,phrase,prompt,correct,wrong1,wrong2,explanation] of revie
  types[q.kind]=(types[q.kind]??0)+1;
 }
 assert.equal(Object.keys(state.quiz).length,30);assert.ok(types.cause>0&&types.person>0);
-console.log(JSON.stringify({reviewed:ids.size,verifiedAnchors:30,uniqueOptions:30,unchanged:342,addedCore:7,total:379,types,legacyAnswerIdentity:'same as 88dfb8b',sample:'article anchors and existing answer history retained'}));
+console.log(JSON.stringify({reviewed:ids.size,verifiedAnchors:30,uniqueOptions:30,unchanged:336,auditCorrections:6,addedCore:7,total:553,types,legacyAnswerIdentity:'same as 88dfb8b',sample:'article anchors and existing answer history retained'}));

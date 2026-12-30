@@ -1,0 +1,304 @@
+[
+  {
+    "a": "peng-chufan",
+    "b": "yang-hongsheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "彭楚藩与杨宏胜同在武昌起义前被清方处决，均列为首义烈士。",
+    "reason": "可确认共同遭遇，不等于两人存在私人交往。",
+    "sources": [
+      {
+        "url": "https://www.1911museum.cn/list_31.html",
+        "title": "辛亥革命博物院《武昌起义大事记》",
+        "locator": "1911年10月10日彭、刘、杨就义"
+      }
+    ],
+    "forwardLabel": "同为首义烈士的杨宏胜",
+    "reverseLabel": "同为首义烈士的彭楚藩"
+  },
+  {
+    "a": "sun-wu-revolution",
+    "b": "peng-chufan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙武是文学社、共进会联合筹备机构的参谋长，彭楚藩参加武昌起义筹备并在机关破坏后被捕。",
+    "reason": "大事记支持同一革命筹备网络，未据此虚构二人私人关系。",
+    "sources": [
+      {
+        "url": "https://www.1911museum.cn/list_31.html",
+        "title": "辛亥革命博物院《武昌起义大事记》",
+        "locator": "1911年9月24日联合大会及10月9日机关被破坏"
+      }
+    ],
+    "forwardLabel": "同在首义筹备中的彭楚藩",
+    "reverseLabel": "参与首义筹备的孙武"
+  },
+  {
+    "a": "xiong-bingkun",
+    "b": "li-yuanhong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "熊秉坤参与武昌起义，成立湖北军政府后黎元洪被推为都督。",
+    "reason": "证据表明同一事件的不同角色，不等于熊本人推举黎或私人关系。",
+    "sources": [
+      {
+        "url": "https://www.1911museum.cn/list_31.html",
+        "title": "辛亥革命博物院《武昌起义大事记》",
+        "locator": "1911年10月10日至11日"
+      },
+      {
+        "url": "https://mainuat.chiculture.org.hk/sc/photo-story/1822",
+        "title": "中国文化研究院·辛亥革命",
+        "locator": "起义与湖北军政府段"
+      }
+    ],
+    "forwardLabel": "起义后任都督的黎元洪",
+    "reverseLabel": "参加首义的熊秉坤"
+  },
+  {
+    "a": "huang-xing",
+    "b": "li-yuanhong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "湖北军政府都督黎元洪委任黄兴为战时总司令。",
+    "reason": "委任为具体政治军事关联，而非泛称同一事件。",
+    "sources": [
+      {
+        "url": "https://www.1911museum.cn/list_31.html",
+        "title": "辛亥革命博物院《武昌起义大事记》",
+        "locator": "1911年11月3日拜将仪式"
+      }
+    ],
+    "forwardLabel": "委任其为总司令的黎元洪",
+    "reverseLabel": "受任战时总司令的黄兴"
+  },
+  {
+    "a": "wu-tingfang",
+    "b": "tang-shaoyi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "1911年南北议和中伍廷芳代表革命方面，唐绍仪代表袁世凯方面，双方进行谈判。",
+    "reason": "资料明载双方代表身份及会谈，非私人结盟。",
+    "sources": [
+      {
+        "url": "https://www.cppcc.gov.cn/zxww/xinhai100/jlmg/index.shtml",
+        "title": "全国政协纪念辛亥革命资料",
+        "locator": "12月18日南北议和"
+      }
+    ],
+    "forwardLabel": "北方议和代表唐绍仪",
+    "reverseLabel": "南方议和代表伍廷芳"
+  },
+  {
+    "a": "sun-yat-sen",
+    "b": "yuan-shikai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙中山辞临时大总统，袁世凯经选举继任，两者在清廷退位与南北议和的制度过程中相衔接。",
+    "reason": "让位不等于孙直接任命袁，保留参议院选举环节。",
+    "sources": [
+      {
+        "url": "https://www.cppcc.gov.cn/zxww/xinhai100/jlmg/index.shtml",
+        "title": "全国政协纪念辛亥革命资料",
+        "locator": "临时政府与南北议和段"
+      }
+    ],
+    "forwardLabel": "继任临时大总统的袁世凯",
+    "reverseLabel": "辞任临时大总统的孙中山"
+  },
+  {
+    "a": "longyu",
+    "b": "puyi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "隆裕太后在幼帝溥仪时奉旨颁布退位诏，结束清朝君主统治。",
+    "reason": "有退位诏原文，可确认其宫廷政治身份与作用，不能理解为溥仪成年人自主决策。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清帝退位詔書",
+        "title": "清帝退位诏书",
+        "locator": "隆裕奉旨及袁世凯组织临时共和政府段"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/zp/zpml/gmww/202008/t20200824_247195.shtml",
+        "title": "中国国家博物馆·清帝退位诏书",
+        "locator": "藏品介绍"
+      }
+    ],
+    "forwardLabel": "奉诏退位的幼帝溥仪",
+    "reverseLabel": "代颁退位诏的隆裕太后"
+  },
+  {
+    "a": "yuan-shikai",
+    "b": "longyu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "袁世凯在清末任内阁总理，退位诏授权其组织临时共和政府，隆裕太后奉旨颁诏。",
+    "reason": "诏书证实二人衔接；不将退位归结为一人单独决定。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清帝退位詔書",
+        "title": "清帝退位诏书",
+        "locator": "隆裕奉旨及袁世凯组织临时共和政府段"
+      },
+      {
+        "url": "https://www.cppcc.gov.cn/zxww/xinhai100/jlmg/index.shtml",
+        "title": "全国政协纪念辛亥革命资料",
+        "locator": "袁世凯任内阁总理、南北议和"
+      }
+    ],
+    "forwardLabel": "奉旨颁诏的隆裕太后",
+    "reverseLabel": "获授权组织临时共和政府的袁世凯"
+  },
+  {
+    "a": "sun-yat-sen",
+    "b": "song-jiaoren",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙中山任1912年改组后的国民党理事长，宋教仁受其委任代理理事长。",
+    "reason": "具体党务关系，非泛泛同盟会同人。",
+    "sources": [
+      {
+        "url": "https://www.taoyuan.gov.cn/zjty/rwzl/content_19508",
+        "title": "桃源县政府·宋教仁",
+        "locator": "国民党成立大会、代理理事长"
+      }
+    ],
+    "forwardLabel": "代理理事长宋教仁",
+    "reverseLabel": "理事长孙中山"
+  },
+  {
+    "a": "song-jiaoren",
+    "b": "yuan-shikai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋教仁倡议责任内阁及政党政治，与袁世凯掌握总统权力的政治路线发生冲突。",
+    "reason": "此处仅核对政治分歧；宋案幕后责任仍有研究分歧，不断言袁亲自下令。",
+    "sources": [
+      {
+        "url": "https://www.taoyuan.gov.cn/zjty/rwzl/content_19508",
+        "title": "桃源县政府·宋教仁",
+        "locator": "政党内阁主张与袁世凯"
+      },
+      {
+        "url": "https://www.shda.gov.cn/ggfw/wszl/web_xhzsh/fyzq.html",
+        "title": "上海市档案馆·辛亥革命与民初政治",
+        "locator": "民初政局及宋案"
+      }
+    ],
+    "forwardLabel": "政党政治上的对手袁世凯",
+    "reverseLabel": "倡导责任内阁的宋教仁"
+  },
+  {
+    "a": "cai-e",
+    "b": "tang-jiyao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "蔡锷与云南军政领导人唐继尧等共同发动护国运动，反对袁世凯称帝。",
+    "reason": "可确认为政治军事合作，并非两人的单独行动。",
+    "sources": [
+      {
+        "url": "https://sdaj.hunan.gov.cn/sdaj/wszt/xxsl/xxrw/200609/t20060928_1977866.html",
+        "title": "湖南省档案馆·蔡锷",
+        "locator": "滇中筹划反袁及唐继尧"
+      }
+    ],
+    "forwardLabel": "共同筹划护国的唐继尧",
+    "reverseLabel": "共同筹划护国的蔡锷"
+  },
+  {
+    "a": "cai-e",
+    "b": "yuan-shikai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "蔡锷等发动护国战争，反对袁世凯复辟帝制。",
+    "reason": "反帝制运动构成政治对立，不简化为私人恩怨。",
+    "sources": [
+      {
+        "url": "https://css.hunan.gov.cn/css/tslm/hxws/wssy/20190101/hxwhyj_24gdf/202207/t20220713_27556613.html",
+        "title": "湖南省文史研究馆·蔡锷",
+        "locator": "护国反袁段"
+      }
+    ],
+    "forwardLabel": "其反对称帝的袁世凯",
+    "reverseLabel": "发动护国反帝制的蔡锷"
+  },
+  {
+    "a": "yuan-shikai",
+    "b": "li-yuanhong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "袁世凯去世后，黎元洪作为副总统继任民国总统。",
+    "reason": "确认法统及职位继承，不意味着政治路线完全一致。",
+    "sources": [
+      {
+        "url": "https://www.shac.net.cn/mgdacs/mgsqjgsz/201411/t20141112_2341.html",
+        "title": "中国第二历史档案馆·北京政府总统府",
+        "locator": "1916年6月7日副总统黎元洪继任总统"
+      },
+      {
+        "url": "https://zh.wikisource.org/zh-hans/申報/1916/06/15",
+        "title": "《申报》1916年6月15日",
+        "locator": "国务院关于袁世凯病逝及黎元洪依法接任电报"
+      }
+    ],
+    "forwardLabel": "继任总统的黎元洪",
+    "reverseLabel": "前任总统袁世凯"
+  },
+  {
+    "a": "chen-duxiu",
+    "b": "cai-yuanpei",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "蔡元培担任北京大学校长时聘陈独秀为文科学长。",
+    "reason": "资料明确聘任关系，可说明北大与新文化运动联系。",
+    "sources": [
+      {
+        "url": "https://www.jsrd.gov.cn/zt/d_10494/jsds/202106/t20210615_1239286.shtml",
+        "title": "江苏人大·武进区档案馆《新青年》藏品介绍",
+        "locator": "1917年陈独秀受蔡元培邀请任职"
+      }
+    ],
+    "forwardLabel": "聘任其为文科学长的蔡元培",
+    "reverseLabel": "受聘文科学长的陈独秀"
+  },
+  {
+    "a": "chen-duxiu",
+    "b": "hu-shi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "陈独秀与胡适通过《新青年》倡导文学革新，胡适发表《文学改良刍议》，陈独秀发表《文学革命论》。",
+    "reason": "共同刊物及具体文献支持关联，不意味着两人全部思想一致。",
+    "sources": [
+      {
+        "url": "https://www.jsrd.gov.cn/zt/d_10494/jsds/202106/t20210615_1239286.shtml",
+        "title": "江苏人大·武进区档案馆《新青年》藏品介绍",
+        "locator": "1917年文学改良与编辑部同人"
+      },
+      {
+        "url": "https://zx.zxy.hunanzx.gov.cn/szxapp/1/192/content_1030521.html",
+        "title": "湖南政协·《新青年》",
+        "locator": "《文学改良刍议》《文学革命论》"
+      }
+    ],
+    "forwardLabel": "《新青年》同人胡适",
+    "reverseLabel": "《新青年》创办人陈独秀"
+  },
+  {
+    "a": "chen-duxiu",
+    "b": "lu-xun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "陈独秀创办《新青年》，鲁迅在该刊发表《狂人日记》等作品。",
+    "reason": "由刊物协作与实际发表证明联系，不延伸为始终一致的政治立场。",
+    "sources": [
+      {
+        "url": "https://www.bjrd.gov.cn/zyfb/zt/qzzggcdcl100zn/hsyj/202106/t20210607_2407811.html",
+        "title": "北京人大·《新青年》编辑部旧址",
+        "locator": "1918年5月鲁迅发表《狂人日记》"
+      }
+    ],
+    "forwardLabel": "在《新青年》发表作品的鲁迅",
+    "reverseLabel": "《新青年》创办人陈独秀"
+  }
+]

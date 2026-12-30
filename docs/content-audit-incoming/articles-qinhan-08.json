@@ -1,0 +1,442 @@
+[
+  {
+    "eventId": "event-eastern-han",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "25建武元年、36建武十二年",
+      "people": "刘秀、公孙述、更始诸势力",
+      "background": "新朝亡后地方并立",
+      "course": "称帝、逐步统一",
+      "outcome": "成都战事结束",
+      "evidence": "光武上下纪可核政治节点，其他长期治理需分项"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "25年称帝与洛阳",
+        "claim": "刘秀在河北称帝前多次获部众劝进",
+        "disposition": "verified",
+        "reason": "光武帝纪上记南平棘及鄗地劝进。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷1上",
+            "title": "《后汉书·光武帝纪上》",
+            "locator": "建武元年，网页第146—149行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "统一怎样逐步完成",
+        "claim": "建武十二年成都战事、公孙述败亡",
+        "disposition": "verified",
+        "reason": "光武帝纪下记吴汉臧宫等取得成都战事的结果。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷1下",
+            "title": "《后汉书·光武帝纪下》",
+            "locator": "建武十二年冬，网页第284行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "战后怎样重建治理",
+        "claim": "统一后户籍土地行政整顿",
+        "disposition": "verified",
+        "reason": "光武帝纪下记度田不实处分，证明行政整顿存在，不代表各地均落实。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷1下",
+            "title": "《后汉书·光武帝纪下》",
+            "locator": "建武十六年，网页第352行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷1上",
+        "disposition": "verified",
+        "reason": "刘秀在河北称帝前多次获部众劝进",
+        "locator": "建武元年，网页第146—149行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷1下",
+        "disposition": "verified",
+        "reason": "建武十二年成都战事、公孙述败亡；统一后户籍土地行政整顿",
+        "locator": "建武十二年冬，网页第284行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷12",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘秀建立东汉与重新统一”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷16",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘秀建立东汉与重新统一”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷17",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘秀建立东汉与重新统一”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷20",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘秀建立东汉与重新统一”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷24",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘秀建立东汉与重新统一”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-dutian",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "39—40度田阶段",
+      "people": "光武帝、张伋、郡守",
+      "background": "基层土地户口记录恢复",
+      "course": "地方度田、核查",
+      "outcome": "度田不实致官员获罪",
+      "evidence": "光武纪下证实政策落实矛盾"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "地方执行中的矛盾",
+        "claim": "部分郡守因度田不实获罪",
+        "disposition": "verified",
+        "reason": "光武纪下直接记河南尹张伋等坐度田不实下狱。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷1下",
+            "title": "《后汉书·光武帝纪下》",
+            "locator": "建武十六年秋九月，网页第352行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "赋役和国家能力",
+        "claim": "政策不能说明全国土地登记已经准确",
+        "disposition": "verified",
+        "reason": "东观记注列举失实核查现象，足以反驳绝对性结论。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷1下",
+            "title": "《后汉书·光武帝纪下》",
+            "locator": "建武十六年秋九月李贤注，网页第352行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "建武十五年度田",
+        "claim": "建武十五年诏州郡检核垦田亩数及户口年纪",
+        "disposition": "verified",
+        "reason": "光武帝纪下直接记诏下州郡检核土地面积与人口年龄等。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷1下",
+            "title": "《后汉书·光武帝纪下》",
+            "locator": "建武十五年，网页第340行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷1下",
+        "disposition": "verified",
+        "reason": "部分郡守因度田不实获罪；政策不能说明全国土地登记已经准确；建武十五年诏州郡检核垦田亩数及户口年纪",
+        "locator": "建武十六年秋九月，网页第352行"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-xiongnu-split",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "建武二十四至二十六年，即48—50",
+      "people": "比、光武帝、耿国",
+      "background": "匈奴政治分化",
+      "course": "立号、请求依汉、安置",
+      "outcome": "政治关系重构",
+      "evidence": "南匈奴传主要从东汉角度记述"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "建武二十四年前后",
+        "claim": "八部大人议立比为呼韩邪单于，48年自立",
+        "disposition": "verified",
+        "reason": "南匈奴列传建武二十四年记立号与请求。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷89",
+            "title": "《后汉书·南匈奴列传》",
+            "locator": "建武二十四年，网页第134行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "南匈奴与东汉关系",
+        "claim": "东汉遣使、允许南单于居云中并形成交往制度",
+        "disposition": "verified",
+        "reason": "南匈奴传二十六年明载派遣及入居。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷89",
+            "title": "《后汉书·南匈奴列传》",
+            "locator": "建武二十六年，网页第136行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "史书的视角",
+        "claim": "南方政治集团的称号沿袭早期呼韩邪，不是同一人",
+        "disposition": "verified",
+        "reason": "南匈奴传称比因其大父曾依汉而承袭号。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷89",
+            "title": "《后汉书·南匈奴列传》",
+            "locator": "建武二十四年，网页第134行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷89",
+        "disposition": "verified",
+        "reason": "八部大人议立比为呼韩邪单于，48年自立；东汉遣使、允许南单于居云中并形成交往制度；南方政治集团的称号沿袭早期呼韩邪，不是同一人",
+        "locator": "建武二十四年，网页第134行"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ban-chao",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "91任都护、97甘英出使",
+      "people": "班超、陈睦、甘英",
+      "background": "东汉逐步恢复西域关系",
+      "course": "驻留、都护、遣使",
+      "outcome": "扩大区域交往",
+      "evidence": "班超传与西域传核关键节点，细节需分项"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "为什么会长期留在当地",
+        "claim": "陈睦死后班超一度奉诏归还、后来继续留在西域",
+        "disposition": "verified",
+        "reason": "班超传记帝崩、征超及未归过程。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷47",
+            "title": "《后汉书·班超传》",
+            "locator": "永平末至章帝初，网页第140行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "都护与更远的使行",
+        "claim": "班超为都护，治龟兹它乾城",
+        "disposition": "verified",
+        "reason": "班超传记明年以超为都护并居它乾城。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷47",
+            "title": "《后汉书·班超传》",
+            "locator": "永元年间，网页第151行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "都护与更远的使行",
+        "claim": "97年甘英赴大秦方向，抵条支临海后止步",
+        "disposition": "verified",
+        "reason": "西域传记永元九年甘英抵条支而止。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷88",
+            "title": "《后汉书·西域传》",
+            "locator": "永元九年，网页第148、217行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷2",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“班超经营西域与东汉都护的恢复”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷3",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“班超经营西域与东汉都护的恢复”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷4",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“班超经营西域与东汉都护的恢复”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷47",
+        "disposition": "verified",
+        "reason": "陈睦死后班超一度奉诏归还、后来继续留在西域；班超为都护，治龟兹它乾城",
+        "locator": "永平末至章帝初，网页第140行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷88",
+        "disposition": "verified",
+        "reason": "97年甘英赴大秦方向，抵条支临海后止步",
+        "locator": "永元九年，网页第148、217行"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-history",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "东汉明帝等在位期，非单年完成",
+      "people": "班彪、班固、班昭",
+      "background": "续编汉史",
+      "course": "班固继父业、官府支持",
+      "outcome": "断代史形成",
+      "evidence": "班固传具体编纂可核；班昭章节分工待查"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "班彪与续史",
+        "claim": "班固继父班彪续史事业",
+        "disposition": "verified",
+        "reason": "班固传记父卒后研思欲就其业。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷40上",
+            "title": "《后汉书·班固传》",
+            "locator": "网页第281行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "班固的编纂过程",
+        "claim": "班固曾被指私修国史，后获朝廷召入校书机构",
+        "disposition": "verified",
+        "reason": "班固传确记告发、班超申辩及兰台令史。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷40上",
+            "title": "《后汉书·班固传》",
+            "locator": "网页第281行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "班昭继续工作",
+        "claim": "班昭续书的详细章节分配",
+        "disposition": "insufficient",
+        "reason": "本轮列女传未定位相关语句，不应把每篇分工定死。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷40上",
+        "disposition": "verified",
+        "reason": "班固继父班彪续史事业；班固曾被指私修国史，后获朝廷召入校书机构",
+        "locator": "网页第281行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷84",
+        "disposition": "verified",
+        "reason": "保留上轮已核证的具体结论：班固未完成八表与天文志便去世，班昭奉和帝命续编，后来马续接续，马融也曾从班昭受读。",
+        "locator": "班昭传"
+      }
+    ]
+  },
+  {
+    "eventId": "event-paper",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "元兴元年通行105",
+      "people": "蔡伦、和帝",
+      "background": "原有简牍与缣帛的使用限制",
+      "course": "材料及工艺改进",
+      "outcome": "获得宫廷认可",
+      "evidence": "宦者传核史书记载，早期纸实物和推广需考古"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "为什么需要新的书写材料",
+        "claim": "传世史书称简重缣贵",
+        "disposition": "verified",
+        "reason": "蔡伦传直接说明此前书写材料不便。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷78",
+            "title": "《后汉书·宦者列传·蔡伦》",
+            "locator": "网页第158行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "蔡伦做了什么",
+        "claim": "蔡伦用树皮、麻头、敝布、渔网等制纸并上报",
+        "disposition": "verified",
+        "reason": "蔡伦传记元兴元年奏上。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/後漢書/卷78",
+            "title": "《后汉书·宦者列传·蔡伦》",
+            "locator": "网页第158行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "蔡伦之前是否已有纸",
+        "claim": "蔡伦以前已有考古纸实物，部分用途争议",
+        "disposition": "insufficient",
+        "reason": "传记不可能证明早期纸的考古年代；本轮未定位考古报告具体出土物。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷4",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“蔡伦改进造纸技术与书写材料的变化”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷78",
+        "disposition": "verified",
+        "reason": "传世史书称简重缣贵；蔡伦用树皮、麻头、敝布、渔网等制纸并上报",
+        "locator": "网页第158行"
+      },
+      {
+        "url": "https://www.chnmuseum.cn/portals/0/web/zt/202012kxyjs/",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“蔡伦改进造纸技术与书写材料的变化”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  }
+]

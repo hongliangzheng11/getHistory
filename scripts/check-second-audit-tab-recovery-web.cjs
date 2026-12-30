@@ -23,10 +23,11 @@ const route=(p,path)=>p.waitForURL(url=>url.pathname===path,{timeout:20000});
  const load=async(p,path)=>{await p.goto(base+path,{timeout:90000});await p.locator('[dir=auto]').first().waitFor({timeout:90000});};
  await withPage(async p=>{
    await load(p,'/people');
-   // Native tab controls, not synthetic route calls: all four distinct destinations.
-   for(const path of ['/','/chapters','/me','/people']){
+   // Native tab controls, not synthetic route calls: all five distinct destinations.
+   for(const path of ['/','/chapters','/practice','/me','/people']){
      await link(p,path).click();await route(p,path);
    }
+   await p.getByText('人物索引',{exact:true}).filter({visible:true}).first().click();
    const search=p.locator('input:visible').first();await search.fill('\u821c');
    await p.getByText('\u821c',{exact:true}).filter({visible:true}).first().click();await route(p,'/detail/person-shun');
    await button(p,'\u8fd4\u56de').click();await route(p,'/people');assert.equal(await search.inputValue(),'\u821c');
@@ -34,10 +35,11 @@ const route=(p,path)=>p.waitForURL(url=>url.pathname===path,{timeout:20000});
    await p.locator('button:not([inert] *):visible').filter({hasText:/\u4e94\u5e1d\u672c\u7eaa/}).first().click();await p.waitForURL(url=>url.pathname.startsWith('/detail/shiji-'));
    await button(p,'\u8fd4\u56de').click();await route(p,'/chapters');
    await link(p,'/me').click();await route(p,'/me');
+   await p.getByText('最近浏览 / 在读 / 已读',{exact:true}).filter({visible:true}).first().click();
    await p.locator('button:not([inert] *):visible').filter({hasText:/\u4e94\u5e1d\u672c\u7eaa/}).first().click();await p.waitForURL(url=>url.pathname.startsWith('/detail/shiji-'));
    await button(p,'\u8fd4\u56de').click();await route(p,'/me');
    await load(p,'/detail/invalid-synthetic-id');await link(p,'/').click();await route(p,'/');
-   console.log('Four real tab controls, People filter and detail back, chapters and Me history back, explicit invalid-detail return to Timeline passed.');
+   console.log('Five real tab controls, People filter and detail back, chapters and Me history back, explicit invalid-detail return to Timeline passed.');
  }, JSON.stringify(valid));
  await withPage(async p=>{
    await load(p,'/me');
@@ -48,7 +50,7 @@ const route=(p,path)=>p.waitForURL(url=>url.pathname===path,{timeout:20000});
    const dl=p.waitForEvent('download');await exportButton.click();const chunks=[];for await(const chunk of await (await dl).createReadStream())chunks.push(chunk);assert.deepEqual(JSON.parse(Buffer.concat(chunks).toString()).state,valid);
    const chooser=p.waitForEvent('filechooser');await button(p,'\u9009\u62e9\u5907\u4efd\u6587\u4ef6\u5bfc\u5165').click();await (await chooser).setFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({format:'guanshi-learning-backup',version:1,exportedAt:'2026-12-25T00:00:00.000Z',state:broken}))});
    await p.getByText(/\u5907\u4efd\u683c\u5f0f\u65e0\u6548/).first().waitFor();assert.deepEqual(await p.evaluate(key=>JSON.parse(localStorage.getItem(key)),key),valid);}else{assert.equal(await p.getByText('学习记录备份',{exact:true}).count(),0);}
-   await button(p,'\u77e5\u9053\u4e86').click();await p.reload({waitUntil:'domcontentloaded'});await p.getByText('我的书笺',{exact:true}).waitFor();assert.deepEqual(await p.evaluate(key=>JSON.parse(localStorage.getItem(key)),key),valid);
+   await button(p,'\u77e5\u9053\u4e86').click();await p.reload({waitUntil:'domcontentloaded'});await p.getByText('我的历史',{exact:true}).waitFor();assert.deepEqual(await p.evaluate(key=>JSON.parse(localStorage.getItem(key)),key),valid);
    console.log('Corrupt startup state isolated, complete raw locally archived, valid reading/favorite/review retained, reload persists; '+(process.env.GUANSHI_TEST_BACKUP_UI==='1'?'export and invalid import checked.':'normal backup UI hidden.'));
  },JSON.stringify(broken));
  assert.deepEqual(errors,[]);assert.deepEqual(external,[]);

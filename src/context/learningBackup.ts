@@ -1,4 +1,5 @@
 import type { LearningState } from './learning';
+import { mergePilot } from './pilotState';
 import { migratePersonAliases } from './personAliasMigration';
 import { decodeLearningState, exact, isRecord } from './learningValidation';
 
@@ -64,8 +65,27 @@ export function mergeLearningState(current: LearningState, imported: LearningSta
   }
   // Snapshots may overlap, so adding attempt counters would double-count old answers.
   const lastRound = !current.lastRound || (imported.lastRound && imported.lastRound.day > current.lastRound.day) ? imported.lastRound : current.lastRound;
+  const notes = { ...current.notes };
+  for (const [key, text] of Object.entries(imported.notes ?? {})) {
+    const local = notes[key];
+    if (!own(notes, key)) notes[key] = text;
+    else if (local !== text && !local.includes('\n\n—— 导入笔记 ——\n' + text)) notes[key] = local + '\n\n—— 导入笔记 ——\n' + text;
+  }
+  const timelines = { ...current.timelines };
+  const recall = { ...current.recall };
+  for (const [key, result] of Object.entries(imported.recall ?? {})) {
+    if (!recall[key] || recall[key].day < result.day) recall[key] = result;
+  }
+  for (const [name, events] of Object.entries(imported.timelines ?? {})) {
+    timelines[name] = [...new Set([...(timelines[name] ?? []), ...events])];
+  }
   return {
     ...current,
+    ...(current.pilot || imported.pilot ? { pilot: mergePilot(current.pilot ?? {}, imported.pilot ?? {}) } : {}),
+    ...(current.plan || imported.plan ? { plan: current.plan ?? imported.plan } : {}),
+    ...(current.recall || imported.recall ? { recall } : {}),
+    ...(current.notes || imported.notes ? { notes } : {}),
+    ...(current.timelines || imported.timelines ? { timelines } : {}),
     favorites: [...new Set([...imported.favorites,...current.favorites])],
     readItems: [...new Set([...imported.readItems,...current.readItems])],
     recentItems: [...new Set([...current.recentItems,...imported.recentItems])],

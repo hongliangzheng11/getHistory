@@ -1,0 +1,271 @@
+[
+  {
+    "eventId": "event-may-fourth",
+    "links": [
+      {
+        "eventId": "event-new-culture",
+        "relation": "background",
+        "note": "五四之前已有新文化与白话文讨论；巴黎和会外交受挫才是当时抗议的直接触发因素。",
+        "claimRefs": [
+          {
+            "eventId": "event-new-culture",
+            "claimId": "root-4"
+          },
+          {
+            "eventId": "event-may-fourth",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-may-fourth",
+            "claimId": "root-5"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ccp-founded",
+        "relation": "consequence",
+        "note": "五四之后思想传播、研究团体和早期政治组织继续发展，成为中共建党的重要背景之一。",
+        "claimRefs": [
+          {
+            "eventId": "event-ccp-founded",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-may-fourth",
+            "claimId": "root-5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ccp-founded",
+    "links": [
+      {
+        "eventId": "event-may-fourth",
+        "relation": "background",
+        "note": "五四后马克思主义传播、研究组织增长，随后各地共产党早期组织逐步建立。",
+        "claimRefs": [
+          {
+            "eventId": "event-ccp-founded",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-ccp-founded",
+            "claimId": "root-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-first-cooperation",
+        "relation": "consequence",
+        "note": "中共三大决定党员以个人身份加入国民党，1924年国民党一大标志首次国共合作形成。",
+        "claimRefs": [
+          {
+            "eventId": "event-ccp-founded",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-first-cooperation",
+            "claimId": "root-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-renxu-school",
+    "links": [
+      {
+        "eventId": "event-qing-new-policy",
+        "relation": "sequence",
+        "note": "1905年科举停废与1922年壬戌学制分别属于清末和民国教育改革阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-qing-new-policy",
+            "claimId": "root-3"
+          },
+          {
+            "eventId": "event-ae-renxu-school",
+            "claimId": "root-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-vocational",
+        "relation": "context",
+        "note": "职业教育社关注教育与现实劳动、谋生和社会生产；壬戌学制则关注学校结构与地方弹性。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-renxu-school",
+            "claimId": "root-3"
+          },
+          {
+            "eventId": "event-ae-vocational",
+            "claimId": "root-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-first-cooperation",
+    "links": [
+      {
+        "eventId": "event-ccp-founded",
+        "relation": "background",
+        "note": "从早期组织建设到中共三大合作决策，再到国民党一大，体现政治组织的发展过程。",
+        "claimRefs": [
+          {
+            "eventId": "event-ccp-founded",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-first-cooperation",
+            "claimId": "root-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-northern-campaign",
+        "relation": "consequence",
+        "note": "首次国共合作与广东革命力量提供北伐组织条件；合作后来发生分裂，不把整个过程视为稳定联盟。",
+        "claimRefs": [
+          {
+            "eventId": "event-first-cooperation",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-northern-campaign",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-northern-campaign",
+            "claimId": "root-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-nanchang-august",
+    "links": [
+      {
+        "eventId": "event-northern-campaign",
+        "relation": "cause",
+        "note": "1927年国共合作破裂后，中共转向武装起义和土地革命方针。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-nanchang-august",
+            "claimId": "root-1"
+          },
+          {
+            "eventId": "event-audit-nanchang-august",
+            "claimId": "root-3"
+          },
+          {
+            "eventId": "event-northern-campaign",
+            "claimId": "root-3"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-jinggangshan",
+        "relation": "consequence",
+        "note": "八七会议后秋收起义及井冈山根据地发展，体现革命方式进一步转向。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-nanchang-august",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-audit-jinggangshan",
+            "claimId": "root-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-jinggangshan",
+    "links": [
+      {
+        "eventId": "event-audit-nanchang-august",
+        "relation": "background",
+        "note": "南昌起义、八七会议与秋收起义构成前一阶段背景；井冈山创建属于不同的组织实践。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-nanchang-august",
+            "claimId": "root-3"
+          },
+          {
+            "eventId": "event-audit-nanchang-august",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-audit-jinggangshan",
+            "claimId": "root-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-long-march",
+        "relation": "consequence",
+        "note": "根据地建设延伸至赣南闽西，之后反围剿失利使中央红军主力进行战略转移。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-jinggangshan",
+            "claimId": "root-4"
+          },
+          {
+            "eventId": "event-audit-jinggangshan",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-audit-long-march",
+            "claimId": "root-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-long-march",
+    "links": [
+      {
+        "eventId": "event-audit-jinggangshan",
+        "relation": "cause",
+        "note": "根据地发展及其后反围剿压力，导致中央红军主力1934年开始战略转移；各支部队出发时间不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-jinggangshan",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-audit-long-march",
+            "claimId": "root-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-xian-incident",
+        "relation": "sequence",
+        "note": "红军主力会师与西安事变先后发生，1936—1937期间国内政治和抗日联合形势逐步改变。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-long-march",
+            "claimId": "root-5"
+          },
+          {
+            "eventId": "event-audit-long-march",
+            "claimId": "root-6"
+          },
+          {
+            "eventId": "event-xian-incident",
+            "claimId": "root-3"
+          }
+        ]
+      }
+    ]
+  }
+]

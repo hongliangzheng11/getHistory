@@ -2,7 +2,7 @@ import { Text, View, StyleSheet, Pressable } from 'react-native';
 import { AppLink as Link } from '../navigation';
 import { type Person } from '../data/shiji';
 import { personLifeTimeline, personReadingSources } from '../data/personReading';
-import { personDossier } from '../data/personDossiers';
+import { personDossier, personDossierEvidenceRows } from '../data/personDossiers';
 import { OriginalFold } from './OriginalFold';
 import { SectionHeading, useColors } from './AppUI';
 import { useApp } from '../context/AppContext';
@@ -22,7 +22,7 @@ export function PersonLifeTimeline({ person }: { person: Person }) {
   const rows = personLifeTimeline(person);
   if (!rows.length) return null;
   const items = () => rows.map(({event,time,explicitlyListed,springWork}) => (
-    <Link key={event.id} asChild href={{pathname:'/detail/[id]',params:{id:event.id,...(springWork?.node!==undefined?{node:String(springWork.node)}:{}),...(springWork?.section!==undefined?{section:String(springWork.section)}:{}),...(springWork?.paragraph!==undefined?{paragraph:String(springWork.paragraph)}:{})}}}>
+    <Link key={event.id} preserveProfile asChild href={{pathname:'/detail/[id]',params:{id:event.id,...(springWork?.node!==undefined?{node:String(springWork.node)}:{}),...(springWork?.section!==undefined?{section:String(springWork.section)}:{}),...(springWork?.paragraph!==undefined?{paragraph:String(springWork.paragraph)}:{})}}}>
       <Pressable testID={'person-life-event-'+event.id} style={StyleSheet.flatten([styles.timelineRow,{borderColor:c.line}])}>
         <View style={{width:9,height:9,borderRadius:5,backgroundColor:c.accent,marginTop:6,flexShrink:0}} />
         <View style={{flex:1,minWidth:0,gap:4}}>
@@ -48,8 +48,8 @@ export function PersonLifeTimeline({ person }: { person: Person }) {
 export function PersonReadSources({person}:{person:Person}) {
   const c=useColors(),{fontScale}=useApp();
   const {checked,sourceRows,chapterRows}=personReadingSources(person);
-  const dossier=personDossier(person.id);
-  if (!checked&&!sourceRows.length&&!chapterRows.length&&!dossier) return null;
+  const dossierRows=personDossierEvidenceRows(person.id,checked);
+  if (!checked&&!sourceRows.length&&!chapterRows.length&&!dossierRows.length) return null;
   const chapterLink = (id:string,block?:number) => <Link href={{pathname:'/detail/[id]',params:{id,original:'1',...(block!==undefined?{block:String(block)}:{})}}} style={{color:c.accent,fontWeight:'600',paddingVertical:12,fontSize:14*fontScale}}>离线查看原典 ›</Link>;
   const titleStyle={color:c.ink,fontSize:15*fontScale,lineHeight:23*fontScale,fontWeight:'700' as const};
   const textStyle={color:c.muted,fontSize:13*fontScale,lineHeight:21*fontScale};
@@ -62,7 +62,7 @@ export function PersonReadSources({person}:{person:Person}) {
         {checked.quote && <Text selectable style={textStyle}>原文：{checked.quote}</Text>}
         {checked.chapterId && chapterLink(checked.chapterId,checked.blockSeq===undefined?undefined:checked.blockSeq-1)}
       </View>}
-      {dossier?.evidence.map((row,i)=><View key={'dossier-'+i} testID="person-dossier-source" style={[styles.source,{backgroundColor:c.paper}]}>
+      {dossierRows.map((row,i)=><View key={'dossier-'+i} testID="person-dossier-source" style={[styles.source,{backgroundColor:c.paper}]}>
         <Text selectable style={titleStyle}>{row.title}</Text>
         <Text selectable style={textStyle}>{row.locator}</Text>
         {row.chapterId && chapterLink(row.chapterId,row.blockSeq===undefined?undefined:row.blockSeq-1)}

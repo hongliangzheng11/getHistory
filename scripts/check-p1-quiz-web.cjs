@@ -54,13 +54,7 @@ const clickPractice=async(page,entry)=>{
    await go(p,'me');
    await p.waitForFunction(({key,fact,order})=>{const s=JSON.parse(localStorage.getItem(key)||'null');return s?.quiz?.[fact]?.attempts===1&&s?.quiz?.[order]?.attempts===1;},{key,fact:fact.id,order:order.id});
    const scopeChecks=[];
-   for (const scope of ['stage','period']){
-     const event=EVENTS.find(e=>reviewEntry(e.id).scope===scope);
-     assert.ok(event,scope);
-     await go(p,'detail/'+event.id);await clickPractice(p,reviewEntry(event.id));
-     await visible(p,scope==='stage'?/同阶段复习题/:/同一时期的拓展练习/).waitFor();
-     scopeChecks.push([scope,event.id]);
-   }
+   for(const id of ['event-sp-bei','event-honggou']){const event=EVENTS.find(e=>e.id===id);assert.equal(reviewEntry(id).scope,'direct');await go(p,'detail/'+id);await clickPractice(p,reviewEntry(id));scopeChecks.push(['direct',event.id]);}
    const periodChecks=[];
    for (const period of periods) {
      const event=period.events.find(e=>reviewEntry(e.id).scope==='direct');

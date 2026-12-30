@@ -1,3 +1,5 @@
+import { DivisionComparison } from '../../components/DivisionComparison';
+import { periodSnapshots } from '../../data/knowledgeSnapshots';
 import { ProgressSummary, EventProgress } from '../../components/LearningProgress';
 import { OriginalFold } from '../../components/OriginalFold';
 import { uniqueEventIds, eventMemberships, periodMembershipCount, sharedEventIds } from '../../context/progress';
@@ -12,9 +14,14 @@ import { AppLink as Link } from '../../navigation';
 import Svg, { Circle } from 'react-native-svg';
 import React, { useRef, useState } from 'react';
 import { orderedUnits, recommendTopic } from '../../data/topicOrder';
+import { recentContinuation } from '../../data/readingRoutes';
 import { Pressable, ScrollView, StyleSheet, Text, View, type LayoutChangeEvent } from 'react-native';
 import { AppScreen, FavoriteButton, SearchAction, Tag, useColors } from '../../components/AppUI';
-import { Icon, Landscape, serif } from '../../components/Ink';
+import { paperElevation } from '../../components/PaperArt';
+import { art, Artwork, Meter, periodCovers } from '../../components/ModuleUI';
+import { eventArticles } from '../../data/eventArticles';
+import { tableRowCount } from '../../data/tables';
+import { Icon, serif } from '../../components/Ink';
 import { useApp } from '../../context/AppContext';
 import { findLibraryItem, nameOf, type Event } from '../../data/shiji';
 import { recentReadingResume } from '../../data/readingResume';
@@ -155,12 +162,12 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
   const accent = c.accent;
   const { readItems, fontScale } = useApp();
   const countRead = period.events.filter(({ id }) => readItems.includes(id)).length;
-  const readRatio = period.events.length ? countRead / period.events.length : 0;
-  const startLabel = period.range.split("—")[0];
+
   const categorized = granularityPeriods.some(id => id === period.id);
   const [level, setLevel] = useState<HistoricalGranularity | 'all'>('all');
   const [showNote, setShowNote] = useState(false);
   const visibleEvents = categorized && level !== 'all' ? period.events.filter(e => historicalGranularity(e.id) === level) : period.events;
+  const snapshots=expanded?periodSnapshots(period.id):[];
   const periodNote = (
     <View style={[s.note, { backgroundColor: c.paperAlt }]}>
               <Text style={[s.small, { color: c.ink, fontSize:13*fontScale,lineHeight:22*fontScale }]}>{period.note}</Text>
@@ -180,10 +187,6 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
   );
   return (
     <View testID={"timeline-period-"+period.id} style={s.row} onLayout={onLayout}>
-      <View style={[s.rail, { borderColor: c.accent }, expanded && s.railExpanded]}>
-        <Text style={[s.railYear,expanded && s.railYearExpanded,{color:c.muted}]}>{startLabel}</Text>
-        <View style={[s.dot, expanded && s.dotExpanded, { borderColor:c.background, backgroundColor:accent }]} />
-      </View>
       <View style={[s.period, { backgroundColor: c.paper, borderColor: expanded ? accent + '66' : c.line }]}>
         <Pressable
           accessibilityRole="button"
@@ -192,18 +195,26 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
           style={[s.head, expanded && s.expandedHead]}
           onPress={onToggle}
         >
+          <Icon name="index" color={c.gold} size={20}/>
           <View style={{ flex: 1, minWidth:0, gap:3 }}>
             <Text style={[s.periodTitle, { color: c.ink, fontSize: 20 * fontScale, lineHeight: 28 * fontScale }]}>{period.name}</Text>
             <View style={s.dateLine}><Text style={{ fontSize: 12 * fontScale, color: accent, lineHeight:19 * fontScale, flexShrink:1 }}>{period.range.split('（')[0]}</Text></View>
           </View>
-          <View style={s.periodProgress}>
-            <Text style={{ fontSize:12*fontScale,lineHeight:18*fontScale,color:c.ink,textAlign:'right' }}>{countRead}/{period.events.length} 篇</Text>
-            <View style={[s.track,{backgroundColor:c.line}]}>
-              <View style={[s.fill,{backgroundColor:c.accent,width:`${readRatio*100}%`}]}/>
-            </View>
-          </View>
           <Icon name={expanded ? 'up' : 'down'} size={17} color={accent} />
         </Pressable>
+        <View style={{flexDirection:'row',flexWrap:'wrap',gap:6,marginBottom:10}}>
+          {!expanded && period.events.slice(0,3).map(event => <Link key={event.id} asChild href={{pathname:'/detail/[id]',params:{id:event.id}}}>
+            <Pressable style={{borderColor:c.line,borderWidth:1,borderRadius:20,paddingHorizontal:10,minHeight:44,justifyContent:'center',maxWidth:'100%'}}>
+              <Text style={{color:c.ink,fontSize:12*fontScale,flexShrink:1}}>{event.title}</Text>
+            </Pressable>
+          </Link>)}
+        </View>
+        <View style={{flexDirection:'row',alignItems:'center',gap:10,marginBottom:10}}>
+          <Icon name="chart" color={c.accent} size={18}/>
+          <Text style={{fontSize:13*fontScale,color:c.ink}}>史事 {countRead}/{period.events.length} 篇</Text>
+          <Meter value={countRead} total={period.events.length}/>
+        </View>
+        {!expanded && <Artwork source={periodCovers[period.id]} cover style={{width:'100%',height:105,borderBottomLeftRadius:16,borderBottomRightRadius:16}}/>}
         {expanded && (
           <View style={s.expandedBody}>
             <Pressable accessibilityRole="button" accessibilityState={{expanded:showNote}} onPress={()=>setShowNote(!showNote)} style={{minHeight:44,justifyContent:"center",paddingHorizontal:8}}>
@@ -229,6 +240,7 @@ function PeriodRow({ period, expanded, onToggle, onLayout }: { period: (typeof p
                 前史 · 东汉建安十三年，赤壁之战　→
               </Link>
             )}
+            {!!snapshots.length&&<DivisionComparison snapshots={snapshots} testID={'period-comparison-'+period.id} title="同期局势" description="按确有资料的年份对照政治中心与相关史事" yearLabel="局势年份"/>}
             {categorized && <GranularityFilter ids={period.events.map(e=>e.id)} active={level} onChange={setLevel}/>}
             {period.id === 'spring-autumn' ? (
               <SpringTimeline key={level} events={visibleEvents} />
@@ -279,12 +291,13 @@ export default function TimelineScreen() {
   const c = useColors();
   const [filter, setFilter] = useState('全部');
   const [showIntro,setShowIntro] = useState(false);
-  const { recentItems, readItems, positions, adjustedPositions } = useApp();
+  const { recentItems, readItems, positions, adjustedPositions, plan } = useApp();
   const [expandedId, setExpandedId] = useState<string | null>(null);
   const scrollRef = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const offsets = useRef<Record<string, number>>({});
   const pending = useRef<string | null>(null);
   const recommendation = recommendTopic({ recentItems, readItems });
+  const continuation = recentContinuation(recentItems, readItems);
   const handleLayout = (id: string, e: LayoutChangeEvent) => {
     offsets.current[id] = e.nativeEvent.layout.y;
     if (pending.current === id) {
@@ -299,6 +312,9 @@ export default function TimelineScreen() {
   };
   const resume = recentReadingResume({ recentItems, readItems, positions, adjustedPositions }, id => id.startsWith('event-') || !!findLibraryItem(id) && findLibraryItem(id)?.type === 'chapter');
   const last = resume && findLibraryItem(resume.id);
+  const total = last?.type === 'event' ? eventArticles[last.id.slice(6)]?.sections.length :
+    last?.type === 'chapter' ? tableRowCount(Number(last.number)) || last.classicalBlocks.length : 0;
+  const completed = resume?.read ? total ?? 0 : resume?.valid ? Math.min(positions[resume.id]+1, total ?? 0) : 0;
   const readCount = uniqueEventIds.filter(id=>readItems.includes(id)).length;
   const readRatio = uniqueEventIds.length ? readCount / uniqueEventIds.length : 0;
   const readPercent = readRatio>0 && readRatio<0.01 ? (readRatio*100).toFixed(1) : String(Math.round(readRatio*100));
@@ -308,42 +324,76 @@ export default function TimelineScreen() {
   return (
     <AppScreen scrollRef={scrollRef}>
       <View style={s.brand}>
-        <View style={[s.seal, { backgroundColor: c.accent }]}>
-          <Text style={{ fontFamily: serif, color: c.paper, fontSize: 21, fontWeight: '700' }}>史</Text>
-        </View>
         <Text style={[s.title, { color: c.ink }]}>观史</Text>
         <SearchAction />
       </View>
-      <View style={s.banner}>
-        <View pointerEvents="none" style={StyleSheet.absoluteFill}>
-          <Landscape />
-          <View style={[StyleSheet.absoluteFill,{backgroundColor:'rgba(14,32,29,0.57)'}]} />
-        </View>
-        <Link href={unitHref(recommendation.unit.id)} asChild>
-          <Pressable style={s.bannerMain} accessibilityLabel={'进入' + recommendation.unit.title + '专题'}>
-            <Text style={s.kicker}>{recommendation.reason}</Text>
-            <Text style={s.bannerRange}>{recommendation.unit.range}</Text>
-            <Text style={s.topic}>{recommendation.unit.title}</Text>
-            <View style={{ flexDirection:'row',alignItems:'center',gap:8 }}>
-              <Text style={{ fontSize:13,color:'#F1DDB6',fontWeight:'600',flex:1 }}>{recommendation.stage ? "下一阅读阶段："+recommendation.stage.title : recommendation.unit.question}</Text>
-              <Icon name="arrow" size={16} color="#F1DDB6" />
+      <View style={[s.banner,{backgroundColor:c.paper,borderColor:c.line}]}>
+        <Link href={continuation ? {pathname:'/detail/[id]',params:{id:continuation.id}} :
+          last && resume ? {pathname:'/detail/[id]',params:resume.params} : unitHref(recommendation.unit.id)} asChild>
+          <Pressable style={s.bannerMain} accessibilityLabel={continuation ? '继续历史：' + continuation.title : last ? '继续阅读 '+nameOf(last) : '进入' + recommendation.unit.title + '专题'}>
+            <Text style={[s.kicker,{color:c.muted}]}>{continuation || last ? '继续上一条线索' : recommendation.reason}</Text>
+            <Text style={[s.topic,{color:c.ink}]}>{continuation?.title ?? (last ? nameOf(last) : recommendation.unit.title)}
+              <Text style={[s.bannerRange,{color:c.muted}]}>  {continuation?.date ?? (last?.type==='event' ? last.date : last?.type==='chapter' ? '卷'+last.number : recommendation.unit.range)}</Text>
+            </Text>
+            <Text style={{fontSize:14,lineHeight:22,color:c.muted}} numberOfLines={2}>{continuation?.summary ?? (last && last.type!=='person' ? last.summary : recommendation.unit.question)}</Text>
+            <View style={{flexDirection:'row',alignItems:'center',gap:12,marginTop:5}}>
+              {last && !continuation && total ? <>
+                <Text style={{color:c.muted,fontSize:12}}>已读 {Math.round(100*completed/total)}%</Text>
+                <Meter value={completed ?? 0} total={total}/>
+              </> : <Text style={{flex:1,color:c.accent,fontSize:13}}>{continuation ? '接着读下一篇' : recommendation.stage ? '下一阅读阶段：'+recommendation.stage.title : recommendation.unit.title}</Text>}
+              <Text style={{backgroundColor:c.accent,color:c.paper,paddingHorizontal:19,paddingVertical:9,borderRadius:20,fontWeight:'700'}}>{last || continuation ? '继续' : '开始阅读'}</Text>
             </View>
           </Pressable>
         </Link>
-        {(recommendation.eventId || (last && resume)) && <View style={s.bannerFooter}>
-          {recommendation.eventId && <Link asChild href={{pathname:"/detail/[id]",params:{id:recommendation.eventId}}}>
+        {(continuation || recommendation.eventId || last) && <View style={[s.bannerFooter,{borderTopColor:c.line}]}>
+          {(continuation || last) && <Link asChild href={unitHref(recommendation.unit.id)}>
             <Pressable style={s.bannerFootLink}>
-              <Text style={s.bannerFootText}><Text style={s.bannerFootMuted}>继续未读：</Text>{nameOf(findLibraryItem(recommendation.eventId)!)} ›</Text>
+              <Text style={[s.bannerFootText,{color:c.ink}]}><Text style={[s.bannerFootMuted,{color:c.muted}]}>系统专题 · </Text>{recommendation.unit.title} ›</Text>
+              {recommendation.stage && <Text style={[s.bannerFootText,s.bannerFootMuted,{color:c.muted}]}>下一阅读阶段：{recommendation.stage.title}</Text>}
             </Pressable>
           </Link>}
-          {last && resume && (
+          {recommendation.eventId && <Link asChild href={{pathname:"/detail/[id]",params:{id:recommendation.eventId}}}>
+            <Pressable style={s.bannerFootLink}>
+              <Text style={[s.bannerFootText,{color:c.ink}]}><Text style={[s.bannerFootMuted,{color:c.muted}]}>{continuation?'系统学习 · ':'继续未读：'}</Text>{nameOf(findLibraryItem(recommendation.eventId)!)} ›</Text>
+            </Pressable>
+          </Link>}
+          {continuation && last && resume && (
             <Link asChild href={{ pathname:'/detail/[id]', params:resume.params }}>
               <Pressable style={s.bannerFootLink}>
-                <Text style={[s.bannerFootText,s.bannerFootMuted]}>{resume.valid && last.type === 'event' ? '继续第 ' + (positions[last.id] + 1) + ' 节' : resume.adjusted ? '内容已调整' : resume.label}</Text><Text style={s.bannerFootText}>{nameOf(last)} ›</Text>
+                <Text style={[s.bannerFootText,s.bannerFootMuted,{color:c.muted}]}>{resume.valid && last.type === 'event' ? '继续第 ' + (positions[last.id] + 1) + ' 节' : resume.adjusted ? '内容已调整' : resume.label}</Text><Text style={[s.bannerFootText,{color:c.ink}]}>{nameOf(last)} ›</Text>
               </Pressable>
             </Link>
           )}
         </View>}
+      </View>
+      <View style={s.filterLine}>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={[s.filterRail]} contentContainerStyle={{alignItems:'center',paddingHorizontal:4}}>
+          {filters.map((item)=>(
+            <Pressable key={item} accessibilityRole="button" accessibilityState={{selected:filter===item}} onPress={()=>{setFilter(item);setExpandedId(null);pending.current=null;}} style={[s.eraFilter,{backgroundColor:filter===item?c.accent:c.paper}]}>
+              <Text style={{color:filter===item?c.paper:c.ink,fontSize:12,fontWeight:filter===item?'700':'500'}}>{item}</Text>
+            </Pressable>
+          ))}
+        </ScrollView>
+        <View accessibilityLabel={readPercent+'% 已读'} style={s.readGauge}>
+          <Svg width={22} height={22} viewBox="0 0 24 24">
+            <Circle cx={12} cy={12} r={9} stroke={c.line} strokeWidth={3} fill="none"/>
+            <Circle cx={12} cy={12} r={9} stroke={c.accent} strokeWidth={3} strokeLinecap="round" fill="none" strokeDasharray={[56.55,56.55]} strokeDashoffset={56.55*(1-readRatio)}/>
+          </Svg>
+          <View><Text style={{color:c.accent,fontSize:12,fontWeight:'700'}}>{readPercent}%</Text><Text style={{color:c.muted,fontSize:10}}>已读</Text></View>
+        </View>
+      </View>
+      <Link href="/history" asChild>
+        <Pressable style={{backgroundColor:c.paper,padding:16,borderRadius:16,flexDirection:'row',alignItems:'center',gap:8,marginBottom:14,...paperElevation}}>
+          <View style={{flex:1,gap:5}}>
+            <Text style={[s.periodTitle,{color:c.ink}]}>历史全景</Text>
+            <Text style={{fontSize:13,color:c.muted,lineHeight:20}}>缩放时间轴，查看同期局势</Text>
+          </View>
+          <Artwork source={art.eras} style={{width:'54%',height:44}}/>
+        </Pressable>
+      </Link>
+      <View style={s.labelLine}>
+        <Text style={[s.periodTitle, { color: c.ink }]}>历史时间线</Text>
+        <Text style={{ color: c.muted, fontSize: 12 }}>上古传说 — 1949 年 · {uniqueEventIds.length} 篇</Text>
       </View>
       <View style={s.topicStrip}>
         <Link style={{color:c.accent,minHeight:44,paddingVertical:12,flexShrink:0,fontWeight:'700',paddingRight:12}} href="/topics">
@@ -364,28 +414,21 @@ export default function TimelineScreen() {
           <Text style={{fontSize:12,color:c.accent,fontWeight:'600',flex:1}}>第一次使用？从一段历史开始</Text>
           <Icon name={showIntro?'up':'down'} size={15} color={c.accent}/>
         </Pressable>
-        {showIntro && <Text style={{color:c.muted,lineHeight:22,paddingBottom:8}}>沿时间线选事件，读完标记已读；答题复习巩固记忆。</Text>}
+        {showIntro && <View style={{gap:6,paddingBottom:8}}>
+          <Text style={{color:c.muted,lineHeight:22}}>选择学习方式，或直接向下自由浏览。之后随时可以调整，不需要先设置计划。</Text>
+          <View style={{flexDirection:'row',flexWrap:'wrap',gap:8}}>
+            <Link href={{pathname:'/plan',params:{topic:'all'}}} style={{color:c.green,minHeight:44,paddingVertical:12}}>通史学习　›</Link>
+            <Link href={{pathname:'/plan',params:{topic:'interest'}}} style={{color:c.green,minHeight:44,paddingVertical:12}}>兴趣探索　›</Link>
+            <Link href="/topics" style={{color:c.green,minHeight:44,paddingVertical:12}}>专题学习　›</Link>
+            <Link href="/plan" style={{color:c.green,minHeight:44,paddingVertical:12}}>每日学习　›</Link>
+            <Link href="/practice" style={{color:c.green,minHeight:44,paddingVertical:12}}>复习巩固　›</Link>
+          </View>
+        </View>}
       </View>}
-      <View style={s.labelLine}>
-        <Text style={[s.periodTitle, { color: c.ink }]}>历史时间线</Text>
-        <Text style={{ color: c.muted, fontSize: 12 }}>上古传说 — 1949 年 · {uniqueEventIds.length} 篇</Text>
-      </View>
-      <View style={s.filterLine}>
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={[s.filterRail,{backgroundColor:c.paperAlt}]} contentContainerStyle={{alignItems:'center',paddingHorizontal:4}}>
-          {filters.map((item)=>(
-            <Pressable key={item} accessibilityRole="button" accessibilityState={{selected:filter===item}} onPress={()=>{setFilter(item);setExpandedId(null);pending.current=null;}} style={[s.eraFilter,{backgroundColor:filter===item?c.ink:'transparent'}]}>
-              <Text style={{color:filter===item?c.paper:c.ink,fontSize:12,fontWeight:filter===item?'700':'500'}}>{item}</Text>
-            </Pressable>
-          ))}
-        </ScrollView>
-        <View accessibilityLabel={readPercent+'% 已读'} style={s.readGauge}>
-          <Svg width={22} height={22} viewBox="0 0 24 24">
-            <Circle cx={12} cy={12} r={9} stroke={c.line} strokeWidth={3} fill="none"/>
-            <Circle cx={12} cy={12} r={9} stroke={c.accent} strokeWidth={3} strokeLinecap="round" fill="none" strokeDasharray={[56.55,56.55]} strokeDashoffset={56.55*(1-readRatio)}/>
-          </Svg>
-          <View><Text style={{color:c.accent,fontSize:12,fontWeight:'700'}}>{readPercent}%</Text><Text style={{color:c.muted,fontSize:10}}>已读</Text></View>
-        </View>
-      </View>
+      {plan && <Link href="/plan" asChild><Pressable style={{minHeight:44,paddingVertical:10,paddingHorizontal:12,gap:4,marginTop:8,backgroundColor:c.paperAlt,borderRadius:10}}>
+        <Text style={{color:c.green,fontSize:14,fontWeight:'700'}}>今日学习　›</Text>
+        <Text style={{color:c.muted,fontSize:12}}>本期已读 {plan.ids.filter(id=>readItems.includes(id)).length}/{plan.ids.length} 篇</Text>
+      </Pressable></Link>}
       {filter!=='全部' && <View><Text style={{color:c.muted,fontSize:12}}>当前时期学习进度</Text><ProgressSummary ids={rows.flatMap(p=>p.events.map(e=>e.id))}/></View>}
       {rows.map((period, i) => (
         <React.Fragment key={period.id}>
@@ -410,18 +453,18 @@ export default function TimelineScreen() {
 }
 
 const s = StyleSheet.create({
-  brand:{flexDirection:'row',alignItems:'center',gap:9,marginBottom:15},
-  seal:{height:34,width:32,borderRadius:6,alignItems:'center',justifyContent:'center'},
-  title:{fontFamily:serif,fontWeight:'700',fontSize:23,letterSpacing:1,flex:1},
-  banner:{backgroundColor:'#253D36',borderRadius:14,overflow:'hidden'},
-  bannerMain:{paddingHorizontal:16,paddingTop:12,paddingBottom:8,gap:2,minHeight:108,justifyContent:'center'},
-  kicker:{fontSize:11,color:'#F6E1B6',fontWeight:'600',lineHeight:17},
-  bannerRange:{fontSize:11,color:'#DFD7C4',lineHeight:17},
-  topic:{fontFamily:serif,fontSize:25,letterSpacing:0.5,fontWeight:'700',color:'#FFF7E7',lineHeight:31},
-  bannerFooter:{flexDirection:'row',flexWrap:'wrap',alignItems:'stretch',marginHorizontal:15,borderTopWidth:StyleSheet.hairlineWidth,borderTopColor:'rgba(255,245,220,0.28)'},
+  brand:{flexDirection:'row',alignItems:'center',gap:9,marginBottom:10},
+
+  title:{fontFamily:serif,fontWeight:'700',fontSize:29,letterSpacing:1,flex:1},
+  banner:{borderRadius:16,marginBottom:13,...paperElevation},
+  bannerMain:{paddingHorizontal:16,paddingTop:18,paddingBottom:12,gap:4,minHeight:125,justifyContent:'center'},
+  kicker:{fontSize:11,fontWeight:'600',lineHeight:17},
+  bannerRange:{fontSize:13,lineHeight:20,fontWeight:'400'},
+  topic:{fontFamily:serif,fontSize:22,letterSpacing:0.5,fontWeight:'700',lineHeight:31},
+  bannerFooter:{flexDirection:'row',flexWrap:'wrap',alignItems:'stretch',marginHorizontal:15,borderTopWidth:StyleSheet.hairlineWidth},
   bannerFootLink:{minHeight:44,flexGrow:1,flexBasis:130,justifyContent:'center',paddingVertical:9,paddingRight:7},
-  bannerFootText:{fontSize:12,color:'#FFF6E5',fontWeight:'600',lineHeight:18},
-  bannerFootMuted:{fontWeight:'400',color:'#D7CEB9'},
+  bannerFootText:{fontSize:12,fontWeight:'600',lineHeight:18},
+  bannerFootMuted:{fontWeight:'400'},
   topicStrip:{flexDirection:'row',alignItems:'center',marginTop:12,marginBottom:2},
   topicChip:{borderWidth:1,borderRadius:24,paddingHorizontal:14,paddingVertical:11,minHeight:44,marginRight:8,justifyContent:'center'},
   intro:{borderBottomWidth:StyleSheet.hairlineWidth},
@@ -430,29 +473,20 @@ const s = StyleSheet.create({
   filterLine:{flexDirection:'row',alignItems:'center',gap:8,marginBottom:14},
   filterRail:{flex:1,minWidth:0,borderRadius:24},
   readGauge:{flexDirection:'row',alignItems:'center',justifyContent:'center',gap:3,flexShrink:0},
-  eraFilter:{minHeight:44,justifyContent:'center',paddingHorizontal:12,borderRadius:24,marginVertical:1},
+  eraFilter:{minHeight:44,justifyContent:'center',paddingHorizontal:12,borderRadius:24,marginRight:6,marginVertical:1},
   studySummary:{borderWidth:StyleSheet.hairlineWidth,borderRadius:12,paddingHorizontal:12,paddingTop:10,paddingBottom:3,gap:5,marginTop:12},
-  row:{flexDirection:'row',alignItems:'stretch',gap:10},
-  rail:{borderRightWidth:1,width:39,position:'relative',paddingRight:5,paddingTop:19,justifyContent:'flex-start'},
-  railExpanded:{paddingTop:29},
-  railYear:{position:'absolute',right:6,top:19,width:51,fontSize:10,lineHeight:14,textAlign:'right'},
-  railYearExpanded:{top:29},
-  dot:{width:10,height:10,borderRadius:5,borderWidth:1.5,position:'absolute',right:-5,top:23},
-  dotExpanded:{top:33},
-  period:{flex:1,minWidth:0,paddingHorizontal:12,borderWidth:1,borderRadius:13,marginBottom:11},
-  head:{flexDirection:'row',alignItems:'center',gap:7,minHeight:63,paddingVertical:10},
+  row:{flexDirection:'row',alignItems:'stretch'},
+  period:{flex:1,minWidth:0,paddingHorizontal:16,borderRadius:16,marginBottom:14,...paperElevation},
+  head:{flexDirection:'row',alignItems:'center',gap:8,minHeight:64,paddingVertical:10},
   expandedHead:{minHeight:78,paddingTop:14,paddingBottom:17},
   dateLine:{flexDirection:'row',flexWrap:'wrap',alignItems:'center',gap:4},
   periodTitle:{fontFamily:serif,fontSize:17,lineHeight:23,fontWeight:'700',letterSpacing:0.2},
-  periodProgress:{minWidth:44,maxWidth:86,flexShrink:1,gap:5},
-  track:{height:4,borderRadius:4,overflow:'hidden',width:'100%'},
-  fill:{height:'100%',borderRadius:4},
   expandedBody:{paddingBottom:7},
   topicEntry:{minHeight:58,borderRadius:10,paddingHorizontal:12,paddingVertical:12,flexDirection:'row',alignItems:'center',gap:10,marginBottom:9},
   stageGroup:{marginTop:10,gap:2},
   stageHeader:{padding:12,gap:6,borderWidth:StyleSheet.hairlineWidth,borderRadius:10,minHeight:44},
   stageTitleLine:{flexDirection:'row',alignItems:'center',gap:8},
-  eventTitle:{fontSize:17,fontWeight:'700',lineHeight:25},
+  eventTitle:{fontFamily:serif,fontSize:17,fontWeight:'700',lineHeight:25},
   small:{fontSize:13,lineHeight:22},
   note:{padding:11,borderRadius:9,gap:7,marginBottom:7},
   entry:{position:'relative',borderTopWidth:StyleSheet.hairlineWidth},

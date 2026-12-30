@@ -1,0 +1,508 @@
+[
+  {
+    "a": "yuan-shundi",
+    "b": "toghto",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "元顺帝任脱脱为宰相，脱脱治河、领军，至正十四年在高邮战事中被罢免。",
+    "reason": "明确记顺帝解脱脱兵柄、削官爵。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷123",
+        "title": "明史/卷123",
+        "locator": "张士诚传至正十四年"
+      }
+    ],
+    "forwardLabel": "曾任宰相、后罢免",
+    "reverseLabel": "任免脱脱的皇帝"
+  },
+  {
+    "a": "han-shantong",
+    "b": "liu-futong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "韩山童与刘福通等筹划起事；事情泄露、韩山童被捕后，刘福通继续组织红巾军。",
+    "reason": "编年史明记合作筹划及事泄后的发展。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷042",
+        "title": "元史/卷042",
+        "locator": "顺帝至正十一年五月"
+      }
+    ]
+  },
+  {
+    "a": "han-shantong",
+    "b": "han-liner",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "韩林儿是韩山童之子，父亲被捕后与母亲逃离，后来被刘福通等拥立。",
+    "reason": "明确记韩山童妻杨氏及子韩林儿。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷042",
+        "title": "元史/卷042",
+        "locator": "顺帝至正十一年五月"
+      }
+    ],
+    "forwardLabel": "儿子、后被拥立",
+    "reverseLabel": "父亲"
+  },
+  {
+    "a": "liu-futong",
+    "b": "han-liner",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "刘福通等迎立韩林儿为帝，国号宋、年号龙凤，刘福通后来出任丞相。",
+    "reason": "明确记迎立及刘福通任职。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/元史/卷044",
+        "title": "元史/卷044",
+        "locator": "顺帝至正十五年二月"
+      }
+    ],
+    "forwardLabel": "小明王、宋政权君主",
+    "reverseLabel": "拥立者、丞相"
+  },
+  {
+    "a": "guo-zixing",
+    "b": "zhu-yuanzhang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱元璋投奔郭子兴的濠州军队，被纳为亲兵，后逐渐取得军职。",
+    "reason": "本纪记朱投郭及留为亲兵。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷1",
+        "title": "明史/卷1",
+        "locator": "太祖至正十二年"
+      }
+    ],
+    "forwardLabel": "早期部将、后起领袖",
+    "reverseLabel": "早期所属军队首领"
+  },
+  {
+    "a": "guo-zixing",
+    "b": "ma-empress",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "马氏生父临终前将其托付郭子兴，父死后郭将其抚养如亲生女儿。",
+    "reason": "后妃传明记马父托付及郭育如己女。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷113",
+        "title": "明史/卷113",
+        "locator": "太祖高皇后传"
+      }
+    ],
+    "forwardLabel": "养女",
+    "reverseLabel": "养父"
+  },
+  {
+    "a": "zhu-yuanzhang",
+    "b": "ma-empress",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "郭子兴将所抚养的马氏嫁给朱元璋，明朝建立后朱元璋册马氏为皇后。",
+    "reason": "明确记婚配及洪武元年册后。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷113",
+        "title": "明史/卷113",
+        "locator": "太祖高皇后传"
+      }
+    ],
+    "forwardLabel": "妻子、马皇后",
+    "reverseLabel": "丈夫、明太祖"
+  },
+  {
+    "a": "zhu-yuanzhang",
+    "b": "li-shanchang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李善长自朱元璋起兵后任幕僚，参与军政、粮饷、制度建设，后来任相国。",
+    "reason": "明确记掌书记、参谋及左相国经历。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷127",
+        "title": "明史/卷127",
+        "locator": "李善长传"
+      }
+    ],
+    "forwardLabel": "开国宰辅",
+    "reverseLabel": "任用李善长的君主"
+  },
+  {
+    "a": "zhu-yuanzhang",
+    "b": "liu-ji",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "刘基在朱元璋创业时期参与军国谋议，辅助平陈汉与其他政权，明初任御史中丞等。",
+    "reason": "记录刘基与朱元璋商议军国大事及任官。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷128",
+        "title": "明史/卷128",
+        "locator": "刘基传"
+      }
+    ],
+    "forwardLabel": "开国谋臣",
+    "reverseLabel": "任用刘基的君主"
+  },
+  {
+    "a": "zhu-yuanzhang",
+    "b": "chen-youliang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱元璋与陈友谅争夺长江中下游控制权，陈友谅在鄱阳湖战事中败亡。",
+    "reason": "记二人长期争战及陈友谅死、陈理降。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷123",
+        "title": "明史/卷123",
+        "locator": "陈友谅传鄱阳湖"
+      }
+    ],
+    "forwardLabel": "陈汉政权首领",
+    "reverseLabel": "鄱阳湖战事胜方"
+  },
+  {
+    "a": "zhu-yuanzhang",
+    "b": "zhang-shicheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱元璋与张士诚起初曾交涉睦邻，后为争夺江南发生冲突，朱元璋攻灭张氏政权。",
+    "reason": "传文记早期通好、后争战及灭亡。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷123",
+        "title": "明史/卷123",
+        "locator": "张士诚传"
+      }
+    ],
+    "forwardLabel": "江南竞争政权领袖",
+    "reverseLabel": "攻灭张氏势力者"
+  },
+  {
+    "a": "chen-youliang",
+    "b": "zhu-wenzheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "陈友谅围攻洪都，朱文正等守城，朱元璋随后率师救援。",
+    "reason": "本纪记命朱文正镇洪都，陈友谅围城。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷1",
+        "title": "明史/卷1",
+        "locator": "太祖至正二十二至二十三年"
+      }
+    ],
+    "forwardLabel": "洪都守将",
+    "reverseLabel": "率军围洪都者"
+  },
+  {
+    "a": "zhu-yuanzhang",
+    "b": "zhu-wenzheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱文正为朱元璋兄长之子，曾受任镇洪都。",
+    "reason": "宗室传直接列其为朱元璋兄子，另见太祖本纪镇洪都。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷116",
+        "title": "明史/卷116",
+        "locator": "靖江王世系朱文正"
+      }
+    ],
+    "forwardLabel": "侄子、洪都守将",
+    "reverseLabel": "叔父、任用者"
+  },
+  {
+    "a": "xu-da",
+    "b": "chang-yuchun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "徐达为明军北伐主将、常遇春为副将，两人共同率军北取中原。",
+    "reason": "明确记征虏大将军与副将军任命。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷1",
+        "title": "明史/卷1",
+        "locator": "太祖吴元年北伐任命"
+      }
+    ],
+    "forwardLabel": "北伐副将",
+    "reverseLabel": "北伐主将"
+  },
+  {
+    "a": "xu-da",
+    "b": "yuan-shundi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "徐达率明军北进大都，元顺帝在明军进入之前北撤上都。",
+    "reason": "本纪明记元帝北撤、徐达随后进城。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷2",
+        "title": "明史/卷2",
+        "locator": "太祖洪武元年七至八月"
+      }
+    ],
+    "forwardLabel": "北撤的元顺帝",
+    "reverseLabel": "进入大都的明军主将"
+  },
+  {
+    "a": "zhu-yuanzhang",
+    "b": "xu-da",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱元璋任徐达为征虏大将军，率军北取中原并进占元都。",
+    "reason": "本纪明确记录任命。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷1",
+        "title": "明史/卷1",
+        "locator": "太祖吴元年北伐任命"
+      }
+    ],
+    "forwardLabel": "奉命北伐的主将",
+    "reverseLabel": "任命徐达的君主"
+  },
+  {
+    "a": "zhu-yuanzhang",
+    "b": "hu-weiyong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱元璋曾重用胡惟庸并任其为丞相，后以案件处死胡惟庸；具体谋反罪名和细节仍应区别史书指控与可证事实。",
+    "reason": "明确记任丞相与处死，史书评价不能替代具体证据。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷308",
+        "title": "明史/卷308",
+        "locator": "胡惟庸传"
+      }
+    ],
+    "forwardLabel": "曾任丞相、后被诛",
+    "reverseLabel": "任免胡惟庸的皇帝"
+  },
+  {
+    "a": "zhu-yuanzhang",
+    "b": "lan-yu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "蓝玉在洪武朝屡获军功并受重用，后于蓝玉案被杀；不将案中指控等同于独立证实的事实。",
+    "reason": "记受封、出征、后获罪，区分任用与案件指控。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷132",
+        "title": "明史/卷132",
+        "locator": "蓝玉传洪武年间"
+      }
+    ],
+    "forwardLabel": "曾重用、后被诛的将领",
+    "reverseLabel": "任用并处置蓝玉的皇帝"
+  },
+  {
+    "a": "zhu-yuanzhang",
+    "b": "zhu-biao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱标为朱元璋长子，被立为皇太子，先于朱元璋去世。",
+    "reason": "宗室传明确皇太子父子身份。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷115",
+        "title": "明史/卷115",
+        "locator": "懿文太子传"
+      }
+    ],
+    "forwardLabel": "长子、皇太子",
+    "reverseLabel": "父亲"
+  },
+  {
+    "a": "zhu-biao",
+    "b": "jianwen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱允炆为朱标之子，朱标死后被朱元璋立为皇太孙，后继位为建文帝。",
+    "reason": "明确记懿文太子之子以及立皇太孙。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷4",
+        "title": "明史/卷4",
+        "locator": "恭闵帝本纪开篇"
+      }
+    ],
+    "forwardLabel": "儿子、皇太孙",
+    "reverseLabel": "父亲、懿文太子"
+  },
+  {
+    "a": "zhu-yuanzhang",
+    "b": "zhu-di",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱棣为朱元璋第四子，早年受封燕王，后发动靖难之役即位。",
+    "reason": "明确记第四子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷5",
+        "title": "明史/卷5",
+        "locator": "成祖本纪开篇"
+      }
+    ],
+    "forwardLabel": "第四子、燕王",
+    "reverseLabel": "父亲、明太祖"
+  },
+  {
+    "a": "jianwen",
+    "b": "zhu-di",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "建文帝朱允炆和燕王朱棣为叔侄，削藩引发冲突，朱棣发动靖难之役夺位。",
+    "reason": "本纪与成祖本纪记削藩、靖难过程。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷4",
+        "title": "明史/卷4",
+        "locator": "建文帝本纪建文元至四年"
+      }
+    ],
+    "forwardLabel": "叔父、靖难夺位者",
+    "reverseLabel": "侄子、削藩皇帝"
+  },
+  {
+    "a": "jianwen",
+    "b": "qi-tai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "齐泰受建文帝任用，参与削藩谋议及讨燕决策，燕王夺位后被处死。",
+    "reason": "明确记参与国政与削藩。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷141",
+        "title": "明史/卷141",
+        "locator": "齐泰传"
+      }
+    ],
+    "forwardLabel": "参与削藩的大臣",
+    "reverseLabel": "采纳削藩的皇帝"
+  },
+  {
+    "a": "jianwen",
+    "b": "huang-zicheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "黄子澄受建文帝信任，参与削藩及战争决策，朱棣入京后被杀。",
+    "reason": "明确记信任、削藩及战时决策。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷141",
+        "title": "明史/卷141",
+        "locator": "黄子澄传"
+      }
+    ],
+    "forwardLabel": "参与削藩的大臣",
+    "reverseLabel": "采纳削藩的皇帝"
+  },
+  {
+    "a": "jianwen",
+    "b": "geng-bingwen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "建文帝任耿炳文为大将军讨燕，其军在真定失利后由李景隆接替。",
+    "reason": "记任耿炳文为大将军及替换。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷141",
+        "title": "明史/卷141",
+        "locator": "齐泰传建文元年"
+      }
+    ],
+    "forwardLabel": "奉命讨燕的主将",
+    "reverseLabel": "任命耿炳文的皇帝"
+  },
+  {
+    "a": "zhu-di",
+    "b": "tie-xuan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱棣的燕军进攻济南时，铁铉、盛庸等组织防御，燕军未攻克城池而北退。",
+    "reason": "明确记济南攻防与燕军解围。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷142",
+        "title": "明史/卷142",
+        "locator": "铁铉传"
+      }
+    ],
+    "forwardLabel": "济南防御组织者",
+    "reverseLabel": "进攻济南的燕王"
+  },
+  {
+    "a": "zhu-di",
+    "b": "fang-xiaoru",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "方孝孺曾为建文帝参与国政并起草讨燕诏檄，朱棣入京后因拒绝合作而被杀；不采用未经核实的扩大牵连传闻。",
+    "reason": "记建文时期任官及靖难事变结局。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷141",
+        "title": "明史/卷141",
+        "locator": "方孝孺传"
+      }
+    ],
+    "forwardLabel": "拒绝配合新朝的建文旧臣",
+    "reverseLabel": "即位后处死方孝孺的皇帝"
+  },
+  {
+    "a": "zhu-di",
+    "b": "zheng-he",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱棣在永乐朝派郑和等多次出使海外，进行官方外交贸易活动。",
+    "reason": "明确记成祖命郑和等通使西洋。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷304",
+        "title": "明史/卷304",
+        "locator": "郑和传永乐三年起"
+      }
+    ],
+    "forwardLabel": "受命出使的使臣",
+    "reverseLabel": "派遣郑和的皇帝"
+  },
+  {
+    "a": "zheng-he",
+    "b": "ma-huan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "马欢随郑和船队出使，以翻译身份参与并著《瀛涯胜览》，记录海外国家。",
+    "reason": "马欢本人直接说明郑和统领船队及自己通译番书。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/瀛涯勝覽",
+        "title": "瀛涯勝覽",
+        "locator": "马欢自序永乐十一年"
+      }
+    ],
+    "forwardLabel": "随行翻译、记录者",
+    "reverseLabel": "船队统领"
+  },
+  {
+    "a": "zheng-he",
+    "b": "wang-jinghong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "郑和与王景弘曾一同受命出使西洋，永乐、宣德年间有共同出使记录。",
+    "reason": "明确两人一同奉命出使。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷304",
+        "title": "明史/卷304",
+        "locator": "郑和传永乐三年、宣德五年"
+      }
+    ]
+  }
+]

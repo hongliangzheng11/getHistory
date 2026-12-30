@@ -31,14 +31,14 @@ const monitor = page => {page.setDefaultTimeout(22000); page.on('pageerror',e=>e
   await see(a,/本表未找到匹配行/);
   await btn(a,'清除').click();
   await see(a,/原表第 211 行/);
-  await btn(a,/收起古文/).click();
+  await a.getByRole('tab',{name:'导读选译'}).click();
   await see(a,/上次读至原表第 211 行/);
   await a.reload();
   await saved(a,"s.positions['shiji-014']===210 && s.favorites.length===1");
   await go(a,'search'); await a.locator('input:visible').first().fill('太史公读春秋历谱谍');
   await a.locator('a[href*="/detail/shiji-014"]').first().click();
   await a.waitForURL(/detail\/shiji-014/);
-  await btn(a,/收起古文/).click();
+  await a.getByRole('tab',{name:'导读选译'}).click();
   await see(a,/上次读至原表第 211 行/);
   await saved(a,"s.positions['shiji-014']===210");
   await go(a,'search'); await a.locator('input:visible').first().fill('前632年');
@@ -50,7 +50,7 @@ const monitor = page => {page.setDefaultTimeout(22000); page.on('pageerror',e=>e
   await saved(a,"s.positions['shiji-014']===210");
   await seed(a,{favorites:[song],positions:{'shiji-014':999},recentItems:['shiji-014']});
   await go(a,'detail/shiji-014'); await see(a,/原阅读位置已失效/);
-  await go(a,'me'); await see(a,/原位置已失效/);
+  await go(a,'me'); await btn(a,'最近浏览 / 在读 / 已读').click(); await see(a,/原位置已失效/);
   await saved(a,"s.positions['shiji-014']===999 && s.favorites.length===1");
   // B04: same-origin multi-page operations, both orderings, deletion and failed retry.
   await seed(a,{});
@@ -66,7 +66,7 @@ const monitor = page => {page.setDefaultTimeout(22000); page.on('pageerror',e=>e
   await saved(b,"s.favorites.length===0 && s.recentItems.includes('event-sp-huangchi')");
   await go(b,'detail/'+song); await btn(b,'收藏').click();
   await go(a,'detail/event-sp-yuzi'); await saved(a,"s.favorites.length===1");
-  await go(a,'me'); await see(a,'清除最近浏览');
+  await go(a,'me'); await btn(a,'最近浏览 / 在读 / 已读').click(); await see(a,'清除最近浏览');
   await go(b,'review?topic=spring&relatedId=event-sp-tian');
   await btn(a,'清除最近浏览').click();
   await Promise.all([btn(a,'确认清除').click(),b.getByRole('radio').first().click()]);
@@ -82,7 +82,7 @@ const monitor = page => {page.setDefaultTimeout(22000); page.on('pageerror',e=>e
   await see(b,/本机保存失败/);
   await btn(b,'重试').click();
   await saved(b,"Object.values(s.quiz).reduce((n,q)=>n+q.attempts,0)===2 && s.favorites.length===1");
-  await go(a,'detail/event-sp-yuzi'); await go(a,'me');
+  await go(a,'detail/event-sp-yuzi'); await go(a,'me'); await btn(a,'最近浏览 / 在读 / 已读').click();
   await go(b,'review?topic=spring&relatedId=event-sp-tian');
   // Answer commits before clearing; the reversed operation order must also preserve both changes.
   await b.getByRole('radio').first().click();

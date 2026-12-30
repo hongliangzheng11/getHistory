@@ -93,12 +93,13 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     assert.ok(timeline.indexOf('1403—1421年') < timeline.indexOf('1405—1433年'));
     await go('people');
     await see(PEOPLE.length + ' 位');
-    assert.equal(await page.getByText('读生平　→', { exact: true }).count(), 40);
+    await page.getByTestId('people-list-summary-40-of-' + PEOPLE.length).waitFor();
     await tap(/加载更多 · 已显示 40/);
-    assert.equal(await page.getByText('读生平　→', { exact: true }).count(), 80);
-    await fill('孙武');
+    await page.getByTestId('people-list-summary-80-of-' + PEOPLE.length).waitFor();
+    await tap('人物索引');
+    await page.getByPlaceholder('姓名、别称、时代').fill('孙武');
     await see('2 位');
-    assert.equal(await page.getByText('读生平　→', { exact: true }).count(), 2);
+    await page.getByTestId('people-list-summary-2-of-2').waitFor();
 
     // Search to a row, clear the filter, continue, collapse and restore.
     await go('search');
@@ -108,9 +109,9 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     await tap('清除');
     await tap('下一行');
     await see(/原表第 211 行/);
-    await tap(/收起古文/);
+    await page.getByRole('tab',{name:'导读选译'}).click();
     await see(/上次读至原表第 211 行/);
-    await tap(/接着读原表/);
+    await page.getByRole('tab',{name:'原文与年表'}).click();
     await see(/原表第 211 行/);
     assert.equal(await page.getByLabel('检索本表').inputValue(), '');
     assert.equal(await button('下一行').isDisabled(), false);
@@ -118,8 +119,8 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     await see(/原表第 210 行/);
     await page.getByLabel('检索本表').fill('前631年');
     await see(/原表第 211 行/);
-    await tap(/收起古文/);
-    await tap(/接着读原表/);
+    await page.getByRole('tab',{name:'导读选译'}).click();
+    await page.getByRole('tab',{name:'原文与年表'}).click();
     assert.equal(await page.getByLabel('检索本表').inputValue(), '前631年');
 
     // Old Chu-Han quiz ownership and guide deep link.
@@ -170,6 +171,7 @@ const blank = { favorites: [], readItems: [], recentItems: [], positions: {}, da
     await go('detail/event-guandu');
     await see(/内容已调整，请重新选择小节/);
     await go('me');
+    await tap('最近浏览 / 在读 / 已读');
     await tap('清除最近浏览');
     await tap('取消');
     await see('清除最近浏览');

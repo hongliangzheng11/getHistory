@@ -1,0 +1,597 @@
+[
+  {
+    "eventId": "event-eastward-move",
+    "links": [
+      {
+        "eventId": "event-western-end",
+        "relation": "background",
+        "note": "幽王之死及王室危机是平王东迁的背景，迁都发生在之后另一节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-eastward-move",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-western-end",
+            "claimId": "east"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-fengqin",
+        "relation": "consequence",
+        "note": "秦襄公护送平王后受封为诸侯，受封与取得实际土地控制权需区分。",
+        "claimRefs": [
+          {
+            "eventId": "event-eastward-move",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-fengqin",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-fengqin",
+    "links": [
+      {
+        "eventId": "event-eastward-move",
+        "relation": "cause",
+        "note": "秦襄公护送平王东迁后获得诸侯封授，《秦本纪》同段明确交代功劳与封赏。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-fengqin",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-eastward-move",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-qinwen",
+        "relation": "sequence",
+        "note": "襄公受封后秦文公继续经营西土，名分到实控并非一次完成。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-fengqin",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-qinwen",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-xuge",
+    "links": [
+      {
+        "eventId": "event-sp-zhi",
+        "relation": "background",
+        "note": "此前周郑交质、取王田禾麦，展示两者政治冲突逐步升级的背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-xuge",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-zhi",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-qihuan",
+        "relation": "context",
+        "note": "王室在繻葛战中战败，与后来齐国主持诸侯盟会形成对照，不能将两事直接归因。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-xuge",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-qihuan",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-qihuan",
+    "links": [
+      {
+        "eventId": "event-sp-bei",
+        "relation": "sequence",
+        "note": "北杏会是齐桓公初期主持盟会的记录，鄄会则被左传描述为开始称霸。",
+        "claimRefs": [
+          {
+            "eventId": "event-qihuan",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-bei",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-kui",
+        "relation": "sequence",
+        "note": "齐桓公称霸经历多次盟会，葵丘赐胙是后来获王室礼仪承认的节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-qihuan",
+            "claimId": "claim-3"
+          },
+          {
+            "eventId": "event-sp-kui",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-quwudai",
+    "links": [
+      {
+        "eventId": "event-sp-quwo",
+        "relation": "background",
+        "note": "晋昭侯先封成师于曲沃，使两支政治格局成为理解后来曲沃代翼的背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-quwudai",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-quwo",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-liji",
+        "relation": "context",
+        "note": "曲沃代翼和骊姬之乱都涉及晋国继承秩序，但分别发生在不同政治关系中。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-quwudai",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-liji",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-shaoling",
+    "links": [
+      {
+        "eventId": "event-qihuan",
+        "relation": "background",
+        "note": "齐桓公在早期盟会中形成霸业之后，齐楚外交成为跨国秩序的进一步检验。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-shaoling",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-qihuan",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-kui",
+        "relation": "sequence",
+        "note": "召陵齐楚盟约与葵丘获天子赐胙是齐国主持诸侯秩序的先后不同节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-shaoling",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-kui",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-liji",
+    "links": [
+      {
+        "eventId": "event-sp-xiqi",
+        "relation": "sequence",
+        "note": "骊姬欲立奚齐、申生之死在前，献公死后奚齐与卓子相继被杀在后。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-liji",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-xiqi",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-quwudai",
+        "relation": "context",
+        "note": "晋国宗族争位的两次不同事件，宜比较继承制度与大臣行为，不简单归成一因。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-liji",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-quwudai",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-kui",
+    "links": [
+      {
+        "eventId": "event-sp-shaoling",
+        "relation": "sequence",
+        "note": "召陵齐楚订盟在前，葵丘获得周王礼仪性支持在后。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-kui",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-shaoling",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-guanzi",
+        "relation": "sequence",
+        "note": "葵丘会后管仲等大臣相继去世，可沿时间观察齐国内政变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-kui",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-guanzi",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-qiluan",
+    "links": [
+      {
+        "eventId": "event-sp-guanzi",
+        "relation": "background",
+        "note": "管仲去世是齐桓公晚期内政背景之一；诸公子党争还需自身原因，非管仲死必然导致。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-qiluan",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-guanzi",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-hong",
+        "relation": "sequence",
+        "note": "齐桓公死后争立使宋国介入齐事，宋襄公随后与楚在泓水交战，属后续不同事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-qiluan",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-hong",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-hong",
+    "links": [
+      {
+        "eventId": "event-sp-qiluan",
+        "relation": "context",
+        "note": "宋襄公与齐争位、齐国前霸权的背景有联系，泓水败战仍有自身外交原因。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-hong",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-qiluan",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-jinwen",
+        "relation": "sequence",
+        "note": "宋楚泓水之战先发生，后晋楚在城濮交战；中原诸侯所面临的联盟局面不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-hong",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-jinwen",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-return",
+    "links": [
+      {
+        "eventId": "event-sp-chuqin",
+        "relation": "background",
+        "note": "重耳在楚与秦期间曾进行交涉，秦召重耳为其返晋提供政治背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-return",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-chuqin",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-xiang",
+        "relation": "sequence",
+        "note": "重耳归晋成为晋文公之后，迎周襄王复位是其执政早期另一件大事。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-return",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-xiang",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-jinwen",
+    "links": [
+      {
+        "eventId": "event-sp-songwei",
+        "relation": "background",
+        "note": "楚围宋、宋赴晋告急，是晋卷入城濮冲突的直接历史背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-jinwen",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-songwei",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-jiantu",
+        "relation": "sequence",
+        "note": "楚军在城濮败后，周王册命晋侯为侯伯是继后的政治确认节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-jinwen",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-jiantu",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-xiao",
+    "links": [
+      {
+        "eventId": "event-sp-xian",
+        "relation": "background",
+        "note": "弦高犒秦军使其放弃袭郑；这次东进及回程是崤之战的前置局势。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-xiao",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-xian",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-xirong",
+        "relation": "sequence",
+        "note": "崤败后秦继续调整西方关系，由余协助西拓是后续不同事件，不能据先后断为唯一因果。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-xiao",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-xirong",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-xirong",
+    "links": [
+      {
+        "eventId": "event-sp-xiao",
+        "relation": "background",
+        "note": "秦晋崤战失败与秦后来经营西方是连续时期的两面，西拓还有戎地交往与地方自身因素。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-xirong",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-xiao",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-fengqin",
+        "relation": "context",
+        "note": "秦早期获封和后来经营西戎可对照，分别体现王室名分及西部扩展。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-xirong",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-fengqin",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-ming",
+    "links": [
+      {
+        "eventId": "event-sp-shangchen",
+        "relation": "sequence",
+        "note": "商臣即楚穆王的继位是早于楚庄王的王统节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-ming",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-shangchen",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-yong",
+        "relation": "context",
+        "note": "灭庸在左传有具体纪年，可参照楚庄王早期行动，不把三年不鸣故事当作实际政务年表。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-ming",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-yong",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-bi",
+    "links": [
+      {
+        "eventId": "event-sp-chen",
+        "relation": "sequence",
+        "note": "楚复封陈与邲之战是楚向中原扩展影响的相继事件，前者不直接造成后者。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-bi",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-chen",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-songchu",
+        "relation": "sequence",
+        "note": "晋救郑失利后，楚又围宋并与宋议和，可比较两个小国面对楚的不同局面。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-bi",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-songchu",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-shui",
+    "links": [
+      {
+        "eventId": "event-sp-sanhuan",
+        "relation": "context",
+        "note": "初税亩涉及鲁国征税变化，作三军涉及公室役属分配，两者展示不同制度层面。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-shui",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-sanhuan",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-xingShu",
+        "relation": "context",
+        "note": "初税亩与子产铸刑书分别反映春秋时期税制与公开法律规则之变。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-shui",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-xingShu",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  }
+]

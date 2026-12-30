@@ -1,0 +1,1734 @@
+[
+  {
+    "eventId": "event-sp-mibing",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "宋向戌提出弭兵并联络列国",
+        "disposition": "verified",
+        "reason": "左传记录倡议和盟会",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/襄公#襄公二十七年",
+            "title": "《春秋左氏傳·襄公》（维基文库电子文本）",
+            "locator": "襄公二十七年；原文“弭諸侯之兵”所在段",
+            "quote": "弭諸侯之兵"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "晋楚从国原则上互相朝见",
+        "disposition": "verified",
+        "reason": "盟辞说明从属国仍承受外交义务",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/襄公#襄公二十七年",
+            "title": "《春秋左氏傳·襄公》（维基文库电子文本）",
+            "locator": "襄公二十七年；原文“晉楚之從．交相見也”所在段",
+            "quote": "晉楚之從．交相見也"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/襄公#襄公二十七年",
+        "disposition": "verified",
+        "reason": "盟辞说明从属国仍承受外交义务",
+        "locator": "襄公二十七年；原文“晉楚之從．交相見也”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷038",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“宋向戌提出弭兵并联络列国”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷38；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷040",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“宋向戌提出弭兵并联络列国”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷40；具体段落待核"
+      },
+      {
+        "url": "https://ctext.org/chun-qiu-zuo-zhuan/xiang-gong-er-shi-qi-nian/zh",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“宋向戌提出弭兵并联络列国”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "襄公二十七年宋会盟段",
+        "retainPriorEvidence": true
+      }
+    ],
+    "dimensions": {
+      "time": "前546年",
+      "people": "宋向戌、晋楚齐秦",
+      "background": "大国相争",
+      "course": "斡旋弭兵",
+      "outcome": "暂缓晋楚直接冲突",
+      "evidence": "盟约不等于全面和平"
+    }
+  },
+  {
+    "eventId": "event-sp-jizha",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "吴使季札聘鲁并观周乐",
+        "disposition": "verified",
+        "reason": "吴世家明确交代出使与观乐",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷031",
+            "title": "《史记·吴太伯世家》卷31（观史内置电子文本，未核纸本版本）",
+            "locator": "卷31；原文“吳使季札聘於魯，請觀周樂”所在段",
+            "quote": "吳使季札聘於魯，請觀周樂",
+            "chapterId": "shiji-031",
+            "anchor": "吳使季札聘於魯，請觀周樂"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "左传记季札观周乐并评论诸风",
+        "disposition": "verified",
+        "reason": "可将长篇音乐政治评论理解为传世文献的评价体系",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/襄公#襄公二十九年",
+            "title": "《春秋左氏傳·襄公》（维基文库电子文本）",
+            "locator": "襄公二十九年；原文“請觀於周樂”所在段",
+            "quote": "請觀於周樂"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/襄公#襄公二十九年",
+        "disposition": "verified",
+        "reason": "可将长篇音乐政治评论理解为传世文献的评价体系",
+        "locator": "襄公二十九年；原文“請觀於周樂”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷031",
+        "disposition": "verified",
+        "reason": "吴世家明确交代出使与观乐",
+        "locator": "卷31；原文“吳使季札聘於魯，請觀周樂”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前544年",
+      "people": "季札、鲁",
+      "background": "吴通诸侯",
+      "course": "聘鲁观乐",
+      "outcome": "外交文化交流",
+      "evidence": "评论不能作预言实录"
+    }
+  },
+  {
+    "eventId": "event-sp-dou",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "史记记田氏以小斗收取、大斗发给取得民心",
+        "disposition": "verified",
+        "reason": "史记连结量器利益与卿族影响",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷046",
+            "title": "《史记·田敬仲完世家》卷46（观史内置电子文本，未核纸本版本）",
+            "locator": "卷46；原文“民思田氏”所在段",
+            "quote": "民思田氏",
+            "chapterId": "shiji-046",
+            "anchor": "民思田氏"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "昭公三年记晏婴谈陈氏家量贷公量收",
+        "disposition": "verified",
+        "reason": "出处明确，但不应把借贷与所有税收方式混为一谈",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公三年",
+            "title": "《春秋左氏傳·昭公》（维基文库电子文本）",
+            "locator": "昭公三年；原文“以家量貸．而以公量收之”所在段",
+            "quote": "以家量貸．而以公量收之"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公三年",
+        "disposition": "verified",
+        "reason": "出处明确，但不应把借贷与所有税收方式混为一谈",
+        "locator": "昭公三年；原文“以家量貸．而以公量收之”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公十年",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“史记记田氏以小斗收取、大斗发给取得民心”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "春秋左氏傳/昭公 · 昭公十年"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷046",
+        "disposition": "verified",
+        "reason": "史记连结量器利益与卿族影响",
+        "locator": "卷46；原文“民思田氏”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前6世纪后期",
+      "people": "晏婴、叔向、田氏",
+      "background": "齐卿族扩大",
+      "course": "大小量器不同",
+      "outcome": "田氏得众",
+      "evidence": "具体量值需另证"
+    }
+  },
+  {
+    "eventId": "event-sp-xingShu",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "郑国铸刑书",
+        "disposition": "verified",
+        "reason": "左传经传明确纪年",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公六年",
+            "title": "《春秋左氏傳·昭公》（维基文库电子文本）",
+            "locator": "昭公六年；原文“鄭人鑄刑書”所在段",
+            "quote": "鄭人鑄刑書"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "子产答叔向自己为救当世",
+        "disposition": "verified",
+        "reason": "传文保留争论，不能把公开刑书推论为现代法律平等",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公六年",
+            "title": "《春秋左氏傳·昭公》（维基文库电子文本）",
+            "locator": "昭公六年；原文“吾以救世也”所在段",
+            "quote": "吾以救世也"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公六年",
+        "disposition": "verified",
+        "reason": "传文保留争论，不能把公开刑书推论为现代法律平等",
+        "locator": "昭公六年；原文“吾以救世也”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公二十九年",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“郑国铸刑书”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "春秋左氏傳/昭公 · 昭公二十九年"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷042",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“郑国铸刑书”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷42；具体段落待核"
+      },
+      {
+        "url": "https://ctext.org/text.pl?if=gb&node=19945&remap=gb&show=parallel",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“郑国铸刑书”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "昭公六年三月",
+        "retainPriorEvidence": true
+      }
+    ],
+    "dimensions": {
+      "time": "前536年",
+      "people": "郑子产、晋叔向",
+      "background": "郑国政制变动",
+      "course": "铸刑书与函争",
+      "outcome": "公开成文规则",
+      "evidence": "不直接等同法治"
+    }
+  },
+  {
+    "eventId": "event-sp-luangao",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "栾、高二氏出奔鲁国",
+        "disposition": "verified",
+        "reason": "左传载战败后出奔",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公十年",
+            "title": "《春秋左氏傳·昭公》（维基文库电子文本）",
+            "locator": "昭公十年；原文“欒施．高彊．來奔”所在段",
+            "quote": "欒施．高彊．來奔"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "田氏把所得邑与财物交公室",
+        "disposition": "verified",
+        "reason": "传记记财产处置；实际归心是史事解释",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公十年",
+            "title": "《春秋左氏傳·昭公》（维基文库电子文本）",
+            "locator": "昭公十年；原文“桓子盡致諸公”所在段",
+            "quote": "桓子盡致諸公"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公十年",
+        "disposition": "verified",
+        "reason": "传记记财产处置；实际归心是史事解释",
+        "locator": "昭公十年；原文“桓子盡致諸公”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷046",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“栾、高二氏出奔鲁国”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷46；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷032",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“栾、高二氏出奔鲁国”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷32；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前532年",
+      "people": "田鲍栾高、晏婴",
+      "background": "齐卿族竞争",
+      "course": "栾高出奔",
+      "outcome": "田氏扩大影响",
+      "evidence": "左传详细"
+    }
+  },
+  {
+    "eventId": "event-sp-wuXu",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "伍尚与伍员面对楚召作不同选择",
+        "disposition": "verified",
+        "reason": "伍子胥列传叙述父兄遇难前抉择",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷066",
+            "title": "《史记·伍子胥列传》卷66（观史内置电子文本，未核纸本版本）",
+            "locator": "卷66；原文“伍尚欲往，員曰”所在段",
+            "quote": "伍尚欲往，員曰",
+            "chapterId": "shiji-066",
+            "anchor": "伍尚欲往，員曰"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "伍员末入吴",
+        "disposition": "verified",
+        "reason": "左传可核流亡去向，勿认定全部辗转事在前522单一年",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公二十年",
+            "title": "《春秋左氏傳·昭公》（维基文库电子文本）",
+            "locator": "昭公二十年；原文“員如吳”所在段",
+            "quote": "員如吳"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公二十年",
+        "disposition": "verified",
+        "reason": "左传可核流亡去向，勿认定全部辗转事在前522单一年",
+        "locator": "昭公二十年；原文“員如吳”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷066",
+        "disposition": "verified",
+        "reason": "伍子胥列传叙述父兄遇难前抉择",
+        "locator": "卷66；原文“伍尚欲往，員曰”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷040",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“伍尚与伍员面对楚召作不同选择”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷40；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前522年事件起",
+      "people": "伍奢、伍尚、伍员、太子建",
+      "background": "楚储位冲突",
+      "course": "父兄遇害伍员出奔",
+      "outcome": "入吴",
+      "evidence": "后续行程不全在当年"
+    }
+  },
+  {
+    "eventId": "event-sp-zhao",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "鲁昭公出奔齐国",
+        "disposition": "verified",
+        "reason": "左传载此事纪年",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公二十五年",
+            "title": "《春秋左氏傳·昭公》（维基文库电子文本）",
+            "locator": "昭公二十五年；原文“公孫于齊”所在段",
+            "quote": "公孫于齊"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "鲁昭公后死于乾侯",
+        "disposition": "verified",
+        "reason": "鲁世家:需联系具体段落；本体事件和最终结局相隔多年",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷033",
+            "title": "《史记·鲁周公世家》卷33（观史内置电子文本，未核纸本版本）",
+            "locator": "卷33；原文“昭公卒於乾侯”所在段",
+            "quote": "昭公卒於乾侯",
+            "chapterId": "shiji-033",
+            "anchor": "昭公卒於乾侯"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公二十五年",
+        "disposition": "verified",
+        "reason": "左传载此事纪年",
+        "locator": "昭公二十五年；原文“公孫于齊”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷033",
+        "disposition": "verified",
+        "reason": "鲁世家:需联系具体段落；本体事件和最终结局相隔多年",
+        "locator": "卷33；原文“昭公卒於乾侯”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前517年",
+      "people": "鲁昭公、季平子三桓",
+      "background": "公室与家臣冲突",
+      "course": "攻季氏失败奔齐",
+      "outcome": "流亡乾侯",
+      "evidence": "后续跨年"
+    }
+  },
+  {
+    "eventId": "event-sp-zhuan",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "公子光在王僚被杀后自立为王",
+        "disposition": "verified",
+        "reason": "刺客列传明载后续王位更替",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷086",
+            "title": "《史记·刺客列传》卷86（观史内置电子文本，未核纸本版本）",
+            "locator": "卷86；原文“遂自立爲王，是爲闔閭”所在段",
+            "quote": "遂自立爲王，是爲闔閭",
+            "chapterId": "shiji-086",
+            "anchor": "遂自立爲王，是爲闔閭"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "左传经文确认吴王僚被杀",
+        "disposition": "verified",
+        "reason": "事件及年序可核",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公二十七年",
+            "title": "《春秋左氏傳·昭公》（维基文库电子文本）",
+            "locator": "昭公二十七年；原文“吳弒其君僚”所在段",
+            "quote": "吳弒其君僚"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公#昭公二十七年",
+        "disposition": "verified",
+        "reason": "事件及年序可核",
+        "locator": "昭公二十七年；原文“吳弒其君僚”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷031",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“公子光在王僚被杀后自立为王”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷31；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷086",
+        "disposition": "verified",
+        "reason": "刺客列传明载后续王位更替",
+        "locator": "卷86；原文“遂自立爲王，是爲闔閭”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前515年",
+      "people": "专诸、王僚、公子光",
+      "background": "王位争夺",
+      "course": "王僚被杀",
+      "outcome": "公子光继位阖闾",
+      "evidence": "史记与左传"
+    }
+  },
+  {
+    "eventId": "event-story-sunwu",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "史记称孙武齐人，以兵法见吴王阖闾",
+        "disposition": "tradition",
+        "reason": "这是一条传世人物叙述，不足以证实宫中演练逐项事实",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷065",
+            "title": "《史记·孙子吴起列传》卷65（观史内置电子文本，未核纸本版本）",
+            "locator": "卷65；原文“孫子武者，齊人也”所在段",
+            "quote": "孫子武者，齊人也",
+            "chapterId": "shiji-065",
+            "anchor": "孫子武者，齊人也"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "左传记吴入楚而未以孙武为主角",
+        "disposition": "verified",
+        "reason": "不能凭这条编年证明孙武具体活动",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公四年",
+            "title": "《春秋左氏傳·定公》（维基文库电子文本）",
+            "locator": "定公四年；原文“吳入郢”所在段",
+            "quote": "吳入郢"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷065",
+        "disposition": "tradition",
+        "reason": "这是一条传世人物叙述，不足以证实宫中演练逐项事实",
+        "locator": "卷65；原文“孫子武者，齊人也”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公四年",
+        "disposition": "verified",
+        "reason": "不能凭这条编年证明孙武具体活动",
+        "locator": "定公四年；原文“吳入郢”所在段"
+      },
+      {
+        "url": "https://www.saac.gov.cn/mowcn/cn/6sbs/202512/d58b9dd7d61e4344a7a5c0a1699011f6.shtml",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“史记称孙武齐人，以兵法见吴王阖闾”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "具体段落或页码待核"
+      }
+    ],
+    "dimensions": {
+      "time": "约前6世纪末",
+      "people": "孙武、阖闾",
+      "background": "兵书与吴国扩张",
+      "course": "史记宫中演练",
+      "outcome": "军事思想影响",
+      "evidence": "生平和成书时间争议"
+    }
+  },
+  {
+    "eventId": "event-sp-boju",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "吴军进入楚都郢、楚昭王逃出",
+        "disposition": "verified",
+        "reason": "吴世家载楚王奔随等具体后续",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷031",
+            "title": "《史记·吴太伯世家》卷31（观史内置电子文本，未核纸本版本）",
+            "locator": "卷31；原文“而吳兵遂入郢”所在段",
+            "quote": "而吳兵遂入郢",
+            "chapterId": "shiji-031",
+            "anchor": "而吳兵遂入郢"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "左传确认吴军入楚国",
+        "disposition": "verified",
+        "reason": "与楚王继续活动可知并非楚国灭亡",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公四年",
+            "title": "《春秋左氏傳·定公》（维基文库电子文本）",
+            "locator": "定公四年；原文“吳入郢”所在段",
+            "quote": "吳入郢"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公四年",
+        "disposition": "verified",
+        "reason": "与楚王继续活动可知并非楚国灭亡",
+        "locator": "定公四年；原文“吳入郢”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷031",
+        "disposition": "verified",
+        "reason": "吴世家载楚王奔随等具体后续",
+        "locator": "卷31；原文“而吳兵遂入郢”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷040",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“吴军进入楚都郢、楚昭王逃出”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷40；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前506年",
+      "people": "吴阖闾、夫概、楚昭王",
+      "background": "吴楚及唐蔡关系",
+      "course": "柏举之战吴入郢",
+      "outcome": "楚未灭",
+      "evidence": "古籍不支持将此视全面亡国"
+    }
+  },
+  {
+    "eventId": "event-sp-shen",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "伍子胥列传记申包胥哭秦，秦哀公援楚",
+        "disposition": "tradition",
+        "reason": "请援结果与左传可对照，哭七日的戏剧细节属传世叙述",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷066",
+            "title": "《史记·伍子胥列传》卷66（观史内置电子文本，未核纸本版本）",
+            "locator": "卷66；原文“秦哀公憐之”所在段",
+            "quote": "秦哀公憐之",
+            "chapterId": "shiji-066",
+            "anchor": "秦哀公憐之"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "秦向楚派援军",
+        "disposition": "verified",
+        "reason": "左传记秦师援楚的行动",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公五年",
+            "title": "《春秋左氏傳·定公》（维基文库电子文本）",
+            "locator": "定公五年；原文“秦子蒲．子虎．帥車五百乘以救楚”所在段",
+            "quote": "秦子蒲．子虎．帥車五百乘以救楚"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公四年",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“伍子胥列传记申包胥哭秦，秦哀公援楚”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "春秋左氏傳/定公 · 定公四年"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公五年",
+        "disposition": "verified",
+        "reason": "左传记秦师援楚的行动",
+        "locator": "定公五年；原文“秦子蒲．子虎．帥車五百乘以救楚”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷066",
+        "disposition": "tradition",
+        "reason": "请援结果与左传可对照，哭七日的戏剧细节属传世叙述",
+        "locator": "卷66；原文“秦哀公憐之”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/詩經/無衣",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“伍子胥列传记申包胥哭秦，秦哀公援楚”核对；原引用正文或对应年条本轮不可读取。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "詩經/無衣"
+      }
+    ],
+    "dimensions": {
+      "time": "前506—505年",
+      "people": "申包胥、秦哀公",
+      "background": "楚都陷落",
+      "course": "赴秦请援",
+      "outcome": "秦出兵救楚",
+      "evidence": "哭秦七日文学性"
+    }
+  },
+  {
+    "eventId": "event-sp-fuchu",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "夫概乘吴王滞留楚而回国自立",
+        "disposition": "verified",
+        "reason": "吴世家将吴归国与内部争位联系",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷031",
+            "title": "《史记·吴太伯世家》卷31（观史内置电子文本，未核纸本版本）",
+            "locator": "卷31；原文“夫槩亡歸吳而自立爲吳王”所在段",
+            "quote": "夫槩亡歸吳而自立爲吳王",
+            "chapterId": "shiji-031",
+            "anchor": "夫槩亡歸吳而自立爲吳王"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "楚昭王复入郢",
+        "disposition": "verified",
+        "reason": "吴世家明确复国时间与结果",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷031",
+            "title": "《史记·吴太伯世家》卷31（观史内置电子文本，未核纸本版本）",
+            "locator": "卷31；原文“楚昭王乃得以九月復入郢”所在段",
+            "quote": "楚昭王乃得以九月復入郢",
+            "chapterId": "shiji-031",
+            "anchor": "楚昭王乃得以九月復入郢"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公五年",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“夫概乘吴王滞留楚而回国自立”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "春秋左氏傳/定公 · 定公五年"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷031",
+        "disposition": "verified",
+        "reason": "吴世家明确复国时间与结果",
+        "locator": "卷31；原文“楚昭王乃得以九月復入郢”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷040",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“夫概乘吴王滞留楚而回国自立”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷40；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前505年",
+      "people": "秦、楚昭王、阖闾、夫概",
+      "background": "楚都陷落后",
+      "course": "联军反击和吴内乱",
+      "outcome": "楚王复郢",
+      "evidence": "秦援与吴越制衡"
+    }
+  },
+  {
+    "eventId": "event-sp-jiagu",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "孔子在夹谷会中摄相事",
+        "disposition": "verified",
+        "reason": "孔子世家具体记礼仪争议，不能认定全部戏剧细节均实录",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷047",
+            "title": "《史记·孔子世家》卷47（观史内置电子文本，未核纸本版本）",
+            "locator": "卷47；原文“孔子攝相事”所在段",
+            "quote": "孔子攝相事",
+            "chapterId": "shiji-047",
+            "anchor": "孔子攝相事"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "鲁定公与齐侯会于夹谷",
+        "disposition": "verified",
+        "reason": "左传经文直接确认双方会合",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公十年",
+            "title": "《春秋左氏傳·定公》（维基文库电子文本）",
+            "locator": "定公十年；原文“公會齊侯于夾谷”所在段",
+            "quote": "公會齊侯于夾谷"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公十年",
+        "disposition": "verified",
+        "reason": "左传经文直接确认双方会合",
+        "locator": "定公十年；原文“公會齊侯于夾谷”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷047",
+        "disposition": "verified",
+        "reason": "孔子世家具体记礼仪争议，不能认定全部戏剧细节均实录",
+        "locator": "卷47；原文“孔子攝相事”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前500年",
+      "people": "孔子、鲁定公、齐景公",
+      "background": "齐鲁交涉",
+      "course": "夹谷会",
+      "outcome": "齐归田",
+      "evidence": "不同古籍场面有别"
+    }
+  },
+  {
+    "eventId": "event-sp-sandu",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "左传把堕三都记在定公十二年即前498年",
+        "disposition": "verified",
+        "reason": "与孔子世家定公十三年不同",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公十二年",
+            "title": "《春秋左氏傳·定公》（维基文库电子文本）",
+            "locator": "定公十二年；原文“墮三都”所在段",
+            "quote": "墮三都"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "孔子世家把堕三都起事置定公十三年",
+        "disposition": "disputed",
+        "reason": "采用左传前498年纪年并明确史记异同",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷047",
+            "title": "《史记·孔子世家》卷47（观史内置电子文本，未核纸本版本）",
+            "locator": "卷47；原文“定公十三年夏”所在段",
+            "quote": "定公十三年夏",
+            "chapterId": "shiji-047",
+            "anchor": "定公十三年夏"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公十二年",
+        "disposition": "verified",
+        "reason": "与孔子世家定公十三年不同",
+        "locator": "定公十二年；原文“墮三都”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷047",
+        "disposition": "disputed",
+        "reason": "采用左传前498年纪年并明确史记异同",
+        "locator": "卷47；原文“定公十三年夏”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷033",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“左传把堕三都记在定公十二年即前498年”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷33；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前498年，史记作定公十三年",
+      "people": "孔子、子路、三桓",
+      "background": "家臣势力壮大",
+      "course": "堕郈费未堕成",
+      "outcome": "改革未完",
+      "evidence": "两书纪年异同"
+    }
+  },
+  {
+    "eventId": "event-story-confucius",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "孔子世家记陈蔡之间绝粮",
+        "disposition": "verified",
+        "reason": "本篇有危机叙事，不能据此确定现代地点与日程",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷047",
+            "title": "《史记·孔子世家》卷47（观史内置电子文本，未核纸本版本）",
+            "locator": "卷47；原文“不得行，絕糧”所在段",
+            "quote": "不得行，絕糧",
+            "chapterId": "shiji-047",
+            "anchor": "不得行，絕糧"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "孔子世家记弟子问困境并答君子固穷",
+        "disposition": "tradition",
+        "reason": "属于古籍保存的思想对话，不可当现代录音逐字记录",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷047",
+            "title": "《史记·孔子世家》卷47（观史内置电子文本，未核纸本版本）",
+            "locator": "卷47；原文“君子固窮，小人窮斯濫矣”所在段",
+            "quote": "君子固窮，小人窮斯濫矣",
+            "chapterId": "shiji-047",
+            "anchor": "君子固窮，小人窮斯濫矣"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷047",
+        "disposition": "tradition",
+        "reason": "属于古籍保存的思想对话，不可当现代录音逐字记录",
+        "locator": "卷47；原文“君子固窮，小人窮斯濫矣”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷067",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“孔子世家记陈蔡之间绝粮”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷67；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公十一年",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“孔子世家记陈蔡之间绝粮”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "春秋左氏傳/哀公 · 哀公十一年"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/論語/衛靈公第十五",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“孔子世家记陈蔡之间绝粮”核对；原引用正文或对应年条本轮不可读取。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "論語/衛靈公第十五"
+      }
+    ],
+    "dimensions": {
+      "time": "约前497—484年",
+      "people": "孔子及门人",
+      "background": "鲁国政治受挫",
+      "course": "周游与绝粮",
+      "outcome": "最终归鲁",
+      "evidence": "具体路线时间有异"
+    }
+  },
+  {
+    "eventId": "event-sp-six",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "史记录赵简子保晋阳而被春秋书为叛",
+        "disposition": "verified",
+        "reason": "赵世家支持初期政治冲突",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷043",
+            "title": "《史记·赵世家》卷43（观史内置电子文本，未核纸本版本）",
+            "locator": "卷43；原文“趙鞅以晉陽畔”所在段",
+            "quote": "趙鞅以晉陽畔",
+            "chapterId": "shiji-043",
+            "anchor": "趙鞅以晉陽畔"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "赵鞅在冲突中奔晋阳",
+        "disposition": "verified",
+        "reason": "左传记本年事件",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公十三年",
+            "title": "《春秋左氏傳·定公》（维基文库电子文本）",
+            "locator": "定公十三年；原文“趙鞅奔晉陽”所在段",
+            "quote": "趙鞅奔晉陽"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公十三年",
+        "disposition": "verified",
+        "reason": "左传记本年事件",
+        "locator": "定公十三年；原文“趙鞅奔晉陽”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公五年",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“史记录赵简子保晋阳而被春秋书为叛”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "春秋左氏傳/哀公 · 哀公五年"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷043",
+        "disposition": "verified",
+        "reason": "赵世家支持初期政治冲突",
+        "locator": "卷43；原文“趙鞅以晉陽畔”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷039",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“史记录赵简子保晋阳而被春秋书为叛”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷39；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前497年起",
+      "people": "赵简子、范中行、韩魏智",
+      "background": "晋卿族内部冲突",
+      "course": "赵退晋阳、争斗延续",
+      "outcome": "范中行渐退出权力中心",
+      "evidence": "不能写成单年完成"
+    }
+  },
+  {
+    "eventId": "event-sp-zuili",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "阖闾槜李失利受伤后死",
+        "disposition": "verified",
+        "reason": "吴世家明确死亡缘由",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷031",
+            "title": "《史记·吴太伯世家》卷31（观史内置电子文本，未核纸本版本）",
+            "locator": "卷31；原文“吳王病傷而死”所在段",
+            "quote": "吳王病傷而死",
+            "chapterId": "shiji-031",
+            "anchor": "吳王病傷而死"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "越于槜李击败吴军",
+        "disposition": "verified",
+        "reason": "左传经文确认战果",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公十四年",
+            "title": "《春秋左氏傳·定公》（维基文库电子文本）",
+            "locator": "定公十四年；原文“敗吳于檇李”所在段",
+            "quote": "敗吳于檇李"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公#定公十四年",
+        "disposition": "verified",
+        "reason": "左传经文确认战果",
+        "locator": "定公十四年；原文“敗吳于檇李”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷031",
+        "disposition": "verified",
+        "reason": "吴世家明确死亡缘由",
+        "locator": "卷31；原文“吳王病傷而死”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷041",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“阖闾槜李失利受伤后死”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷41；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前496年",
+      "people": "阖闾、夫差、勾践",
+      "background": "吴越战争",
+      "course": "槜李失利",
+      "outcome": "阖闾伤死",
+      "evidence": "死亡细节区别"
+    }
+  },
+  {
+    "eventId": "event-sp-kuaiji",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "勾践兵败困会稽",
+        "disposition": "verified",
+        "reason": "越世家载会稽困局",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷041",
+            "title": "《史记·越王句践世家》卷41（观史内置电子文本，未核纸本版本）",
+            "locator": "卷41；原文“句踐之困會稽也”所在段",
+            "quote": "句踐之困會稽也",
+            "chapterId": "shiji-041",
+            "anchor": "句踐之困會稽也"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "左传称越子败后保会稽",
+        "disposition": "verified",
+        "reason": "部众具体数量属古籍记载，不宜当现代精确统计",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公元年",
+            "title": "《春秋左氏傳·哀公》（维基文库电子文本）",
+            "locator": "哀公元年；原文“越子以甲楯五千，保于會稽”所在段",
+            "quote": "越子以甲楯五千，保于會稽"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公元年",
+        "disposition": "verified",
+        "reason": "部众具体数量属古籍记载，不宜当现代精确统计",
+        "locator": "哀公元年；原文“越子以甲楯五千，保于會稽”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷041",
+        "disposition": "verified",
+        "reason": "越世家载会稽困局",
+        "locator": "卷41；原文“句踐之困會稽也”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷031",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“勾践兵败困会稽”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷31；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前494年",
+      "people": "勾践、夫差、文种、伍员",
+      "background": "吴越夫椒战",
+      "course": "会稽困守请和",
+      "outcome": "越国保留",
+      "evidence": "不能仅视作道德判断"
+    }
+  },
+  {
+    "eventId": "event-sp-changdan",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "越世家记勾践尝胆",
+        "disposition": "tradition",
+        "reason": "此段没有记卧薪；应明确成语后世发展与古籍叙述有别",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷041",
+            "title": "《史记·越王句践世家》卷41（观史内置电子文本，未核纸本版本）",
+            "locator": "卷41；原文“飲食亦嘗膽也”所在段",
+            "quote": "飲食亦嘗膽也",
+            "chapterId": "shiji-041",
+            "anchor": "飲食亦嘗膽也"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "越世家称勾践将国政交文种",
+        "disposition": "verified",
+        "reason": "支持内政分工，不凭此推论全套财政措施",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷041",
+            "title": "《史记·越王句践世家》卷41（观史内置电子文本，未核纸本版本）",
+            "locator": "卷41；原文“舉國政屬大夫種”所在段",
+            "quote": "舉國政屬大夫種",
+            "chapterId": "shiji-041",
+            "anchor": "舉國政屬大夫種"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷041",
+        "disposition": "verified",
+        "reason": "支持内政分工，不凭此推论全套财政措施",
+        "locator": "卷41；原文“舉國政屬大夫種”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/國語/越語上",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“越世家记勾践尝胆”核对；原引用正文或对应年条本轮不可读取。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "國語/越語上"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/國語/越語下",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“越世家记勾践尝胆”核对；原引用正文或对应年条本轮不可读取。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "國語/越語下"
+      }
+    ],
+    "dimensions": {
+      "time": "前494年后",
+      "people": "勾践、文种、范蠡",
+      "background": "兵败夫椒",
+      "course": "越王返国恢复",
+      "outcome": "多年复国经营",
+      "evidence": "尝胆不等于卧薪故事"
+    }
+  },
+  {
+    "eventId": "event-sp-yang",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "田乞反对晏孺子继位力图另立阳生",
+        "disposition": "verified",
+        "reason": "田敬仲完世家明确政治选择",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷046",
+            "title": "《史记·田敬仲完世家》卷46（观史内置电子文本，未核纸本版本）",
+            "locator": "卷46；原文“田乞不説，欲立景公他子陽生”所在段",
+            "quote": "田乞不説，欲立景公他子陽生",
+            "chapterId": "shiji-046",
+            "anchor": "田乞不説，欲立景公他子陽生"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "阳生返回齐国成为争位者",
+        "disposition": "verified",
+        "reason": "左传该年纪事",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公六年",
+            "title": "《春秋左氏傳·哀公》（维基文库电子文本）",
+            "locator": "哀公六年；原文“齊陽生入于齊”所在段",
+            "quote": "齊陽生入于齊"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公六年",
+        "disposition": "verified",
+        "reason": "左传该年纪事",
+        "locator": "哀公六年；原文“齊陽生入于齊”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷046",
+        "disposition": "verified",
+        "reason": "田敬仲完世家明确政治选择",
+        "locator": "卷46；原文“田乞不説，欲立景公他子陽生”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷032",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“田乞反对晏孺子继位力图另立阳生”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷32；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前489年",
+      "people": "田乞、齐景公、阳生、晏孺子",
+      "background": "继嗣争议",
+      "course": "拥阳生",
+      "outcome": "田氏实际影响上升",
+      "evidence": "未改姜姓国名"
+    }
+  },
+  {
+    "eventId": "event-sp-fanlu",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "冉求将自己军事本领归于孔子",
+        "disposition": "verified",
+        "reason": "孔子世家记录季康子和冉求问答，属于传世叙事",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷047",
+            "title": "《史记·孔子世家》卷47（观史内置电子文本，未核纸本版本）",
+            "locator": "卷47；原文“學之於孔子”所在段",
+            "quote": "學之於孔子",
+            "chapterId": "shiji-047",
+            "anchor": "學之於孔子"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "季氏遣礼迎孔子归鲁",
+        "disposition": "verified",
+        "reason": "孔子世家明确归鲁结果",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷047",
+            "title": "《史记·孔子世家》卷47（观史内置电子文本，未核纸本版本）",
+            "locator": "卷47；原文“以幣迎孔子，孔子歸魯”所在段",
+            "quote": "以幣迎孔子，孔子歸魯",
+            "chapterId": "shiji-047",
+            "anchor": "以幣迎孔子，孔子歸魯"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公十一年",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“冉求将自己军事本领归于孔子”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "春秋左氏傳/哀公 · 哀公十一年"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷047",
+        "disposition": "verified",
+        "reason": "孔子世家明确归鲁结果",
+        "locator": "卷47；原文“以幣迎孔子，孔子歸魯”所在段"
+      }
+    ],
+    "dimensions": {
+      "time": "前484年",
+      "people": "冉求、孔子、季康子",
+      "background": "齐鲁战争",
+      "course": "冉求荐师召归",
+      "outcome": "孔子返鲁",
+      "evidence": "从政与教学分开"
+    }
+  },
+  {
+    "eventId": "event-sp-ailing",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "吴军在艾陵击败齐军",
+        "disposition": "verified",
+        "reason": "吴世家明确战果",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷031",
+            "title": "《史记·吴太伯世家》卷31（观史内置电子文本，未核纸本版本）",
+            "locator": "卷31；原文“敗齊師於艾陵”所在段",
+            "quote": "敗齊師於艾陵",
+            "chapterId": "shiji-031",
+            "anchor": "敗齊師於艾陵"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "该年吴杀伍子胥",
+        "disposition": "verified",
+        "reason": "左传列相关进谏与死亡背景",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公十一年",
+            "title": "《春秋左氏傳·哀公》（维基文库电子文本）",
+            "locator": "哀公十一年；原文“使賜之屬鏤以死”所在段",
+            "quote": "使賜之屬鏤以死"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公十一年",
+        "disposition": "verified",
+        "reason": "左传列相关进谏与死亡背景",
+        "locator": "哀公十一年；原文“使賜之屬鏤以死”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷031",
+        "disposition": "verified",
+        "reason": "吴世家明确战果",
+        "locator": "卷31；原文“敗齊師於艾陵”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷066",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“吴军在艾陵击败齐军”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷66；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前484年",
+      "people": "夫差、伍子胥、伯嚭",
+      "background": "吴北上与越患",
+      "course": "艾陵击败齐军伍员遇害",
+      "outcome": "吴越失衡",
+      "evidence": "前因后果不是唯一因素"
+    }
+  },
+  {
+    "eventId": "event-sp-huangchi",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "吴世家称越俘吴太子友",
+        "disposition": "verified",
+        "reason": "左传相关叙述不宜和本纪强行合并",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷031",
+            "title": "《史记·吴太伯世家》卷31（观史内置电子文本，未核纸本版本）",
+            "locator": "卷31；原文“虜吳太子友”所在段",
+            "quote": "虜吳太子友",
+            "chapterId": "shiji-031",
+            "anchor": "虜吳太子友"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "吴世家称争长后以晋定公为长",
+        "disposition": "disputed",
+        "reason": "另一传统记载说法不同，本轮无法重新获取国语原文，应保留异文边界",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷031",
+            "title": "《史记·吴太伯世家》卷31（观史内置电子文本，未核纸本版本）",
+            "locator": "卷31；原文“乃長晉定公”所在段",
+            "quote": "乃長晉定公",
+            "chapterId": "shiji-031",
+            "anchor": "乃長晉定公"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公十三年",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“吴世家称越俘吴太子友”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "春秋左氏傳/哀公 · 哀公十三年"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷031",
+        "disposition": "disputed",
+        "reason": "另一传统记载说法不同，本轮无法重新获取国语原文，应保留异文边界",
+        "locator": "卷31；原文“乃長晉定公”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/國語/吳語",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“吴世家称越俘吴太子友”核对；原引用正文或对应年条本轮不可读取。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "國語/吳語"
+      }
+    ],
+    "dimensions": {
+      "time": "前482年",
+      "people": "夫差、勾践、晋定公",
+      "background": "吴会诸侯同时越攻吴",
+      "course": "争长与告败",
+      "outcome": "吴越暂平",
+      "evidence": "国语未能重新核阅"
+    }
+  },
+  {
+    "eventId": "event-sp-jianqi",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "左传经文载陈恒弑齐简公",
+        "disposition": "verified",
+        "reason": "陈恒即田常，记名异体属同一人物",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公十四年",
+            "title": "《春秋左氏傳·哀公》（维基文库电子文本）",
+            "locator": "哀公十四年；原文“齊陳恆弒其君壬于舒州”所在段",
+            "quote": "齊陳恆弒其君壬于舒州"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "田常与阚止一方冲突",
+        "disposition": "verified",
+        "reason": "田世家交代两方争权",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷046",
+            "title": "《史记·田敬仲完世家》卷46（观史内置电子文本，未核纸本版本）",
+            "locator": "卷46；原文“田常於是撃子我”所在段",
+            "quote": "田常於是撃子我",
+            "chapterId": "shiji-046",
+            "anchor": "田常於是撃子我"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公十四年",
+        "disposition": "verified",
+        "reason": "陈恒即田常，记名异体属同一人物",
+        "locator": "哀公十四年；原文“齊陳恆弒其君壬于舒州”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷046",
+        "disposition": "verified",
+        "reason": "田世家交代两方争权",
+        "locator": "卷46；原文“田常於是撃子我”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/論語/憲問第十四",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“左传经文载陈恒弑齐简公”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "論語/憲問第十四"
+      }
+    ],
+    "dimensions": {
+      "time": "前481年",
+      "people": "田常、简公、阚止",
+      "background": "齐卿族和君主冲突",
+      "course": "弑简公立平公",
+      "outcome": "田氏掌政",
+      "evidence": "还未正式代齐"
+    }
+  },
+  {
+    "eventId": "event-sp-kongend",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "左传记前479年孔丘卒",
+        "disposition": "verified",
+        "reason": "经文证实卒年",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公十六年",
+            "title": "《春秋左氏傳·哀公》（维基文库电子文本）",
+            "locator": "哀公十六年；原文“孔丘卒”所在段",
+            "quote": "孔丘卒"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "孔子世家称弟子服丧、子贡守墓六年",
+        "disposition": "verified",
+        "reason": "属于传世记述，不能推知每个弟子的安排",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷047",
+            "title": "《史记·孔子世家》卷47（观史内置电子文本，未核纸本版本）",
+            "locator": "卷47；原文“唯子貢廬於冢上，凡六年”所在段",
+            "quote": "唯子貢廬於冢上，凡六年",
+            "chapterId": "shiji-047",
+            "anchor": "唯子貢廬於冢上，凡六年"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公十五年",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“左传记前479年孔丘卒”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "春秋左氏傳/哀公 · 哀公十五年"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公十六年",
+        "disposition": "verified",
+        "reason": "经文证实卒年",
+        "locator": "哀公十六年；原文“孔丘卒”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷047",
+        "disposition": "verified",
+        "reason": "属于传世记述，不能推知每个弟子的安排",
+        "locator": "卷47；原文“唯子貢廬於冢上，凡六年”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/論語",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“左传记前479年孔丘卒”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "論語"
+      }
+    ],
+    "dimensions": {
+      "time": "前479年",
+      "people": "孔子、鲁哀公、子贡",
+      "background": "晚年返鲁",
+      "course": "去世与守丧",
+      "outcome": "学说传播",
+      "evidence": "弟子守丧年数见史记"
+    }
+  },
+  {
+    "eventId": "event-sp-liwu",
+    "reviewedAt": "2026-12-28",
+    "claims": [
+      {
+        "id": "claim-1",
+        "sectionTitle": "摘要",
+        "claim": "吴越在笠泽发生战争",
+        "disposition": "verified",
+        "reason": "左传记录当年会战",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公十七年",
+            "title": "《春秋左氏傳·哀公》（维基文库电子文本）",
+            "locator": "哀公十七年；原文“吳子禦之笠澤”所在段",
+            "quote": "吳子禦之笠澤"
+          }
+        ]
+      },
+      {
+        "id": "claim-2",
+        "sectionTitle": "摘要",
+        "claim": "左传记录吴军败退",
+        "disposition": "verified",
+        "reason": "独立核证战果；吴国仍到前473年正式灭亡",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公十七年",
+            "title": "《春秋左氏傳·哀公》（维基文库电子文本）",
+            "locator": "哀公十七年；原文“吳師大亂．遂敗之”所在段",
+            "quote": "吳師大亂．遂敗之"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公#哀公十七年",
+        "disposition": "verified",
+        "reason": "独立核证战果；吴国仍到前473年正式灭亡",
+        "locator": "哀公十七年；原文“吳師大亂．遂敗之”所在段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷031",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“吴越在笠泽发生战争”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷31；具体段落待核"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷041",
+        "disposition": "insufficient",
+        "reason": "本轮围绕“吴越在笠泽发生战争”核对；原引用虽可读取，但未在本次具体核查中识别并验证足以支持该结论的对应段落。不能把整篇参考文献当作该论断的新证据。",
+        "locator": "卷41；具体段落待核"
+      }
+    ],
+    "dimensions": {
+      "time": "前478年",
+      "people": "吴越",
+      "background": "越攻吴的持续战争",
+      "course": "笠泽交兵",
+      "outcome": "吴败但未亡",
+      "evidence": "左传具体纪事"
+    }
+  }
+]

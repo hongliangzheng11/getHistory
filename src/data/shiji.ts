@@ -1,3 +1,4 @@
+import { timelineReadings } from './timelineReadings';
 import { allEraEvents, allEraPeople } from './eraExpansion';
 import { canonicalPersonId, PERSON_ID_ALIASES } from './personIdentity';
 import { warringStatesEntries } from './warringStatesDeepening';
@@ -1091,6 +1092,10 @@ export const EVENTS: Event[] = chronologicalEvents(events
     ]),
     chapterIds: unique([
       ...event.chapterIds,
+      ...(event.id === 'event-shang-end' ? ['shiji-003'] : []),
+      ...(event.id === 'event-ae-han-taixue' ? ['shiji-121'] : []),
+      ...timelineReadings.flatMap(reading => reading.eventId === event.id && reading.source
+        ? [reading.source[0] === 7 ? 'chapter-xiangyu' : 'shiji-' + String(reading.source[0]).padStart(3, '0')] : []),
       ...volumes.filter((v) => v.eventIds.includes(event.id) || citedBy(v, event.id)).map((v) => v.id),
     ]),
   }))

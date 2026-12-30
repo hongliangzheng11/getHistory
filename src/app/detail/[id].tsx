@@ -1,3 +1,4 @@
+import { darkColors } from '../../theme';
 import { allEraMapFrames } from '../../data/eraExpansionMaps';
 import { lateTangFrames } from '../../data/suitang/lateAtlas';
 import { warTangFrames } from '../../data/suitang/warAtlas';
@@ -6,6 +7,7 @@ import { earlyTangFrames } from '../../data/suitang/earlyAtlas';
 import { OriginalFold } from '../../components/OriginalFold';
 import { hasPersonPortrait, PersonAvatar, PersonPortraitPanel } from '../../components/PersonPortrait';
 import { PersonDossierOverview, PersonLifeTimeline, PersonReadSources } from '../../components/PersonReading';
+import { EventNotebook, NoteEditor } from '../../components/PersonalNotes';
 import { EventArticle } from '../../components/EventArticle';
 import { ArticleSources } from '../../components/ArticleSources';
 import { eventArticles } from '../../data/eventArticles';
@@ -28,8 +30,9 @@ import { AppLink as Link } from '../../navigation';
 import React, { useEffect, useRef } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { SectionHeading, Tag, useColors } from '../../components/AppUI';
+import { ReadingThemeProvider, SectionHeading, Tag, useColors } from '../../components/AppUI';
 import { ChapterReader, type ReaderTarget } from '../../components/ChapterReader';
+import { PaperTexture } from '../../components/PaperArt';
 import { serif } from '../../components/Ink';
 import { Bar, Connections, Translation } from '../../components/Reading';
 import { useApp } from '../../context/AppContext';
@@ -70,13 +73,14 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
           {event ? '　·　' + event.date : ''}
         </Text>
       </View>
-      <Text style={[s.title, { color: c.ink }]}>{nameOf(item)}</Text>
+      <Text accessibilityRole="header" style={[s.title, { color: c.ink }]}>{nameOf(item)}</Text>
       {person && (person.courtesy || !!person.aliases?.length) && (
         <Text style={[s.note, { color: c.green, marginBottom: 10 }]}>
           {[...new Set([person.courtesy, ...(person.aliases ?? [])].filter(Boolean))].join('　·　')}
         </Text>
       )}
   </>);
+  const article = event && eventArticles[key];
   return (
     <ScrollView ref={scroll} contentContainerStyle={s.content}>
       {person && !hasPersonPortrait(person.id) ? (
@@ -86,9 +90,12 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
         </View>
       ) : header}
       {event && target.excerpt && <SpringExcerptMatch item={event} target={target} />}
+      {!article && !springById.has(item.id) && <Text style={[body, { color: c.ink, marginBottom: 14 }]}>{item.summary}</Text>}
       {person && hasPersonPortrait(person.id) && <PersonPortraitPanel person={person} />}
       {person && <PersonDossierOverview person={person} />}
-      {!eventArticles[key] && !springById.has(item.id) && <Text style={[body, { color: c.muted }]}>{item.summary}</Text>}
+      {!article && <TangGallery itemId={item.id} />}
+      {article && <EventArticle key={key} eventId={key} target={target}
+        scrollTo={y => scroll.current?.scrollTo({ y, animated: false })} />}
       {territoryLinks[key] && (
         <Link
           push
@@ -137,7 +144,6 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
           李唐家谱 · {names[royal]}　›
         </Link>
       )}
-      <TangGallery itemId={item.id} />
       {event &&
         units
           .filter(
@@ -153,7 +159,6 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
               在{u.title}地名图中查看　›
             </Link>
           ))}
-      {event && eventArticles[key] && <EventArticle key={key} eventId={key} target={target} scrollTo={y => scroll.current?.scrollTo({ y, animated: false })} />}
       {event && !eventArticles[key] && (
         <>
           <SectionHeading title="发生背景" />
@@ -237,10 +242,14 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
               ))}
             </>
           )}
+          <Link href={{ pathname: '/relations', params: { id: person.id } }}
+            style={{ color: c.green, paddingVertical: 14, fontWeight: '700' }}>查看人物关系网　›</Link>
           <PersonLifeTimeline person={person} />
           <RelationshipTree subject={person.id} />
         </>
       )}
+      {event && <EventNotebook key={event.id} id={event.id}/>}
+      {person && <NoteEditor key={person.id} noteKey={person.id}/>}
       {event && <ArticleSources event={event} />}
       {event && <SpringContext item={event} target={target} />}
       {person && person.eventIds.some(id=>springById.has(id)) && <Journeys name={person.name} />}
@@ -273,7 +282,7 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
           </Pressable>
         </Link>
       ))}
-      {event && <Connections title="相关人物" ids={event.personIds} />}
+      {event && <Connections title="相关人物" ids={event.personIds} preserveProfile />}
       {person && <PersonReadSources person={person} />}
       {!person && !!item.chapterIds.length && !springById.has(item.id) && (
         <OriginalFold title="《史记》古文 · 相关篇目">
@@ -316,6 +325,10 @@ function Profile({ item, target }: { item: Person | Event; target: EventTarget }
 }
 
 export default function DetailScreen() {
+  return <ReadingThemeProvider><DetailContent /></ReadingThemeProvider>;
+}
+
+function DetailContent() {
   const params = useLocalSearchParams<{ id: string } & ReaderTarget & EventTarget>();
   const item = findLibraryItem(params.id);
   const c = useColors();
@@ -324,8 +337,9 @@ export default function DetailScreen() {
     if (item) recordVisit(item.id);
   }, [item, recordVisit]);
   return (
-    <SafeAreaView style={{ flex: 1, backgroundColor: c.background }}>
-      <Bar title={item ? nameOf(item) : '条目未收录'} id={item?.id} />
+    <SafeAreaView style={{ flex: 1, width:"100%", maxWidth:item?.type==="chapter"?1200:480, alignSelf:"center", backgroundColor: c.background }}>
+      <PaperTexture dark={c.background === darkColors.background}/>
+      <Bar title={item?.type === 'chapter' ? item.title + ' · 卷 ' + item.number : item ? undefined : '条目未收录'} id={item?.id} compact={item?.type==='chapter'}/>
       {!item ? (
         <Link style={StyleSheet.flatten([s.content, { color: c.accent }])} href="/">
           返回时间线
@@ -340,7 +354,7 @@ export default function DetailScreen() {
 }
 
 const s = StyleSheet.create({
-  content: { padding: 21, paddingBottom: 54 },
+  content: { padding: 16, paddingBottom: 54 },
   title: {
     fontFamily: serif,
     fontSize: 27,

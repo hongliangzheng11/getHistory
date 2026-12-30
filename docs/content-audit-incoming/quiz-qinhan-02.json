@@ -1,0 +1,470 @@
+[
+  {
+    "eventId": "event-sun-jiangdong",
+    "sectionTitle": "谁来发文书，谁带兵赴丧",
+    "studyKind": "person",
+    "question": "孙策突然去世后，哪种理解更符合孙权接掌江东之前的政治经历？",
+    "options": [
+      "孙权此前没有参与江东事务，直到孙策去世才第一次任官",
+      "孙权此前已获孙策任用，孙策去世后他接手既有江东军政力量",
+      "孙权在孙坚去世之前就接掌孙氏全部军队，孙策后来才从属于孙权"
+    ],
+    "answer": 1,
+    "explanation": "孙权的早期任职与孙策经营江东相连，孙策去世后发生的是承接与稳定既有政治力量。",
+    "optionExplanations": [
+      "《吴主传》记孙权早年为阳羡长并参与孙策的活动。",
+      "孙权的早期任职与孙策经营江东相连，孙策去世后发生的是承接与稳定既有政治力量。",
+      "孙坚去世时孙策还需组织旧部，孙权不是先于孙策接掌江东。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sun-jiangdong",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-sun-jiangdong",
+        "claimId": "qh-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-yuan-hebei",
+    "sectionTitle": "长子在青州，谁接管邺城",
+    "studyKind": "chronology",
+    "question": "官渡战败并不等于袁氏在河北当年立即瓦解，最有力的史书记载是哪一项？",
+    "options": [
+      "官渡失利后袁绍已经让袁谭、袁尚各自建立独立政权",
+      "官渡失利后袁绍立即南迁，河北从此由曹操接管",
+      "袁绍败后还重新平定部分叛离城邑，直到建安七年病死"
+    ],
+    "answer": 2,
+    "explanation": "史书明确区分官渡失败、袁氏恢复部分统治和袁绍死亡，后者才进入继承争议阶段。",
+    "optionExplanations": [
+      "袁绍在官渡战后继续控制河北部分地区，继承争执在其死后发展。",
+      "史书记败后冀州有叛离，但袁绍仍能平定部分地区，并未立即全部丢失。",
+      "史书明确区分官渡失败、袁氏恢复部分统治和袁绍死亡，后者才进入继承争议阶段。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-yuan-hebei",
+        "claimId": "qh-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-jingzhou-succession",
+    "sectionTitle": "宛、新野、襄阳，降书送到哪里",
+    "studyKind": "chronology",
+    "question": "建安十三年，曹操南征时荆州的最高权力先后发生了什么变化？",
+    "options": [
+      "刘表病亡，刘琮继位后向曹操投降",
+      "刘琦直接接任刘表，并代表整个荆州向曹操投降",
+      "刘表仍亲自主持荆州事务，而刘琮随刘备到江东"
+    ],
+    "answer": 0,
+    "explanation": "《武帝纪》记刘表卒、其子刘琮继任及后来归降曹操。",
+    "optionExplanations": [
+      "《武帝纪》记刘表卒、其子刘琮继任及后来归降曹操。",
+      "刘琦当时任江夏太守；获得荆州继承位置的是刘琮。",
+      "刘表已去世，刘琮在襄阳接掌荆州后选择归降曹操。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-jingzhou-succession",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-jingzhou-succession",
+        "claimId": "qh-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-xiangshui",
+    "sectionTitle": "汉中告急，为什么先让出长沙和桂阳",
+    "studyKind": "institution",
+    "question": "湘水议和后，双方对荆州相关郡域的分配如何理解？",
+    "options": [
+      "江夏、长沙、桂阳与南郡、零陵、武陵统一交给孙权",
+      "江夏、长沙、桂阳属孙权；南郡、零陵、武陵属刘备",
+      "长沙、桂阳属刘备；南郡、零陵、武陵属孙权"
+    ],
+    "answer": 1,
+    "explanation": "《先主传》记东属江夏、长沙、桂阳，西属南郡、零陵、武陵；这一政治边界不能直接等同现代行政界线。",
+    "optionExplanations": [
+      "史书记双方按不同郡域分配，未将这些郡全部交给一方。",
+      "《先主传》记东属江夏、长沙、桂阳，西属南郡、零陵、武陵；这一政治边界不能直接等同现代行政界线。",
+      "该选项错误颠倒了长沙、桂阳及南郡等郡的归属。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-xiangshui",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-xiangshui",
+        "claimId": "qh-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-three-kingdoms-start",
+    "sectionTitle": "从许都汉帝到洛阳魏帝",
+    "studyKind": "chronology",
+    "question": "阅读魏蜀吴相继建立的时间线时，下列哪种理解最准确？",
+    "options": [
+      "汉献帝禅位曹丕的同时，刘备、孙权也在同一天称帝",
+      "刘备在219年称汉中王，就是蜀汉皇帝即位的同一事件",
+      "曹丕受禅建魏；刘备先称汉中王，后来才称帝"
+    ],
+    "answer": 2,
+    "explanation": "《文帝纪》记曹丕受禅，《先主传》记刘备此前进位汉中王，两种名分需要区分。",
+    "optionExplanations": [
+      "三个政权名号改变的时间不同，不能合并为同日。",
+      "汉中王是王号，与之后皇帝名号属于不同政治步骤。",
+      "《文帝纪》记曹丕受禅，《先主传》记刘备此前进位汉中王，两种名分需要区分。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-three-kingdoms-start",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-three-kingdoms-start",
+        "claimId": "qh-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-baidi-reunion",
+    "sectionTitle": "刘备为什么没有直接回成都",
+    "studyKind": "evidence",
+    "question": "关于白帝托孤，下列哪一项可以从《三国志·诸葛亮传》中较为稳妥地确认？",
+    "options": [
+      "刘备在永安病重，召诸葛亮交代后事",
+      "刘备托孤时表露的全部私人意图，已被完整同时期记录独立证明",
+      "托孤时诸葛亮选择立即取代刘禅成为新君"
+    ],
+    "answer": 0,
+    "explanation": "《诸葛亮传》记章武三年刘备病重于永安，召诸葛亮属以后事。",
+    "optionExplanations": [
+      "《诸葛亮传》记章武三年刘备病重于永安，召诸葛亮属以后事。",
+      "传世托孤对话及对私人意图的解释有不同观点，不能声称全部得到独立证明。",
+      "诸葛亮实际承担辅政职责，未即位取代刘禅。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-baidi-reunion",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-baidi-reunion",
+        "claimId": "qh-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-northern-expeditions",
+    "sectionTitle": "第一次北伐为什么从街亭败退",
+    "studyKind": "chronology",
+    "question": "街亭失利之后，诸葛亮的北伐活动究竟如何发展？",
+    "options": [
+      "街亭一战后，蜀魏双方永久停止对抗",
+      "街亭失利后蜀军退回汉中，诸葛亮在后来又有北上行动",
+      "街亭失利发生在诸葛亮最后一次五丈原活动之后"
+    ],
+    "answer": 1,
+    "explanation": "建兴六年街亭失利后蜀军还汉中，建兴九年复出祁山，说明北伐有多个阶段。",
+    "optionExplanations": [
+      "诸葛亮传另有建兴九年出祁山等后续行动。",
+      "建兴六年街亭失利后蜀军还汉中，建兴九年复出祁山，说明北伐有多个阶段。",
+      "街亭战事在建兴六年，早于后续北伐和五丈原阶段。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-northern-expeditions",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-northern-expeditions",
+        "claimId": "qh-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-shu-late-rule",
+    "sectionTitle": "253年的宴会改变了指挥格局",
+    "studyKind": "person",
+    "question": "253年费祎遇害为什么是观察蜀汉后期执政变动的重要节点？",
+    "options": [
+      "费祎当年才受命担任诸葛亮的首位辅佐者",
+      "费祎遇害后蒋琬才首次接掌蜀汉政权",
+      "费祎曾维持汉中防务，其去世后军政领导继续变化"
+    ],
+    "answer": 2,
+    "explanation": "费祎此前参与汉中防务，延熙十六年被魏降人郭循所害，这是后期执政变化的具体节点。",
+    "optionExplanations": [
+      "诸葛亮此前已去世多年，费祎并非在253年首次任其辅佐。",
+      "蒋琬已在诸葛亮死后主持朝政，时间顺序不对。",
+      "费祎此前参与汉中防务，延熙十六年被魏降人郭循所害，这是后期执政变化的具体节点。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-shu-late-rule",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-shu-late-rule",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-shu-late-rule",
+        "claimId": "qh-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-huainan-rebellions",
+    "sectionTitle": "诸葛诞为什么既怕被召又求助孙吴",
+    "studyKind": "chronology",
+    "question": "淮南三次动荡中，哪一项准确区分了三次发生的政治过程？",
+    "options": [
+      "王凌与令狐愚谋划在先，随后毌丘俭、文钦起兵，再后来诸葛诞据寿春并求援吴国",
+      "诸葛诞首先据寿春，随后王凌、毌丘俭以同一计划相继响应",
+      "王凌、毌丘俭和诸葛诞同年共谋起事，三人的活动地点和组织都相同"
+    ],
+    "answer": 0,
+    "explanation": "三个事件分属不同阶段，王凌、毌丘俭与诸葛诞的处境和行动不应视为同一计划。",
+    "optionExplanations": [
+      "三个事件分属不同阶段，王凌、毌丘俭与诸葛诞的处境和行动不应视为同一计划。",
+      "诸葛诞据寿春在第三阶段，其时王凌和毌丘俭两次事件已经结束。",
+      "《三国志》分别记三组事件，发生时间和具体人员关系都不同。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-huainan-rebellions",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-huainan-rebellions",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-huainan-rebellions",
+        "claimId": "qh-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-cao-mao",
+    "sectionTitle": "曹奂是谁，皇位如何继续",
+    "studyKind": "chronology",
+    "question": "从曹芳被废到曹奂即位，魏国皇位怎样发生变化？",
+    "options": [
+      "曹奂先继承曹芳，后来因成济之事让位曹髦",
+      "曹芳被废后曹髦即位，曹髦遇害后群臣再迎曹璜（后名曹奂）",
+      "曹髦遇害后司马昭直接称帝，不再拥立魏室君主"
+    ],
+    "answer": 1,
+    "explanation": "《三少帝纪》记曹髦被迎立、后来遇害，继而迎曹璜继明帝后。",
+    "optionExplanations": [
+      "曹髦先于曹奂继位，两个皇帝的顺序颠倒。",
+      "《三少帝纪》记曹髦被迎立、后来遇害，继而迎曹璜继明帝后。",
+      "曹髦身亡后仍拥立曹奂，魏朝此时尚未正式禅代。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-cao-mao",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-cao-mao",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-cao-mao",
+        "claimId": "qh-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-xiling",
+    "sectionTitle": "三峡以东为什么有一座关键城池",
+    "studyKind": "institution",
+    "question": "为什么西陵守将步阐归晋会成为吴晋之间的重要政治事件？",
+    "options": [
+      "西陵位于江东腹地，只是孙吴内廷日常任官的问题",
+      "西陵归属改变后，孙吴立刻结束了所有长江沿岸的军政关系",
+      "西陵关系吴国西部与荆州防务，守将选择归晋可能改变这一地区的政治控制"
+    ],
+    "answer": 2,
+    "explanation": "陆抗传记步阐据西陵降晋，陆抗也明确说明西陵关乎吴国西部及荆州安全。",
+    "optionExplanations": [
+      "西陵在长江上游与中游衔接区域，不是仅涉吴国内廷任官的问题。",
+      "西陵之变后吴晋仍继续对峙，不能理解为孙吴立即失去全部沿江治理。",
+      "陆抗传记步阐据西陵降晋，陆抗也明确说明西陵关乎吴国西部及荆州安全。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-xiling",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-xiling",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-xiling",
+        "claimId": "qh-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-eight-princes",
+    "sectionTitle": "291年宫廷里发生了哪些政变",
+    "studyKind": "cause",
+    "question": "为什么291年的几次政变不能理解成八位宗室诸王同时发动战争？",
+    "options": [
+      "最初围绕辅政和宫廷权力发生的是一连串不同的处置，冲突随后才扩大",
+      "最初所有诸王已围绕司马伦称帝展开全国性的军事对抗",
+      "最初政变的关键是诸王争夺地方税收，宫廷并未直接参与"
+    ],
+    "answer": 0,
+    "explanation": "杨骏被诛后，司马亮、卫瓘和司马玮先后进入宫廷斗争；八王之乱包含多个阶段。",
+    "optionExplanations": [
+      "杨骏被诛后，司马亮、卫瓘和司马玮先后进入宫廷斗争；八王之乱包含多个阶段。",
+      "司马伦称帝在301年，晚于291年宫廷政变的早期阶段。",
+      "杨骏、贾后和中央辅政者直接参与这一阶段的政治冲突，不能仅归为地方税收争议。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-eight-princes",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-eight-princes",
+        "claimId": "qh-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sixteen-beginnings",
+    "sectionTitle": "为什么先有流民和内迁部众",
+    "studyKind": "institution",
+    "question": "十六国开端的刘渊和李雄两条线索，为什么应该分别理解？",
+    "options": [
+      "二人都由司马睿任命为东晋地方官，分别治理南方地区",
+      "刘渊在并州称汉王，李雄在益州为诸将所推，背景不同",
+      "刘渊由李雄直接册封为汉王，两人的政权在同一地方合并"
+    ],
+    "answer": 1,
+    "explanation": "《晋书》记刘渊即汉王位，以及李流死后诸将立李雄为主，需分别追踪并州和益州的政权发展。",
+    "optionExplanations": [
+      "刘渊、李雄的政治活动发生在西晋危机中，非东晋所任的普通南方地方官。",
+      "《晋书》记刘渊即汉王位，以及李流死后诸将立李雄为主，需分别追踪并州和益州的政权发展。",
+      "两支力量出自不同集团，不能把两个并立政权写成直接的君臣关系。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sixteen-beginnings",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-sixteen-beginnings",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-sixteen-beginnings",
+        "claimId": "qh-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-southern-succession",
+    "sectionTitle": "萧道成为何能够代宋建立齐",
+    "studyKind": "chronology",
+    "question": "南朝宋、齐、梁的皇室权力更替，应如何理解萧道成与萧衍的历史角色？",
+    "options": [
+      "萧衍接受宋帝禅位建立南齐，萧道成随后取代萧衍建立梁",
+      "萧道成、萧衍同时受宋帝禅位，分建两个并立的南朝政权",
+      "萧道成接受宋帝禅位建立南齐，较晚才发生萧衍控制齐朝中央政局并代齐建梁"
+    ],
+    "answer": 2,
+    "explanation": "南齐书记萧道成受禅，梁书另记萧宝卷被杀后萧衍获得中央官职；两次权力变动须分开。",
+    "optionExplanations": [
+      "萧道成是南齐建立者，萧衍才是后来的梁朝建立者。",
+      "两次皇室更替发生在不同时期，不是宋朝同时分裂成齐、梁。",
+      "南齐书记萧道成受禅，梁书另记萧宝卷被杀后萧衍获得中央官职；两次权力变动须分开。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-southern-succession",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-southern-succession",
+        "claimId": "qh-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-six-towns",
+    "sectionTitle": "为什么一个魏国出现两个皇帝",
+    "studyKind": "institution",
+    "question": "东魏、西魏形成时，两个魏廷的君主与政治中心如何分别对应？",
+    "options": [
+      "元善见在东魏迁都邺，宇文泰等在西面拥立元宝炬",
+      "元宝炬在东魏迁都邺，元善见受宇文泰拥立于西魏",
+      "元善见、元宝炬共同在洛阳执政，没有形成东西两个政治中心"
+    ],
+    "answer": 0,
+    "explanation": "《魏书·孝静帝纪》记元善见即位迁邺；《周书·文帝纪》记宇文泰等拥立元宝炬。",
+    "optionExplanations": [
+      "《魏书·孝静帝纪》记元善见即位迁邺；《周书·文帝纪》记宇文泰等拥立元宝炬。",
+      "这里将两位君主所处的东、西政治集团颠倒。",
+      "史书记迁邺与另一魏廷拥立新君，是不同政治中心的分别形成。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-six-towns",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-six-towns",
+        "claimId": "qh-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-north-qi-zhou",
+    "sectionTitle": "577年北齐如何灭亡",
+    "studyKind": "chronology",
+    "question": "从东魏、西魏分立到北周灭齐，哪一条顺序正确？",
+    "options": [
+      "宇文泰等建立北周后高洋代周建齐，之后北魏重新统一",
+      "高洋接受东魏禅位建立北齐，随后北周建立，后来北周攻入邺城结束北齐政权",
+      "北周先灭北齐，之后高洋才代东魏建立北齐"
+    ],
+    "answer": 1,
+    "explanation": "《北齐书》记高洋受禅，《周书》记孝闵帝受禅及此后北周进入邺城，三阶段顺序明确。",
+    "optionExplanations": [
+      "北齐与北周分别承继东魏、西魏，北齐并不是从北周中分出。",
+      "《北齐书》记高洋受禅，《周书》记孝闵帝受禅及此后北周进入邺城，三阶段顺序明确。",
+      "北齐建立在前，北周攻入邺城并结束北齐在后。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-north-qi-zhou",
+        "claimId": "qh-1"
+      },
+      {
+        "eventId": "event-north-qi-zhou",
+        "claimId": "qh-2"
+      },
+      {
+        "eventId": "event-north-qi-zhou",
+        "claimId": "qh-3"
+      }
+    ]
+  }
+]

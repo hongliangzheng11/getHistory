@@ -1,0 +1,474 @@
+[
+  {
+    "eventId": "event-han-xiongnu",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "前133、前127、前121、前119等通行纪年",
+      "people": "刘彻、卫青、霍去病、李广",
+      "background": "汉匈关系的政策转折",
+      "course": "多次军事行动、边郡经营",
+      "outcome": "开边与财政负担",
+      "evidence": "本纪和列传；行政设郡具体顺序需分辨"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "为何汉廷改变边境政策",
+        "claim": "马邑事件后汉匈军事冲突扩大",
+        "disposition": "verified",
+        "reason": "匈奴列传记马邑及多年后战争。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷110",
+            "title": "《史记·匈奴列传》",
+            "locator": "卷110，内置原文第34段",
+            "quote": "漢使馬邑下人聶翁壹奸蘭出物與匈奴交，詳爲賣馬邑城以誘單于。單于信之，而貪馬邑財物，乃以十萬騎入武州塞。漢伏兵三",
+            "chapterId": "shiji-110",
+            "anchor": "漢使馬邑下人聶翁壹奸蘭出物與匈奴交，詳爲"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷110",
+            "title": "《史记·匈奴列传》",
+            "locator": "卷110，内置原文第35段",
+            "quote": "自馬邑軍後五年之秋，漢使四將軍各萬騎擊胡關市下。將軍衛青出上谷，至蘢城，得胡首虜七百人。公孫賀出雲中，無所得。",
+            "chapterId": "shiji-110",
+            "anchor": "自馬邑軍後五年之秋，漢使四將軍各萬騎擊胡"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "河西战事为何重要",
+        "claim": "元狩二年霍去病战功",
+        "disposition": "verified",
+        "reason": "卫将军骠骑列传载元狩二年活动；不能由此单段确认河西四郡各置郡年代。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷111",
+            "title": "《史记·卫将军骠骑列传》",
+            "locator": "卷111，内置原文第13段",
+            "quote": "冠軍侯去病既侯三歲，元狩二年春，以冠軍侯去病為驃騎將軍，將萬騎出隴西，有功。天子曰：「驃騎將軍率戎士踰烏盭，討",
+            "chapterId": "shiji-111",
+            "anchor": "冠軍侯去病既侯三歲，元狩二年春，以冠軍侯"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "漠北决战如何发生",
+        "claim": "元狩四年卫青霍去病进行大规模北方战事",
+        "disposition": "verified",
+        "reason": "卫将军骠骑列传记这一年双方主要军事交锋。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷111",
+            "title": "《史记·卫将军骠骑列传》",
+            "locator": "卷111，内置原文第18段",
+            "quote": "元狩四年春，上令大將軍青、驃騎將軍去病將各五萬騎，步兵轉者踵軍數十萬，而敢力戰深入之士皆屬驃騎。驃騎始為出定襄",
+            "chapterId": "shiji-111",
+            "anchor": "元狩四年春，上令大將軍青、驃騎將軍去病將"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "李广等将领的处境为何复杂",
+        "claim": "李广于漠北行动后身亡",
+        "disposition": "verified",
+        "reason": "李将军列传记其最后结局；史书中的责任评价应区别。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷109",
+            "title": "《史记·李将军列传》",
+            "locator": "卷109，内置原文第15段",
+            "quote": "至莫府，廣謂其麾下曰；「廣結髪與匈奴大小七十餘戰，今幸從大將軍出接單于兵，而大將軍又徙廣部行回遠，而又迷失道，",
+            "chapterId": "shiji-109",
+            "anchor": "至莫府，廣謂其麾下曰；「廣結髪與匈奴大小"
+          }
+        ]
+      },
+      {
+        "id": "qh-5",
+        "sectionTitle": "长期军事胜利带来怎样的财政影响",
+        "claim": "长期对外支出消耗国家财政",
+        "disposition": "verified",
+        "reason": "平准书记录边郡与征伐支出。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷030",
+            "title": "《史记·平准书》",
+            "locator": "卷30，内置原文第9段",
+            "quote": "其後漢將歲以數萬騎出擊胡，及車騎將軍衛青取匈奴河南地，筑朔方。當是時，漢通西南夷道，作者數萬人，千里負擔饋糧，",
+            "chapterId": "shiji-030",
+            "anchor": "其後漢將歲以數萬騎出擊胡，及車騎將軍衛青"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷030",
+            "title": "《史记·平准书》",
+            "locator": "卷30，内置原文第10段",
+            "quote": "其後四年，而漢遣大將將六將軍，軍十餘萬，擊右賢王，獲首虜萬五千級。明年，大將軍將六將軍仍再出擊胡，得首虜萬九千",
+            "chapterId": "shiji-030",
+            "anchor": "其後四年，而漢遣大將將六將軍，軍十餘萬，"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷110",
+        "disposition": "verified",
+        "reason": "马邑事件后汉匈军事冲突扩大",
+        "locator": "卷110，内置原文第34段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷111",
+        "disposition": "verified",
+        "reason": "元狩二年霍去病战功；元狩四年卫青霍去病进行大规模北方战事",
+        "locator": "卷111，内置原文第13段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷109",
+        "disposition": "verified",
+        "reason": "李广于漠北行动后身亡",
+        "locator": "卷109，内置原文第15段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷123",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉匈战争、河西与漠北战事”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷030",
+        "disposition": "verified",
+        "reason": "长期对外支出消耗国家财政",
+        "locator": "卷30，内置原文第9段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-han-fief",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "元朔二年前127通行年代",
+      "people": "主父偃、刘彻、诸侯子弟",
+      "background": "七国后王国权力矛盾",
+      "course": "允许再分封",
+      "outcome": "逐步减少集中领地",
+      "evidence": "主父列传核政策，王子侯年表各行仍需专查"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "七国之乱后王国问题为何仍存在",
+        "claim": "削诸侯地曾引发政治冲突",
+        "disposition": "verified",
+        "reason": "主父偃建言直接以晁错为例说明风险。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷112",
+            "title": "《史记·平津侯主父列传》",
+            "locator": "卷112，内置原文第24段",
+            "quote": "偃說上曰：「古者諸侯不過百里，彊弱之形易制。今諸侯或連城數十，地方千里，緩則驕奢易為淫亂，急則阻其彊而合從以逆",
+            "chapterId": "shiji-112",
+            "anchor": "偃說上曰：「古者諸侯不過百里，彊弱之形易"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "主父偃提出怎样的方案",
+        "claim": "主父偃建议诸侯分封其他子弟",
+        "disposition": "verified",
+        "reason": "平津侯主父列传有关建言载于同段。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷112",
+            "title": "《史记·平津侯主父列传》",
+            "locator": "卷112，内置原文第24段",
+            "quote": "偃說上曰：「古者諸侯不過百里，彊弱之形易制。今諸侯或連城數十，地方千里，緩則驕奢易為淫亂，急則阻其彊而合從以逆",
+            "chapterId": "shiji-112",
+            "anchor": "偃說上曰：「古者諸侯不過百里，彊弱之形易"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "为何分封可以造成地方权力缩减",
+        "claim": "不能将分封按统一数学比例理解",
+        "disposition": "verified",
+        "reason": "原典仅述逐步分封原则，未规定统一比例；属文章限定。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷112",
+            "title": "《史记·平津侯主父列传》",
+            "locator": "卷112，内置原文第24段",
+            "quote": "偃說上曰：「古者諸侯不過百里，彊弱之形易制。今諸侯或連城數十，地方千里，緩則驕奢易為淫亂，急則阻其彊而合從以逆",
+            "chapterId": "shiji-112",
+            "anchor": "偃說上曰：「古者諸侯不過百里，彊弱之形易"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "《王子侯年表》提供什么证据",
+        "claim": "王子侯年表可查看各封侯具体情况",
+        "disposition": "insufficient",
+        "reason": "当前未逐行定位具体受封人及年代，不应据年表标题当作全部个案已核。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷021",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“推恩令与西汉王国分割”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷112",
+        "disposition": "verified",
+        "reason": "削诸侯地曾引发政治冲突；主父偃建议诸侯分封其他子弟；不能将分封按统一数学比例理解",
+        "locator": "卷112，内置原文第24段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷017",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“推恩令与西汉王国分割”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷064上",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“推恩令与西汉王国分割”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-taixue",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "元朔五年通行前124；元光元年通行前134",
+      "people": "公孙弘、太常、博士弟子",
+      "background": "官学与选官",
+      "course": "博士弟子、考核、察举",
+      "outcome": "教育与官职连接",
+      "evidence": "汉书儒林、武帝纪已读原文"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "博士制度与学习机会",
+        "claim": "博士官置弟子五十人，选十八岁以上，郡县亦可推荐",
+        "disposition": "verified",
+        "reason": "《儒林传》公孙弘建议原文明列资格和免役。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷088",
+            "title": "《汉书·儒林传》",
+            "locator": "卷88 公孙弘置博士弟子议，网页第160行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "前124年的制度节点",
+        "claim": "一年一考，通一艺补掌故，高第可任郎中",
+        "disposition": "verified",
+        "reason": "同一条制度原文列考核、排序与罢退。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷088",
+            "title": "《汉书·儒林传》",
+            "locator": "卷88 公孙弘置博士弟子议，网页第160行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "学术与政治关系",
+        "claim": "武帝元光元年令郡国各举孝廉一人",
+        "disposition": "verified",
+        "reason": "武帝纪明载元光元年冬十一月。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷006",
+            "title": "《汉书·武帝纪》",
+            "locator": "元光元年冬十一月，网页第183行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷088",
+        "disposition": "verified",
+        "reason": "博士官置弟子五十人，选十八岁以上，郡县亦可推荐；一年一考，通一艺补掌故，高第可任郎中",
+        "locator": "卷88 公孙弘置博士弟子议，网页第160行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷006",
+        "disposition": "verified",
+        "reason": "武帝元光元年令郡国各举孝廉一人",
+        "locator": "元光元年冬十一月，网页第183行"
+      }
+    ]
+  },
+  {
+    "eventId": "event-taichu-calendar-event",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "太初元年前104通行纪年",
+      "people": "刘彻、唐都、落下闳",
+      "background": "旧岁首与历法",
+      "course": "制定历算、改元",
+      "outcome": "旧历与新历不能直接换算",
+      "evidence": "历书原文；汉书律历志具体校核待补"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "太初改历如何组织",
+        "claim": "唐都与落下闳参与太初历相关工作，改太初元年",
+        "disposition": "verified",
+        "reason": "历书卷26原文列二人及改元。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷026",
+            "title": "《史记·历书》",
+            "locator": "卷26，内置原文第11段",
+            "quote": "至今上即位，招致方士，唐都分其天部，而巴落下閎運算轉曆，然後日辰之度與夏正同。乃改元，更官號，封泰山。因詔御史",
+            "chapterId": "shiji-026",
+            "anchor": "至今上即位，招致方士，唐都分其天部，而巴"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "改以正月为岁首意味着什么",
+        "claim": "历法调整对应夏正",
+        "disposition": "verified",
+        "reason": "历书明确述日辰之度与夏正同；古历、公历不能机械对照。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷026",
+            "title": "《史记·历书》",
+            "locator": "卷26，内置原文第11段",
+            "quote": "至今上即位，招致方士，唐都分其天部，而巴落下閎運算轉曆，然後日辰之度與夏正同。乃改元，更官號，封泰山。因詔御史",
+            "chapterId": "shiji-026",
+            "anchor": "至今上即位，招致方士，唐都分其天部，而巴"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "历法的改变怎样体现在史书中",
+        "claim": "太初新纪年与冬至相联系",
+        "disposition": "verified",
+        "reason": "历书另记太初元年朔旦冬至。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷026",
+            "title": "《史记·历书》",
+            "locator": "卷26，内置原文第13段",
+            "quote": "太初元年，歲名「焉逢攝提格」，月名「畢聚」，日得甲子，夜半朔旦冬至。",
+            "chapterId": "shiji-026",
+            "anchor": "太初元年，歲名「焉逢攝提格」，月名「畢聚"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "为什么太初改历也是学习线索",
+        "claim": "史记下限有不同观点",
+        "disposition": "insufficient",
+        "reason": "史记自序不足以解决不同篇章编纂下限，需现代研究。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷012",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“太初改历：汉代岁首与历法改革”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷026",
+        "disposition": "verified",
+        "reason": "唐都与落下闳参与太初历相关工作，改太初元年；历法调整对应夏正；太初新纪年与冬至相联系",
+        "locator": "卷26，内置原文第11段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷130",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“太初改历：汉代岁首与历法改革”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷021上",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“太初改历：汉代岁首与历法改革”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-wugu",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "征和二年前91通行纪年",
+      "people": "刘据、卫后、江充、石德、车千秋",
+      "background": "储位与巫蛊政治",
+      "course": "江充调查、太子应对",
+      "outcome": "储位瓦解、后来申冤",
+      "evidence": "汉书武五子传，保留史书叙事和证据区别"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "长期在位的继承问题",
+        "claim": "武帝末江充与太子卫氏有嫌隙",
+        "disposition": "verified",
+        "reason": "武五子传直接记江充与太子卫氏有隙；动机为班固记载。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷063",
+            "title": "《汉书·武五子传》",
+            "locator": "戾太子刘据，网页第142行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "巫蛊指控的背景",
+        "claim": "江充至太子宫发现木人，来源不可确认",
+        "disposition": "verified",
+        "reason": "传记明确记石德本人亦不知是巫所置还是实有。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷063",
+            "title": "《汉书·武五子传》",
+            "locator": "戾太子刘据，网页第144行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "政治秩序的后续影响",
+        "claim": "武帝后来知太子无他意并营建思子宫",
+        "disposition": "verified",
+        "reason": "武五子传记录车千秋申冤、武帝处置。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/漢書/卷063",
+            "title": "《汉书·武五子传》",
+            "locator": "戾太子刘据，网页第149行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷063",
+        "disposition": "verified",
+        "reason": "武帝末江充与太子卫氏有嫌隙；江充至太子宫发现木人，来源不可确认；武帝后来知太子无他意并营建思子宫",
+        "locator": "戾太子刘据，网页第142行"
+      }
+    ]
+  }
+]

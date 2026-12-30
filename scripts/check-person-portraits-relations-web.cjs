@@ -12,7 +12,7 @@ const base=process.env.GUANSHI_WEB_URL||'http://localhost:8081';
   const p=await ctx.newPage();p.setDefaultTimeout(30000);p.on('pageerror',e=>errors.push(String(e.message)));
   const rel=()=>p.getByTestId('relationship-module').filter({visible:true});
   const node=id=>rel().getByTestId('relationship-node').filter({has:p.getByTestId('person-avatar-'+id+'-relation')});
-  await p.goto(base+'/people');await p.getByRole('textbox').first().fill('刘邦');await p.getByTestId('person-avatar-person-liubang').filter({visible:true}).click();await p.waitForURL(/detail\/person-liubang/);
+  await p.goto(base+'/people');await p.getByText('人物索引',{exact:true}).first().click();await p.getByRole('textbox').first().fill('刘邦');await p.getByTestId('person-avatar-person-liubang').filter({visible:true}).click();await p.waitForURL(/detail\/person-liubang/);
   await rel().getByTestId('person-image-person-liubang-relation').waitFor();
   await rel().getByTestId('person-image-person-hanxin-relation').waitFor();
   await rel().getByTestId('person-seal-person-li-yiji-relation').waitFor();
@@ -27,7 +27,7 @@ const base=process.env.GUANSHI_WEB_URL||'http://localhost:8081';
   await p.getByRole('textbox').first().waitFor();
   assert.deepEqual(errors,[]);assert.deepEqual(remote,[]);await ctx.close();
  }
- const ctx=await b.newContext({viewport:{width:390,height:844}});const file=manifest.find(r=>r.personId==='person-hanxin').file;await ctx.route('**/*',r=>r.request().url().includes(file)?r.abort():r.continue());const p=await ctx.newPage();await p.goto(base+'/detail/person-liubang');const rel=p.getByTestId('relationship-module');await rel.getByTestId('person-seal-person-hanxin-relation').waitFor();assert.equal(await rel.getByTestId('person-image-person-hanxin-relation').count(),0);await ctx.close();
+ const ctx=await b.newContext({viewport:{width:390,height:844}});const file=manifest.find(r=>r.personId==='person-hanxin').file;await ctx.route('**/*',r=>((u)=>{const name=new URL(u).pathname.split('/').pop();const i=file.lastIndexOf('.');return name===file||(name.startsWith(file.slice(0,i)+'.')&&name.endsWith(file.slice(i)));})(r.request().url())?r.abort():r.continue());const p=await ctx.newPage();await p.goto(base+'/detail/person-liubang');const rel=p.getByTestId('relationship-module');await rel.getByTestId('person-seal-person-hanxin-relation').waitFor();assert.equal(await rel.getByTestId('person-image-person-hanxin-relation').count(),0);await ctx.close();
  console.log('Relationship portraits: 3 mobile profiles, mixed images/seals, 36 relation transitions + triple clicks, one Back to original list, asset failure fallback, zero external.');
  }finally{await b.close()}
 })().catch(e=>{console.error(e);process.exit(1)});

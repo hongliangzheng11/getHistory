@@ -1,0 +1,433 @@
+[
+  {
+    "eventId": "event-capitals",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "757九月西京可证，十月东都再定位",
+      "people": "广平王与回纥援军明确",
+      "background": "两京政治意义是综合解释",
+      "course": "西京收复过程有本纪",
+      "outcome": "尚未平乱有叛军传旁证",
+      "evidence": "原书战果数字不可无条件照搬"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "香积寺一带的长安之战",
+        "claim": "757年九月广平王联军收复长安",
+        "disposition": "verified",
+        "reason": "肃宗本纪记九月广平王率朔方、安西、回纥等部，后收西京。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷10",
+            "title": "旧唐书·肃宗本纪",
+            "locator": "肃宗本纪至德二年九月"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "为什么取回两京仍未平乱",
+        "claim": "收复两京后燕军尚未消灭",
+        "disposition": "verified",
+        "reason": "安禄山传记安庆绪继位，西京失后仍有睢阳等战事；后文史思明传记其归唐。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷200上",
+            "title": "旧唐书",
+            "locator": "安禄山传至德二年、史思明传归唐段"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "由陕州到洛阳",
+        "claim": "东都居民遭掠的具体责任与规模",
+        "disposition": "insufficient",
+        "reason": "本轮定位西京本纪，尚未查对应回纥传及东都居民受损段落。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷10",
+        "disposition": "verified",
+        "reason": "757年九月广平王联军收复长安",
+        "locator": "肃宗本纪至德二年九月"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷120",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《唐军收复长安、洛阳》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷11",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《唐军收复长安、洛阳》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷109",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《唐军收复长安、洛阳》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷121",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《唐军收复长安、洛阳》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷187下",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《唐军收复长安、洛阳》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷195",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《唐军收复长安、洛阳》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷220",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《唐军收复长安、洛阳》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://ay.hnzx.gov.cn/2022/07-15/4286285.html",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《唐军收复长安、洛阳》的具体对应，不能覆盖全文。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-shi-return",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "757末归唐与758再反需具体日次",
+      "people": "史思明与安庆绪军政竞争见传",
+      "background": "河北资源分析有史料基础",
+      "course": "邺城指挥、风沙及河阳段待核",
+      "outcome": "三次宫廷继承须逐条复核",
+      "evidence": "叛将传提供归唐与前段政治背景"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "史思明归唐又反叛",
+        "claim": "史思明派使奉表归唐并获封范阳长史等职",
+        "disposition": "verified",
+        "reason": "史思明传记其遣窦子昂、唐廷授归义王、范阳长史、河北节度使。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷200上",
+            "title": "旧唐书·史思明传",
+            "locator": "史思明传，安庆绪遣将徵兵与史思明归唐"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "邺城围攻为何出现逆转",
+        "claim": "九节度围邺、无统一元帅及鱼朝恩监军与退败",
+        "disposition": "insufficient",
+        "reason": "本次叛将传检索未定位邺城全段，须对勘通鉴卷221及郭子仪、李光弼纪传。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷10",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《史思明重占洛阳与燕政权内变》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷200上",
+        "disposition": "verified",
+        "reason": "史思明派使奉表归唐并获封范阳长史等职",
+        "locator": "史思明传，安庆绪遣将徵兵与史思明归唐"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷110",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《史思明重占洛阳与燕政权内变》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷120",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《史思明重占洛阳与燕政权内变》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷184",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《史思明重占洛阳与燕政权内变》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷221",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《史思明重占洛阳与燕政权内变》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷222",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《史思明重占洛阳与燕政权内变》的具体对应，不能覆盖全文。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-end-rebellion",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "762横水与收东都可证，763败亡为通行纪年；诸书记述死亡月日及经过有异。",
+      "people": "雍王、仆固怀恩及降将可证",
+      "background": "双方领导更换需核本纪",
+      "course": "反攻与归顺有明确纪年",
+      "outcome": "原军镇保留见授官记载",
+      "evidence": "本纪和叛将传互补"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "洛阳第二次收复",
+        "claim": "宝应元年十月雍王及回纥等军在横水击败史朝义，收东京",
+        "disposition": "verified",
+        "reason": "代宗本纪明确记雍王统军、横水获胜及次日奏收东京。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷11",
+            "title": "旧唐书·代宗本纪",
+            "locator": "代宗本纪宝应元年冬十月"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "战后为什么保留降将",
+        "claim": "李宝臣、李怀仙、薛嵩、田承嗣接受唐朝任命",
+        "disposition": "verified",
+        "reason": "代宗本纪宝应二年闰月分别列成德、相卫、幽州、魏博职务；田当时称都防御使。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷11",
+            "title": "旧唐书·代宗本纪",
+            "locator": "代宗本纪宝应二年闰月戊申"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "763年史朝义败亡",
+        "claim": "史朝义自尽及首级送唐廷的完整经过",
+        "disposition": "insufficient",
+        "reason": "《资治通鉴》卷222宝应二年正月条载史朝义逃亡自尽、李怀仙献首；《考异》卷16引诸书有自尽、生擒、为乱兵所杀等异文，月日亦有分歧，司马光取正月败亡。通行纪年763年可保留，完整死亡经过不宜视为已确定。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/資治通鑑/卷222",
+            "title": "《资治通鉴》",
+            "locator": "卷222末，宝应二年春正月史朝义败亡、甲辰首至京师条"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/資治通鑑考異/卷16",
+            "title": "《资治通鉴考异》",
+            "locator": "卷16，代宗广德元年正月甲辰朝义首至京师条"
+          }
+        ],
+        "correction": "2026-12-29勘误：原核查说明将对应《资治通鉴》卷次误写为223，实际在卷222末。保留原引用及不足分类，不把不同史书记载强行归并。",
+        "readerNote": "通常以763年史朝义败亡为安史之乱结束的标志。《资治通鉴》记其逃亡途中自尽、首级送至唐廷，但《考异》还列出被生擒等不同记载，具体死亡经过和月日并不完全确定。"
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷11",
+        "disposition": "verified",
+        "reason": "宝应元年十月雍王及回纥等军在横水击败史朝义，收东京；李宝臣、李怀仙、薛嵩、田承嗣接受唐朝任命",
+        "locator": "代宗本纪宝应元年冬十月"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷200上",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《再复洛阳与史朝义败亡》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷141",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《再复洛阳与史朝义败亡》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷121",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《再复洛阳与史朝义败亡》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷195",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《再复洛阳与史朝义败亡》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷222",
+        "disposition": "insufficient",
+        "reason": "卷222末宝应二年正月条载其逃亡自尽、李怀仙献首；与《考异》列举的异文并读，不能据此确定全部死亡经过。",
+        "locator": "卷222末，宝应二年春正月及甲辰条"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷223",
+        "disposition": "insufficient",
+        "reason": "卷223起于广德元年七月，并非史朝义败亡的正月条；保留此参考，具体败亡出处见卷222末与《考异》卷16。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-hebei",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "763授职确载，后来稳定界线需分开",
+      "people": "四归降将领有本纪",
+      "background": "地方治理困难为解释",
+      "course": "官职分设可证",
+      "outcome": "财政、人事渐自主需长时段研究",
+      "evidence": "卷11见初始职务，卷141非李宝臣主传"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "原燕将怎样转为唐朝官员",
+        "claim": "宝应二年唐廷任命李宝臣、薛嵩、李怀仙和田承嗣于河北不同地区",
+        "disposition": "verified",
+        "reason": "代宗本纪闰月载四人授官；田当时为魏博等州都防御使。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷11",
+            "title": "旧唐书·代宗本纪",
+            "locator": "宝应二年闰月戊申"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "兵权如何影响财政与继任",
+        "claim": "河朔强镇财政留用与继任趋地方化",
+        "disposition": "insufficient",
+        "reason": "本纪所列授官不直接代表后来持续的财赋与继任实践，须核藩镇传各镇具体年代。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷141",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《河朔三镇格局形成》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷142",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《河朔三镇格局形成》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷11",
+        "disposition": "verified",
+        "reason": "宝应二年唐廷任命李宝臣、薛嵩、李怀仙和田承嗣于河北不同地区",
+        "locator": "宝应二年闰月戊申"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷12",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《河朔三镇格局形成》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷223",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《河朔三镇格局形成》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷225",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《河朔三镇格局形成》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷227",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《河朔三镇格局形成》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://mw.hebei.gov.cn/system/2023/12/26/030270010.shtml",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《河朔三镇格局形成》的具体对应，不能覆盖全文。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-tubo-capital",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "763十月出奔、长安一度被占可证",
+      "people": "高晖、李承宏、郭子仪有纪",
+      "background": "西北防守削弱因果需边疆史",
+      "course": "代宗本纪记失都与恢复",
+      "outcome": "吐蕃撤离及代宗还都日期明确",
+      "evidence": "本纪日序可校对"
+    },
+    "claims": [
+      {
+        "id": "ts-1",
+        "sectionTitle": "代宗出奔与另立皇帝",
+        "claim": "代宗出奔陕州，吐蕃入京并拥立广武王李承宏",
+        "disposition": "verified",
+        "reason": "代宗本纪十月列代宗离都、吐蕃入京及立承宏。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷11",
+            "title": "旧唐书·代宗本纪",
+            "locator": "代宗本纪广德元年冬十月丙子、戊寅"
+          }
+        ]
+      },
+      {
+        "id": "ts-2",
+        "sectionTitle": "郭子仪怎样重建防线",
+        "claim": "郭子仪于商州收集散卒，之后恢复京城",
+        "disposition": "verified",
+        "reason": "本纪同月记郭子仪会合诸将，庚寅收京城。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/舊唐書/卷11",
+            "title": "旧唐书·代宗本纪",
+            "locator": "代宗本纪十月十月庚寅"
+          }
+        ]
+      },
+      {
+        "id": "ts-3",
+        "sectionTitle": "内战为何影响西北边防",
+        "claim": "安史时期抽调边军直接促成河陇防线失守",
+        "disposition": "insufficient",
+        "reason": "该本纪只能证明战后首都危机，调兵与失地之间仍须边镇调兵记录与吐蕃史材料。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷11",
+        "disposition": "verified",
+        "reason": "代宗出奔陕州，吐蕃入京并拥立广武王李承宏；郭子仪于商州收集散卒，之后恢复京城",
+        "locator": "代宗本纪广德元年冬十月丙子、戊寅"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷120",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《吐蕃一度进入长安》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷196下",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《吐蕃一度进入长安》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷184",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《吐蕃一度进入长安》的具体对应，不能覆盖全文。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷223",
+        "disposition": "insufficient",
+        "reason": "本轮未取得此链接中可定位文本；待补足与《吐蕃一度进入长安》的具体对应，不能覆盖全文。"
+      }
+    ]
+  }
+]

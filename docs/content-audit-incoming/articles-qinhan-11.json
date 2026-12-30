@@ -1,0 +1,730 @@
+[
+  {
+    "eventId": "event-jingzhou-succession",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "建安十三年208",
+      "people": "刘表、刘琦、刘琮、曹操、刘备",
+      "background": "刘表继承与曹军南下",
+      "course": "刘琮继位归曹，刘备南撤",
+      "outcome": "荆州政治格局改变",
+      "evidence": "武帝纪、刘表传相照，床前对话为引书"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "江东来攻，给长子腾出了一个职位",
+        "claim": "刘琦被任江夏太守，刘琮获拥立为嗣",
+        "disposition": "verified",
+        "reason": "刘表传记家属与政治支持关系。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+            "title": "《三国志·刘表传》",
+            "locator": "网页第196行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "父亲的病榻前，刘琦为何没能进门",
+        "claim": "刘琦被阻不能探病的情节见裴注引典论",
+        "disposition": "verified",
+        "reason": "应明确属于裴注转引的叙事，非独立现场记录。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+            "title": "《三国志·刘表传》",
+            "locator": "裴注引典论，网页第196行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "宛、新野、襄阳，降书送到哪里",
+        "claim": "曹操南征时刘表卒，刘琮继而投降",
+        "disposition": "verified",
+        "reason": "武帝纪建安十三年列刘表卒、刘琮代及降曹。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+            "title": "《三国志·武帝纪》",
+            "locator": "建安十三年，网页第229行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+        "disposition": "verified",
+        "reason": "曹操南征时刘表卒，刘琮继而投降",
+        "locator": "建安十三年，网页第229行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "disposition": "verified",
+        "reason": "刘琦被任江夏太守，刘琮获拥立为嗣；刘琦被阻不能探病的情节见裴注引典论",
+        "locator": "网页第196行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘表身后与荆州局势”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘表身后与荆州局势”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘表身后与荆州局势”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘表身后与荆州局势”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷74下",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘表身后与荆州局势”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷065",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘表身后与荆州局势”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國演義/第041回",
+        "disposition": "literary",
+        "reason": "小说第41回不可用作刘表继承政治的独证。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-red-cliffs",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "208赤壁关键节点",
+      "people": "刘备、孙权、鲁肃、诸葛亮、周瑜",
+      "background": "曹操南下与孙刘合作",
+      "course": "会合、军事冲突",
+      "outcome": "曹军退却，三方关系变化",
+      "evidence": "周瑜传记吴方，曹方异说尚需对比"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "鲁肃赶到当阳，诸葛亮出使柴桑",
+        "claim": "刘备于当阳遇鲁肃，后遣诸葛亮赴孙权处",
+        "disposition": "verified",
+        "reason": "周瑜传具体记当阳相遇并遣诸葛亮。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+            "title": "《三国志·周瑜传》",
+            "locator": "网页第139行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "曹军的船，究竟是谁烧的",
+        "claim": "孙权遣周瑜、程普等与刘备合作，在赤壁交战",
+        "disposition": "verified",
+        "reason": "周瑜传直接记合力抗曹及初战结果。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+            "title": "《三国志·周瑜传》",
+            "locator": "网页第139行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "隔年再看江陵，谁守住了上游",
+        "claim": "曹军疾病为史书记录的背景因素",
+        "disposition": "verified",
+        "reason": "周瑜传记曹军已有疾病，不能孤立归结全部失败原因。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+            "title": "《三国志·周瑜传》",
+            "locator": "网页第139行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+        "disposition": "disputed",
+        "reason": "保留上轮已核证的具体结论：魏方本纪称曹军赤壁失利并发生疫病而撤退；裴注明确记魏、吴史料事件顺序不同，不将演义细节当作原典史实。",
+        "locator": "建安十三年十二月段及裴注孙盛异同评"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“赤壁之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“赤壁之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“赤壁之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“赤壁之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+        "disposition": "verified",
+        "reason": "刘备于当阳遇鲁肃，后遣诸葛亮赴孙权处；孙权遣周瑜、程普等与刘备合作，在赤壁交战；曹军疾病为史书记录的背景因素",
+        "locator": "网页第139行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷55",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“赤壁之战”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國演義/第041回",
+        "disposition": "literary",
+        "reason": "演义第41回仅可分析文学叙事"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國演義/第046回",
+        "disposition": "literary",
+        "reason": "演义第46回仅可分析文学叙事"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國演義/第049回",
+        "disposition": "literary",
+        "reason": "演义第49回仅可分析文学叙事"
+      }
+    ]
+  },
+  {
+    "eventId": "event-yizhou",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "建安十六至十九年211—214",
+      "people": "刘璋、刘备、法正、张松",
+      "background": "张鲁及曹操对益州的压力",
+      "course": "迎刘备入蜀、争夺、成都出降",
+      "outcome": "刘备取得益州",
+      "evidence": "先主传可核政治过程，人物详细对话仍非逐字确证"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "汉中还在张鲁手里，刘璋为何先怕曹操",
+        "claim": "刘璋担忧曹军攻张鲁，张松建议迎刘备",
+        "disposition": "verified",
+        "reason": "先主传记刘璋忧虑、张松建言。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+            "title": "《三国志·先主传》",
+            "locator": "建安十六年，网页第147行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "同一位使者，带着两套打算",
+        "claim": "法正受刘璋派遣迎刘备，又向刘备提出取益州",
+        "disposition": "verified",
+        "reason": "先主传明确记录法正两种政治活动。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+            "title": "《三国志·先主传》",
+            "locator": "建安十六年，网页第147行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "成都还能守多久",
+        "claim": "建安十九年雒城失守，刘璋最终出降成都",
+        "disposition": "verified",
+        "reason": "先主传记政治和军事结果。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+            "title": "《三国志·先主传》",
+            "locator": "建安十九年夏，网页第149行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷31",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘备取得益州”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "disposition": "verified",
+        "reason": "刘璋担忧曹军攻张鲁，张松建议迎刘备；法正受刘璋派遣迎刘备，又向刘备提出取益州；建安十九年雒城失守，刘璋最终出降成都",
+        "locator": "建安十六年，网页第147行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘备取得益州”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘备取得益州”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷37",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘备取得益州”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷066",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘备取得益州”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷067",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“刘备取得益州”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國演義/第063回",
+        "disposition": "literary",
+        "reason": "演义第63回为文学情节，非益州易手事实依据。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-xiangshui",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "建安二十年215",
+      "people": "孙权、刘备、吕蒙、关羽",
+      "background": "刘备取得益州后荆州争议",
+      "course": "双方争夺及议和",
+      "outcome": "重新分配郡域",
+      "evidence": "先主传列郡归属，不等于现代精确国界"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "成都换了主人，长沙该听谁的",
+        "claim": "孙权要求荆州，刘备初不接受，吕蒙取三郡",
+        "disposition": "verified",
+        "reason": "先主传建安二十年直接记争议及三郡。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+            "title": "《三国志·先主传》",
+            "locator": "建安二十年，网页第150行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "汉中告急，为什么先让出长沙和桂阳",
+        "claim": "曹操平汉中后刘备与孙权议和，东属江夏长沙桂阳、西属南郡零陵武陵",
+        "disposition": "verified",
+        "reason": "先主传按郡列出分配，保留历史地理的不确定边界。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+            "title": "《三国志·先主传》",
+            "locator": "建安二十年，网页第150行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "益阳相见，谁在单刀赴会",
+        "claim": "单刀赴会细节与小说渲染",
+        "disposition": "literary",
+        "reason": "《三国演义》是一种后世形象，不能当作会面实录；本轮未定位鲁肃传具体对话。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "disposition": "verified",
+        "reason": "孙权要求荆州，刘备初不接受，吕蒙取三郡；曹操平汉中后刘备与孙权议和，东属江夏长沙桂阳、西属南郡零陵武陵",
+        "locator": "建安二十年，网页第150行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“湘水划界与孙刘关系”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷52",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“湘水划界与孙刘关系”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“湘水划界与孙刘关系”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷067",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“湘水划界与孙刘关系”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國演義/第066回",
+        "disposition": "literary",
+        "reason": "演义第66回不能独立确证会面情节。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-hanzhong",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "219刘备进位汉中王",
+      "people": "刘备、曹操、法正、黄忠等",
+      "background": "汉中与益州政治联系",
+      "course": "争夺汉中、刘备称王",
+      "outcome": "王号成为独立政治节点",
+      "evidence": "先主传核王号及后续镇守，战事细节仍待核"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "汉中为什么是益州的门户",
+        "claim": "曹操定汉中后张鲁归降，曹方人员驻汉中",
+        "disposition": "verified",
+        "reason": "先主传建安二十年相关记述。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+            "title": "《三国志·先主传》",
+            "locator": "网页第150行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "汉中王和皇帝相隔了什么",
+        "claim": "建安二十四年秋群下上刘备为汉中王",
+        "disposition": "verified",
+        "reason": "先主传明载群臣表及刘备上表。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+            "title": "《三国志·先主传》",
+            "locator": "建安二十四年秋，网页第156—161行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "汉中王和皇帝相隔了什么",
+        "claim": "刘备称王后回成都、魏延镇汉中",
+        "disposition": "verified",
+        "reason": "先主传后续记魏延任都督镇汉中。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+            "title": "《三国志·先主传》",
+            "locator": "网页第162行"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉中归属与刘备称王”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷08",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉中归属与刘备称王”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷09",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉中归属与刘备称王”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "disposition": "verified",
+        "reason": "曹操定汉中后张鲁归降，曹方人员驻汉中；建安二十四年秋群下上刘备为汉中王；刘备称王后回成都、魏延镇汉中",
+        "locator": "网页第150行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉中归属与刘备称王”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷37",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉中归属与刘备称王”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷40",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉中归属与刘备称王”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷067",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉中归属与刘备称王”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷068",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉中归属与刘备称王”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國演義/第071回",
+        "disposition": "literary",
+        "reason": "演义第71回不能独证汉中战事细节。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷14",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉中归属与刘备称王”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷001",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉中归属与刘备称王”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-jingzhou",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "建安二十四年219",
+      "people": "关羽、孙权、曹仁、于禁",
+      "background": "魏吴蜀政治关系变化",
+      "course": "关羽出兵、孙权取得荆州",
+      "outcome": "关羽败亡",
+      "evidence": "先主传概述事实；投降及人员动机细节待核"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "水淹七军，樊城为何没跟着陷落",
+        "claim": "关羽攻曹仁、俘于禁",
+        "disposition": "verified",
+        "reason": "先主传明载攻曹仁、禽于禁于樊。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+            "title": "《三国志·先主传》",
+            "locator": "网页第162行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "江陵城里的家书，怎样传到关羽军中",
+        "claim": "孙权取得荆州，关羽随后身亡",
+        "disposition": "verified",
+        "reason": "先主传同段明确记事件结果。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+            "title": "《三国志·先主传》",
+            "locator": "网页第162行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "白衣渡江，为什么两城相继开门",
+        "claim": "江陵当地居民与军心变化的具体情形",
+        "disposition": "insufficient",
+        "reason": "先主传是概要，本轮未定位吕蒙传该具体段落，不能确认各细节。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“荆州易手，关羽败亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷09",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“荆州易手，关羽败亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷14",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“荆州易手，关羽败亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷17",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“荆州易手，关羽败亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "disposition": "verified",
+        "reason": "保留上轮已核证的具体结论：关羽攻樊、于禁降，徐晃救援曹仁，麋芳士仁迎孙权，江陵丢失后关羽军众散去。",
+        "locator": "建安二十四年"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“荆州易手，关羽败亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“荆州易手，关羽败亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷57",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“荆州易手，关羽败亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“荆州易手，关羽败亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷068",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“荆州易手，关羽败亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國演義/第074回",
+        "disposition": "literary",
+        "reason": "演义第74回只作文学对读。"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/关羽",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“荆州易手，关羽败亡”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-three-kingdoms-start",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "220魏、221蜀、229吴（吴王与吴帝须区分）",
+      "people": "曹丕、刘备、孙权",
+      "background": "汉末诸政权形成",
+      "course": "称帝、禅代",
+      "outcome": "三政权并立",
+      "evidence": "魏文帝纪直接核魏，另两朝精确年份需各本纪核对"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "曹操留下的是魏王爵位",
+        "claim": "曹丕接受汉献帝禅位",
+        "disposition": "verified",
+        "reason": "文帝纪记召群公、奉玺绶禅位；礼文正统论述非独立民意调查。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷02",
+            "title": "《三国志·文帝纪》",
+            "locator": "网页第133行"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "从许都汉帝到洛阳魏帝",
+        "claim": "刘备早先进位汉中王，王与帝不同",
+        "disposition": "verified",
+        "reason": "先主传载219年汉中王上表。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+            "title": "《三国志·先主传》",
+            "locator": "网页第156行"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "刘备称汉，孙权先称吴王",
+        "claim": "孙权称吴王与称帝及刘备称帝精确年份",
+        "disposition": "insufficient",
+        "reason": "本轮未定位对应吴主传和先主传年份原句。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“魏蜀吴相继建立”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷02",
+        "disposition": "verified",
+        "reason": "曹丕接受汉献帝禅位",
+        "locator": "网页第133行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷19",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“魏蜀吴相继建立”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷22",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“魏蜀吴相继建立”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "disposition": "verified",
+        "reason": "刘备早先进位汉中王，王与帝不同",
+        "locator": "网页第156行"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“魏蜀吴相继建立”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷069",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“魏蜀吴相继建立”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷071",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“魏蜀吴相继建立”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/世説新語/文學",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“魏蜀吴相继建立”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  }
+]

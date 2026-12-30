@@ -1,0 +1,374 @@
+[
+  {
+    "a": "chai-rong",
+    "b": "zhaokuangyin",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "后周世宗柴荣提拔赵匡胤任禁军将领，赵匡胤多次随征，后来出任殿前都点检。",
+    "reason": "本纪记随世宗征战及升任殿前都点检。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷001",
+        "title": "宋史/卷001",
+        "locator": "太祖本纪显德年间"
+      }
+    ],
+    "forwardLabel": "禁军将领",
+    "reverseLabel": "提拔自己的周世宗"
+  },
+  {
+    "a": "songzhenzong",
+    "b": "liaoshengzong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋真宗与辽圣宗在双方交战和外交协商后达成澶渊之盟，之后长期维持基本和平。",
+    "reason": "记双方议和使节往返、宋帝同意岁币及盟约成立。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/契丹國志/卷七",
+        "title": "契丹國志/卷七",
+        "locator": "圣宗统和二十二至二十三年"
+      }
+    ]
+  },
+  {
+    "a": "zhaogou",
+    "b": "zhaoji",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋高宗赵构为宋徽宗第九子，靖康之变后在南方重建宋朝政权。",
+    "reason": "本纪明记徽宗第九子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷024",
+        "title": "宋史/卷024",
+        "locator": "高宗本纪开篇"
+      }
+    ],
+    "forwardLabel": "父亲",
+    "reverseLabel": "第九子"
+  },
+  {
+    "a": "zhaogou",
+    "b": "zhaohuan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋钦宗赵桓为徽宗长子，高宗赵构为其九子，两人为兄弟；钦宗被俘后高宗即位。",
+    "reason": "世系表明确列出同父与排行。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史_(四庫全書本)/卷233",
+        "title": "宋史 (四庫全書本)/卷233",
+        "locator": "宗室世系徽宗诸子"
+      }
+    ],
+    "forwardLabel": "兄长",
+    "reverseLabel": "弟弟"
+  },
+  {
+    "a": "zhaohuan",
+    "b": "zhaoji",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋钦宗赵桓是宋徽宗长子，宣和末年徽宗让位于钦宗。",
+    "reason": "本纪明记长子及受徽宗禅位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷023",
+        "title": "宋史/卷023",
+        "locator": "钦宗本纪开篇"
+      }
+    ],
+    "forwardLabel": "父亲",
+    "reverseLabel": "长子"
+  },
+  {
+    "a": "zhaogou",
+    "b": "qin-hui",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋高宗任秦桧为宰相并主张对金和议，秦桧参与并推动议和。",
+    "reason": "传文记高宗和议意向与秦桧奏请，不能将和议完全归因于秦桧个人。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷473",
+        "title": "宋史/卷473",
+        "locator": "秦桧列传绍兴八年"
+      }
+    ],
+    "forwardLabel": "主持议和的宰相",
+    "reverseLabel": "支持议和的皇帝"
+  },
+  {
+    "a": "lu-xiufu",
+    "b": "zhang-shijie",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "陆秀夫、张世杰共同拥立并维持南宋流亡朝廷，前者负责军政与政务，后者领兵，崖山失守后政权覆亡。",
+    "reason": "传文具体记共同拥立益王、崖山期间分工。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷451",
+        "title": "宋史/卷451",
+        "locator": "陆秀夫列传"
+      }
+    ]
+  },
+  {
+    "a": "wang-anshi",
+    "b": "song-shenzong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宋神宗任用王安石参与政事，认可其变法主张，熙宁期间相继推行新法。",
+    "reason": "传文明确神宗同意设制置三司条例司及新法实施。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷327",
+        "title": "宋史/卷327",
+        "locator": "王安石列传熙宁二年"
+      }
+    ],
+    "forwardLabel": "支持新法的皇帝",
+    "reverseLabel": "主持新法的执政大臣"
+  },
+  {
+    "a": "zhu-wen",
+    "b": "wang-jian-shu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱温代唐建立后梁后，王建曾号召讨梁，同年在蜀称帝，形成两个并立政权。",
+    "reason": "记王建号召讨梁及九月称帝，并非仅因同年称帝而连边。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新五代史/卷63",
+        "title": "新五代史/卷63",
+        "locator": "前蜀世家开平元年"
+      }
+    ],
+    "forwardLabel": "前蜀皇帝，曾号召讨梁",
+    "reverseLabel": "后梁皇帝"
+  },
+  {
+    "a": "li-keyong",
+    "b": "li-cunxu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李存勖为李克用之子，承继其河东政治军事势力，后来建立后唐。",
+    "reason": "本纪记李克用少年时对存勖的期许以及庄宗追尊父亲。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新五代史/卷05",
+        "title": "新五代史/卷05",
+        "locator": "唐庄宗本纪开篇及即位"
+      }
+    ],
+    "forwardLabel": "儿子、后唐庄宗",
+    "reverseLabel": "父亲、河东军事基础"
+  },
+  {
+    "a": "li-cunxu",
+    "b": "zhu-youzhen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李存勖所建后唐攻灭后梁，后梁末帝朱友贞在都城陷落前死去。",
+    "reason": "记录庄宗入汴和梁末帝之死。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新五代史/卷13",
+        "title": "新五代史/卷13",
+        "locator": "梁末帝德妃及末帝"
+      }
+    ],
+    "forwardLabel": "后梁末帝",
+    "reverseLabel": "灭亡后梁的唐庄宗"
+  },
+  {
+    "a": "li-cunxu",
+    "b": "li-siyuan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李嗣源早年为庄宗将领，系李克用所养；庄宗死于兵变后，李嗣源入立为后唐明宗。",
+    "reason": "本纪叙其早年受李克用抚养及事庄宗。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新五代史/卷06",
+        "title": "新五代史/卷06",
+        "locator": "唐明宗本纪"
+      }
+    ],
+    "forwardLabel": "后唐明宗，原部将",
+    "reverseLabel": "后唐庄宗，前任君主"
+  },
+  {
+    "a": "li-cunxu",
+    "b": "wang-yan-shu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "后唐庄宗李存勖派军征前蜀，蜀主王衍投降，前蜀亡。",
+    "reason": "列传明确记派李继岌、郭崇韬伐蜀并降王衍。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新五代史/卷14",
+        "title": "新五代史/卷14",
+        "locator": "唐庄宗皇子李继岌传"
+      }
+    ],
+    "forwardLabel": "前蜀末帝，出降",
+    "reverseLabel": "派军灭前蜀的唐庄宗"
+  },
+  {
+    "a": "li-siyuan",
+    "b": "li-congke",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李从珂本姓王，由李嗣源养为子，后在李从厚即位后夺取皇位。",
+    "reason": "直接明记收养和继位过程，非血缘父子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新五代史/卷07",
+        "title": "新五代史/卷07",
+        "locator": "唐废帝本纪"
+      }
+    ],
+    "forwardLabel": "养子、后唐末帝",
+    "reverseLabel": "养父、后唐明宗",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "abaogi",
+    "b": "yelu-deguang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "耶律德光是耶律阿保机第二子，阿保机死后经太后摄政而即位。",
+    "reason": "本纪明记太祖第二子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/遼史/卷3",
+        "title": "遼史/卷3",
+        "locator": "太宗本纪开篇"
+      }
+    ],
+    "forwardLabel": "第二子、辽太宗",
+    "reverseLabel": "父亲、辽太祖"
+  },
+  {
+    "a": "shi-jingtang",
+    "b": "yelu-deguang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "石敬瑭以称臣、父礼及割地为条件向耶律德光求援，获契丹军事支持并建立后晋。",
+    "reason": "明确记求援、称臣、父礼及割让幽云地区条件。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷280",
+        "title": "資治通鑑/卷280",
+        "locator": "后唐末帝清泰三年"
+      }
+    ],
+    "forwardLabel": "支持建晋的契丹主",
+    "reverseLabel": "求援建晋、承诺割地者"
+  },
+  {
+    "a": "shi-jingtang",
+    "b": "shi-chonggui",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "石重贵本为石敬瑭兄长石敬儒之子，属侄子，后被石敬瑭收养并继位。",
+    "reason": "本纪明确生父是高祖兄长，旧标签伯父颠倒且不准确。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新五代史/卷09",
+        "title": "新五代史/卷09",
+        "locator": "晋出帝本纪"
+      }
+    ],
+    "forwardLabel": "侄子、养子",
+    "reverseLabel": "叔父、养父"
+  },
+  {
+    "a": "liu-zhiyuan",
+    "b": "guo-wei",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "刘知远建立后汉时任郭威为枢密副使；郭威后在刘承祐在位时反叛，继而建立后周。",
+    "reason": "记录任命郭威及后汉末郭威举兵，并非刘知远本人直接被取代。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新五代史/卷10",
+        "title": "新五代史/卷10",
+        "locator": "汉高祖、隐帝本纪"
+      }
+    ],
+    "forwardLabel": "枢密副使、后周建立者",
+    "reverseLabel": "任用郭威的后汉高祖"
+  },
+  {
+    "a": "guo-wei",
+    "b": "chai-rong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "柴荣为郭威妻柴氏兄长之子，从小在郭威家长大，郭威收养为子，后继位为周世宗。",
+    "reason": "本纪明确收养而非生父子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新五代史/卷12",
+        "title": "新五代史/卷12",
+        "locator": "周世宗本纪开篇"
+      }
+    ],
+    "forwardLabel": "养子、周世宗",
+    "reverseLabel": "养父、周太祖",
+    "category": "其他史事关联"
+  },
+  {
+    "a": "chai-rong",
+    "b": "chai-zongxun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "柴宗训是柴荣第四子，周世宗病逝后继位为后周恭帝。",
+    "reason": "明载世宗第四子，继位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新五代史/卷12",
+        "title": "新五代史/卷12",
+        "locator": "周恭帝本纪开篇"
+      }
+    ],
+    "forwardLabel": "第四子、周恭帝",
+    "reverseLabel": "父亲、周世宗"
+  },
+  {
+    "a": "chai-rong",
+    "b": "li-jing-tang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "周世宗柴荣与南唐李璟历经淮南战争后议和，南唐割江北之地并改称国主。",
+    "reason": "通鉴明记南唐奉表献江北诸州、承认周朝优势地位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷294",
+        "title": "資治通鑑/卷294",
+        "locator": "周世宗显德五年"
+      }
+    ],
+    "forwardLabel": "南唐国主，割江北议和",
+    "reverseLabel": "南征淮南的周世宗"
+  },
+  {
+    "a": "zhaokuangyin",
+    "b": "chai-zongxun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "赵匡胤藉兵变代后周建宋，周恭帝柴宗训让位并被降为郑王；不能描述为自愿禅让。",
+    "reason": "本纪记恭帝禅位文书、改封郑王等。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/宋史/卷001",
+        "title": "宋史/卷001",
+        "locator": "太祖本纪建隆元年"
+      }
+    ],
+    "forwardLabel": "被迫让位的周恭帝",
+    "reverseLabel": "取代后周的宋太祖"
+  }
+]

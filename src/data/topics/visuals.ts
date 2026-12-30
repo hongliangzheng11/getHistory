@@ -100,7 +100,7 @@ export const topicVisuals: Record<string, TopicVisual> = {
   },
   modern: {
     title: '1945年的三个日期',
-    nodes: ['8月15日 宣布接受投降', '9月2日 东京湾签字', '9月9日 南京战区受降'],
+    nodes: ['8月15日 天皇广播宣布接受《波茨坦公告》', '9月2日 东京湾签字', '9月9日 中国战区在南京受降'],
     caption: '日期对照图。三个节点属于投降与受降的不同环节，不能互相替代。',
     event: 'victory',
     artifact: '抗战胜利与受降史料',

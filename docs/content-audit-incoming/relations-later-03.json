@@ -1,0 +1,452 @@
+[
+  {
+    "a": "li-heng-mu",
+    "b": "ralpacan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "唐穆宗与赤祖德赞在长庆年间达成唐蕃会盟。碑文称双方为舅甥，属外交礼称，不宜径解为亲生舅甥。",
+    "reason": "碑文列唐帝与圣神赞普为订盟两主。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/唐蕃會盟碑",
+        "title": "唐蕃會盟碑",
+        "locator": "西面汉文碑文"
+      }
+    ]
+  },
+  {
+    "a": "li-heng-mu",
+    "b": "li-zhan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "敬宗李湛为穆宗长子，继父即位。",
+    "reason": "本纪明记穆宗长子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷17上",
+        "title": "舊唐書/卷17上",
+        "locator": "敬宗本纪开篇"
+      }
+    ]
+  },
+  {
+    "a": "li-heng-mu",
+    "b": "li-ang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "文宗李昂为穆宗第二子，敬宗死后继位。",
+    "reason": "本纪明确其父及排行。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷17上",
+        "title": "舊唐書/卷17上",
+        "locator": "文宗本纪开篇"
+      }
+    ]
+  },
+  {
+    "a": "li-heng-mu",
+    "b": "li-yan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "武宗李炎为唐穆宗之子，继文宗之后即位。",
+    "reason": "皇子列传直接列出武宗。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷175",
+        "title": "舊唐書/卷175",
+        "locator": "穆宗子"
+      }
+    ]
+  },
+  {
+    "a": "li-zhan",
+    "b": "li-ang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "敬宗、文宗同父，文宗较年幼，敬宗死后由文宗继位。",
+    "reason": "皇子列传同列二帝，本纪分别记长子与第二子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷175",
+        "title": "舊唐書/卷175",
+        "locator": "穆宗子"
+      }
+    ]
+  },
+  {
+    "a": "li-ang",
+    "b": "wang-shoucheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "敬宗遇害后，王守澄与梁守谦参与拥立文宗；此后文宗试图削弱王守澄等宦官势力。",
+    "reason": "本纪明确王守澄等迎文宗即位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷17上",
+        "title": "舊唐書/卷17上",
+        "locator": "文宗本纪宝历二年"
+      }
+    ],
+    "forwardLabel": "参与拥立的宦官",
+    "reverseLabel": "被拥立的皇帝"
+  },
+  {
+    "a": "li-ang",
+    "b": "li-xun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "文宗倚重李训，试图限制掌兵宦官；甘露之变失败。",
+    "reason": "记载李训进入权力核心后筹谋清除宦官，并因甘露之变败亡。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷184",
+        "title": "舊唐書/卷184",
+        "locator": "宦官列传王守澄、仇士良"
+      }
+    ],
+    "forwardLabel": "参与削夺宦官权力者",
+    "reverseLabel": "倚重李训的皇帝"
+  },
+  {
+    "a": "li-ang",
+    "b": "zheng-zhu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "郑注获得文宗信任，并与李训参与宫廷权力斗争；郑注早年依附王守澄，后来与李训谋除宦官。",
+    "reason": "列传记载郑注引李训入禁中见文宗，与其政治合作。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷169",
+        "title": "舊唐書/卷169",
+        "locator": "李训列传"
+      }
+    ],
+    "forwardLabel": "参与削夺宦官权力者",
+    "reverseLabel": "曾倚重郑注的皇帝"
+  },
+  {
+    "a": "li-ang",
+    "b": "qiu-shiliang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "仇士良为掌神策军的宦官，甘露之变后强化对朝廷的控制，文宗更难制约宦官。",
+    "reason": "传文记载其控制禁军并击败李训集团。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷184",
+        "title": "舊唐書/卷184",
+        "locator": "仇士良列传"
+      }
+    ],
+    "forwardLabel": "掌兵且制约皇帝的宦官",
+    "reverseLabel": "受到制约的皇帝"
+  },
+  {
+    "a": "li-yan",
+    "b": "li-deyu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李德裕在会昌朝任相，成为唐武宗的重要执政大臣；宣宗即位后失势。",
+    "reason": "传文与卷18上、下本纪可相互参看。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷174",
+        "title": "舊唐書/卷174",
+        "locator": "李德裕列传"
+      }
+    ],
+    "forwardLabel": "会昌时期宰相",
+    "reverseLabel": "任用李德裕的皇帝"
+  },
+  {
+    "a": "li-chun",
+    "b": "li-chen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宣宗李忱为宪宗第十三子。",
+    "reason": "本纪直接明记父系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷18下",
+        "title": "舊唐書/卷18下",
+        "locator": "宣宗本纪开篇"
+      }
+    ]
+  },
+  {
+    "a": "li-chen",
+    "b": "li-yan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宣宗是武宗的父辈，二人为叔侄；武宗病危时宣宗以皇太叔身份摄政继位。",
+    "reason": "本纪记其为皇太叔，卷175列穆宗、宣宗同父。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷18下",
+        "title": "舊唐書/卷18下",
+        "locator": "宣宗本纪会昌六年"
+      }
+    ]
+  },
+  {
+    "a": "li-deyu",
+    "b": "niu-sengru",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李德裕与牛僧孺在仕进、人事上有竞争与积怨，史书将此置于唐中晚期党争背景；并不能据此推定双方存在固定纲领与成员边界。",
+    "reason": "传记明记二人相望及仕途竞争，也包含史臣立场；保留党争现象，不强认两党固定对立。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷174",
+        "title": "舊唐書/卷174",
+        "locator": "李德裕列传"
+      }
+    ],
+    "forwardLabel": "政治竞争者",
+    "reverseLabel": "政治竞争者"
+  },
+  {
+    "a": "li-chen",
+    "b": "zhang-yichao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张议潮在吐蕃内部动荡背景下控制沙州等地，向唐朝归附；宣宗大中五年设归义军并授节度使。",
+    "reason": "通鉴直接记归义军设立以及张义潮授职。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷249",
+        "title": "資治通鑑/卷249",
+        "locator": "宣宗大中五年"
+      }
+    ],
+    "forwardLabel": "归义军节度使",
+    "reverseLabel": "授予节度使的唐帝"
+  },
+  {
+    "a": "li-chen",
+    "b": "li-cui",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "懿宗李漼为宣宗长子，先封郓王，继父即位。",
+    "reason": "本纪直接明记长子及继位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷19上",
+        "title": "舊唐書/卷19上",
+        "locator": "懿宗本纪开篇"
+      }
+    ]
+  },
+  {
+    "a": "li-cui",
+    "b": "kang-chengxun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "唐懿宗在庞勋之乱时派康承训领军讨伐，康承训参与平定徐州兵变。",
+    "reason": "编年史明确康承训领诸道军与庞勋集团交战；命令细节可再参卷250。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷251",
+        "title": "資治通鑑/卷251",
+        "locator": "懿宗咸通十年"
+      }
+    ],
+    "forwardLabel": "讨伐庞勋的将领",
+    "reverseLabel": "派兵讨伐的皇帝"
+  },
+  {
+    "a": "kang-chengxun",
+    "b": "pang-xun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "康承训作为唐军将领与庞勋集团交战，最终徐州复归唐朝控制。",
+    "reason": "编年史直接叙述双方对抗及兵变结束。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷251",
+        "title": "資治通鑑/卷251",
+        "locator": "懿宗咸通十年"
+      }
+    ]
+  },
+  {
+    "a": "li-cui",
+    "b": "li-xuan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "僖宗李儇为懿宗第五子，父死后于柩前继位。",
+    "reason": "本纪直接明记父系及排行。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷19下",
+        "title": "舊唐書/卷19下",
+        "locator": "僖宗本纪开篇"
+      }
+    ]
+  },
+  {
+    "a": "wang-xianzhi",
+    "b": "huang-chao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "王仙芝起事后黄巢带众响应；王仙芝死后黄巢另成领导核心。",
+    "reason": "列传直接记黄巢募众响应王仙芝；具体分兵原因仍可进一步核对。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷225下",
+        "title": "新唐書/卷225下",
+        "locator": "黄巢列传"
+      }
+    ],
+    "forwardLabel": "曾合作的起事首领",
+    "reverseLabel": "曾合作的起事首领"
+  },
+  {
+    "a": "huang-chao",
+    "b": "zhu-wen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱温早年参加黄巢势力，后来投降唐朝并被赐名朱全忠，转变为唐朝军将。",
+    "reason": "太祖本纪叙事明确归唐及赐名，另有五代史补卷1直接说明原属黄巢。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊五代史_(四庫全書本)/卷001",
+        "title": "舊五代史 (四庫全書本)/卷001",
+        "locator": "梁太祖纪早年"
+      }
+    ],
+    "forwardLabel": "旧部、后归唐",
+    "reverseLabel": "早年追随的首领"
+  },
+  {
+    "a": "zhu-wen",
+    "b": "li-keyong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱全忠控制宣武等镇，与河东李克用争夺军镇及政治主导权，后成为后梁与河东势力的长期对抗。",
+    "reason": "本纪明确记朱全忠担忧李克用竞争及出兵河东。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷20上",
+        "title": "舊唐書/卷20上",
+        "locator": "昭宗天复元年"
+      }
+    ]
+  },
+  {
+    "a": "li-xuan",
+    "b": "li-ye",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "昭宗李晔是僖宗的同母弟，僖宗死后继位。",
+    "reason": "本纪明言母弟及兄弟关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷20上",
+        "title": "舊唐書/卷20上",
+        "locator": "昭宗本纪开篇"
+      }
+    ]
+  },
+  {
+    "a": "li-ye",
+    "b": "han-quanhui",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "韩全诲为神策军宦官，宫廷斗争中迫使昭宗前往凤翔。",
+    "reason": "传文明确叙述韩全诲迫使皇帝离开长安。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷208",
+        "title": "新唐書/卷208",
+        "locator": "韩全诲列传"
+      }
+    ],
+    "forwardLabel": "挟帝赴凤翔的宦官",
+    "reverseLabel": "被挟往凤翔的皇帝"
+  },
+  {
+    "a": "li-ye",
+    "b": "li-maozhen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李茂贞控制凤翔，与韩全诲等相联系，昭宗被迫赴凤翔后受其势力制约；与朱全忠对抗后使皇帝返京。",
+    "reason": "本纪记韩全诲与李茂贞相善，昭宗驻凤翔。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷20上",
+        "title": "舊唐書/卷20上",
+        "locator": "昭宗天复年间"
+      }
+    ],
+    "forwardLabel": "凤翔节度使",
+    "reverseLabel": "曾受其控制的唐帝"
+  },
+  {
+    "a": "li-ye",
+    "b": "cui-yin",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "崔胤为昭宗朝宰相，与朱全忠结援以对抗宦官，最终朱全忠掌握更强政治权力。",
+    "reason": "传文记崔胤任相、求援朱全忠及宫廷争权。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷177",
+        "title": "舊唐書/卷177",
+        "locator": "崔胤列传"
+      }
+    ],
+    "forwardLabel": "借藩镇制宦官的宰相",
+    "reverseLabel": "崔胤任相时的皇帝"
+  },
+  {
+    "a": "li-ye",
+    "b": "zhu-wen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱全忠以藩镇兵权控制昭宗，迫使朝廷迁洛阳，昭宗随后被其部属杀害。",
+    "reason": "本纪记迁洛及朱全忠命部属弑帝。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷20上",
+        "title": "舊唐書/卷20上",
+        "locator": "昭宗天祐元年"
+      }
+    ],
+    "forwardLabel": "迫其迁都的节度使",
+    "reverseLabel": "被迫迁都的皇帝"
+  },
+  {
+    "a": "li-ye",
+    "b": "li-zhu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "哀帝李柷为昭宗第九子，继被杀的昭宗即位。",
+    "reason": "四库本直接明记昭宗第九子。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷20下",
+        "title": "舊唐書/卷20下",
+        "locator": "哀帝本纪开篇"
+      }
+    ]
+  },
+  {
+    "a": "li-zhu",
+    "b": "zhu-wen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "哀帝在朱全忠控制下让位，朱全忠建立后梁，唐朝结束；不宜将此描述为自愿选择。",
+    "reason": "本纪保存禅位文书及其后被封济阴王的记载。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷20下",
+        "title": "舊唐書/卷20下",
+        "locator": "哀帝本纪禅位诏"
+      }
+    ],
+    "forwardLabel": "接受禅位、建立后梁者",
+    "reverseLabel": "被迫让位的唐帝"
+  }
+]

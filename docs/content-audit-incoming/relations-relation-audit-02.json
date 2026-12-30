@@ -1,0 +1,728 @@
+[
+  {
+    "a": "wudi",
+    "b": "simaqian",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "司马迁记父死后三年迁太史令，五年后至太初元年改定天历。职务与改历均处汉武帝朝。",
+    "reason": "《太史公自序》明确任职及改历时间；仅核实在武帝朝的史官关系，不推断两人曾私下交流或武帝命其写《史记》。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/史记/卷130",
+        "title": "《史记》卷130《太史公自序》",
+        "locator": "太史令与太初改历段",
+        "quote": "卒三歲而遷為太史令",
+        "chapterId": "shiji-130",
+        "anchor": "卒三歲而遷為太史令"
+      }
+    ],
+    "forwardLabel": "武帝朝太史令，参与太初改历",
+    "reverseLabel": "其任职时的皇帝",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "guangwudi",
+    "b": "wangmang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "王莽建立的新政权受到刘秀参与的起兵反抗。刘秀后来称帝，建立东汉。",
+    "reason": "《后汉书·光武帝纪》录群臣劝进辞，明确其政治军事反新关系；不意味着两人曾面对面交战。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷1上",
+        "title": "《后汉书》卷1上《光武帝纪》",
+        "locator": "群臣劝进段",
+        "quote": "王莽篡位，秀發憤興兵"
+      }
+    ],
+    "forwardLabel": "起兵反对的新朝统治者",
+    "reverseLabel": "反抗新朝、后建立东汉",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "banchao",
+    "b": "gan-ying",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "汉和帝永元九年，都护班超派甘英出使大秦，至条支临海而未继续渡海。",
+    "reason": "《后汉书·西域传》明确派遣关系；不写成甘英已经抵达罗马。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷88",
+        "title": "《后汉书》卷88《西域传》",
+        "locator": "永元九年班超遣使段",
+        "quote": "都護班超遣甘英使大秦"
+      }
+    ],
+    "forwardLabel": "奉命出使的甘英",
+    "reverseLabel": "派其出使的西域都护",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "zhang-lu",
+    "b": "caocao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "建安二十年曹操攻入汉中；张鲁离南郑至巴中，后率家人出降，曹操封其为镇南将军、阆中侯。",
+    "reason": "《三国志·张鲁传》清楚说明败后出降及优礼安置，不将归降误写为直接被擒。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷08",
+        "title": "《三国志》卷08《张鲁传》",
+        "locator": "鲁奔巴中出降段",
+        "quote": "太祖逆拜魯鎮南將軍"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷9",
+        "title": "《后汉书》卷9《献帝纪》",
+        "locator": "建安二十年",
+        "quote": "曹操破漢中，張魯降"
+      }
+    ],
+    "forwardLabel": "攻汉中并接受其归降",
+    "reverseLabel": "汉中归降、受封镇南将军",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "fa-zheng",
+    "b": "liubei",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "法正向刘备建议乘魏留守汉中可攻之机进兵，刘备采纳并率军入汉中；法正助其判断定军山出击时机。",
+    "reason": "《三国志·法正传》明确建策及采纳关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷37",
+        "title": "《三国志》卷37《法正传》",
+        "locator": "建议进取汉中段",
+        "quote": "先主善其策，乃率諸將進兵漢中"
+      }
+    ],
+    "forwardLabel": "采纳进兵汉中之策的刘备",
+    "reverseLabel": "献取汉中计的法正",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "cao-zhi",
+    "b": "caopi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "曹植有丁仪等支持，曾与曹丕竞争储位；曹丕继位后对曹植施加藩王约束。曹丕称曹植为同母弟。",
+    "reason": "《陈思王植传》记录争嗣，裴注引魏书诏明确兄弟关系；不将流行七步诗故事作为本条依据。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷19",
+        "title": "《三国志》卷19《陈思王植传》",
+        "locator": "储位竞争段",
+        "quote": "太祖狐疑，幾為太子者數矣"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷19",
+        "title": "《三国志》卷19《陈思王植传》",
+        "locator": "黄初二年附魏书诏",
+        "quote": "植，朕之同母弟"
+      }
+    ],
+    "forwardLabel": "同母兄长，储位竞争者",
+    "reverseLabel": "同母弟，曾竞争储位",
+    "category": "血缘"
+  },
+  {
+    "a": "shu-li-yan",
+    "b": "zhugeliang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "刘备临终李严（后改名李平）与诸葛亮同受遗诏，李严留镇永安；建兴九年督运不继，诸葛亮出示其往来文书并弹劾。",
+    "reason": "《李严传》有托孤与粮运失误两段，体现共同辅政关系后转冲突，而非始终敌对。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷40",
+        "title": "《三国志》卷40《李严传》",
+        "locator": "章武三年段",
+        "quote": "嚴與諸葛亮並受遺詔輔少主"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷40",
+        "title": "《三国志》卷40《李严传》",
+        "locator": "建兴九年督运段",
+        "quote": "亮具出其前後手筆書疏本末"
+      }
+    ],
+    "forwardLabel": "同受托孤、后弹劾粮运责任",
+    "reverseLabel": "同受托孤、后督运失职",
+    "category": "政治交往"
+  },
+  {
+    "a": "deng-zhi",
+    "b": "sunquan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "诸葛亮命邓芝赴吴修好，孙权初有顾虑，听邓芝论吴蜀联合后接受修好建议。",
+    "reason": "《邓芝传》详细载两人当面交涉，未仅依据使者与国君同代推断。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷45",
+        "title": "《三国志》卷45《邓芝传》",
+        "locator": "邓芝使吴段",
+        "quote": "權默然良久曰：「君言是也。」"
+      }
+    ],
+    "forwardLabel": "接受吴蜀修好提议的吴主",
+    "reverseLabel": "来吴斡旋联盟的蜀使",
+    "category": "政治交往"
+  },
+  {
+    "a": "ma-su",
+    "b": "zhugeliang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "诸葛亮北伐时任命马谡在前督诸军；马谡在街亭违节度，败于张郃。",
+    "reason": "《诸葛亮传》明确任命、违令和战败；更具体军事责任仍应结合战事分析。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+        "title": "《三国志》卷35《诸葛亮传》",
+        "locator": "街亭之战段",
+        "quote": "亮使馬謖督諸軍在前，與郃戰于街亭"
+      }
+    ],
+    "forwardLabel": "委任并节制马谡的蜀丞相",
+    "reverseLabel": "受命督军，街亭失利",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "wei-yan",
+    "b": "liubei",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "刘备取得汉中后，擢拔魏延为都督，命其镇守汉中。",
+    "reason": "《先主传》准确记载任命关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "title": "《三国志》卷32《先主传》",
+        "locator": "建安二十四年还成都段",
+        "quote": "拔魏延為都督，鎮漢中"
+      }
+    ],
+    "forwardLabel": "拔任魏延镇汉中的刘备",
+    "reverseLabel": "受命镇守汉中的魏延",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "jiang-wan",
+    "b": "zhugeliang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "诸葛亮北伐时蒋琬管理后方，保证兵粮，诸葛亮秘密奏刘禅建议在自己死后以蒋琬承担后事。",
+    "reason": "《蒋琬传》明确供给、信任及推荐继任三点。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷44",
+        "title": "《三国志》卷44《蒋琬传》",
+        "locator": "建兴八年后段",
+        "quote": "亮數外出，琬常足食足兵以相供給"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷44",
+        "title": "《三国志》卷44《蒋琬传》",
+        "locator": "密表后主段",
+        "quote": "臣若不幸，後事宜以付琬"
+      }
+    ],
+    "forwardLabel": "重用并建议其继任的诸葛亮",
+    "reverseLabel": "主持后方并获举荐的蒋琬",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "fei-yi",
+    "b": "jiang-wan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "蒋琬由汉中还涪后费祎升任大将军、录尚书事，主持重要军政事务。",
+    "reason": "《费祎传》明确职务承接；不是蒋琬死后才开始，原描述‘病后费祎继任’宜明确时间阶段。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷44",
+        "title": "《三国志》卷44《费祎传》",
+        "locator": "蒋琬还涪段",
+        "quote": "琬自漢中還涪，禕遷大將軍，錄尚書事"
+      }
+    ],
+    "forwardLabel": "先任大将军，后还涪",
+    "reverseLabel": "蒋琬还涪后迁大将军",
+    "category": "同僚"
+  },
+  {
+    "a": "fei-yi",
+    "b": "jiang-wei",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "姜维希图大举用兵时，费祎常加限制，给兵不超过一万人；费祎死后姜维率数万人出征。",
+    "reason": "《姜维传》有直接政策限制关系及其后变化。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷44",
+        "title": "《三国志》卷44《姜维传》",
+        "locator": "延熙十二年后段",
+        "quote": "費禕常裁製不從，與其兵不過萬人"
+      }
+    ],
+    "forwardLabel": "请求大举出兵而受限制",
+    "reverseLabel": "节制姜维外征兵力",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "jiang-wei",
+    "b": "dengai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "蜀汉姜维与魏将邓艾多次交战，延熙十九年上邽、景耀五年侯和两战姜维均被邓艾击败。",
+    "reason": "《后主传》明载两场战役；属实际敌对交战关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷33",
+        "title": "《三国志》卷33《后主传》",
+        "locator": "延熙十九年与景耀五年",
+        "quote": "姜維復率眾出侯和，為鄧艾所破"
+      }
+    ],
+    "forwardLabel": "多次阻击姜维的魏将",
+    "reverseLabel": "多次与邓艾交战的蜀将",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "wang-ling",
+    "b": "simayi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "王凌谋划废立之事被告发后，司马懿率中军讨之。王凌势穷出迎请罪。",
+    "reason": "《王凌传》明确太傅司马宣王亲率军与王凌相见；不把未实施的废立写作已经完成。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷28",
+        "title": "《三国志》卷28《王凌传》",
+        "locator": "嘉平三年段",
+        "quote": "宣王將中軍乘水道討凌"
+      }
+    ],
+    "forwardLabel": "率军逼其出迎的司马懿",
+    "reverseLabel": "谋废立被告发、出迎的王凌",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "guanqiu-jian",
+    "b": "sima-shi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "毌丘俭与文钦以讨司马师为名起兵；司马师亲率军征讨，最终淮南叛乱被平。",
+    "reason": "《毌丘俭传》《晋书·景帝纪》均记起兵与征讨；纪年月份有点校注异，不据该条断定具体月份。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷28",
+        "title": "《三国志》卷28《毌丘俭传》",
+        "locator": "正元二年段",
+        "quote": "罪狀大將軍司馬景王"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷002",
+        "title": "《晋书》卷002《景帝纪》",
+        "locator": "正元二年征讨段",
+        "quote": "帝統中軍步騎十餘萬以征之"
+      }
+    ],
+    "forwardLabel": "率军镇压起兵的司马师",
+    "reverseLabel": "起兵对抗司马师的毌丘俭",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "zhuge-dan",
+    "b": "simazhao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "诸葛诞拒绝朝廷征召、据淮南作乱，司马昭主张合诸军征讨并奉魏帝、太后东征。",
+    "reason": "《诸葛诞传》和《晋书·文帝纪》明确直接政治军事对抗。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷28",
+        "title": "《三国志》卷28《诸葛诞传》",
+        "locator": "受召为司空段",
+        "quote": "誕被詔書，愈恐，遂反"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷002",
+        "title": "《晋书》卷002《文帝纪》",
+        "locator": "甘露二年东征段",
+        "quote": "奉天子及皇太后東征"
+      }
+    ],
+    "forwardLabel": "组织围讨淮南的司马昭",
+    "reverseLabel": "拒征召据寿春起兵",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "sima-shi",
+    "b": "simayi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "司马师是司马懿长子；司马懿谋诛曹爽时与司马师密谋，政变成功后司马师受封。",
+    "reason": "《晋书·景帝纪》明确父子和共同谋划。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷002",
+        "title": "《晋书》卷002《景帝纪》",
+        "locator": "篇首与高平陵政变段",
+        "quote": "景皇帝諱師，字子元，宣帝長子也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷002",
+        "title": "《晋书》卷002《景帝纪》",
+        "locator": "宣帝将诛曹爽段",
+        "quote": "獨與帝潛畫"
+      }
+    ],
+    "forwardLabel": "父亲司马懿，密谋政变",
+    "reverseLabel": "长子司马师，参与高平陵政变",
+    "category": "血缘"
+  },
+  {
+    "a": "sima-shi",
+    "b": "simazhao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "司马昭为司马师同母弟，司马师临终让司马昭统军，司马师死后司马昭入洛阳辅政。",
+    "reason": "《晋书·文帝纪》明确亲属及军政权力承接。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷002",
+        "title": "《晋书》卷002《文帝纪》",
+        "locator": "篇首",
+        "quote": "景帝之母弟也"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷002",
+        "title": "《晋书》卷002《景帝纪》",
+        "locator": "临终段",
+        "quote": "使文帝總統諸軍"
+      }
+    ],
+    "forwardLabel": "同母弟，接任辅政",
+    "reverseLabel": "同母兄，临终交付军权",
+    "category": "血缘"
+  },
+  {
+    "a": "cao-mao",
+    "b": "simazhao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "魏帝曹髦因军政权力受制而欲亲出讨司马昭，遭司马昭集团所属军队阻击，成济刺帝致死。",
+    "reason": "《三国志·高贵乡公纪》正文与裴注所引《汉晋春秋》等记载事件，细节记载有异；不声称司马昭当场亲自杀帝。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷04",
+        "title": "《三国志》卷04《高贵乡公纪》",
+        "locator": "甘露五年裴注引汉晋春秋",
+        "quote": "司馬昭之心，路人所知也。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷04",
+        "title": "《三国志》卷04《高贵乡公纪》",
+        "locator": "同段",
+        "quote": "濟即前刺帝"
+      }
+    ],
+    "forwardLabel": "曹髦意图讨伐的掌权者",
+    "reverseLabel": "欲讨司马昭、遭部属阻击遇害",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "cao-mao",
+    "b": "jia-chong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "曹髦亲出，贾充率部迎战，其属成济在贾充指示后刺帝。",
+    "reason": "《高贵乡公纪》裴注引《汉晋春秋》等明确军队接战及刺帝者；不同引书贾充具体措辞有异。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷04",
+        "title": "《三国志》卷04《高贵乡公纪》",
+        "locator": "甘露五年裴注引汉晋春秋",
+        "quote": "中護軍賈充又逆帝戰於南闕下"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷04",
+        "title": "《三国志》卷04《高贵乡公纪》",
+        "locator": "同段",
+        "quote": "濟即前刺帝"
+      }
+    ],
+    "forwardLabel": "率部阻击曹髦的贾充",
+    "reverseLabel": "被其部属成济刺杀的魏帝",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "lu-kang",
+    "b": "luxun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "陆抗为陆逊次子，陆逊死后陆抗继承其爵并率领其旧部。",
+    "reason": "《陆逊传》《陆抗传》正文相接，明确父子和继承关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+        "title": "《三国志》卷58《陆逊传》",
+        "locator": "篇末",
+        "quote": "長子延早夭，次子抗襲爵"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+        "title": "《三国志》卷58《陆抗传》",
+        "locator": "篇首",
+        "quote": "領遜眾五千人"
+      }
+    ],
+    "forwardLabel": "父亲陆逊，旧部由己继领",
+    "reverseLabel": "次子陆抗，袭爵领旧部",
+    "category": "血缘"
+  },
+  {
+    "a": "lu-kang",
+    "b": "bu-chan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙吴西陵督步阐据城降晋后，陆抗调诸军赴西陵围攻，同时布防晋军来援。",
+    "reason": "《陆抗传》明确叛降与围剿关系；本条确证直接军事对抗而非旁人共现。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+        "title": "《三国志》卷58《陆抗传》",
+        "locator": "凤凰元年段",
+        "quote": "西陵督步闡據城以叛，遣使降晉"
+      }
+    ],
+    "forwardLabel": "据西陵降晋的步阐",
+    "reverseLabel": "领吴军围西陵的陆抗",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "lu-kang",
+    "b": "yang-hu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "步阐据西陵降晋时，晋将羊祜率军向江陵，陆抗选择优先围西陵并命破堰以阻晋军运粮。",
+    "reason": "《陆抗传》明确吴晋边境军事行动相互针对。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+        "title": "《三国志》卷58《陆抗传》",
+        "locator": "西陵之战段",
+        "quote": "晉車騎將軍羊祜率師向江陵"
+      }
+    ],
+    "forwardLabel": "率晋军向江陵的羊祜",
+    "reverseLabel": "在西陵阻晋援的陆抗",
+    "category": "敌对·竞争"
+  },
+  {
+    "a": "du-yu",
+    "b": "yang-hu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "羊祜病重时荐杜预继代自己主持荆州军事。",
+    "reason": "《晋书·羊祜传》明确推荐自代，不根据先后任职机械推导。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷034",
+        "title": "《晋书》卷034《羊祜传》",
+        "locator": "病笃临终段",
+        "quote": "疾漸篤，乃舉杜預自代"
+      }
+    ],
+    "forwardLabel": "推荐自己继任的羊祜",
+    "reverseLabel": "获荐继任的杜预",
+    "category": "政治交往"
+  },
+  {
+    "a": "yang-hu",
+    "b": "wang-jun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "晋准备伐吴时，羊祜建议将原拟调任大司农的王濬留在益州负责诸军事，秘密修造舟船。",
+    "reason": "《晋书·羊祜传》明确举荐及战略用途。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷034",
+        "title": "《晋书》卷034《羊祜传》",
+        "locator": "谋伐吴造船段",
+        "quote": "因表留浚監益州諸軍事"
+      }
+    ],
+    "forwardLabel": "获荐留任益州造船的王濬",
+    "reverseLabel": "上表荐其留任的羊祜",
+    "category": "政治交往"
+  },
+  {
+    "a": "sun-jian",
+    "b": "sun-ce",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙策为孙坚之子；孙坚死后孙策依袁术，袁术将孙坚旧部交还孙策。",
+    "reason": "《孙策传》明载父子及旧部由袁术交还；非孙坚临终直接授兵。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+        "title": "《三国志》卷46《孙策传》",
+        "locator": "孙策投袁术段",
+        "quote": "以堅部曲還策"
+      }
+    ],
+    "forwardLabel": "儿子孙策，后收回旧部",
+    "reverseLabel": "父亲孙坚，旧部后归己",
+    "category": "血缘"
+  },
+  {
+    "a": "sun-jian",
+    "b": "sunquan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙权为孙坚之子、孙策之弟。",
+    "reason": "《三国志》卷46裴注引志林列孙坚诸子，并有卷47《吴主传》篇首叙述父兄。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+        "title": "《三国志》卷46《孙坚传》",
+        "locator": "篇末裴注引志林",
+        "quote": "堅有五子：策、權、翊、匡"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+        "title": "《三国志》卷47《吴主传》",
+        "locator": "篇首",
+        "quote": "兄策旣定諸郡"
+      }
+    ],
+    "forwardLabel": "儿子孙权",
+    "reverseLabel": "父亲孙坚",
+    "category": "血缘"
+  },
+  {
+    "a": "sun-ce",
+    "b": "sunquan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙策重伤临终将印绶交给弟孙权，嘱张昭等辅佐其弟，孙权随后接掌江东。",
+    "reason": "《孙策传》与《吴主传》明确兄弟及交接关系。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+        "title": "《三国志》卷46《孙策传》",
+        "locator": "临终托付段",
+        "quote": "呼權佩以印綬"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+        "title": "《三国志》卷47《吴主传》",
+        "locator": "篇首",
+        "quote": "兄策旣定諸郡"
+      }
+    ],
+    "forwardLabel": "弟弟孙权，受托继领江东",
+    "reverseLabel": "兄长孙策，临终托付",
+    "category": "血缘"
+  },
+  {
+    "a": "sun-ce",
+    "b": "zhouyu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙策、周瑜同年相交，孙策东渡进取江东时写信召周瑜，周瑜率兵迎接并参与攻城进军。",
+    "reason": "《周瑜传》明确早年友善与共同进兵。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+        "title": "《三国志》卷54《周瑜传》",
+        "locator": "周瑜早年与策交好段",
+        "quote": "堅子策與瑜同年，獨相友善"
+      }
+    ],
+    "forwardLabel": "早年好友周瑜，助其进取江东",
+    "reverseLabel": "早年好友孙策，与之合兵",
+    "category": "同僚"
+  },
+  {
+    "a": "sun-ce",
+    "b": "yuan-shu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙策早年依附袁术，袁术将孙坚部曲交还孙策并派其攻陆康；袁术先后未兑现许诺，孙策渐失望。",
+    "reason": "《孙策传》详细记述依附、交还部曲及关系变化。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+        "title": "《三国志》卷46《孙策传》",
+        "locator": "兴平元年后段",
+        "quote": "以堅部曲還策"
+      }
+    ],
+    "forwardLabel": "曾归附的袁术，交还父兵",
+    "reverseLabel": "依附后逐渐离心的孙策",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "sun-ce",
+    "b": "zhang-zhao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙策因伤临终将弟孙权托付张昭，张昭率群僚扶助孙权接掌江东。",
+    "reason": "《张昭传》明确直接托付：不是根据两人在孙权朝同任官职推断。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷52",
+        "title": "《三国志》卷52《张昭传》",
+        "locator": "策临亡段",
+        "quote": "策臨亡，以弟權托昭"
+      }
+    ],
+    "forwardLabel": "受托辅佐孙权的张昭",
+    "reverseLabel": "临终托付孙权的孙策",
+    "category": "政治交往"
+  },
+  {
+    "a": "zhang-zhao",
+    "b": "sunquan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙权接任江东时，张昭率群僚推立、劝其视事，随后任孙权长史。",
+    "reason": "《张昭传》明确辅政与职务。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷52",
+        "title": "《三国志》卷52《张昭传》",
+        "locator": "孙权初掌江东段",
+        "quote": "昭復爲權長史，授任如前"
+      }
+    ],
+    "forwardLabel": "受其辅佐接掌江东的孙权",
+    "reverseLabel": "辅佐其继位的长史张昭",
+    "category": "君臣·上下级"
+  },
+  {
+    "a": "sun-jian",
+    "b": "liu-biao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙坚奉袁术之命攻刘表，战斗中中流矢而死，进攻军无功。",
+    "reason": "《刘表传》明确双方敌对军政关系，不写成刘表本人放箭杀孙坚。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+        "title": "《三国志》卷06《刘表传》",
+        "locator": "袁术令孙坚攻表段",
+        "quote": "使堅攻表。堅爲流矢所中死"
+      }
+    ],
+    "forwardLabel": "孙坚进攻的荆州主刘表",
+    "reverseLabel": "攻己辖区时战死的孙坚",
+    "category": "敌对·竞争"
+  }
+]

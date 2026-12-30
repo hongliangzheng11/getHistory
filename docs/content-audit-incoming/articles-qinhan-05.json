@@ -1,0 +1,667 @@
+[
+  {
+    "eventId": "event-wen-jing",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "文帝前180、景帝前157、武帝前141",
+      "people": "刘恒、景帝、缇萦",
+      "background": "战后恢复与制度延续",
+      "course": "农业、法律、郡国",
+      "outcome": "七国之乱后中央地方格局变化",
+      "evidence": "平准书与文帝本纪可核若干，非完整家庭经济记录"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "代王入京后为何需要重整朝廷",
+        "claim": "大臣迎代王为文帝",
+        "disposition": "verified",
+        "reason": "吕太后本纪记选择代王。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷009",
+            "title": "《史记·吕太后本纪》",
+            "locator": "卷9，内置原文第31段",
+            "quote": "諸大臣相與陰謀曰：「少帝及梁、淮陽、常山王，皆非真孝惠子也。呂后以計詐名他人子，殺其母，養後宮，令孝惠子之，立",
+            "chapterId": "shiji-009",
+            "anchor": "諸大臣相與陰謀曰：「少帝及梁、淮陽、常山"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷009",
+            "title": "《史记·吕太后本纪》",
+            "locator": "卷9，内置原文第32段",
+            "quote": "東牟侯興居曰：「誅呂氏吾無功，請得除宮。」乃與太仆汝陰侯滕公入宮，前謂少帝曰：「足下非劉氏，不當立。」乃顧麾左",
+            "chapterId": "shiji-009",
+            "anchor": "東牟侯興居曰：「誅呂氏吾無功，請得除宮。"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "司法制度如何逐步调整",
+        "claim": "缇萦上书后文帝诏法改肉刑",
+        "disposition": "verified",
+        "reason": "孝文本纪十三年相关叙事。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷010",
+            "title": "《史记·孝文本纪》",
+            "locator": "卷10，内置原文第26段",
+            "quote": "五月，齊太倉令淳于公有罪當刑，詔獄逮徙系長安。太倉公無男，有女五人。太倉公將行會逮，罵其女曰：「生子不生男，有",
+            "chapterId": "shiji-010",
+            "anchor": "五月，齊太倉令淳于公有罪當刑，詔獄逮徙系"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "边疆压力与政策选择",
+        "claim": "文帝时期恢复和亲但边境冲突未停",
+        "disposition": "verified",
+        "reason": "匈奴列传记文帝和亲及边境冲突。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷110",
+            "title": "《史记·匈奴列传》",
+            "locator": "卷110，内置原文第17段",
+            "quote": "至孝文帝初立，復修和親之事。其三年五月，匈奴右賢王入居河南地，侵盜上郡葆塞蠻夷，殺略人民。於是孝文帝詔丞相灌嬰",
+            "chapterId": "shiji-110",
+            "anchor": "至孝文帝初立，復修和親之事。其三年五月，"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "为何景帝时期仍会爆发内战",
+        "claim": "景帝三年吴楚七国起兵",
+        "disposition": "verified",
+        "reason": "孝景本纪列七王。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷011",
+            "title": "《史记·孝景本纪》",
+            "locator": "卷11，内置原文第5段",
+            "quote": "三年正月乙巳，赦天下。長星出西方。天火燔雒陽東宮大殿城室。吳王濞、楚王戊、趙王遂、膠西王卬、濟南王辟光、菑川王",
+            "chapterId": "shiji-011",
+            "anchor": "三年正月乙巳，赦天下。長星出西方。天火燔"
+          }
+        ]
+      },
+      {
+        "id": "qh-5",
+        "sectionTitle": "文景积累如何连接武帝时期",
+        "claim": "文景恢复积累，武帝时期用兵等增加财政支出",
+        "disposition": "verified",
+        "reason": "平准书记汉初后积累及随后府库耗费；非全部社会经济指标。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷030",
+            "title": "《史记·平准书》",
+            "locator": "卷30，内置原文第7段",
+            "quote": "至今上即位數歲，漢興七十餘年之閒，國家無事，非遇水旱之災，民則人給家足，都鄙廩庾皆滿，而府庫餘貨財。京師之錢累",
+            "chapterId": "shiji-030",
+            "anchor": "至今上即位數歲，漢興七十餘年之閒，國家無"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷030",
+            "title": "《史记·平准书》",
+            "locator": "卷30，内置原文第9段",
+            "quote": "其後漢將歲以數萬騎出擊胡，及車騎將軍衛青取匈奴河南地，筑朔方。當是時，漢通西南夷道，作者數萬人，千里負擔饋糧，",
+            "chapterId": "shiji-030",
+            "anchor": "其後漢將歲以數萬騎出擊胡，及車騎將軍衛青"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷010",
+        "disposition": "verified",
+        "reason": "缇萦上书后文帝诏法改肉刑",
+        "locator": "卷10，内置原文第26段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷011",
+        "disposition": "verified",
+        "reason": "景帝三年吴楚七国起兵",
+        "locator": "卷11，内置原文第5段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷030",
+        "disposition": "verified",
+        "reason": "文景恢复积累，武帝时期用兵等增加财政支出",
+        "locator": "卷30，内置原文第7段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷057",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“文景时期的休养生息与郡国矛盾”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷101",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“文景时期的休养生息与郡国矛盾”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-han-punishment",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "文帝十三年通行前167",
+      "people": "文帝、缇萦",
+      "background": "旧刑制及陈情",
+      "course": "诏改肉刑",
+      "outcome": "不等于废除所有刑罚",
+      "evidence": "孝文本纪支持陈情及诏，实施效果需汉书刑法志"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "缇萦故事",
+        "claim": "缇萦随父至长安并上书",
+        "disposition": "verified",
+        "reason": "孝文本纪记上书过程；具体对话非现代记录。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷010",
+            "title": "《史记·孝文本纪》",
+            "locator": "卷10，内置原文第26段",
+            "quote": "五月，齊太倉令淳于公有罪當刑，詔獄逮徙系長安。太倉公無男，有女五人。太倉公將行會逮，罵其女曰：「生子不生男，有",
+            "chapterId": "shiji-010",
+            "anchor": "五月，齊太倉令淳于公有罪當刑，詔獄逮徙系"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "除肉刑的政策变化",
+        "claim": "文帝十三年诏调整肉刑",
+        "disposition": "verified",
+        "reason": "同段含诏书，强调改过机会。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷010",
+            "title": "《史记·孝文本纪》",
+            "locator": "卷10，内置原文第26段",
+            "quote": "五月，齊太倉令淳于公有罪當刑，詔獄逮徙系長安。太倉公無男，有女五人。太倉公將行會逮，罵其女曰：「生子不生男，有",
+            "chapterId": "shiji-010",
+            "anchor": "五月，齊太倉令淳于公有罪當刑，詔獄逮徙系"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "法律改革为何仍需评估",
+        "claim": "改制后替代刑实际效果复杂",
+        "disposition": "insufficient",
+        "reason": "孝文本纪只能核诏令，不能证明此后施行效果，尚需刑法志。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷010",
+            "title": "《史记·孝文本纪》",
+            "locator": "卷10，内置原文第26段",
+            "quote": "五月，齊太倉令淳于公有罪當刑，詔獄逮徙系長安。太倉公無男，有女五人。太倉公將行會逮，罵其女曰：「生子不生男，有",
+            "chapterId": "shiji-010",
+            "anchor": "五月，齊太倉令淳于公有罪當刑，詔獄逮徙系"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷010",
+        "disposition": "verified",
+        "reason": "缇萦随父至长安并上书；文帝十三年诏调整肉刑；改制后替代刑实际效果复杂",
+        "locator": "卷10，内置原文第26段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-seven-states",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "景帝三年通行前154",
+      "people": "刘濞、晁错、袁盎、周亚夫",
+      "background": "削地与王国权力",
+      "course": "起兵、晁错被处死、战争",
+      "outcome": "王国重置",
+      "evidence": "本纪与纪传均可核，诸侯内心不能确证"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "汉初为什么形成强大的诸侯王国",
+        "claim": "吴国铜、盐资源与王国经济力量相关",
+        "disposition": "verified",
+        "reason": "平准书记吴借山铸钱，须对照吴王濞列传才能核具体盐业。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷030",
+            "title": "《史记·平准书》",
+            "locator": "卷30，内置原文第4段",
+            "quote": "至孝文時，莢錢益多，輕，乃更鑄四銖錢，其文為「半兩」，令民縱得自鑄錢。故吳諸侯也，以即山鑄錢，富埒天子，其後卒",
+            "chapterId": "shiji-030",
+            "anchor": "至孝文時，莢錢益多，輕，乃更鑄四銖錢，其"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "晁错如何提出削藩",
+        "claim": "晁错建议削诸侯地，七国起兵",
+        "disposition": "verified",
+        "reason": "袁盎晁错列传及吴王濞列传记削郡与反叛。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷101",
+            "title": "《史记·袁盎晁错列传》",
+            "locator": "卷101，内置原文第21段",
+            "quote": "遷為御史大夫，請諸侯之罪過，削其地，收其枝郡。奏上，上令公卿列侯宗室集議，莫敢難，獨竇嬰爭之，由此與錯有卻。錯",
+            "chapterId": "shiji-101",
+            "anchor": "遷為御史大夫，請諸侯之罪過，削其地，收其"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷106",
+            "title": "《史记·吴王濞列传》",
+            "locator": "卷106，内置原文第8段",
+            "quote": "諸侯既新削罰，振恐，多怨晁錯。及削吳會稽、豫章郡書至，則吳王先起兵，膠西正月丙午誅漢吏二千石以下，膠東、菑川、",
+            "chapterId": "shiji-106",
+            "anchor": "諸侯既新削罰，振恐，多怨晁錯。及削吳會稽"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "晁错被杀后叛军为何仍然进攻",
+        "claim": "诛晁错后战争未止，反叛并非仅为个人",
+        "disposition": "verified",
+        "reason": "袁盎晁错列传评价其口号，仍是传世叙事；不能直接证明所有王的内心。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷101",
+            "title": "《史记·袁盎晁错列传》",
+            "locator": "卷101，内置原文第22段",
+            "quote": "鼂錯已死，謁者仆射鄧公為校尉，擊吳楚軍為將。還，上書言軍事，謁見上。上問曰：「道軍所來，聞鼂錯死，吳楚罷不？」",
+            "chapterId": "shiji-101",
+            "anchor": "鼂錯已死，謁者仆射鄧公為校尉，擊吳楚軍為"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷106",
+            "title": "《史记·吴王濞列传》",
+            "locator": "卷106，内置原文第20段",
+            "quote": "初，吳王首反，并將楚兵，連齊趙。正月起兵，三月皆破，獨趙後下。復置元王少子平陸侯禮為楚王，續元王後。徙汝南王非",
+            "chapterId": "shiji-106",
+            "anchor": "初，吳王首反，并將楚兵，連齊趙。正月起兵"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "战争结果如何改变王国治理",
+        "claim": "七国之乱数月内平息，楚王后续另立",
+        "disposition": "verified",
+        "reason": "吴王濞列传记正月起兵、三月皆破，赵后下及新封。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷106",
+            "title": "《史记·吴王濞列传》",
+            "locator": "卷106，内置原文第20段",
+            "quote": "初，吳王首反，并將楚兵，連齊趙。正月起兵，三月皆破，獨趙後下。復置元王少子平陸侯禮為楚王，續元王後。徙汝南王非",
+            "chapterId": "shiji-106",
+            "anchor": "初，吳王首反，并將楚兵，連齊趙。正月起兵"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷011",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“吴楚七国之乱与中央削藩”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷101",
+        "disposition": "verified",
+        "reason": "晁错建议削诸侯地，七国起兵；诛晁错后战争未止，反叛并非仅为个人",
+        "locator": "卷101，内置原文第21段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷106",
+        "disposition": "verified",
+        "reason": "晁错建议削诸侯地，七国起兵；诛晁错后战争未止，反叛并非仅为个人；七国之乱数月内平息，楚王后续另立",
+        "locator": "卷106，内置原文第8段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷057",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“吴楚七国之乱与中央削藩”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷058",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“吴楚七国之乱与中央削藩”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  },
+  {
+    "eventId": "event-wudi",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "前141至前87；各政策各有独立纪年",
+      "people": "刘彻、主父偃、张骞、公孙弘、桑弘羊",
+      "background": "文景积累与边疆",
+      "course": "分封、外交、财政、历法",
+      "outcome": "中央动员增强、财政压力",
+      "evidence": "主要史记诸传；轮台诏需另核汉书"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "诸侯关系如何继续调整",
+        "claim": "主父偃倡诸侯分封子弟以减王国集中领地",
+        "disposition": "verified",
+        "reason": "平津侯主父列传有具体建议。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷112",
+            "title": "《史记·平津侯主父列传》",
+            "locator": "卷112，内置原文第24段",
+            "quote": "偃說上曰：「古者諸侯不過百里，彊弱之形易制。今諸侯或連城數十，地方千里，緩則驕奢易為淫亂，急則阻其彊而合從以逆",
+            "chapterId": "shiji-112",
+            "anchor": "偃說上曰：「古者諸侯不過百里，彊弱之形易"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "从张骞出使到汉匈战争",
+        "claim": "张骞初使为联络月氏，未完成结盟",
+        "disposition": "verified",
+        "reason": "大宛列传记初衷和到达后不愿击匈奴。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷123",
+            "title": "《史记·大宛列传》",
+            "locator": "卷123，内置原文第3段",
+            "quote": "張騫，漢中人。建元中為郎。是時天子問匈奴降者，皆言匈奴破月氏王，以其頭為飲器，月氏遁逃而常怨仇匈奴，無與共擊之",
+            "chapterId": "shiji-123",
+            "anchor": "張騫，漢中人。建元中為郎。是時天子問匈奴"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷123",
+            "title": "《史记·大宛列传》",
+            "locator": "卷123，内置原文第4段",
+            "quote": "居匈奴中，益寬，騫因與其屬亡鄉月氏，西走數十日至大宛。大宛聞漢之饒財，欲通不得，見騫，喜，問曰：「若欲何之？」",
+            "chapterId": "shiji-123",
+            "anchor": "居匈奴中，益寬，騫因與其屬亡鄉月氏，西走"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "长期战争为什么需要财政变化",
+        "claim": "桑弘羊主持盐铁均输平准",
+        "disposition": "verified",
+        "reason": "平准书记录财政政策及争议。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷030",
+            "title": "《史记·平准书》",
+            "locator": "卷30，内置原文第19段",
+            "quote": "於是以東郭咸陽、孔僅為大農丞，領鹽鐵事；桑弘羊以計算用事，侍中。咸陽，齊之大煮鹽，孔僅，南陽大冶，皆致生累千金",
+            "chapterId": "shiji-030",
+            "anchor": "於是以東郭咸陽、孔僅為大農丞，領鹽鐵事；"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷030",
+            "title": "《史记·平准书》",
+            "locator": "卷30，内置原文第46段",
+            "quote": "式既在位，見郡國多不便縣官作鹽鐵，鐵器苦惡，賈貴，或彊令民賣買之。而船有算，商者少，物貴，乃因孔僅言船算事。上",
+            "chapterId": "shiji-030",
+            "anchor": "式既在位，見郡國多不便縣官作鹽鐵，鐵器苦"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷030",
+            "title": "《史记·平准书》",
+            "locator": "卷30，内置原文第48段",
+            "quote": "其明年，元封元年，卜式貶秩為太子太傅。而桑弘羊為治粟都尉，領大農，盡代僅筦天下鹽鐵。弘羊以諸官各自市，相與爭，",
+            "chapterId": "shiji-030",
+            "anchor": "其明年，元封元年，卜式貶秩為太子太傅。而"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "历法、学术与官员组织有何变化",
+        "claim": "太初改元及唐都、落下闳参与历算",
+        "disposition": "verified",
+        "reason": "历书记相关人员和改元。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷026",
+            "title": "《史记·历书》",
+            "locator": "卷26，内置原文第11段",
+            "quote": "至今上即位，招致方士，唐都分其天部，而巴落下閎運算轉曆，然後日辰之度與夏正同。乃改元，更官號，封泰山。因詔御史",
+            "chapterId": "shiji-026",
+            "anchor": "至今上即位，招致方士，唐都分其天部，而巴"
+          }
+        ]
+      },
+      {
+        "id": "qh-5",
+        "sectionTitle": "晚年治理压力与政策反思",
+        "claim": "轮台诏体现武帝晚年反思",
+        "disposition": "insufficient",
+        "reason": "现有史记各卷不足以支撑前89年轮台诏具体解释，需汉书西域传等。",
+        "sources": []
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷012",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉武帝时期：国家动员、边疆与制度调整”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷020",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉武帝时期：国家动员、边疆与制度调整”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷021",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉武帝时期：国家动员、边疆与制度调整”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷026",
+        "disposition": "verified",
+        "reason": "太初改元及唐都、落下闳参与历算",
+        "locator": "卷26，内置原文第11段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷028",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉武帝时期：国家动员、边疆与制度调整”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷030",
+        "disposition": "verified",
+        "reason": "桑弘羊主持盐铁均输平准",
+        "locator": "卷30，内置原文第19段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷110",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉武帝时期：国家动员、边疆与制度调整”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷111",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“汉武帝时期：国家动员、边疆与制度调整”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷112",
+        "disposition": "verified",
+        "reason": "主父偃倡诸侯分封子弟以减王国集中领地",
+        "locator": "卷112，内置原文第24段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷123",
+        "disposition": "verified",
+        "reason": "张骞初使为联络月氏，未完成结盟",
+        "locator": "卷123，内置原文第3段"
+      }
+    ]
+  },
+  {
+    "eventId": "event-western-envoy",
+    "reviewedAt": "2026-12-28",
+    "dimensions": {
+      "time": "建元中出发；13年返回，绝对年份通行换算",
+      "people": "张骞、堂邑父、大月氏",
+      "background": "汉求外交联络",
+      "course": "受拘、出访、回汉、再使",
+      "outcome": "地理政治信息扩展",
+      "evidence": "大宛列传真实原文；路线细节及换算仍需考证"
+    },
+    "claims": [
+      {
+        "id": "qh-1",
+        "sectionTitle": "为何汉朝把目光投向大月氏",
+        "claim": "初使月氏源于寻求对匈奴结盟",
+        "disposition": "verified",
+        "reason": "大宛列传记朝廷获悉月氏怨匈奴，募使。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷123",
+            "title": "《史记·大宛列传》",
+            "locator": "卷123，内置原文第3段",
+            "quote": "張騫，漢中人。建元中為郎。是時天子問匈奴降者，皆言匈奴破月氏王，以其頭為飲器，月氏遁逃而常怨仇匈奴，無與共擊之",
+            "chapterId": "shiji-123",
+            "anchor": "張騫，漢中人。建元中為郎。是時天子問匈奴"
+          }
+        ]
+      },
+      {
+        "id": "qh-2",
+        "sectionTitle": "第一次西行怎样遭遇阻碍",
+        "claim": "使团滞留匈奴后继续西行",
+        "disposition": "verified",
+        "reason": "本传记逃往月氏，经过大宛。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷123",
+            "title": "《史记·大宛列传》",
+            "locator": "卷123，内置原文第4段",
+            "quote": "居匈奴中，益寬，騫因與其屬亡鄉月氏，西走數十日至大宛。大宛聞漢之饒財，欲通不得，見騫，喜，問曰：「若欲何之？」",
+            "chapterId": "shiji-123",
+            "anchor": "居匈奴中，益寬，騫因與其屬亡鄉月氏，西走"
+          }
+        ]
+      },
+      {
+        "id": "qh-3",
+        "sectionTitle": "大宛、康居与大月氏如何联系",
+        "claim": "月氏已迁徙并无意返东与匈奴作战",
+        "disposition": "verified",
+        "reason": "本传记到达后无可联合。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷123",
+            "title": "《史记·大宛列传》",
+            "locator": "卷123，内置原文第4段",
+            "quote": "居匈奴中，益寬，騫因與其屬亡鄉月氏，西走數十日至大宛。大宛聞漢之饒財，欲通不得，見騫，喜，問曰：「若欲何之？」",
+            "chapterId": "shiji-123",
+            "anchor": "居匈奴中，益寬，騫因與其屬亡鄉月氏，西走"
+          }
+        ]
+      },
+      {
+        "id": "qh-4",
+        "sectionTitle": "返程与见闻为什么有价值",
+        "claim": "张骞回汉，记总计十三年",
+        "disposition": "verified",
+        "reason": "本传记再次受拘及回汉，又载去十三岁。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷123",
+            "title": "《史记·大宛列传》",
+            "locator": "卷123，内置原文第5段",
+            "quote": "留歲餘，還，并南山，欲從羌中歸，復為匈奴所得。留歲餘，單于死，左谷蠡王攻其太子自立，國內亂，騫與胡妻及堂邑父俱",
+            "chapterId": "shiji-123",
+            "anchor": "留歲餘，還，并南山，欲從羌中歸，復為匈奴"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷123",
+            "title": "《史记·大宛列传》",
+            "locator": "卷123，内置原文第6段",
+            "quote": "騫為人彊力，寬大信人，蠻夷愛之。堂邑父故胡人，善射，窮急射禽獸給食。初，騫行時百餘人，去十三歲，唯二人得還。",
+            "chapterId": "shiji-123",
+            "anchor": "騫為人彊力，寬大信人，蠻夷愛之。堂邑父故"
+          }
+        ]
+      },
+      {
+        "id": "qh-5",
+        "sectionTitle": "后续出使不能与第一次合并",
+        "claim": "后使乌孙并分派副使赴诸地",
+        "disposition": "verified",
+        "reason": "大宛列传记具体分派，多国通汉。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷123",
+            "title": "《史记·大宛列传》",
+            "locator": "卷123，内置原文第20段",
+            "quote": "騫因分遣副使使大宛、康居、大月氏、大夏、安息、身毒、于窴、扜穼及諸旁國。烏孫發導譯送騫還，騫與烏孫遣使數十人，",
+            "chapterId": "shiji-123",
+            "anchor": "騫因分遣副使使大宛、康居、大月氏、大夏、"
+          },
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷123",
+            "title": "《史记·大宛列传》",
+            "locator": "卷123，内置原文第22段",
+            "quote": "烏孫使既見漢人眾富厚，歸報其國，其國乃益重漢。其後歲餘，騫所遣使通大夏之屬者皆頗與其人俱來，於是西北國始通於漢",
+            "chapterId": "shiji-123",
+            "anchor": "烏孫使既見漢人眾富厚，歸報其國，其國乃益"
+          }
+        ]
+      },
+      {
+        "id": "qh-6",
+        "sectionTitle": "地名、路线和史料怎样读",
+        "claim": "亲历与传闻的国家有别",
+        "disposition": "verified",
+        "reason": "本传明确分别身所至与传闻。",
+        "sources": [
+          {
+            "url": "https://zh.wikisource.org/wiki/史記/卷123",
+            "title": "《史记·大宛列传》",
+            "locator": "卷123，内置原文第7段",
+            "quote": "騫身所至者大宛、大月氏、大夏、康居，而傳聞其旁大國五六，具為天子言之。曰：",
+            "chapterId": "shiji-123",
+            "anchor": "騫身所至者大宛、大月氏、大夏、康居，而傳"
+          }
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷110",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“张骞首次出使西域：结盟使命与地理见闻”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷123",
+        "disposition": "verified",
+        "reason": "初使月氏源于寻求对匈奴结盟；使团滞留匈奴后继续西行；月氏已迁徙并无意返东与匈奴作战；张骞回汉，记总计十三年；后使乌孙并分派副使赴诸地；亲历与传闻的国家有别",
+        "locator": "卷123，内置原文第3段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷112",
+        "disposition": "insufficient",
+        "reason": "现有出处未找到能独立支撑本文“张骞首次出使西域：结盟使命与地理见闻”具体叙述的逐条定位证据；本次核查据其他已定位史料，保留此引用供后续补查。"
+      }
+    ]
+  }
+]

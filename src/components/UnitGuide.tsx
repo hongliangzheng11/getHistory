@@ -1,4 +1,6 @@
 import { EvidenceDetails } from './EvidenceDetails';
+import { OriginalFold } from './OriginalFold';
+import { auditCaution, readerSourceTitle } from '../data/contentAudit';
 import { PersonAvatar } from './PersonPortrait';
 import { AppLink as Link } from '../navigation';
 import React, { useState } from 'react';
@@ -10,13 +12,13 @@ import { serif } from './Ink';
 
 import { allTies, type Tie, type Unit } from '../data/units';
 
-import { personRelationRows, sharedEvents } from "../data/personRelations";
+import { auditedPersonRelationRows, sharedEvents } from "../data/personRelations";
 
 export function RelationshipTree({ subject, ties }: { subject: string; ties?: Tie[] }) {
   const c = useColors();
   const root = findLibraryItem(subject);
   const isGuide = !!ties && ties !== allTies;
-  const branches = personRelationRows(subject, isGuide ? ties : undefined);
+  const branches = auditedPersonRelationRows(subject, isGuide ? ties : undefined);
   const relatedEvents = isGuide ? [] : sharedEvents(subject);
   const [selected, select] = useState<string>('全部');
   const [expanded, expand] = useState(false);
@@ -29,7 +31,7 @@ export function RelationshipTree({ subject, ties }: { subject: string; ties?: Ti
   const toggle = (name: string) => { select(name); expand(false); };
   return (
     <View testID="relationship-module" style={{ marginBottom: 12 }}>
-      <SectionHeading title="人物关系" note={branches.length ? branches.length + ' 位直接关联' : '暂无直接关系资料'} />
+      <SectionHeading title="人物关系" note={branches.length ? branches.length + ' 位相关人物' : '暂无直接关系资料'} />
       <View style={[s.tree, { backgroundColor: c.paper, borderColor: c.line }]}>
         {isGuide ? (
           <Link asChild href={{ pathname: '/detail/[id]', params: { id: subject } }}>
@@ -78,6 +80,17 @@ export function RelationshipTree({ subject, ties }: { subject: string; ties?: Ti
         {filtered.length > 6 && <Pressable accessibilityRole="button" onPress={() => expand(!expanded)} style={{ padding: 8, minHeight: 44, alignItems: 'center' }}>
           <Text style={{ color: c.green, fontWeight: '700' }}>{expanded ? '收起关系' : '查看更多关系（' + (filtered.length - 6) + '）'}</Text>
         </Pressable>}
+        {!isGuide && !!branches.length && <Link href={{ pathname: '/relations', params: { id: subject } }}
+          style={{ color: c.green, paddingVertical: 12, fontWeight: '700' }}>按人物查看关系变化　›</Link>}
+        {visible.some(row=>row.audit) && <OriginalFold title="关系来龙去脉">
+          {visible.filter(row=>row.audit).map(row=>{const audit=row.audit!,person=findLibraryItem(row.id);return <View key={row.id} testID="relation-audit-detail" style={{gap:5,borderTopWidth:1,borderColor:c.line,paddingVertical:8}}>
+            <Text style={{color:c.ink,fontWeight:'700',fontSize:14}}>{person&&nameOf(person)} · {row.label}</Text>
+            <Text style={{color:c.ink,lineHeight:21,fontSize:13}}>{audit.claim}</Text>
+            {auditCaution(audit.disposition)&&<Text style={{color:c.muted,lineHeight:21,fontSize:13}}>{auditCaution(audit.disposition)}：{audit.readerNote??audit.reason}</Text>}
+            {[audit.context,audit.change,audit.impact].filter(text=>text&&text!==audit.claim).map((text,i)=><Text key={i} style={{color:c.ink,lineHeight:21,fontSize:13}}>{text}</Text>)}
+            {audit.sources.map((source,i)=><Text key={source.url+':'+i} style={{color:c.muted,lineHeight:20,fontSize:12}}>{readerSourceTitle(source.title)} · {source.locator}</Text>)}
+          </View>;})}
+        </OriginalFold>}
         {!!relatedEvents.length && <View style={{ borderTopWidth: 1, borderColor: c.line, paddingTop: 10, gap: 8 }}>
           <Pressable accessibilityRole="button" accessibilityState={{ expanded: contextOpen }} onPress={() => setContextOpen(!contextOpen)} style={{ minHeight: 44, justifyContent: 'center' }}>
             <Text style={{ color: c.green, fontWeight: '700' }}>{contextOpen ? '收起' : '查看'}同一事件人物线索（{relatedEvents.length}）</Text>

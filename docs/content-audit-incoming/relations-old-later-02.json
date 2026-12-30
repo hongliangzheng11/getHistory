@@ -1,0 +1,261 @@
+[
+  {
+    "a": "wudi",
+    "b": "zhangqian",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "汉武帝时期招募出使月氏的人选，任郎官张骞应募出使。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-28）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对汉武帝与张骞身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷123",
+        "title": "《史记》卷123 · 大宛列传",
+        "locator": "张骞初次出使段",
+        "chapterId": "shiji-123",
+        "anchor": "騫以郎應募"
+      }
+    ],
+    "forwardLabel": "应募出使月氏的郎官",
+    "reverseLabel": "招募使节的汉武帝",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "cai-lun",
+    "b": "han-he",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "蔡伦改进造纸工艺并向汉和帝奏报，获帝认可；不应据此断定其首次发明造纸。",
+    "reason": "保留既有明确核对的外部传世史料及卷次定位（此前已核于2026-12-28）；本轮核对蔡伦与汉和帝身份、时代和双向标签，未将旧来源当成本次新增核证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷78",
+        "title": "《后汉书》卷78·宦者列传",
+        "locator": "蔡伦传元兴元年"
+      }
+    ],
+    "forwardLabel": "接受其奏报的汉和帝",
+    "reverseLabel": "呈报造纸改进成果的蔡伦",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "huang-zhong",
+    "b": "xiahou-yuan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "刘备在定军山与夏侯渊争夺，命黄忠领军，夏侯渊败亡。",
+    "reason": "保留既有明确核对的外部传世史料及卷次定位（此前已核于2026-12-28）；本轮核对黄忠与夏侯渊身份、时代和双向标签，未将旧来源当成本次新增核证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "title": "《三国志》卷32·先主传",
+        "locator": "建安二十四年春"
+      }
+    ],
+    "forwardLabel": "定军山交战对手夏侯渊",
+    "reverseLabel": "定军山交战对手黄忠",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "chen-qun",
+    "b": "caopi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "曹丕即王位后封陈群为昌武亭侯，任尚书，陈群创九品官人法。",
+    "reason": "保留既有明确核对的外部传世史料及卷次定位（此前已核于2026-12-28）；本轮核对陈群与曹丕身份、时代和双向标签，未将旧来源当成本次新增核证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷22",
+        "title": "《三国志》卷22·陈群传",
+        "locator": "曹丕即王位段"
+      }
+    ],
+    "forwardLabel": "任陈群为尚书的曹丕",
+    "reverseLabel": "创九品官人法的尚书",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "cao-huan",
+    "b": "simayan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "司马炎举行受魏禅仪式，魏帝曹奂的政权由晋政权取代。",
+    "reason": "保留既有明确核对的外部传世史料及卷次定位（此前已核于2026-12-28）；本轮核对曹奂与司马炎身份、时代和双向标签，未将旧来源当成本次新增核证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷003",
+        "title": "《晋书》卷3·武帝纪",
+        "locator": "泰始元年十二月"
+      }
+    ],
+    "forwardLabel": "接受魏禅让的晋武帝",
+    "reverseLabel": "让位于晋的魏帝",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "simayan",
+    "b": "wang-jun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "晋武帝司马炎命王濬准备伐吴，后王濬率军接受孙皓归降。",
+    "reason": "保留既有明确核对的外部传世史料及卷次定位（此前已核于2026-12-28）；本轮核对司马炎与王濬身份、时代和双向标签，未将旧来源当成本次新增核证。新增《晋书》王濬传明确帝命，原《三国志》仅支持受降，二者互补。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷48",
+        "title": "《三国志》卷48·三嗣主传",
+        "locator": "孙皓归降段"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/晉書/卷042",
+        "title": "《晋书》卷42·王濬传",
+        "locator": "武帝谋伐吴段",
+        "quote": "武帝謀伐吳，詔濬修舟艦"
+      }
+    ],
+    "forwardLabel": "奉诏准备军务并接受孙皓归降的将领",
+    "reverseLabel": "任命王濬参与统一战争的晋武帝"
+  },
+  {
+    "a": "tao-qian",
+    "b": "liubei",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "陶谦认为刘备可安定徐州，病卒后麋竺等推刘备领徐州。",
+    "reason": "保留既有明确核对的外部传世史料及卷次定位（此前已核于2026-12-28）；本轮核对陶谦与刘备身份、时代和双向标签，未将旧来源当成本次新增核证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "title": "《三国志》卷32·先主传",
+        "locator": "陶谦病重时"
+      }
+    ],
+    "forwardLabel": "受推荐后接领徐州的刘备",
+    "reverseLabel": "临终推荐刘备的徐州牧",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "lv-bu",
+    "b": "liubei",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "吕布早期投刘备，后来趁刘备与袁术相持取下邳，刘备退军后曾求和。",
+    "reason": "保留既有明确核对的外部传世史料及卷次定位（此前已核于2026-12-28）；本轮核对吕布与刘备身份、时代和双向标签，未将旧来源当成本次新增核证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "title": "《三国志》卷32·先主传",
+        "locator": "建安元年徐州段"
+      }
+    ],
+    "forwardLabel": "曾接纳吕布、后失下邳的刘备",
+    "reverseLabel": "曾投奔、后取下邳的吕布",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "liu-zhang",
+    "b": "liubei",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "刘璋遣法正迎刘备入益州，双方后来发生冲突，刘璋在成都出降。",
+    "reason": "保留既有明确核对的外部传世史料及卷次定位（此前已核于2026-12-28）；本轮核对刘璋与刘备身份、时代和双向标签，未将旧来源当成本次新增核证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "title": "《三国志》卷32·先主传",
+        "locator": "建安十六至十九年"
+      }
+    ],
+    "forwardLabel": "受邀入益州、后取代刘璋的刘备",
+    "reverseLabel": "邀其入蜀、后出降的益州牧",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "zhang-song",
+    "b": "liu-zhang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "别驾张松劝刘璋邀刘备入蜀对付张鲁，刘璋采纳。",
+    "reason": "保留既有明确核对的外部传世史料及卷次定位（此前已核于2026-12-28）；本轮核对张松与刘璋身份、时代和双向标签，未将旧来源当成本次新增核证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+        "title": "《三国志》卷32·先主传",
+        "locator": "建安十六年"
+      }
+    ],
+    "forwardLabel": "接受其迎刘备建议的益州牧",
+    "reverseLabel": "推荐刘备入蜀的别驾",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "cao-ren",
+    "b": "guanyu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "传文明确载关羽进军樊城攻曹仁，双方是当时的交战关系。",
+    "reason": "保留既有明确核对的外部传世史料及卷次定位（此前已核于2026-12-25）；本轮核对曹仁与关羽身份、时代和双向标签，未将旧来源当成本次新增核证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "title": "《三国志》卷36 关羽传",
+        "locator": "建安二十四年段"
+      }
+    ],
+    "forwardLabel": "进攻曹仁所部的关羽",
+    "reverseLabel": "与关羽交战的魏将",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "xu-huang",
+    "b": "cao-ren",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "关羽围攻曹仁于樊，曹操遣徐晃解围，关羽未能取樊城。",
+    "reason": "保留既有明确核对的外部传世史料及卷次定位（此前已核于2026-12-28）；本轮核对徐晃与曹仁身份、时代和双向标签，未将旧来源当成本次新增核证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "title": "《三国志》卷36·关羽传",
+        "locator": "建安二十四年"
+      }
+    ],
+    "forwardLabel": "守樊城并获徐晃援助的曹仁",
+    "reverseLabel": "奉命援救曹仁的徐晃",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "mi-fang",
+    "b": "guanyu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "糜芳亦作麋芳，任南郡太守，与关羽有军资供应争议，后归附孙权。",
+    "reason": "保留既有明确核对的外部传世史料及卷次定位（此前已核于2026-12-25）；本轮核对糜芳与关羽身份、时代和双向标签，未将旧来源当成本次新增核证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "title": "《三国志》卷36 关羽传",
+        "locator": "建安二十四年段"
+      }
+    ],
+    "forwardLabel": "有军资供应争议的关羽",
+    "reverseLabel": "曾下属、后归吴的南郡太守",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "mi-fang",
+    "b": "lvmeng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "吕蒙奉孙权命进至南郡，糜芳与士仁皆降；裴注引《吴书》说明麋芳交城的经过。",
+    "reason": "保留既有明确核对的外部传世史料及卷次定位（此前已核于2026-12-28）；本轮核对糜芳与吕蒙身份、时代和双向标签，未将旧来源当成本次新增核证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+        "title": "《三国志》卷54·吕蒙传",
+        "locator": "建安二十四年，吕蒙进入南郡段"
+      }
+    ],
+    "forwardLabel": "接收江陵归降的吴将",
+    "reverseLabel": "归降吴军的南郡太守",
+    "priorEvidenceOnly": true
+  }
+]

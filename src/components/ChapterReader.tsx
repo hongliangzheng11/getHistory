@@ -1,6 +1,6 @@
 import { AppLink as Link } from '../navigation';
 import React, { useEffect, useRef, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View, type LayoutChangeEvent } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions, type LayoutChangeEvent } from 'react-native';
 import { useApp } from '../context/AppContext';
 import { matchRange } from '../data/normalize';
 import { guides, eras, themes, selectionLabel } from '../data/readingGuides';
@@ -11,6 +11,7 @@ import { useColors } from './AppUI';
 import { HistoryTable } from './HistoryTable';
 import { serif } from './Ink';
 import { Connections, Mark, Translation } from './Reading';
+import { NoteEditor } from './PersonalNotes';
 
 export type ReaderTarget = {
   block?: string;
@@ -23,6 +24,7 @@ type Mode = '原文' | '原文与释义' | '释义';
 
 export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target: ReaderTarget }) {
   const c = useColors();
+  const wide = useWindowDimensions().width >= 960;
   const { fontScale, changeFontScale, readItems, toggleRead, positions, adjustedPositions, setPosition } = useApp();
   const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const offsets = useRef(new Map<string, number>());
@@ -85,14 +87,15 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
     pending.current = key;
     if (!switching) jumpIfReady();
   }
-  function toggleOriginal() {
-    if (hasText) {
+  function chooseMode(next: Mode) {
+    if (next === mode) return;
+    if (next === "释义") {
       if (current.current >= 0 && !rows) setPosition(v.id, current.current);
-      go('start', '释义');
-      return;
+      go("start", next);
+    } else {
+      const resume = current.current >= 0 ? current.current : saved;
+      go(rows ? "table" : resume !== undefined && blocks[resume] ? "b" + resume : "start", next);
     }
-    const resume = current.current >= 0 ? current.current : saved;
-    go(rows ? 'table' : resume !== undefined && blocks[resume] ? 'b' + resume : 'start', textMode);
   }
   function remember(y: number) {
     if (!hasText || rows || pending.current) return;
@@ -130,34 +133,32 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
   const body = { fontFamily: serif, fontSize: 18 * fontScale, lineHeight: 34 * fontScale, color: c.ink };
   const note = { fontSize: 13, lineHeight: 22, color: c.muted };
 
+  const directory = <View style={{ marginTop: 8 }}>
+                  <Text style={[note, { fontWeight: '700' }]}>选段目录　·　点标题读释义</Text>
+                  {v.passages.map((passage, i) => (
+                    <Pressable
+                      key={passage.anchor}
+                      accessibilityRole="button"
+                      onPress={() => go('t' + i, mode === '原文' ? '原文与释义' : mode)}
+                      style={{ minHeight: 46, paddingVertical: 10, flexDirection: 'row', gap: 12, borderBottomWidth: 1, borderColor: c.line }}
+                    >
+                      <Text style={{ color: c.accent, lineHeight: 24 }}>{String(i + 1).padStart(2, '0')}</Text>
+                      <Text style={{ color: c.ink, fontSize: 15 * fontScale, lineHeight: 24 * fontScale, flex: 1 }}>
+                        {passage.heading}
+                      </Text>
+                      <Text style={{ color: c.green, lineHeight: 24 }}>↓</Text>
+                    </Pressable>
+                  ))}
+                </View>;
+  const modes: readonly (readonly [Mode,string])[] = [["释义","导读选译"],...(translated ? [["原文与释义","原文与释义"]] as const : []),["原文",rows ? "原文与年表" : "纯原文"]];
+
   return (
     <>
       <View style={[s.controls, { borderColor: c.line, backgroundColor: c.paper }]}>
-        <Pressable
-          accessibilityRole="button"
-          accessibilityState={{ expanded: hasText }}
-          onPress={toggleOriginal}
-          style={[s.mode, { borderBottomColor: hasText ? c.accent : 'transparent' }]}
-        >
-          <Text style={{ color: c.green, fontSize: 15, fontWeight: '700' }}>
-            {hasText ? '收起古文　−' : rows ? '展开古文与年表　＋' : '展开古文　＋'}
-          </Text>
-        </Pressable>
-        {hasText && !!translated && (
-          <Pressable
-            accessibilityRole="button"
-            onPress={() =>
-              go(
-                current.current > 0 ? 'b' + current.current : 'start',
-                mode === '原文' ? '原文与释义' : '原文',
-              )
-            }
-            style={[s.mode, { borderBottomColor: 'transparent' }]}
-          >
-            <Text style={{ color: c.muted, fontSize: 13 }}>{mode === '原文' ? '显示释义' : '只看原文'}</Text>
-          </Pressable>
-        )}
-        <View style={{ flex: 1 }} />
+        {modes.map(([value,label])=> <Pressable key={value} accessibilityRole="tab" accessibilityState={{selected:mode===value}}
+          onPress={()=>chooseMode(value)} style={[s.mode,{borderBottomColor:mode===value?c.accent:"transparent",backgroundColor:mode===value?c.accentSoft:c.paper}]}>
+          <Text style={{color:mode===value?c.accent:c.muted,fontSize:12,fontWeight:"700",textAlign:"center"}}>{label}</Text>
+        </Pressable>)}
         {[-1, 1].map((n) => (
           <Pressable
             accessibilityRole="button"
@@ -170,6 +171,14 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
           </Pressable>
         ))}
       </View>
+      <View style={{flex:1,flexDirection:"row",minHeight:0}}>
+      {wide && <ScrollView style={{width:300,flexGrow:0,borderRightWidth:1,borderColor:c.line}} contentContainerStyle={{padding:20,gap:10}} keyboardShouldPersistTaps="handled">
+        <Text style={[s.title,{color:c.ink}]}>{v.title}</Text>
+        <Text style={note}>卷 {v.number}　·　{v.category}</Text>
+        <Text style={{color:c.ink,lineHeight:24}}>{v.summary}</Text>
+        {!!translated && directory}
+        {!!rows && <Pressable accessibilityRole="button" onPress={()=>go("table",textMode)} style={{minHeight:44,justifyContent:"center"}}><Text style={{color:c.green}}>查看原表　›</Text></Pressable>}
+      </ScrollView>}
       <ScrollView
         key={mode}
         ref={scroll}
@@ -184,7 +193,7 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
           <Text style={{ color: c.accent, fontWeight: '600' }}>
             卷 {v.number}　·　{v.category}
           </Text>
-          <Text style={[s.title, { color: c.ink }]}>{v.title}</Text>
+          <Text accessibilityRole="header" style={[s.title, { color: c.ink }]}>{v.title}</Text>
           <Text style={note}>
             {rows ? '表格逐行阅读 · ' + rows + ' 行' : v.readingTime}　·　
             {selectionLabel(v)}{translated ? ' · 非全译' : ''}
@@ -217,29 +226,8 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
                   </Pressable>
                 </View>
               )}
-              <Pressable accessibilityRole="button" onPress={toggleOriginal} style={{backgroundColor:c.greenSoft,padding:14,borderRadius:10}}>
-                <Text style={{color:c.green,fontWeight:'700'}}>{saved !== undefined ? '接着读' : '打开'}{rows ? '原表' : '原文'}　›</Text>
-              </Pressable>
               <Link href={{pathname:'/detail/[id]',params:{id:follow.id}}} style={{color:c.accent,lineHeight:44}}>延伸阅读 · {follow.title}　›</Link>
-              {translated >= 2 && (
-                <View style={{ marginTop: 8 }}>
-                  <Text style={[note, { fontWeight: '700' }]}>选段目录　·　点标题读释义</Text>
-                  {v.passages.map((passage, i) => (
-                    <Pressable
-                      key={passage.anchor}
-                      accessibilityRole="button"
-                      onPress={() => go('t' + i)}
-                      style={{ minHeight: 46, paddingVertical: 10, flexDirection: 'row', gap: 12, borderBottomWidth: 1, borderColor: c.line }}
-                    >
-                      <Text style={{ color: c.accent, lineHeight: 24 }}>{String(i + 1).padStart(2, '0')}</Text>
-                      <Text style={{ color: c.ink, fontSize: 15 * fontScale, lineHeight: 24 * fontScale, flex: 1 }}>
-                        {passage.heading}
-                      </Text>
-                      <Text style={{ color: c.green, lineHeight: 24 }}>↓</Text>
-                    </Pressable>
-                  ))}
-                </View>
-              )}
+              {!wide && translated >= 2 && directory}
               {adjustedPositions.includes(v.id) && <Text style={note}>原阅读位置已失效，请重新选择{rows ? '表行' : '段落'}。</Text>}
               {saved !== undefined && (
                 <Text style={note}>
@@ -298,6 +286,7 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
                   <Text selectable style={body}>
                     <Mark text={block.text.slice(split)} query={target.q} />
                   </Text>
+                  <NoteEditor noteKey={v.id + '#' + i} label="段落笔记" compact/>
                   {mode === '原文与释义' &&
                     notes.map(({ p, j }) => (
                       <Pressable
@@ -352,6 +341,7 @@ export function ChapterReader({ chapter: v, target }: { chapter: Chapter; target
           )}
         </View>
       </ScrollView>
+      </View>
       <View style={[s.footer, { backgroundColor: c.paper, borderColor: c.line }]}>
         <Pressable accessibilityRole="button" onPress={() => go('start')} style={s.footBtn}>
           <Text style={{ color: c.green }}>篇首 ↑</Text>
@@ -376,7 +366,7 @@ const s = StyleSheet.create({
   example: { borderWidth: 1, borderRadius: 12, paddingHorizontal: 15, paddingTop: 16, paddingBottom: 6, gap: 8 },
   page: { paddingHorizontal: 21, paddingVertical: 24 },
   controls: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 10, borderBottomWidth: 1 },
-  mode: { paddingHorizontal: 8, minHeight: 44, justifyContent: 'center', borderBottomWidth: 2 },
+  mode: { flex: 1, paddingHorizontal: 2, minHeight: 48, justifyContent: 'center', borderBottomWidth: 2 },
   scale: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
   title: { fontSize: 26, fontFamily: serif, fontWeight: '700' },
   h2: { fontSize: 19, lineHeight: 28, fontWeight: '700', marginTop: 8, marginBottom: 15, fontFamily: serif },

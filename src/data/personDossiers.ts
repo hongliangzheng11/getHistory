@@ -19,3 +19,14 @@ export function personDossier(id: string): PersonDossier | undefined {
   return byId.get(id);
 }
 
+
+import type { BiographyEvidence } from './spring/biographyEvidence';
+
+// Preserve exact reviewed statements and offline targets; remove only duplicate source cards.
+export function personDossierEvidenceRows(id:string, checked?:BiographyEvidence) {
+  return (personDossier(id)?.evidence ?? []).filter(row => {
+    if (!checked || row.title !== checked.sourceTitle || row.locator !== checked.locator) return true;
+    if (checked.chapterId) return !((row.chapterId == null && row.blockSeq == null) || (row.chapterId === checked.chapterId && row.blockSeq === checked.blockSeq));
+    return !(row.chapterId == null && row.url === checked.sourceUrl);
+  });
+}

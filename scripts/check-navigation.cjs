@@ -51,7 +51,7 @@ assert.deepEqual(resolveDestination('/detail/event-red-cliffs?section=2&q=%E8%B5
   name: 'detail/[id]', params: { id: 'event-red-cliffs', section: '2', q: '\u8d64\u58c1' }
 });
 for (const href of ['https://a.test/', '//a.test/', '/bad', '/detail/%ZZ']) assert.equal(resolveDestination(href), null);
-const tabPaths = [['/','index'],['/people','people'],['/chapters','chapters'],['/me','me']];
+const tabPaths = [['/','index'],['/people','people'],['/chapters','chapters'],['/practice','practice'],['/me','me']];
 for (const [origin,tab] of tabPaths) {
   const selected = {...tabs,tab};
   for (const [target,targetTab] of tabPaths) {

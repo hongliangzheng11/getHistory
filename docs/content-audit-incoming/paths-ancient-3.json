@@ -1,0 +1,582 @@
+[
+  {
+    "eventId": "event-sp-wujin",
+    "links": [
+      {
+        "eventId": "event-sp-first",
+        "relation": "context",
+        "note": "晋联络吴与晋楚议和反映列国外交同时存在多个方向，不表示两事直接因果。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-wujin",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-first",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-boju",
+        "relation": "sequence",
+        "note": "晋吴建立联系早于吴军后来入楚郢，吴国发展不能全部归功于巫臣一人。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-wujin",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-boju",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-daogong",
+    "links": [
+      {
+        "eventId": "event-sp-yanling",
+        "relation": "sequence",
+        "note": "鄢陵晋胜发生在厉公遇弑之前；军事胜利未等于君卿关系稳定。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-daogong",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-yanling",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-xiaoYu",
+        "relation": "sequence",
+        "note": "悼公继位是后来萧鱼会中晋国参与外交的执政背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-daogong",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-xiaoYu",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-sanhuan",
+    "links": [
+      {
+        "eventId": "event-sp-shui",
+        "relation": "context",
+        "note": "鲁作三军分配役属和早年的初税亩都关系资源，但制度性质不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-sanhuan",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-shui",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-zhao",
+        "relation": "sequence",
+        "note": "三家分掌兵役早于鲁昭公出奔；两事可串联理解公室与大夫关系变化，但非单一因果。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-sanhuan",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-zhao",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-mibing",
+    "links": [
+      {
+        "eventId": "event-sp-first",
+        "relation": "sequence",
+        "note": "华元促成晋楚初盟之后，向戌再次斡旋弭兵；两次会盟并非同一次。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-mibing",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-first",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-xiaoYu",
+        "relation": "context",
+        "note": "萧鱼会中的晋郑关系和晋楚弭兵都涉及盟国利益，前后协议条件不完全相同。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-mibing",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-xiaoYu",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-xingShu",
+    "links": [
+      {
+        "eventId": "event-sp-shui",
+        "relation": "context",
+        "note": "郑国公布刑书与鲁国初税亩是不同国家的不同制度变化，适合比较规则与权力边界。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-xingShu",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-shui",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-boju",
+    "links": [
+      {
+        "eventId": "event-sp-zhuan",
+        "relation": "background",
+        "note": "公子光夺位为阖闾在前，吴军攻入郢都发生于其后执政时期。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-boju",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-zhuan",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-shen",
+        "relation": "sequence",
+        "note": "吴入郢导致楚国陷入危机；申包胥求援、秦援楚是后续行动，具体哭秦故事是传世叙述。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-boju",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-shen",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-six",
+    "links": [
+      {
+        "eventId": "event-sp-zhaoGu",
+        "relation": "context",
+        "note": "赵氏早期受难复立与后来六卿斗争可比较晋卿族权力变化，不能把两事写成同一世代。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-six",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-zhaoGu",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-jinyang",
+        "relation": "sequence",
+        "note": "范、中行等卿族争斗在前，韩赵魏灭知氏在后，反映晋卿族格局逐步变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-six",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-jinyang",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-kuaiji",
+    "links": [
+      {
+        "eventId": "event-sp-zuili",
+        "relation": "background",
+        "note": "越在槜李战胜吴且阖闾死伤在先，随后吴越再战，局面逆转。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-kuaiji",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-zuili",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-changdan",
+        "relation": "sequence",
+        "note": "会稽败困后越国恢复，文种参与国政是后续措施；尝胆属于传世记载。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-kuaiji",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-changdan",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-yang",
+    "links": [
+      {
+        "eventId": "event-sp-luangao",
+        "relation": "background",
+        "note": "田鲍击败栾高是田氏先前扩大卿族影响的阶段，随后田乞参与齐君改立。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-yang",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-luangao",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-jianqi",
+        "relation": "sequence",
+        "note": "田乞拥立阳生在前，田常弑简公掌政在后；政治人事与名分继续变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-yang",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-jianqi",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-huangchi",
+    "links": [
+      {
+        "eventId": "event-sp-ailing",
+        "relation": "background",
+        "note": "夫差先北上伐齐，黄池争长延续吴国北方外交，此时越国在吴国本土施压。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-huangchi",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-ailing",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-liwu",
+        "relation": "sequence",
+        "note": "黄池越军入吴与后来笠泽吴越再战发生于不同年份，体现越持续施压。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-huangchi",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-liwu",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-jianqi",
+    "links": [
+      {
+        "eventId": "event-sp-yang",
+        "relation": "background",
+        "note": "田乞改立齐君提供宗族此前参与继承的背景；田常争权并非同一次夺位。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-jianqi",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-yang",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-tian",
+        "relation": "sequence",
+        "note": "田常先实际控制齐政；田和获得周室列侯承认是百年后的名分转变。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-jianqi",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-tian",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-wu-yue",
+    "links": [
+      {
+        "eventId": "event-sp-liwu",
+        "relation": "background",
+        "note": "笠泽战败先于吴国最终灭亡，显示越国军事优势逐渐扩大。",
+        "claimRefs": [
+          {
+            "eventId": "event-wu-yue",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-liwu",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-fanli",
+        "relation": "sequence",
+        "note": "吴灭后范蠡离越转向商业活动；其致文种书信属传世叙述。",
+        "claimRefs": [
+          {
+            "eventId": "event-wu-yue",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-fanli",
+            "claimId": "claim-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-jinyang",
+    "links": [
+      {
+        "eventId": "event-sp-six",
+        "relation": "background",
+        "note": "此前六卿冲突改变晋国内部格局，为三家与知氏对立提供较早政治背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-jinyang",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-six",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-three-jins",
+        "relation": "sequence",
+        "note": "三家灭知氏在前，周王册命韩赵魏为诸侯在后，实际权力与政治名分不同时变化。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-jinyang",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-three-jins",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-wei-reforms",
+    "links": [
+      {
+        "eventId": "event-ws-wuqi-chu",
+        "relation": "sequence",
+        "note": "吴起先在魏任将，后来离魏赴楚任相，见同一人物在不同国家的政治活动。",
+        "claimRefs": [
+          {
+            "eventId": "event-wei-reforms",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-ws-wuqi-chu",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-shang-yang",
+        "relation": "context",
+        "note": "魏国用人与秦国制度改革可作跨国比较，不能把秦改革简单看成魏文侯措施复制。",
+        "claimRefs": [
+          {
+            "eventId": "event-wei-reforms",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-shang-yang",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-three-jins",
+    "links": [
+      {
+        "eventId": "event-sp-jinyang",
+        "relation": "background",
+        "note": "赵韩魏联合灭知氏后各自势力扩大，是后来列侯的政治背景，不代表当时已正式列侯。",
+        "claimRefs": [
+          {
+            "eventId": "event-three-jins",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-jinyang",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-sp-jinf",
+        "relation": "sequence",
+        "note": "前403年三家正式列侯后，前376年分晋剩余领地，形成名分与旧国终结两个节点。",
+        "claimRefs": [
+          {
+            "eventId": "event-three-jins",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-sp-jinf",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-tian",
+    "links": [
+      {
+        "eventId": "event-sp-jianqi",
+        "relation": "background",
+        "note": "田常控制齐政是田氏长期兴起的重要前史，田和列侯属于更晚的周王室承认。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-tian",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-sp-jianqi",
+            "claimId": "claim-1"
+          }
+        ]
+      },
+      {
+        "eventId": "event-three-jins",
+        "relation": "context",
+        "note": "三晋获周王正式册命与田齐列侯是相近时期政治合法性变化，原政权终结过程不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-sp-tian",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-three-jins",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ws-wuqi-chu",
+    "links": [
+      {
+        "eventId": "event-wei-reforms",
+        "relation": "background",
+        "note": "吴起曾获魏文侯任用，之后入楚受楚悼王重用；两国政策作用环境应分辨。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-wuqi-chu",
+            "claimId": "claim-1"
+          },
+          {
+            "eventId": "event-wei-reforms",
+            "claimId": "claim-2"
+          }
+        ]
+      },
+      {
+        "eventId": "event-shang-yang",
+        "relation": "context",
+        "note": "吴起整顿楚冗官与商鞅变法同属战国改革，政策、支持君主和社会环境不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ws-wuqi-chu",
+            "claimId": "claim-2"
+          },
+          {
+            "eventId": "event-shang-yang",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  }
+]

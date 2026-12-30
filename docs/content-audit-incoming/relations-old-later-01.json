@@ -1,0 +1,609 @@
+[
+  {
+    "a": "xiangyu",
+    "b": "song-yi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "本纪记宋义号卿子冠军，项羽取代其救赵统帅地位。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-25）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对项羽与宋义身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "title": "《史记》卷7 · 项羽本纪",
+        "locator": "宋义、巨鹿段",
+        "chapterId": "chapter-xiangyu",
+        "anchor": "項羽已殺卿子冠軍"
+      }
+    ],
+    "forwardLabel": "原救赵上将军，后被项羽取代",
+    "reverseLabel": "原次将、后接掌救赵军权"
+  },
+  {
+    "a": "xiangyu",
+    "b": "tian-rong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "田荣拒绝项羽调整齐国王号和领地的分封安排，继而反楚。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-28）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对项羽与田荣身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "title": "《史记》卷7 · 项羽本纪",
+        "locator": "项羽分封后齐地反抗段",
+        "chapterId": "chapter-xiangyu",
+        "anchor": "田榮聞項羽徙齊王市膠東"
+      }
+    ],
+    "forwardLabel": "反对项羽分封的齐地领袖",
+    "reverseLabel": "分封调整齐地的西楚霸王"
+  },
+  {
+    "a": "tian-rong",
+    "b": "tian-heng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "田横是田荣的弟弟，二人共同活跃于秦亡前后的齐国重建。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-28）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对田荣与田横身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷094",
+        "title": "《史记》卷94 · 田儋列传",
+        "locator": "传首",
+        "chapterId": "shiji-094",
+        "anchor": "榮弟田橫"
+      }
+    ],
+    "forwardLabel": "弟弟",
+    "reverseLabel": "兄长"
+  },
+  {
+    "a": "hanxin",
+    "b": "li-zuoche",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "李左车为赵方广武君，破赵后韩信以礼相待并问策；这不是固定师生关系。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-24）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对韩信与李左车身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷092",
+        "title": "《史记》卷92 · 淮阴侯列传",
+        "locator": "破赵后广武君问答段",
+        "chapterId": "shiji-092",
+        "anchor": "於是信問廣武君曰"
+      }
+    ],
+    "forwardLabel": "受礼遇而献策的广武君",
+    "reverseLabel": "破赵后向李左车请教的汉将"
+  },
+  {
+    "a": "hanxin",
+    "b": "kuai-tong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "韩信得知齐已被说服后原欲停止，蒯通进言后韩信改变决定。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-24）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对韩信与蒯通身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷092",
+        "title": "《史记》卷92 · 淮阴侯列传",
+        "locator": "韩信进攻齐国段",
+        "chapterId": "shiji-092",
+        "anchor": "蒯通說信曰"
+      }
+    ],
+    "forwardLabel": "劝韩信继续进攻齐地的谋士",
+    "reverseLabel": "采纳建议的汉军将领"
+  },
+  {
+    "a": "hanxin",
+    "b": "long-ju",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "史记记齐王田广、龙且合兵与韩信交战。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-25）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对韩信与龙且身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷092",
+        "title": "《史记》卷92 · 淮阴侯列传",
+        "locator": "韩信攻齐段",
+        "chapterId": "shiji-092",
+        "anchor": "龍且并軍與信戰"
+      }
+    ],
+    "forwardLabel": "与韩信交战的楚将",
+    "reverseLabel": "与龙且交战的汉将"
+  },
+  {
+    "a": "liubang",
+    "b": "li-yiji",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "韩信听闻汉王遣郦食其说下齐，说明郦食其奉刘邦之命参与外交。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-25）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对刘邦与郦食其身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷092",
+        "title": "《史记》卷92 · 淮阴侯列传",
+        "locator": "韩信进齐段",
+        "chapterId": "shiji-092",
+        "anchor": "漢王使酈食其已說下齊"
+      }
+    ],
+    "forwardLabel": "奉命出使齐地的说客",
+    "reverseLabel": "派遣郦食其出使的汉王"
+  },
+  {
+    "a": "xiaohe",
+    "b": "hanxin",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "韩信一度离开汉军，萧何亲自追寻并向刘邦推荐他，韩信随后获拜大将。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-24）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对萧何与韩信身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷092",
+        "title": "《史记》卷92 · 淮阴侯列传",
+        "locator": "韩信离汉与萧何追荐段",
+        "chapterId": "shiji-092",
+        "anchor": "何聞信亡"
+      }
+    ],
+    "forwardLabel": "获推荐为汉军大将的韩信",
+    "reverseLabel": "追荐韩信的汉丞相"
+  },
+  {
+    "a": "hanxin",
+    "b": "liubang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "史载汉王听取萧何推荐并正式任韩信为大将。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-25）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对韩信与刘邦身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷092",
+        "title": "《史记》卷92 · 淮阴侯列传",
+        "locator": "萧何荐将段",
+        "chapterId": "shiji-092",
+        "anchor": "至拜大將，乃韓信也"
+      }
+    ],
+    "forwardLabel": "任命其为大将的汉王",
+    "reverseLabel": "获任大将的韩信"
+  },
+  {
+    "a": "hanxin",
+    "b": "xiangyu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "韩信先从项梁，后来归于项羽并为郎中，之后离楚归汉。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-28）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对韩信与项羽身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷092",
+        "title": "《史记》卷92 · 淮阴侯列传",
+        "locator": "韩信早年从楚段",
+        "chapterId": "shiji-092",
+        "anchor": "又屬項羽，羽以爲郎中"
+      }
+    ],
+    "forwardLabel": "早期任其为郎中的楚将",
+    "reverseLabel": "曾任郎中、后归汉的韩信"
+  },
+  {
+    "a": "hanxin",
+    "b": "zhanger",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "史记记韩信、张耳一同领兵攻赵。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-24）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对韩信与张耳身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷092",
+        "title": "《史记》卷92 · 淮阴侯列传",
+        "locator": "井陉攻赵段",
+        "chapterId": "shiji-092",
+        "anchor": "信與張耳以兵數萬"
+      }
+    ],
+    "forwardLabel": "共同领兵攻赵的汉将",
+    "reverseLabel": "共同领兵攻赵的汉将"
+  },
+  {
+    "a": "liubang",
+    "b": "xiangyu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "鸿门宴叙述刘邦向项羽陈说两人合力抗秦；其后本纪记录楚汉双方争夺政权。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-25）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对刘邦与项羽身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "title": "《史记》卷7 · 项羽本纪",
+        "locator": "鸿门宴及楚汉争衡段",
+        "chapterId": "chapter-xiangyu",
+        "anchor": "臣與將軍戮力而攻秦"
+      }
+    ],
+    "forwardLabel": "同抗秦、后争天下的对手",
+    "reverseLabel": "同抗秦、后争天下的对手"
+  },
+  {
+    "a": "liubang",
+    "b": "zhangliang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张良为刘邦出谋，不以独自领兵见长，后受封留侯。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-24）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对刘邦与张良身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷055",
+        "title": "《史记》卷55 · 留侯世家",
+        "locator": "张良谋划及汉六年行封段",
+        "chapterId": "chapter-liuhou",
+        "anchor": "常為畫策臣"
+      }
+    ],
+    "forwardLabel": "献策并获封留侯的谋臣",
+    "reverseLabel": "采纳其谋略的汉王"
+  },
+  {
+    "a": "liubang",
+    "b": "xiaohe",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "萧何整理秦律令图书；刘邦封汉王后任其丞相。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-24）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对刘邦与萧何身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷053",
+        "title": "《史记》卷53 · 萧相国世家",
+        "locator": "入咸阳与封汉王段",
+        "chapterId": "shiji-053",
+        "anchor": "以何為丞相"
+      }
+    ],
+    "forwardLabel": "掌管政务的丞相",
+    "reverseLabel": "任命其为丞相的汉王"
+  },
+  {
+    "a": "luhou",
+    "b": "liubang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "本纪明确将吕公之女与后来的吕后相联，记夫妻及两名子女。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-25）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对吕后与刘邦身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷008",
+        "title": "《史记》卷8 · 高祖本纪",
+        "locator": "吕公以女许刘季段",
+        "chapterId": "chapter-gaozu",
+        "anchor": "呂公女乃呂后也"
+      }
+    ],
+    "forwardLabel": "丈夫、孝惠帝与鲁元公主之父",
+    "reverseLabel": "妻子、孝惠帝与鲁元公主之母"
+  },
+  {
+    "a": "liubang",
+    "b": "fankuai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "史记记张良称樊哙为沛公参乘，并叙其在鸿门宴的护持。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-25）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对刘邦与樊哙身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷095",
+        "title": "《史记》卷95 · 樊郦滕灌列传",
+        "locator": "樊哙鸿门宴段",
+        "chapterId": "shiji-095",
+        "anchor": "沛公參乘樊噲"
+      }
+    ],
+    "forwardLabel": "参乘、鸿门宴时护持刘邦",
+    "reverseLabel": "樊哙所追随的汉王"
+  },
+  {
+    "a": "liubang",
+    "b": "chenping",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "刘邦向陈平问策，接受陈平对楚汉局势的分析和建议。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-28）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对刘邦与陈平身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷056",
+        "title": "《史记》卷56 · 陈丞相世家",
+        "locator": "荥阳围困段",
+        "chapterId": "shiji-056",
+        "anchor": "漢王謂陳平曰"
+      }
+    ],
+    "forwardLabel": "受任护军中尉并献策的谋臣",
+    "reverseLabel": "任用陈平的汉王"
+  },
+  {
+    "a": "liubang",
+    "b": "pengyue",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "《史记》记沛公攻昌邑时彭越相助，属于明确政治军事协作，而非从共同出场推断。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-25）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对刘邦与彭越身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷090",
+        "title": "《史记》卷90 · 魏豹彭越列传",
+        "locator": "彭越早期段",
+        "chapterId": "shiji-090",
+        "anchor": "彭越助之"
+      }
+    ],
+    "forwardLabel": "曾协助刘邦、后共同抗楚的将领",
+    "reverseLabel": "曾获彭越协助的汉王"
+  },
+  {
+    "a": "xiangyu",
+    "b": "xiangliang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "项梁是项羽叔父，早年教项羽学习兵法，项羽后来随其起兵。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-25）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对项羽与项梁身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "title": "《史记》卷7 · 项羽本纪",
+        "locator": "篇首项氏世系",
+        "chapterId": "chapter-xiangyu",
+        "anchor": "其季父項梁"
+      }
+    ],
+    "forwardLabel": "叔父、早年教导项羽",
+    "reverseLabel": "侄子、早年随其起事"
+  },
+  {
+    "a": "xiangyu",
+    "b": "xiangbo",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "本纪明确记楚左尹项伯为项羽季父，并叙其与张良的交往。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-25）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对项羽与项伯身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "title": "《史记》卷7 · 项羽本纪",
+        "locator": "鸿门宴前段",
+        "chapterId": "chapter-xiangyu",
+        "anchor": "項羽季父也"
+      }
+    ],
+    "forwardLabel": "叔父",
+    "reverseLabel": "侄子"
+  },
+  {
+    "a": "xiangyu",
+    "b": "fanzeng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "鸿门宴席次明确范增被称为亚父，是政治和长辈尊称而非亲生父子。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-25）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对项羽与范增身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "title": "《史记》卷7 · 项羽本纪",
+        "locator": "鸿门宴席次段",
+        "chapterId": "chapter-xiangyu",
+        "anchor": "亞父者，范增也"
+      }
+    ],
+    "forwardLabel": "尊称亚父的谋臣",
+    "reverseLabel": "受其辅佐的楚王"
+  },
+  {
+    "a": "xiangliang",
+    "b": "chuhuai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "项梁依范增建议在民间找到楚怀王之孙熊心，立为楚怀王。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-28）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对项梁与楚怀王熊心身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "title": "《史记》卷7 · 项羽本纪",
+        "locator": "范增劝项梁立楚后段",
+        "chapterId": "chapter-xiangyu",
+        "anchor": "乃求楚懷王孫心民間"
+      }
+    ],
+    "forwardLabel": "被拥立为楚怀王的熊心",
+    "reverseLabel": "拥立熊心的楚将"
+  },
+  {
+    "a": "chensheng",
+    "b": "wuguang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "陈胜、吴广同为屯长，随后共同组织起事，陈胜为将军，吴广为都尉。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-28）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对陈胜与吴广身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷048",
+        "title": "《史记》卷48 · 陈涉世家",
+        "locator": "秦二世元年起事段",
+        "chapterId": "shiji-048",
+        "anchor": "陳勝、吳廣皆次當行"
+      }
+    ],
+    "forwardLabel": "共同起事的屯长",
+    "reverseLabel": "共同起事的屯长"
+  },
+  {
+    "a": "yingbu",
+    "b": "xiangyu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "英布即黥布，曾为楚将，秦亡后受项羽封为九江王。本篇支持分封；后来归汉另见《黥布列传》。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-28）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对英布与项羽身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "title": "《史记》卷7 · 项羽本纪",
+        "locator": "秦亡后分封段",
+        "chapterId": "chapter-xiangyu",
+        "anchor": "故立布為九江王"
+      }
+    ],
+    "forwardLabel": "分封英布为九江王的西楚霸王",
+    "reverseLabel": "原楚将、受封九江王的英布"
+  },
+  {
+    "a": "zhanghan",
+    "b": "xiangyu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "本纪记章邯议降与项羽立其为雍王，不应将归降和巨鹿解围合并为同一事件。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-25）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对章邯与项羽身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷007",
+        "title": "《史记》卷7 · 项羽本纪",
+        "locator": "巨鹿战后议降段",
+        "chapterId": "chapter-xiangyu",
+        "anchor": "項羽乃立章邯為雍王"
+      }
+    ],
+    "forwardLabel": "接受归降并封其为雍王的楚将",
+    "reverseLabel": "议降后受封雍王的秦将"
+  },
+  {
+    "a": "ziying",
+    "b": "liubang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "史记载刘邦先至霸上，秦王子婴在轵道旁投降。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-25）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对秦王子婴与刘邦身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷008",
+        "title": "《史记》卷8 · 高祖本纪",
+        "locator": "汉元年十月段",
+        "chapterId": "chapter-gaozu",
+        "anchor": "秦王子嬰素車白馬"
+      }
+    ],
+    "forwardLabel": "接受子婴投降的沛公",
+    "reverseLabel": "向刘邦投降的秦王"
+  },
+  {
+    "a": "luhou",
+    "b": "chenping",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "吕太后临朝时调陈平为右丞相。吕后去世后陈平参与平诸吕，非吕后在位时公开对抗她。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-28）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对吕后与陈平身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷056",
+        "title": "《史记》卷56 · 陈丞相世家",
+        "locator": "高后临朝、王陵罢相段",
+        "chapterId": "shiji-056",
+        "anchor": "呂太后乃徙平爲右丞相"
+      }
+    ],
+    "forwardLabel": "吕太后临朝时的右丞相",
+    "reverseLabel": "临朝并任命陈平的皇太后"
+  },
+  {
+    "a": "jingdi",
+    "b": "wendi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "汉景帝是汉文帝和窦皇后之子。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-28）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对汉景帝与汉文帝身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷011",
+        "title": "《史记》卷11 · 孝景本纪",
+        "locator": "篇首",
+        "chapterId": "shiji-011",
+        "anchor": "孝文之中子也"
+      }
+    ],
+    "forwardLabel": "父亲、前任皇帝",
+    "reverseLabel": "儿子、继任皇帝"
+  },
+  {
+    "a": "jingdi",
+    "b": "wudi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "汉景帝立胶东王刘彻为太子，刘彻后来即汉武帝。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-28）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对汉景帝与汉武帝身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷011",
+        "title": "《史记》卷11 · 孝景本纪",
+        "locator": "景帝七年",
+        "chapterId": "shiji-011",
+        "anchor": "立膠東王為太子。名徹"
+      }
+    ],
+    "forwardLabel": "儿子、后继位的皇帝",
+    "reverseLabel": "父亲、前任皇帝"
+  },
+  {
+    "a": "jingdi",
+    "b": "zhou-yafu",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "七国起兵后，景帝派太尉周亚夫及大将军窦婴等组织平叛。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-28）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对汉景帝与周亚夫身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷011",
+        "title": "《史记》卷11 · 孝景本纪",
+        "locator": "景帝三年七国事变",
+        "chapterId": "shiji-011",
+        "anchor": "太尉周亞夫將兵誅之"
+      }
+    ],
+    "forwardLabel": "奉命参与平定七国之乱的太尉",
+    "reverseLabel": "任命其领兵的汉景帝"
+  },
+  {
+    "a": "wudi",
+    "b": "wei-qing",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "汉武帝任卫青率军出征，遣使在军中授其大将军印。",
+    "reason": "保留既有明确原典证据（此前已核于2026-12-28）；本次在内置《史记》对应卷全文中唯一匹配原锚点，并阅读前后文，核对汉武帝与卫青身份、时代及关系方向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷111",
+        "title": "《史记》卷111 · 卫将军骠骑列传",
+        "locator": "卫青拜大将军段",
+        "chapterId": "shiji-111",
+        "anchor": "拜車騎將軍青為大將軍"
+      }
+    ],
+    "forwardLabel": "受命领兵、后任大将军的卫青",
+    "reverseLabel": "任命卫青的汉武帝"
+  },
+  {
+    "a": "huo-guang",
+    "b": "han-xuandi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "霍光等奏请迎立刘病已，汉宣帝初即位时仍由霍光主政。",
+    "reason": "保留既有明确核对的外部传世史料及卷次定位（此前已核于2026-12-28）；本轮核对霍光与汉宣帝身份、时代和双向标签，未将旧来源当成本次新增核证。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/漢書/卷068",
+        "title": "《汉书》卷68·霍光金日磾传",
+        "locator": "元平元年迎皇曾孙及宣帝初政段"
+      }
+    ],
+    "forwardLabel": "由霍光等拥立的皇帝",
+    "reverseLabel": "参与拥立并辅政的重臣",
+    "priorEvidenceOnly": true
+  }
+]

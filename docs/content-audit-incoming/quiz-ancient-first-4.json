@@ -1,0 +1,290 @@
+[
+  {
+    "eventId": "event-sp-yuGuo",
+    "sectionTitle": "虢亡之后虞的处境改变",
+    "studyKind": "cause",
+    "question": "宫之奇劝虞君不要借道给晋国，所关注的主要问题是什么？",
+    "options": [
+      "虞与晋同姓，使虞可以通过保护宗族关系避免卷入虢国问题",
+      "宫之奇希望为虞国取得晋国永久盟主资格，只争会盟先后",
+      "虢是虞的外部屏障，其亡后虞自身的安全处境会恶化"
+    ],
+    "answer": 2,
+    "explanation": "宫之奇以虢亡虞必从之说明相互依赖，晋后来灭虢而还师取虞。",
+    "optionExplanations": [
+      "宫之奇明确以虢亡虞必从之说明两国安全相互依赖，同姓关系不足以保证虞免遭晋国吞并。",
+      "劝谏焦点在借道与安全风险，不是盟主称号问题。",
+      "宫之奇以虢亡虞必从之说明相互依赖，晋后来灭虢而还师取虞。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-yuGuo",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-yuGuo",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-di",
+    "sectionTitle": "季隗及两家亲属关系",
+    "studyKind": "evidence",
+    "question": "读重耳居狄的婚姻记载，怎样处理《左传》与《晋世家》关于两名女子的差异？",
+    "options": [
+      "两书均写两人分别成婚，但称名、长幼细节不完全相同，应保留史料异文",
+      "两书没有任何细节差异，可据此排列所有配偶长幼",
+      "《左传》未提重耳与赵衰婚姻，因此只能用后世传闻补写"
+    ],
+    "answer": 0,
+    "explanation": "可核的是两人各自成婚的叙事；具体长幼对应仍需其他证据。",
+    "optionExplanations": [
+      "可核的是两人各自成婚的叙事；具体长幼对应仍需其他证据。",
+      "《左传》用季隗、叔隗称名，《晋世家》用长女、少女区分，不能无差别拼接。",
+      "左传明确记重耳娶季隗、赵衰娶叔隗。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-di",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-di",
+        "claimId": "claim-2"
+      },
+      {
+        "eventId": "event-sp-di",
+        "claimId": "scope-boundary"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-xiqi",
+    "sectionTitle": "出奔、被杀与即位分年",
+    "studyKind": "chronology",
+    "question": "奚齐与卓子相继被杀的纪年，怎样记才符合《左传》和《史记》的关系？",
+    "options": [
+      "两书一致将奚齐和卓子之死定为前651年同一天",
+      "依《左传》分前651、650年，注明《晋世家》记在同年",
+      "先卓子被杀，荀息才拥立奚齐，均在晋惠公去世以后"
+    ],
+    "answer": 1,
+    "explanation": "左传僖九年记奚齐之死、僖十年记卓子结局，史记则同置献公二十六年两月。应记录异文。",
+    "optionExplanations": [
+      "两书纪年方式不同，而且各自都没有说两人在同一天被杀。",
+      "左传僖九年记奚齐之死、僖十年记卓子结局，史记则同置献公二十六年两月。应记录异文。",
+      "两次拥立顺序是奚齐在前、卓子在后，发生在晋献公死后继承争端中。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-xiqi",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-xiqi",
+        "claimId": "claim-2"
+      },
+      {
+        "eventId": "event-sp-xiqi",
+        "claimId": "claim-3"
+      },
+      {
+        "eventId": "event-sp-xiqi",
+        "claimId": "scope-boundary"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-fan",
+    "sectionTitle": "秦朝廷的两种意见",
+    "studyKind": "cause",
+    "question": "晋国饥荒向秦求粮时，秦穆公最后决定输粟反映了怎样的判断？",
+    "options": [
+      "即使晋惠公有失约，仍可区分君主的行为与百姓饥荒的困境",
+      "晋国已将承诺给秦的土地全部交付，因此不存在争议",
+      "秦以粮食作为正式兼并晋国的文书凭证，输粟后晋君即退位"
+    ],
+    "answer": 0,
+    "explanation": "秦本纪记百里奚区分君主过错与百姓灾害，穆公决定供粮。",
+    "optionExplanations": [
+      "秦本纪记百里奚区分君主过错与百姓灾害，穆公决定供粮。",
+      "秦晋已有土地承诺问题，输粟并非因为旧约已完全兑现。",
+      "输粟属于救荒外交选择，未使晋国成为秦领土或改变君位。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-fan",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-fan",
+        "claimId": "claim-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-guanzi",
+    "sectionTitle": "从管仲去世到齐桓公去世",
+    "studyKind": "chronology",
+    "question": "关于管仲、隰朋去世和齐桓公身后的齐政变化，哪项理解更准确？",
+    "options": [
+      "管仲在桓公死后才第一次主政，并负责平定诸子争立",
+      "管仲、隰朋去世后，齐国诸公子立刻达成稳定继承方案",
+      "管仲、隰朋先卒，后桓公死而诸子争立；缺少协调者只是部分原因"
+    ],
+    "answer": 2,
+    "explanation": "齐世家记桓公四十一年管仲、隰朋卒，后来的争位需结合各公子势力等条件。",
+    "optionExplanations": [
+      "管仲在齐桓公生前长期辅政，去世早于桓公。",
+      "重要大臣去世没有自动解决君位继承问题。",
+      "齐世家记桓公四十一年管仲、隰朋卒，后来的争位需结合各公子势力等条件。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-guanzi",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-han",
+    "sectionTitle": "晋侯被俘而晋廷仍然存在",
+    "studyKind": "institution",
+    "question": "韩原之战晋惠公被秦俘获，为什么不应理解为晋国从此灭亡？",
+    "options": [
+      "秦在俘获晋惠公前已正式并吞晋国所有土地",
+      "秦晋随后仍进行归君和土地交涉，秦允晋侯返回，晋国政权继续存在",
+      "秦俘晋侯后通过魏、赵等国拥立重耳，晋惠公没有再返国"
+    ],
+    "answer": 1,
+    "explanation": "秦本纪记俘晋君后有天子请求及秦夫人忧虑，双方盟允归君。发生严重军事挫折不等于国家终结。",
+    "optionExplanations": [
+      "俘君与全面兼并不同，晋继续有自己的国君和政治活动。",
+      "秦本纪记俘晋君后有天子请求及秦夫人忧虑，双方盟允归君。发生严重军事挫折不等于国家终结。",
+      "秦晋交涉后归晋惠公，秦支持重耳发生在更晚的君位竞争中。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-han",
+        "claimId": "claim-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-wulu",
+    "sectionTitle": "五鹿与齐国不必同年同日定位",
+    "studyKind": "evidence",
+    "question": "五鹿乞食得到土块的故事中，哪一项是史料边界清楚的说法？",
+    "options": [
+      "左传记子犯、晋世家记赵衰作吉兆解释；可以理解史书叙事，却不能强统一人物与预言真实性",
+      "两书均记同一位随从亲口预言重耳必得晋国，且已经证实为占卜事实",
+      "得到土块在当时即完成周王正式赐予重耳晋侯名位的仪式"
+    ],
+    "answer": 0,
+    "explanation": "左传与晋世家的解释者有异；土块的象征意义不能代替实际政治取得君位的过程。",
+    "optionExplanations": [
+      "左传与晋世家的解释者有异；土块的象征意义不能代替实际政治取得君位的过程。",
+      "两部史书记述的解释者不同，且兆头是传世叙事。",
+      "五鹿事件发生在流亡途中，不是王室册命仪式。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-wulu",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-wulu",
+        "claimId": "claim-2"
+      },
+      {
+        "eventId": "event-sp-wulu",
+        "claimId": "scope-boundary"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-songqi",
+    "sectionTitle": "拥立成功的条件有明确终点",
+    "studyKind": "institution",
+    "question": "宋襄公扶立齐孝公后，哪项正确判断这场军事外交的直接结果？",
+    "options": [
+      "宋正式成为齐的宗主，齐曾任国君的所有继承人一律归宋",
+      "齐国从此不再有本国君主，宋襄公兼任两国国君",
+      "宋军击败齐师、拥立孝公后撤回，取得政治声望但并未建立永久统治"
+    ],
+    "answer": 2,
+    "explanation": "《左传》把击败齐军、立孝公、还军分列，说明成功的直接结果与其后盟主地位不同。",
+    "optionExplanations": [
+      "史书没有记宋由此获得永久宗主地位。",
+      "齐孝公是齐国新君，宋国并未废除齐的君主。",
+      "《左传》把击败齐军、立孝公、还军分列，说明成功的直接结果与其后盟主地位不同。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-songqi",
+        "claimId": "claim-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-yu",
+    "sectionTitle": "盂与薄是两个场合",
+    "studyKind": "cause",
+    "question": "盂地会盟宋襄公被扣押，说明为什么此前扶立齐孝公的成功不能保证宋成为霸主？",
+    "options": [
+      "声望不能替代实际军力和约束盟友的能力，小国争盟仍可能受强国压制",
+      "宋扶立齐孝公所获的会盟承认已经约束楚国，只因礼仪顺序偶然发生误会",
+      "宋襄公在盂地扣押楚君，后来却自愿放弃所有国家权力"
+    ],
+    "answer": 0,
+    "explanation": "左传记楚执宋公以伐宋，宋世家也记目夷反对小国争盟；联盟声望不能自动确保会场安全。",
+    "optionExplanations": [
+      "左传记楚执宋公以伐宋，宋世家也记目夷反对小国争盟；联盟声望不能自动确保会场安全。",
+      "宋襄公缺乏能约束楚国的实际力量，盂会被拘，并非已有稳定霸权而仅遇礼仪误会。",
+      "此项颠倒扣押双方，史料所记是楚执宋公。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-yu",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-yu",
+        "claimId": "claim-2"
+      }
+    ]
+  },
+  {
+    "eventId": "event-sp-yuzi",
+    "sectionTitle": "秦支持谁为何重新调整",
+    "studyKind": "cause",
+    "question": "晋太子圉从秦私自逃回晋国后，为什么秦国转而支持重耳？",
+    "options": [
+      "太子圉原本就是秦君的正式继承人，离秦即意味着秦国灭亡",
+      "原以质子及婚姻维系的政治担保受损，秦对晋君继承竞争的支持方向随之调整",
+      "怀嬴随圉逃回晋国并正式带来秦国同意继位的王命"
+    ],
+    "answer": 1,
+    "explanation": "《晋世家》记圉亡秦后秦怨并召重耳，说明失去担保改变了秦对晋继承的选择。",
+    "optionExplanations": [
+      "圉是晋太子，在秦为质，不是秦君继承者。",
+      "《晋世家》记圉亡秦后秦怨并召重耳，说明失去担保改变了秦对晋继承的选择。",
+      "怀嬴没有随行也没有告发，不能解释为秦已批准圉返晋。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-sp-yuzi",
+        "claimId": "claim-1"
+      },
+      {
+        "eventId": "event-sp-yuzi",
+        "claimId": "claim-2"
+      },
+      {
+        "eventId": "event-sp-yuzi",
+        "claimId": "claim-3"
+      }
+    ]
+  }
+]

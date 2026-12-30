@@ -32,9 +32,11 @@ const blank={favorites:[],readItems:[],recentItems:[],positions:{},positionHeadi
     // the current result even after old lookup promises could have finished.
     await input.fill('\u4e09\u56fd');await page.waitForTimeout(55);
     await input.fill('\u9879\u7fbd\u672c\u7eaa');await page.waitForTimeout(155);
-    await input.fill('1023');await resultCount(2).waitFor();
+    await input.fill('1023');await resultCount(3).waitFor();
     await page.locator('a[href*="/detail/event-me-song-jiaozi"]').first().waitFor();
-    await page.waitForTimeout(350);assert.equal(await resultCount(2).count(),1);
+    await page.locator('a[href*="/detail/event-me-song-shibo"]').first().waitFor();
+    await page.locator('a[href*="/detail/event-audit-song-south-economy"]').first().waitFor();
+    await page.waitForTimeout(350);assert.equal(await resultCount(3).count(),1);
     assert.equal(await page.locator('a[href*="/detail/person-guanyu"]').count(),0);
     await noWarning();
     await input.fill('zzq_recovery_nonexistent');await resultCount(0).waitFor();

@@ -36,7 +36,7 @@ const syllabus: Unit[] = [
     stages: [
       {
         title: '推举贤能',
-        note: '《五帝本纪》如何写尧、舜选择继承人？这些传说不能用确切年份来排列。',
+        note: '《五帝本纪》如何写尧、舜选择继承人？与良渚、陶寺和石峁的考古实证对照阅读，区分传说与实物。',
         keys: ['five-emperors', 'yu-and-shun'],
       },
       {
@@ -630,7 +630,7 @@ const syllabus: Unit[] = [
   {
     id: 'empire',
     title: '元明与清前期',
-    range: '1271 — 1793年',
+    range: '1271 — 1838年',
     question: '统一王朝如何建立、治理与更替？',
     eras: ['yuan-ming-qing'],
     leaders: ['kublai','yuan-shundi','zhu-yuanzhang','zhu-di','zheng-he','yu-qian','qi-jiguang','zhang-juzheng','nurhaci','huang-taiji','chongzhen','li-zicheng','dorgon','zheng-chenggong','kangxi','yongzheng','qianlong'],
@@ -718,6 +718,14 @@ export const UNITS = syllabus.map(unit=>{
     // Keep the verified chronological Warring States phase sequence.
     if(d.id==='era-ws-zeng-bells'){const early=stages[0]; early.keys.splice(early.keys.indexOf('three-jins'),0,d.id);return false;}
     if(d.id==='era-ws-gold-pass'){const middle=stages[1];middle.keys.splice(middle.keys.indexOf('qin-bashu'),0,d.id);return false;}
+    if(unit.id==='origins'&&d.id==='audit-liangzhu'){stages[0].keys.push(d.id);return false;}
+    if(unit.id==='origins'&&d.id==='audit-taosi-shimao'){stages[0].keys.push(d.id);return false;}
+    if(unit.id==='origins'&&d.id==='audit-erlitou'){stages[1].keys.push(d.id);return false;}
+    if(unit.id==='origins'&&d.id==='audit-sanxingdui'){stages[2].keys.push(d.id);return false;}
+    if(unit.id==='modern'&&['audit-nanchang-august','audit-jinggangshan','audit-long-march'].includes(d.id)){const idx=stages[2].keys.indexOf(d.id==='audit-long-march'?'republic-fabi':'mukden');stages[2].keys.splice(idx,0,d.id);stages[2].note='从1927年革命道路调整，到九一八事变、长征与西安事变，理解国内政治分化和共同抗日的形成。';stages[2].title='革命道路与抗日合作';return false;}
+    if(unit.id==='modern'&&d.id==='audit-gold-yuan'){stages[4].keys.splice(stages[4].keys.indexOf('prc-founding'),0,d.id);stages[4].note='重庆谈判、内战、战后币制与社会危机、新政协及中华人民共和国成立。';return false;}
+    if(unit.id==='empire'&&['audit-qing-jiaqing','audit-daoguang-silver'].includes(d.id)){stages[6].keys.push(d.id);stages[6].note='康雍乾治理、1793年外交交涉、嘉庆和道光朝的财政及社会危机。';return false;}
+    if(unit.id==='empire'&&d.id==='audit-tusi'){stages[6].keys.splice(stages[6].keys.indexOf('embassy'),0,d.id);return false;}
     return true;
   });
   for(const period of new Set(remaining.map(d=>d.period))){

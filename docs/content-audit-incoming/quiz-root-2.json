@@ -1,0 +1,122 @@
+[
+  {
+    "eventId": "event-republic-parliament",
+    "sectionTitle": "从总统权力扩大到帝制危机",
+    "studyKind": "institution",
+    "question": "从1913年底到1914年，哪些变化体现了民初议会制度受到压缩？",
+    "options": [
+      "调整国会议员选区、扩大国民党议员席位",
+      "取消国民党议员资格，随后首届国会解散",
+      "限制总统选举权力、扩大首届国会的任期"
+    ],
+    "answer": 1,
+    "explanation": "取消国民党议员资格，随后解散首届国会，体现早期共和制度受到冲击。制度规定与实际运行之间存在差别。",
+    "optionExplanations": [
+      "与当时国民党议员资格被取消的事实相反。",
+      "这两个相继发生的事件直接体现议会权力受到压缩。",
+      "当时议会权力受到进一步压缩，而不是扩大任期、加强对总统的约束。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-republic-parliament",
+        "claimId": "root-4"
+      }
+    ]
+  },
+  {
+    "eventId": "event-new-culture",
+    "sectionTitle": "白话文为何成为重要议题",
+    "studyKind": "evidence",
+    "question": "关于胡适的《文学改良刍议》和陈独秀的《文学革命论》，应怎样理解二者的关系？",
+    "options": [
+      "二者思想体系和文学改革方案完全相同",
+      "二者都主张文学改良，但对语言与文学内容的侧重点完全相反",
+      "二者均推动文学革新，但具体主张和表达有差别"
+    ],
+    "answer": 2,
+    "explanation": "1917年两篇文章都参与文学革新讨论。应结合各自论述理解共同方向和主张差别，而不是把新文化人物的思想完全等同。",
+    "optionExplanations": [
+      "共同参与文学革新不意味着完全一致。",
+      "可以辨析两篇的侧重点，但不能把差异概括为完全相反。",
+      "既说明共同方向，也保留主张差别。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-new-culture",
+        "claimId": "root-3"
+      }
+    ]
+  },
+  {
+    "eventId": "event-shanghai-nanjing",
+    "sectionTitle": "南京大屠杀应依据怎样的材料理解",
+    "studyKind": "evidence",
+    "question": "学习南京大屠杀历史时，哪种方法最能区分可核查的历史证据与后来的叙述？",
+    "options": [
+      "对照档案、见证记录及中外相关文献，分辨史料性质",
+      "优先使用后世纪念叙事，原始档案只作插图说明",
+      "以军事战况档案为唯一证据，不另核查平民记录"
+    ],
+    "answer": 0,
+    "explanation": "历史研究需要核对不同来源的档案与见证文献；南京陷落是军事事件，对平民和战俘的暴行是另一层面的严重历史事实。",
+    "optionExplanations": [
+      "多种材料互证有助于明确史实和史料边界。",
+      "纪念叙事与原始史料应区分，不能让纪念叙事替代具体档案。",
+      "军事战况与暴行事实不是同一层面的证据，需要核查见证与相关档案。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-shanghai-nanjing",
+        "claimId": "root-4"
+      }
+    ]
+  },
+  {
+    "eventId": "event-southwest-university",
+    "sectionTitle": "战事为何迫使高校迁移",
+    "studyKind": "cause",
+    "question": "1937年北京大学、清华大学和南开大学为什么合组临时大学并内迁？",
+    "options": [
+      "把三所大学永久整合，在新的地域建立单一学校",
+      "平津战事扩展，三校联合南迁以继续战时办学",
+      "因原定教育改制迁往昆明，之后才遇到抗战影响"
+    ],
+    "answer": 1,
+    "explanation": "1937年战事扩展使平津高校面临办学困难。三校合组长沙临大，随后迁昆明发展为西南联合大学，体现战时教育延续。",
+    "optionExplanations": [
+      "联合办学并非永久撤销原三校，战后仍有复员。",
+      "校史明确平津战事扩展及三校联合迁移。",
+      "迁校发生于战事扩展背景；并非先有独立改制计划再遇到抗战。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-southwest-university",
+        "claimId": "root-1"
+      }
+    ]
+  },
+  {
+    "eventId": "event-civil-war",
+    "sectionTitle": "胜利后为何不能立即和平",
+    "studyKind": "chronology",
+    "question": "抗战胜利至1946年内战扩大期间，哪种理解符合政治过程？",
+    "options": [
+      "抗战结束后先全国军事整编，随后进入首次国共谈判",
+      "重庆谈判与政协会议都是1946年全面内战扩大之后的行动",
+      "战后经历重庆谈判与政协协商，分歧发展后内战扩大"
+    ],
+    "answer": 2,
+    "explanation": "抗战结束不等于国内政治问题立即解决。重庆谈判、政协会议与此后的内战扩大属于不同节点，理解其前后顺序有助于把握历史转折。",
+    "optionExplanations": [
+      "战后先有重庆谈判及协商，军队整编本身也属于争议议题。",
+      "重庆谈判及政协会议在1946年内战扩大之前。",
+      "明确区分了战后谈判、协商与内战扩大的阶段。"
+    ],
+    "claimRefs": [
+      {
+        "eventId": "event-civil-war",
+        "claimId": "root-1"
+      }
+    ]
+  }
+]

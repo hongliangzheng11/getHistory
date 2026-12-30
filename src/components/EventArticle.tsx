@@ -1,3 +1,15 @@
+import { TimelineReadingCard } from './TimelineReadingCard';
+import { qinHanCalendarNote, timelineReadings } from '../data/timelineReadings';
+import { HongmenFigure } from './HongmenFigure';
+import { TangGallery } from './TangGallery';
+import { KnowledgePath } from './KnowledgePath';
+import { EventPlayback } from './EventPlayback';
+import { ReadingChoices } from './ReadingChoices';
+import { eventContractById } from '../data/eventContract';
+import { articleAuditFor, auditCaution } from '../data/contentAudit';
+import { sectionCredibility } from '../data/credibility';
+import { DivisionComparison } from './DivisionComparison';
+import { eventSnapshots } from '../data/knowledgeSnapshots';
 import { AppLink as Link } from '../navigation';
 import { useEffect, useRef, useState } from 'react';
 import { Pressable, Text, View, type LayoutChangeEvent } from 'react-native';
@@ -17,6 +29,11 @@ export function EventArticle({ eventId, target, scrollTo }: Props) {
   const article = eventArticles[eventId];
   const id = 'event-' + eventId;
   const done = readItems.includes(id);
+  const readings = timelineReadings.filter(reading => reading.eventId === id);
+  const focusedReading = readings.find(reading => reading.id === target.reading && reading.text);
+  const transitionYear = eventId === 'entry' ? '-207' : eventId === 'hongmen' ? '-206' : undefined;
+  const comparison=eventSnapshots(id);
+  const cautions = [...new Set(articleAuditFor(id)?.claims.map(claim => auditCaution(claim.disposition)).filter(Boolean))];
   const { sections, chronology, next: onward } = article;
   const requested = Number(target.section);
   const validSection = Number.isInteger(requested) && !!sections[requested];
@@ -30,7 +47,7 @@ export function EventArticle({ eventId, target, scrollTo }: Props) {
       ? sections[requested].paragraphs[paragraph]
         ? ['s' + requested, 'p' + requested + '-' + paragraph]
         : ['s' + requested]
-      : !article.outlineOnly && chronology[row] ? ['n' + row] : null,
+      : focusedReading ? ['reading-' + focusedReading.id] : !article.outlineOnly && chronology[row] ? ['n' + row] : null,
   );
   useEffect(() => {
     if (validSection) setPosition(id, requested);
@@ -74,6 +91,7 @@ export function EventArticle({ eventId, target, scrollTo }: Props) {
   return <View onLayout={e => measure('article', e)} style={{ gap: 13 }}>
     <View style={{ padding: 16, borderRadius: 13, backgroundColor: c.greenSoft, gap: 8 }}>
       <Text style={{ color: c.green, fontWeight: '700', fontSize: 17 }}>先看全局</Text>
+      {!!cautions.length && <Text style={{ color: c.accent, fontSize: 13 * fontScale, lineHeight: 21 * fontScale }}>部分结论 · {cautions.join(' · ')}　详见本文依据</Text>}
       {article.outlineOnly ? chronology.map(([label, line]) => (
         <View key={label} style={{ flexDirection: 'row', gap: 10, alignItems: 'baseline' }}>
           <Text style={{ color: c.accent, fontWeight: '700' }}><Mark text={label} query={target.q} /></Text>
@@ -94,6 +112,19 @@ export function EventArticle({ eventId, target, scrollTo }: Props) {
         </Pressable>
       )}
     </View>
+    {eventId === 'hongmen' && <HongmenFigure />}
+    <TangGallery itemId={id} />
+    {transitionYear && <Text style={{ color: c.muted, fontSize: 13 * fontScale, lineHeight: 22 * fontScale }}>{qinHanCalendarNote}</Text>}
+    {(transitionYear || eventContractById.get(id)?.time.range) && <Link href={{ pathname: '/history', params: { id, ...(transitionYear ? { year: transitionYear } : {}) } }}
+      style={{ color: c.green, fontWeight: '700', paddingVertical: 12 }}>在时间轴上查看本篇　›</Link>}
+    {readings.some(reading => reading.text) && <SectionHeading title="补读史事" />}
+    {readings.filter(reading => reading.text).map(reading => <View key={reading.id} onLayout={e => measure('reading-' + reading.id, e)}>
+      <TimelineReadingCard reading={reading} />
+    </View>)}
+    {comparison&&<DivisionComparison key={id} snapshots={comparison.snapshots} initialIndex={comparison.initialIndex} testID="event-comparison" currentEventId={id} title={comparison.hasOverlap?'同期局势':'前后时期对照'} description={comparison.description} yearLabel="局势年份" yearRoles={comparison.yearRoles}/>}
+    <KnowledgePath id={id}/>
+    <EventPlayback id={id}/>
+    <Link href={{ pathname: '/ask', params: { id } }} style={{ color: c.green, paddingVertical: 12, fontWeight: '700' }}>向史料提问　›</Link>
     <SectionHeading title={eventId === 'diamond' ? '读懂这件经卷' : '按过程阅读'} note={`${sections.length}节 · 点标题展开`} />
     {sections.map((section, index) => <View key={section.title + (open === index ? '-open' : '')} onLayout={e => measure('s' + index, e)} style={{ backgroundColor: c.paper, borderRadius: 14, borderWidth: 1, borderColor: c.line, overflow: 'hidden' }}>
       <Pressable accessibilityRole="button" accessibilityState={{ expanded: open === index }} onPress={() => open === index ? setOpen(null) : show(index)} style={{ minHeight: 56, padding: 14, flexDirection: 'row', alignItems: 'center', gap: 9 }}>
@@ -102,6 +133,7 @@ export function EventArticle({ eventId, target, scrollTo }: Props) {
         <Text style={{ color: c.green }}>{open === index ? '−' : '＋'}</Text>
       </Pressable>
       {open === index && <>
+        {!!sectionCredibility(id,section.title).length && <Text testID="section-credibility" style={{color:c.accent,fontSize:13*fontScale,lineHeight:21*fontScale,paddingHorizontal:15,paddingBottom:12}}>本节部分结论 · {sectionCredibility(id,section.title).join(' · ')}</Text>}
         {section.paragraphs.map((p, j) => (
           <Text key={j} onLayout={e => measure('p' + index + '-' + j, e)} selectable style={[body, { paddingHorizontal: 15, marginBottom: 15 }]}>
             <Mark text={p} query={target.q} />
@@ -125,6 +157,7 @@ export function EventArticle({ eventId, target, scrollTo }: Props) {
         </View>
       </>}
     </View>)}
+    {done && <ReadingChoices id={id}/>}
     {!article.outlineOnly && (
       <>
         <View onLayout={e => measure('timeline', e)}>
@@ -140,7 +173,7 @@ export function EventArticle({ eventId, target, scrollTo }: Props) {
                 <Text style={{ color: c.accent, fontWeight: '700' }}><Mark text={date} query={target.q} /></Text>
                 <Text style={body}><Mark text={description} query={target.q} /></Text>
                 {linked && linked.type !== 'chapter' && (
-                  <Link href={{ pathname: '/detail/[id]', params: { id: linked.id } }}
+                  <Link preserveProfile href={{ pathname: '/detail/[id]', params: { id: linked.id } }}
                     style={{ color: c.green, fontWeight: '600', paddingVertical: 12, lineHeight: 22 }}>
                     {linked.type === 'person' ? '读传记 · ' + linked.name : linked.title}　›
                   </Link>

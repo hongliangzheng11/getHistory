@@ -1,0 +1,597 @@
+[
+  {
+    "eventId": "event-audit-liangzhu",
+    "links": [
+      {
+        "eventId": "event-audit-taosi-shimao",
+        "relation": "context",
+        "note": "比较长江下游良渚与黄河流域陶寺、石峁的都邑组织，各自有独立考古证据。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-liangzhu",
+            "claimId": "multiple"
+          },
+          {
+            "eventId": "event-audit-taosi-shimao",
+            "claimId": "district"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-erlitou",
+        "relation": "context",
+        "note": "良渚水利与二里头道路、宫城属于不同地区与阶段的早期文明物证。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-liangzhu",
+            "claimId": "complex"
+          },
+          {
+            "eventId": "event-audit-erlitou",
+            "claimId": "grid"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-taosi-shimao",
+    "links": [
+      {
+        "eventId": "event-audit-liangzhu",
+        "relation": "context",
+        "note": "将黄河流域城址和长江下游水利遗存并列，观察文明发展多样性。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-taosi-shimao",
+            "claimId": "walls"
+          },
+          {
+            "eventId": "event-audit-liangzhu",
+            "claimId": "multiple"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-erlitou",
+        "relation": "context",
+        "note": "陶寺、石峁的城址分区与二里头网格布局可以比较，但不能据此推出直接王朝传承。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-taosi-shimao",
+            "claimId": "district"
+          },
+          {
+            "eventId": "event-audit-erlitou",
+            "claimId": "grid"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-erlitou",
+    "links": [
+      {
+        "eventId": "event-xia-lineage",
+        "relation": "context",
+        "note": "二里头与夏王统在时代上可能相关，考古学文化不能自动等同于文献王朝。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-erlitou",
+            "claimId": "era"
+          },
+          {
+            "eventId": "event-xia-lineage",
+            "claimId": "erlitou"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-sanxingdui",
+        "relation": "context",
+        "note": "两地青铜文明可比较不同区域的发展，并无直接王统继承结论。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-erlitou",
+            "claimId": "grid"
+          },
+          {
+            "eventId": "event-audit-sanxingdui",
+            "claimId": "phases"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-xia-end",
+    "links": [
+      {
+        "eventId": "event-shang-start",
+        "relation": "context",
+        "note": "商汤代夏与商王统开端是同一传统叙事的不同视角，具体绝对年代仍不确定。",
+        "claimRefs": [
+          {
+            "eventId": "event-xia-end",
+            "claimId": "mingtiao"
+          },
+          {
+            "eventId": "event-shang-start",
+            "claimId": "succession"
+          }
+        ]
+      },
+      {
+        "eventId": "event-xia-lineage",
+        "relation": "context",
+        "note": "夏本纪王统传承与商汤代夏叙事相接，不能据此精确推算每代年数。",
+        "claimRefs": [
+          {
+            "eventId": "event-xia-end",
+            "claimId": "boundary"
+          },
+          {
+            "eventId": "event-xia-lineage",
+            "claimId": "qi-succession"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-shang-start",
+    "links": [
+      {
+        "eventId": "event-xia-end",
+        "relation": "context",
+        "note": "殷本纪以汤克夏讲商王朝建立，和夏亡条目应对读，均属于传世文献叙事。",
+        "claimRefs": [
+          {
+            "eventId": "event-shang-start",
+            "claimId": "succession"
+          },
+          {
+            "eventId": "event-xia-end",
+            "claimId": "mingtiao"
+          }
+        ]
+      },
+      {
+        "eventId": "event-pan-geng",
+        "relation": "sequence",
+        "note": "殷本纪王统中盘庚迁都属于后来商王统阶段；不要将晚商考古直接用来核定早商故事。",
+        "claimRefs": [
+          {
+            "eventId": "event-shang-start",
+            "claimId": "succession"
+          },
+          {
+            "eventId": "event-pan-geng",
+            "claimId": "speech"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-audit-sanxingdui",
+    "links": [
+      {
+        "eventId": "event-ae-shang-oracle",
+        "relation": "context",
+        "note": "古蜀祭祀坑遗物和晚商甲骨是同一大历史阶段不同区域的研究材料，不能视作同一政权。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-sanxingdui",
+            "claimId": "phases"
+          },
+          {
+            "eventId": "event-ae-shang-oracle",
+            "claimId": "type"
+          }
+        ]
+      },
+      {
+        "eventId": "event-audit-erlitou",
+        "relation": "context",
+        "note": "青铜文明的区域差别可通过二里头都邑与古蜀遗址的不同物证逐项理解。",
+        "claimRefs": [
+          {
+            "eventId": "event-audit-sanxingdui",
+            "claimId": "objects"
+          },
+          {
+            "eventId": "event-audit-erlitou",
+            "claimId": "grid"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-pan-geng",
+    "links": [
+      {
+        "eventId": "event-ae-shang-oracle",
+        "relation": "context",
+        "note": "迁殷的传世叙事与殷墟甲骨、都城考古相互参照；实物不能直接证实迁徙细节。",
+        "claimRefs": [
+          {
+            "eventId": "event-pan-geng",
+            "claimId": "site"
+          },
+          {
+            "eventId": "event-ae-shang-oracle",
+            "claimId": "type"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-shang-wuding",
+        "relation": "sequence",
+        "note": "盘庚迁殷叙事属于武丁王世之前，可沿商王统理解晚商社会。",
+        "claimRefs": [
+          {
+            "eventId": "event-pan-geng",
+            "claimId": "speech"
+          },
+          {
+            "eventId": "event-ae-shang-wuding",
+            "claimId": "fuyue"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-shang-wuding",
+    "links": [
+      {
+        "eventId": "event-ae-shang-fuhao",
+        "relation": "context",
+        "note": "妇好墓葬和甲骨提供武丁时代王室成员的具体资料，与傅说故事证据性质不同。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-shang-wuding",
+            "claimId": "oracle-culture"
+          },
+          {
+            "eventId": "event-ae-shang-fuhao",
+            "claimId": "identity"
+          }
+        ]
+      },
+      {
+        "eventId": "event-ae-shang-oracle",
+        "relation": "context",
+        "note": "甲骨记录晚商祭祀、农业等事务，为读武丁时期政治与社会提供另一类证据。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-shang-wuding",
+            "claimId": "oracle-culture"
+          },
+          {
+            "eventId": "event-ae-shang-oracle",
+            "claimId": "type"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-ae-shang-oracle",
+    "links": [
+      {
+        "eventId": "event-ae-shang-fuhao",
+        "relation": "context",
+        "note": "从甲骨王室记录转到妇好墓出土物及身份材料，可比较不同类型考古实证。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-shang-oracle",
+            "claimId": "type"
+          },
+          {
+            "eventId": "event-ae-shang-fuhao",
+            "claimId": "objects"
+          }
+        ]
+      },
+      {
+        "eventId": "event-pan-geng",
+        "relation": "context",
+        "note": "殷墟都城属性是迁殷叙事的重要研究参照，但甲骨本身不证明迁都过程。",
+        "claimRefs": [
+          {
+            "eventId": "event-ae-shang-oracle",
+            "claimId": "type"
+          },
+          {
+            "eventId": "event-pan-geng",
+            "claimId": "site"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-shang-end",
+    "links": [
+      {
+        "eventId": "event-zhou-start",
+        "relation": "context",
+        "note": "同一克商事件从商亡与周建两个角度叙述；利簋可支持征商事实但不能证明所有战场细节。",
+        "claimRefs": [
+          {
+            "eventId": "event-shang-end",
+            "claimId": "battle"
+          },
+          {
+            "eventId": "event-zhou-start",
+            "claimId": "tribute"
+          }
+        ]
+      },
+      {
+        "eventId": "event-zz-fengjian",
+        "relation": "sequence",
+        "note": "牧野战后安排殷民、封授诸侯属于后续治理问题，不应与战役混成一天。",
+        "claimRefs": [
+          {
+            "eventId": "event-shang-end",
+            "claimId": "after"
+          },
+          {
+            "eventId": "event-zz-fengjian",
+            "claimId": "lu"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-zhou-start",
+    "links": [
+      {
+        "eventId": "event-shang-end",
+        "relation": "context",
+        "note": "利簋与传世克商记录可横向对读，两条目不是两次独立战争。",
+        "claimRefs": [
+          {
+            "eventId": "event-zhou-start",
+            "claimId": "tribute"
+          },
+          {
+            "eventId": "event-shang-end",
+            "claimId": "battle"
+          }
+        ]
+      },
+      {
+        "eventId": "event-zz-fengjian",
+        "relation": "consequence",
+        "note": "克商后的封授及旧殷民安排，属于周王室建立新政治秩序的后续措施。",
+        "claimRefs": [
+          {
+            "eventId": "event-zhou-start",
+            "claimId": "fief"
+          },
+          {
+            "eventId": "event-zz-fengjian",
+            "claimId": "lu"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-zz-fengjian",
+    "links": [
+      {
+        "eventId": "event-zhou-start",
+        "relation": "background",
+        "note": "周克商后开始封授旧商王子、宗亲和功臣，齐鲁受封是新秩序的一部分。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-fengjian",
+            "claimId": "lu"
+          },
+          {
+            "eventId": "event-zhou-start",
+            "claimId": "fief"
+          }
+        ]
+      },
+      {
+        "eventId": "event-zhou-gong",
+        "relation": "context",
+        "note": "周公辅政与伯禽赴鲁体现王室政治安排和地方执行的联系。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-fengjian",
+            "claimId": "lu"
+          },
+          {
+            "eventId": "event-zhou-gong",
+            "claimId": "settlement"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-zz-rebellion",
+    "links": [
+      {
+        "eventId": "event-zhou-gong",
+        "relation": "context",
+        "note": "武王崩后成王年少，管蔡疑周公而与武庚反叛。周公辅政总览可补充该事件的政治背景。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-rebellion",
+            "claimId": "rebel"
+          },
+          {
+            "eventId": "event-zhou-gong",
+            "claimId": "regency"
+          }
+        ]
+      },
+      {
+        "eventId": "event-zz-fengjian",
+        "relation": "context",
+        "note": "平叛后宋、卫的分封安排和先前齐、鲁封授是不同治理阶段。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-rebellion",
+            "claimId": "resettle"
+          },
+          {
+            "eventId": "event-zz-fengjian",
+            "claimId": "lu"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-zz-luoyi",
+    "links": [
+      {
+        "eventId": "event-zz-rebellion",
+        "relation": "sequence",
+        "note": "平定东方局势后，王室营建洛邑，两项工作时间和目的应分别记忆。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-luoyi",
+            "claimId": "survey"
+          },
+          {
+            "eventId": "event-zz-rebellion",
+            "claimId": "rebel"
+          }
+        ]
+      },
+      {
+        "eventId": "event-eastward-move",
+        "relation": "context",
+        "note": "周初营建洛邑与数百年后平王东迁发生在同一城市政治史脉络，非同一事件。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-luoyi",
+            "claimId": "material"
+          },
+          {
+            "eventId": "event-eastward-move",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-zz-republic",
+    "links": [
+      {
+        "eventId": "event-zz-li-crisis",
+        "relation": "context",
+        "note": "厉王出奔后王室治理模式改变；共和由谁执政仍有不同传世说法，宜与厉王危机并读。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-republic",
+            "claimId": "joint"
+          },
+          {
+            "eventId": "event-zz-li-crisis",
+            "claimId": "rebellion"
+          }
+        ]
+      },
+      {
+        "eventId": "event-zz-xuan-restore",
+        "relation": "sequence",
+        "note": "共和时期结束与厉王去世、太子静即位相接，可区分行政状态和新王继位。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-republic",
+            "claimId": "heir"
+          },
+          {
+            "eventId": "event-zz-xuan-restore",
+            "claimId": "renew"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-zz-xuan-restore",
+    "links": [
+      {
+        "eventId": "event-zz-republic",
+        "relation": "background",
+        "note": "共和十四年厉王死，新王宣王即位是恢复通常王年治理的前提。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-xuan-restore",
+            "claimId": "renew"
+          },
+          {
+            "eventId": "event-zz-republic",
+            "claimId": "heir"
+          }
+        ]
+      },
+      {
+        "eventId": "event-western-end",
+        "relation": "sequence",
+        "note": "宣王时期王权调整和幽王时期王室危机为西周晚期先后两段，并非单一政策直接造成亡国。",
+        "claimRefs": [
+          {
+            "eventId": "event-zz-xuan-restore",
+            "claimId": "pressure"
+          },
+          {
+            "eventId": "event-western-end",
+            "claimId": "attack"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "eventId": "event-western-end",
+    "links": [
+      {
+        "eventId": "event-zz-you-succession",
+        "relation": "cause",
+        "note": "幽王废立太子引发申侯及盟友反抗，《周本纪》直接将其与攻幽王相连；不采用烽火传奇作因果解释。",
+        "claimRefs": [
+          {
+            "eventId": "event-western-end",
+            "claimId": "attack"
+          },
+          {
+            "eventId": "event-zz-you-succession",
+            "claimId": "coalition"
+          }
+        ]
+      },
+      {
+        "eventId": "event-eastward-move",
+        "relation": "consequence",
+        "note": "幽王死后平王被立并为避戎寇东迁洛邑，王室危机与迁都应分别标记。",
+        "claimRefs": [
+          {
+            "eventId": "event-western-end",
+            "claimId": "east"
+          },
+          {
+            "eventId": "event-eastward-move",
+            "claimId": "claim-1"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -402,7 +402,7 @@ export const TIMELINE_EVENT_DETAILS: Record<string, TimelineEventDetail> = {
       '赵军离营争夺汉军的旗鼓，汉军骑兵乘机进入赵营，换上汉旗。赵军久战不胜，想退回营寨时发现满营红旗，军心大乱。',
     ],
     outcome:
-      '赵军失败，陈余战死，赵王歇被俘。韩信随后听取俘虏李左车的建议，休整军队并争取燕地。张耳后来被立为赵王。',
+      '赵军失败，陈余战死，赵王歇失去统治；《史记》不同列传分别记被俘、追杀。韩信随后听取俘虏李左车的建议，休整军队并争取燕地。张耳后来被立为赵王。',
     personIds: ['person-hanxin', 'person-zhanger'],
     sourceIds: ['shiji-monthly'],
     dateConfidence:

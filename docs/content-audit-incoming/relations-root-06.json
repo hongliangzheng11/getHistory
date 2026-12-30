@@ -1,0 +1,259 @@
+[
+  {
+    "a": "ae-banzhao",
+    "b": "han-he",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "记汉和帝命班昭入东观藏书阁完成班固未竟工作，又召入宫教授皇后等宫廷成员。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/後漢書/卷84",
+        "title": "《后汉书》卷84 列女传",
+        "locator": "班昭传首段"
+      }
+    ],
+    "forwardLabel": "诏命班昭续修《汉书》的汉和帝",
+    "reverseLabel": "奉诏参与续修《汉书》的班昭",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "xiaohe",
+    "b": "luhou",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "《史记》将吕后和萧何的协作记入韩信事件，并非从共同出场推断。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签，内置原典锚点唯一匹配。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷053",
+        "title": "《史记》卷53 · 萧相国世家",
+        "locator": "汉十一年段",
+        "chapterId": "shiji-053",
+        "anchor": "呂后用蕭何計"
+      }
+    ],
+    "forwardLabel": "与其共同处置韩信的吕后",
+    "reverseLabel": "参与计策的萧何"
+  },
+  {
+    "a": "liubang",
+    "b": "xiangbo",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张良引见项伯，刘邦与其约为姻亲；这是当时的政治承诺，不等于证实后续婚姻落实。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签，内置原典锚点唯一匹配。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷055",
+        "title": "《史记》卷55 · 留侯世家",
+        "locator": "鸿门宴前段",
+        "chapterId": "chapter-liuhou",
+        "anchor": "結賓婚"
+      }
+    ],
+    "forwardLabel": "鸿门宴前受礼遇并斡旋的项伯",
+    "reverseLabel": "与项伯约为宾婚的刘邦"
+  },
+  {
+    "a": "zhangliang",
+    "b": "luhou",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "《留侯世家》记刘邦去世后吕后感念张良并劝其进食。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签，内置原典锚点唯一匹配。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷055",
+        "title": "《史记》卷55 · 留侯世家",
+        "locator": "留侯退居段",
+        "chapterId": "chapter-liuhou",
+        "anchor": "呂后德留侯"
+      }
+    ],
+    "forwardLabel": "感念张良、劝其进食的吕后",
+    "reverseLabel": "受到吕后礼遇的张良"
+  },
+  {
+    "a": "zhangliang",
+    "b": "hanxin",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "韩信欲称齐王，张良劝汉王，并受命授印。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签，内置原典锚点唯一匹配。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷055",
+        "title": "《史记》卷55 · 留侯世家",
+        "locator": "汉四年段",
+        "chapterId": "chapter-liuhou",
+        "anchor": "漢王使良授齊王信印"
+      }
+    ],
+    "forwardLabel": "获授齐王印的韩信",
+    "reverseLabel": "奉命授齐王印的张良"
+  },
+  {
+    "a": "guanyu",
+    "b": "zhang-fei",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张飞与关羽同事刘备，关羽年长，张飞以兄相事；不证明演义中的桃园结义。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "title": "《三国志》卷36 张飞传",
+        "locator": "张飞传首段"
+      }
+    ],
+    "forwardLabel": "敬关羽如兄的张飞",
+    "reverseLabel": "年长的关羽",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "guanyu",
+    "b": "caocao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "曹操俘关羽并授偏将军，关羽离去归刘备，曹操不许追赶。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "title": "《三国志》卷36 关羽传",
+        "locator": "建安五年段"
+      }
+    ],
+    "forwardLabel": "曾授其偏将军的曹操",
+    "reverseLabel": "一度归曹、后归刘备的关羽",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "guanyu",
+    "b": "sunquan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙权为子求娶关羽女而遭拒，后夺江陵；这是政治、军事及婚姻外交层面的关系。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "title": "《三国志》卷36 关羽传",
+        "locator": "建安二十四年段"
+      }
+    ],
+    "forwardLabel": "遣使求婚并争夺荆州的孙权",
+    "reverseLabel": "拒绝求婚、镇守荆州的关羽",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "guanyu",
+    "b": "luxun",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "建安二十四年陆逊接替吕蒙在陆口任职，致书关羽，关羽阅信后减轻戒备。",
+    "reason": "《陆逊传》明确载书信和关羽反应；不将此理解为真正友谊。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+        "title": "《三国志》卷58陆逊传",
+        "locator": "建安二十四年，遜至陸口，書與羽曰"
+      }
+    ],
+    "forwardLabel": "致书关羽的陆逊",
+    "reverseLabel": "收到陆逊书信的关羽"
+  },
+  {
+    "a": "guanyu",
+    "b": "xu-huang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "disputed",
+    "claim": "正文记曹操遣徐晃救曹仁；裴注所引《蜀记》另叙关、徐旧日亲善及樊城相逢。这是注引记载，不能当作陈寿正文或证实其全部对话。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。正文与裴注所引史料分开，不确认亲密对话。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "title": "《三国志》卷36 关羽传",
+        "locator": "建安二十四年段；裴注引《蜀记》"
+      }
+    ],
+    "forwardLabel": "樊城交战的徐晃；裴注记旧交",
+    "reverseLabel": "樊城交战的关羽；裴注记旧交",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "guanyu",
+    "b": "zhugeliang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "关羽致书诸葛亮询问马超，诸葛亮复信评价马超并安抚关羽。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+        "title": "《三国志》卷36 关羽传",
+        "locator": "刘备定益州后段"
+      }
+    ],
+    "forwardLabel": "回复马超才干询问的诸葛亮",
+    "reverseLabel": "询问马超才干的关羽",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "qinshihuang",
+    "b": "fu-su",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "史记明确称扶苏为始皇长子。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签；保留已核证的具体文献定位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷087",
+        "title": "《史记》卷87 · 李斯列传",
+        "locator": "始皇三十七年巡游段"
+      }
+    ],
+    "forwardLabel": "长子",
+    "reverseLabel": "父亲",
+    "priorEvidenceOnly": true
+  },
+  {
+    "a": "qinshihuang",
+    "b": "hu-hai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "史记明确称胡亥为始皇少子。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签，内置原典锚点唯一匹配。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷087",
+        "title": "《史记》卷87 · 李斯列传",
+        "locator": "始皇三十七年巡游段",
+        "chapterId": "shiji-087",
+        "anchor": "少子胡亥"
+      }
+    ],
+    "forwardLabel": "儿子，后继位",
+    "reverseLabel": "父亲"
+  },
+  {
+    "a": "qinshihuang",
+    "b": "zhao-gao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "《蒙恬列传》记秦王因赵高懂狱法而任中车府令。",
+    "reason": "复核2026-12-25既有具体证据、双方身份与标签，内置原典锚点唯一匹配。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/史記/卷088",
+        "title": "《史记》卷88 · 蒙恬列传",
+        "locator": "赵高任职段",
+        "chapterId": "shiji-088",
+        "anchor": "舉以為中車府令"
+      }
+    ],
+    "forwardLabel": "受任中车府令的赵高",
+    "reverseLabel": "任其为中车府令的秦始皇"
+  }
+]

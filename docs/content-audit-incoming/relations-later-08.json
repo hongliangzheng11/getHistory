@@ -1,0 +1,512 @@
+[
+  {
+    "a": "zhu-di",
+    "b": "ming-renzong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱高炽是明成祖朱棣长子，曾为燕世子、皇太子并多次监国，成祖死后继位。",
+    "reason": "本纪明确记长子及太子监国。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷8",
+        "title": "明史/卷8",
+        "locator": "仁宗本纪开篇"
+      }
+    ],
+    "forwardLabel": "长子、明仁宗",
+    "reverseLabel": "父亲、明成祖"
+  },
+  {
+    "a": "ming-renzong",
+    "b": "ming-xuanzong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "明宣宗朱瞻基是明仁宗长子，仁宗即位后立其为皇太子，后继位。",
+    "reason": "直接记父子及受遗诏继位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷9",
+        "title": "明史/卷9",
+        "locator": "宣宗本纪开篇"
+      }
+    ],
+    "forwardLabel": "长子、明宣宗",
+    "reverseLabel": "父亲、明仁宗"
+  },
+  {
+    "a": "zhu-di",
+    "b": "song-li",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱棣命工部尚书宋礼等疏浚会通河；宋礼采纳地方人士白英等建议完成工程。",
+    "reason": "记皇帝命宋礼等治会通河及工程成效。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷153",
+        "title": "明史/卷153",
+        "locator": "宋礼传永乐九年"
+      }
+    ],
+    "forwardLabel": "会通河工程负责人",
+    "reverseLabel": "任命治河的皇帝"
+  },
+  {
+    "a": "zhu-di",
+    "b": "chen-xuan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱棣命陈瑄总督海运，此后陈瑄负责漕运、水利及粮仓等建设。",
+    "reason": "记总督海运命令及运粮、建仓活动。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷153",
+        "title": "明史/卷153",
+        "locator": "陈瑄传永乐元年"
+      }
+    ],
+    "forwardLabel": "负责漕运的官员",
+    "reverseLabel": "任命陈瑄的皇帝"
+  },
+  {
+    "a": "ming-xuanzong",
+    "b": "zheng-he",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "宣德五年，明宣宗再次派郑和、王景弘出使诸国，这是郑和七次远航的最后一次。",
+    "reason": "传文明记最后奉命出使。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷304",
+        "title": "明史/卷304",
+        "locator": "郑和传宣德五年"
+      }
+    ],
+    "forwardLabel": "最后一次远航的使臣",
+    "reverseLabel": "下令出使的皇帝"
+  },
+  {
+    "a": "ming-xuanzong",
+    "b": "ming-yingzong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "明英宗朱祁镇为明宣宗长子，年幼立太子，宣宗死后继位。",
+    "reason": "明确记宣宗长子及继位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷10",
+        "title": "明史/卷10",
+        "locator": "英宗本纪开篇"
+      }
+    ],
+    "forwardLabel": "长子、明英宗",
+    "reverseLabel": "父亲、明宣宗"
+  },
+  {
+    "a": "ming-yingzong",
+    "b": "ming-jingtai",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "朱祁镇与朱祁钰为兄弟，英宗被俘后郕王朱祁钰即位，之后英宗复位。",
+    "reason": "明确封弟祁钰为郕王，卷11景帝本纪记其即位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷10",
+        "title": "明史/卷10",
+        "locator": "英宗本纪宣德十年"
+      }
+    ],
+    "forwardLabel": "弟弟、景泰帝",
+    "reverseLabel": "兄长、曾被俘后复位"
+  },
+  {
+    "a": "ming-yingzong",
+    "b": "esen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "明英宗在土木堡事变中被瓦剌也先势力俘获，之后被释放回明。",
+    "reason": "记也先挟上皇至大同及之后动向。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷11",
+        "title": "明史/卷11",
+        "locator": "景帝本纪正统十四年"
+      }
+    ],
+    "forwardLabel": "瓦剌首领、俘获英宗",
+    "reverseLabel": "被瓦剌俘获的明帝"
+  },
+  {
+    "a": "ming-yingzong",
+    "b": "wang-zhen",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "王振自英宗东宫时从侍，英宗即位后任司礼监，正统末年参与亲征决策。",
+    "reason": "明确记从侍、司礼监任用及权势。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷304",
+        "title": "明史/卷304",
+        "locator": "王振传正统年间"
+      }
+    ],
+    "forwardLabel": "受重用的宦官",
+    "reverseLabel": "任用王振的皇帝"
+  },
+  {
+    "a": "ming-jingtai",
+    "b": "yu-qian",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "土木堡事变后，郕王朱祁钰采纳于谦留守京师主张，任其兵部尚书负责防务。",
+    "reason": "明确记王赞同守议及于谦布置军政。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷170",
+        "title": "明史/卷170",
+        "locator": "于谦传正统十四年"
+      }
+    ],
+    "forwardLabel": "主持北京防务的兵部尚书",
+    "reverseLabel": "任用于谦的皇帝"
+  },
+  {
+    "a": "ming-yingzong",
+    "b": "shi-heng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "明英宗复位过程中石亨参与夺门之变，复位后受到封赏。",
+    "reason": "记石亨等迎立上皇及随后处置于谦。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷170",
+        "title": "明史/卷170",
+        "locator": "于谦传景泰八年复位"
+      }
+    ],
+    "forwardLabel": "参与拥立的将领",
+    "reverseLabel": "被拥立复位的明帝"
+  },
+  {
+    "a": "ming-yingzong",
+    "b": "yu-qian",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "于谦曾主持北京保卫，英宗复位后被控谋逆并处死。其处死是复辟政治背景下的事件。",
+    "reason": "列传记于谦下狱、处死及后来昭雪。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷170",
+        "title": "明史/卷170",
+        "locator": "于谦传景泰八年"
+      }
+    ],
+    "forwardLabel": "复位后被处死的大臣",
+    "reverseLabel": "复位后处置于谦的皇帝"
+  },
+  {
+    "a": "ming-jiajing",
+    "b": "hu-zongxian",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "嘉靖朝任胡宗宪为东南军政大员，胡宗宪主管沿海抗倭及招抚事务。",
+    "reason": "传文记其升任东南总督及负责海防。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷205",
+        "title": "明史/卷205",
+        "locator": "胡宗宪传"
+      }
+    ],
+    "forwardLabel": "统筹海防的总督",
+    "reverseLabel": "任用胡宗宪的皇帝"
+  },
+  {
+    "a": "hu-zongxian",
+    "b": "wang-zhi-sea",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "胡宗宪遣使赴日本招抚汪直（又作王直），释放其家属并开展交涉，汪直后来归明而被处死。",
+    "reason": "明确记遣客寻汪直、招抚交涉。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷205",
+        "title": "明史/卷205",
+        "locator": "胡宗宪传招抚汪直"
+      }
+    ],
+    "forwardLabel": "海上贸易武装首领",
+    "reverseLabel": "招抚交涉的总督"
+  },
+  {
+    "a": "hu-zongxian",
+    "b": "qi-jiguang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "胡宗宪任总督期间曾多次命戚继光赴东南沿海抗倭，二人为督抚与出征将领关系。",
+    "reason": "明记总督胡宗宪檄戚继光援救及讨剿。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷212",
+        "title": "明史/卷212",
+        "locator": "戚继光传嘉靖抗倭"
+      }
+    ],
+    "forwardLabel": "奉命抗倭的将领",
+    "reverseLabel": "调度军队的总督"
+  },
+  {
+    "a": "qi-jiguang",
+    "b": "yu-dayou",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "戚继光与俞大猷曾会军围汪直余部，并均参与东南抗倭。",
+    "reason": "明确记二人会师岑港。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷212",
+        "title": "明史/卷212",
+        "locator": "戚继光传嘉靖三十六年"
+      }
+    ],
+    "forwardLabel": "共同抗倭的将领",
+    "reverseLabel": "共同抗倭的将领"
+  },
+  {
+    "a": "tan-lun",
+    "b": "qi-jiguang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "谭纶与戚继光在浙江、福建抗倭中协作，后又协调北方蓟镇军政防务。",
+    "reason": "列传明确记谭纶与戚继光共破倭寇及协同。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷222",
+        "title": "明史/卷222",
+        "locator": "谭纶传"
+      }
+    ],
+    "forwardLabel": "协同防务的将领",
+    "reverseLabel": "统筹军政防务者"
+  },
+  {
+    "a": "zhang-juzheng",
+    "b": "qi-jiguang",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张居正执政时支持戚继光经营蓟镇边防；张居正死后，戚继光被调离北方。",
+    "reason": "明确记包括张居正在内的辅臣倚任及张死后调职。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷212",
+        "title": "明史/卷212",
+        "locator": "戚继光传万历年间"
+      }
+    ],
+    "forwardLabel": "经营蓟镇的将领",
+    "reverseLabel": "支持边防的首辅"
+  },
+  {
+    "a": "ming-wanli",
+    "b": "zhang-juzheng",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "万历帝年幼即位时，张居正成为首辅并受皇帝、皇太后信任主持政务，推行考成等改革。",
+    "reason": "明确记受委任执政及改革措施。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷213",
+        "title": "明史/卷213",
+        "locator": "张居正传神宗即位初"
+      }
+    ],
+    "forwardLabel": "辅政首辅",
+    "reverseLabel": "受其辅政的皇帝"
+  },
+  {
+    "a": "zhang-juzheng",
+    "b": "feng-bao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "张居正与司礼监宦官冯保在万历初期政治上合作，张主外廷政务、冯主内廷，双方亦有利益协调。",
+    "reason": "明确记二人密议后事、共抑高拱及内外分工。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷213",
+        "title": "明史/卷213",
+        "locator": "张居正传隆庆末、万历初"
+      }
+    ],
+    "forwardLabel": "内廷政治协作者",
+    "reverseLabel": "外廷政治协作者"
+  },
+  {
+    "a": "nurhaci",
+    "b": "ming-yang-hao",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "努尔哈赤统领后金军，杨镐主持明军辽东进攻，明军在萨尔浒战役失利。",
+    "reason": "记杨镐会兵各路攻后金及遭败。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷259",
+        "title": "明史/卷259",
+        "locator": "杨镐传万历四十七年"
+      }
+    ],
+    "forwardLabel": "明军经略",
+    "reverseLabel": "后金统帅"
+  },
+  {
+    "a": "nurhaci",
+    "b": "yuan-chonghuan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "努尔哈赤亲率后金军进攻宁远，袁崇焕坚守，使后金未能攻下城池。",
+    "reason": "明确记后金围宁远及袁守城。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷259",
+        "title": "明史/卷259",
+        "locator": "袁崇焕传天启六年"
+      }
+    ],
+    "forwardLabel": "宁远守将",
+    "reverseLabel": "进攻宁远的后金汗"
+  },
+  {
+    "a": "xiong-tingbi",
+    "b": "sun-chengzong",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "熊廷弼辽东任事失败后，孙承宗主持辽东边务，曾提议依法审理熊廷弼，后又请朝廷免其死刑。",
+    "reason": "记承宗对熊廷弼案前后不同建议，非仅同期任官。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷250",
+        "title": "明史/卷250",
+        "locator": "孙承宗传天启二至五年"
+      }
+    ],
+    "forwardLabel": "后续主持辽东防务者",
+    "reverseLabel": "孙承宗曾议处、后求宽宥的前经略"
+  },
+  {
+    "a": "sun-chengzong",
+    "b": "yuan-chonghuan",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "孙承宗认可袁崇焕守宁远的建议并命其负责关外防务建设，形成关宁防御的重要安排。",
+    "reason": "具体记赞成宁远建设及任袁守城。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/明史/卷250",
+        "title": "明史/卷250",
+        "locator": "孙承宗传天启二年后"
+      }
+    ],
+    "forwardLabel": "关宁防务将领",
+    "reverseLabel": "支持并任用袁崇焕的经略"
+  },
+  {
+    "a": "nurhaci",
+    "b": "huang-taiji",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "皇太极为努尔哈赤之子，努尔哈赤死后经诸贝勒拥立继承汗位。",
+    "reason": "本纪写太祖子及继位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷2",
+        "title": "清史稿/卷2",
+        "locator": "太宗本纪开篇"
+      }
+    ],
+    "forwardLabel": "儿子、继任后金大汗",
+    "reverseLabel": "父亲、后金建立者"
+  },
+  {
+    "a": "huang-taiji",
+    "b": "eje",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "皇太极遣多尔衮等收察哈尔林丹汗之子额哲；额哲在母亲率领下归附后金。",
+    "reason": "本纪明确记额哲归降和皇太极遣将。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷2",
+        "title": "清史稿/卷2",
+        "locator": "太宗天聪九年"
+      }
+    ],
+    "forwardLabel": "察哈尔归附宗室",
+    "reverseLabel": "接受归附的后金汗"
+  },
+  {
+    "a": "huang-taiji",
+    "b": "hong-chengchou",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "洪承畴在松山失守后被清军俘获，皇太极没有处死而招纳，洪后来降清任职。",
+    "reason": "本纪明确记录洪被俘、奉命赴盛京。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷3",
+        "title": "清史稿/卷3",
+        "locator": "太宗崇德七年"
+      }
+    ],
+    "forwardLabel": "松锦战败、后归清的明臣",
+    "reverseLabel": "招纳降臣的清帝"
+  },
+  {
+    "a": "huang-taiji",
+    "b": "dorgon",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "皇太极与多尔衮同为努尔哈赤子，皇太极在位时任多尔衮为统兵将领，皇太极死后多尔衮辅政。",
+    "reason": "本纪记多尔衮与济尔哈朗辅政，另卷218宗室世系可查同父。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷4",
+        "title": "清史稿/卷4",
+        "locator": "世祖本纪崇德八年"
+      }
+    ],
+    "forwardLabel": "弟弟、后为摄政王",
+    "reverseLabel": "兄长、清太宗"
+  },
+  {
+    "a": "huang-taiji",
+    "b": "shunzhi",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "顺治帝福临为皇太极第九子，在皇太极去世后经诸王大臣议定继位。",
+    "reason": "明记太宗第九子及定议即位。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷4",
+        "title": "清史稿/卷4",
+        "locator": "世祖本纪开篇"
+      }
+    ],
+    "forwardLabel": "第九子、顺治帝",
+    "reverseLabel": "父亲、皇太极"
+  },
+  {
+    "a": "shunzhi",
+    "b": "dorgon",
+    "reviewedAt": "2026-12-28",
+    "disposition": "verified",
+    "claim": "顺治帝幼年即位，经诸王大臣决定由多尔衮、济尔哈朗共同辅政，多尔衮后居主导。",
+    "reason": "明确记两位辅政王同时获命。",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷4",
+        "title": "清史稿/卷4",
+        "locator": "世祖本纪崇德八年"
+      }
+    ],
+    "forwardLabel": "摄政王",
+    "reverseLabel": "接受辅政的幼帝"
+  }
+]
